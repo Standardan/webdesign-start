@@ -2,6 +2,17 @@
 
 All notable changes to the webdesign-start skill. Versions follow semver: major = workflow-breaking restructure, minor = new rules/sections/capabilities, patch = fixes and wording.
 
+## 2.7.0 — 2026-10-10
+
+- Restore the full 100-example reference range with `design-range.md`: style recipes and aesthetic audit codes are contextual diagnostics, not universal bans. Flat/graphic surfaces, grids, multiple accents, expressive type and conventional compositions remain available. Preserve real truthfulness, rights, accessibility, mobile, functional and agreed-performance blockers.
+- Quality Contract clauses 2–3 and 10–11 deliberately become medium/layout/motion-neutral; no decorative-system, aesthetic-formula or bespoke-interaction quotas. Clauses 4 and 6 explicitly allow accessible scoped horizontal experiences and appropriate canvas/WebGL/SVG animation. All styles are possible inspiration, not universally suitable for every business.
+
+- Default real-business/preview workflow chooses one fitting direction and builds one preview. No required three candidates, parallel alternatives, blind-ranker tournaments or minimum QA-loop count; wider exploration is explicit opt-in. Retain one focused factual/rights/accessibility/mobile/functional pass and targeted rechecks.
+- Real-business concepts now begin with an asset/medium decision: customer visual needs, verified rights, authentic versus illustrative images and mobile crops. Photography guidance is loaded even when no photos have yet been supplied.
+- Quality references do not impose their medium. Compare recent renders and record composition, section rhythm and visual medium; assess credibility and usefulness alongside finish.
+- Remove mandatory photographic masks/full-bleed counts in favor of concept-driven choices. Clarify truthful, visibly disclosed stand-ins and prohibit fabricated business evidence.
+- Quality Contract clause 1 deliberately changes: image treatment is concept-dependent, with asset rights and truthful identity recorded. Core phase sequence and user approval gates remain unchanged; comparison tournaments are replaced by contextual review. Release 2.7.0 updates the orchestrator, references, README and brief template consistently.
+
 ## 2.6.3 — 2026-10-08
 
 - **`techniques.md` §7 wipe:** each side of a compare image shows its whole composition (fit the full frame over a blurred copy, captions in their own strip, phone screenshot on phones), never a clipped crop with cut-off UI. Rest the line where both sides read.
@@ -241,3 +252,4 @@ Rebuilt the skill around how the [Claude Opus 5.5 · 100 HTML Files](https://mia
 ## 1.0.0 — 2026-07-10
 
 - Initial release: six-phase workflow (Intake → Discovery → Research → Brief → Build → Review), ten reference catalogs, brief-approval gate, anti-slop rules, per-tool adapters (Claude Code, Cursor, Codex, Windsurf, universal prompt).
+

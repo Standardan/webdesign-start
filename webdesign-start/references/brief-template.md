@@ -9,6 +9,14 @@ The brief is the project's memory. It is short on purpose: the Creative Directio
 
 _Status: [draft | approved YYYY-MM-DD] · webdesign-start [version]_
 
+## Scope and business fit
+
+- **Mode:** single-direction business preview unless wider exploration explicitly requested.
+- **Reference, if useful:** [any gallery number/link and the trait adapted, not copied].
+- **Why this direction:** [business type, visitor task, one fitting style; a few sentences].
+- **Build count:** one preview; no required candidate set or alternative renders.
+- **QA:** one focused desktop/mobile/full-scroll pass; targeted fixes and affected-check reruns.
+
 ## Creative Direction
 
 [The Creative Direction Paragraph, or the site paragraph followed by one paragraph per page.]
@@ -19,11 +27,11 @@ _Status: [draft | approved YYYY-MM-DD] · webdesign-start [version]_
 
 ## Hero, action and portfolio
 
-- **Hero type** (`hero.md`): [type]. First thing the eye lands on: […]. First thing the hand can do: […]. Not the formula.
+- **Hero type** (`hero.md`): [type]. First thing the eye lands on: […]. First thing the hand can do: […]. Composition chosen for the task; conventional is allowed.
 - **Primary action** (`primary-action.md`): [verb + object] · what the visitor can do in the first frame: […] · where the phone appears: […]
-- **Signature devices:** […] (none repeats more than 2 of the last 10 sites)
-- **Photography** (`photography.md`): [client / stock stand-ins] · set: [light, angle, palette, grade] · crops and masks: […] · full-bleed moment: […]
-- **Interactions that change content:** [selection → photo, price, description]
+- **Signature devices, if useful:** […] (recent repetition is a fit check, not an automatic veto)
+- **Imagery** (`photography.md`): [authorized actual / licensed stock / cartoon or other illustrative placeholder / mix] · source/rights: […] · truthful disclosure: […] · phone crop: […] · missing launch assets: […]
+- **Functional promises:** [navigation/contact/browsing or useful custom controls; no gimmick quota]
 - **Ledger check** (`better-every-time.md`): last four hero types […]; palette family […]; type pairing […]
 
 ## Build mode
@@ -112,3 +120,4 @@ Every promise in the paragraph, copied out as a checklist. Phase 5 builds agains
 ```
 
 Keep the brief under about 150 lines. If it grows, the paragraph is probably missing a decision that the rest is trying to make up for.
+

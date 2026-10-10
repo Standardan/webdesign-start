@@ -1,10 +1,14 @@
 # The beauty floor: colour, depth and composition
 
+**Scope:** `design-range.md` takes precedence. Style recipes below are contextual guidance, not bans on other gallery styles. Aesthetic detector findings are documented design decisions when intentional; factual, rights, readability, accessibility and functional defects remain blockers.
+
 **Load at:** Phase 3 (colour and depth decisions go into the brief), Phase 4 (first-frame gate) and Phase 7 (review gate). Also for audit-only requests.
 
-None of the 100 benchmark gallery pages looks ugly. That isn't taste or luck: all 100 follow the same measurable rules for colour, depth and composition. These rules were derived by measuring every page in OKLCH colour, blurred value maps, the DOM and the source code, and tested against a failed build (Hermosa Baking, 2026-09) whose colours clashed, whose scene had no depth, and whose angles and alignment looked wrong.
+The gallery spans deliberately different aesthetics. These techniques and detectors were developed from selected design lessons; they do not establish universal laws followed by all 100 examples. Apply the relevant advice to the selected direction and judge the actual render.
 
-A site can be singular in concept and still fail this floor. **Every rule here is a gate, not a suggestion.** The tools in `scripts/` check the measurable parts; the rest is checked by eye against screenshots.
+For single-direction business mode (SKILL.md), retain the measurable quality checks and desktop/mobile inspection but reuse existing evidence where unchanged. Gallery comparisons are diagnostic only: no mandatory reference tournament, fresh benchmark renders or repeated rankers.
+
+A site can be singular in concept and still fail this floor. **Style heuristics here are diagnostics, not universal gates.** The tools in `scripts/` check the measurable parts; the rest is checked by eye against screenshots.
 
 | Check | Tool | When |
 |---|---|---|
@@ -47,7 +51,7 @@ Harmony comes from how colours *relate*, not which colours are chosen. Navy and 
 
 ### 1.2 Dark grounds
 
-- Build the black from the anchor hue: L 0.10–0.22 at C 0.02–0.06 (indigo, violet-black, green-black), never `#000`.
+- Build the black from the anchor hue: L 0.10–0.22 at C 0.02–0.06 (indigo, violet-black, green-black), including `#000` when a stark graphic or monochrome direction calls for it.
 - Give the ground a light source: a radial or vertical gradient of 0.05–0.15 L within the family, centred on the focal point.
 - **Colours on a dark ground are lights.** Accents and warm areas sit at L ≥ 0.60. A warm *object* on a cool night must be lit (median L ≥ 0.55) or it turns to mud.
 - On near-black, large surfaces may reach C 0.06–0.085 (night violets). Anything more saturated is a light.
@@ -101,7 +105,7 @@ The gallery never looks flat because every page chooses how it creates depth and
 | **Light-space** | Night, space, underwater, instruments, dark UI | One dominant light source with falloff · the brightest blurred mass on the subject · a vignette or darkness gradient | bloom, light pool on an implied floor, depth-scaled particles, rim light, haze |
 | **Graphic-flat** | Posters, type-led pages, maps, data | No soft shadows or fake 3D · a wide value range, or emissive lines on near-black · display-to-body type ratio ≥ 6:1 | overprint, hard offset shadows all in one direction, texture |
 
-**A place or a physical product is never graphic-flat.** Hybrids are fine (flat type over an object-space hero) as long as each surface declares its family in the brief.
+**A place or product may be graphic-flat when that is the chosen illustration language.** Hybrids are fine (flat type over an object-space hero) as long as each surface declares its family in the brief.
 
 **Minimum cues:** the hero uses **at least 5** of these 13, including its family's mandatory ones; every other designed section uses at least 3. The gallery median is 4, and every one of its 88 spatial pages uses 3 or more.
 
@@ -247,7 +251,7 @@ The gallery's pages hold together because every edge, size, angle and gap is eit
   - Text 15–20px body; the whole 14–27px band holds at most 4 sizes on desktop (3 on phones), neighbours at least 1.2× apart.
   - Display at least **3× the running text on desktop and 2× on phones** (gallery median 3.5×).
   - At most one size between 28px and the display size. At most 4 hierarchy levels per viewport, 3 tracking values, display line-height 0.9–1.1, body 1.45–1.65.
-- **Display type gets no effect stacks.** One shade or one stroke, and only when a named lettering tradition calls for it. Lettering is drawn at true proportions: never `lengthAdjust="spacingAndGlyphs"`, never a non-uniform scale.
+- **Display type gets no effect stacks.** One shade or one stroke, and only when a named lettering tradition calls for it. Preserve natural proportions for reading text; deliberate expressive display lettering may use non-uniform scaling when it remains readable.
 - **Measure:** running text 45–75 characters per line (at least 28 on phones), ledes 30–46, long reading 60–66, captions 12–30.
 
 ### 3.4 Radii, rotation and curved type
@@ -306,3 +310,4 @@ A first frame or a finished page passes the beauty floor only when all of these 
 - [ ] Calibration: not weaker than two same-format gallery pages on colour, depth, composition or finish, on the first frame and scrolled side by side through the whole page.
 
 Record the tool outputs and the calibration verdict in the review report.
+

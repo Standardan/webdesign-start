@@ -130,3 +130,16 @@ Record recurring failures and successful fixes in the most relevant instruction 
 - Keep commits focused and describe behavioral changes rather than merely listing files.
 - Never rewrite history, discard changes, or delete material without explicit authorization.
 - Before handoff, report what changed, what was validated, and any known uncertainty.
+
+
+## Image-led business design maintenance
+
+When changing medium or image guidance, keep the §0 decision in photography.md, Phase 2 in SKILL.md, concept and paragraph checklists, review and portfolio ledger fields aligned. Validate an authentic-photo business, a no-asset preview using disclosed generic imagery, and a deliberately illustrated business without imposing a universal recipe. Public changes must use generic or fictional examples and exclude customer names, preview URLs and private operational records.
+
+## Single-direction business preview contract
+
+The default for real-business sites/previews is one direction and one build after brief business/visitor/asset reasoning. Optional exploration examples never impose candidate counts or extra rendered builds. Review once across desktop/mobile/full scroll, retain factual/rights/accessibility/functional failures, and rerun affected checks after fixes. Keep SKILL, README, discovery, concept, brief-template, aesthetics, review and portfolio guidance aligned; no default ranker tournaments.
+
+## Reference-range precedence
+
+`webdesign-start/references/design-range.md` governs style choices and audit interpretation. Keep all 100 mapped examples eligible inspiration without copying their code/prompts/assets. Numeric palette/composition and layout-style codes are contextual diagnostics, never substitutes for real accessibility, rights, factual or functional checks. Do not alter detector thresholds without their separate validation; preserve raw output and document intentional choices.

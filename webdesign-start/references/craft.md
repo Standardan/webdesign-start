@@ -1,5 +1,7 @@
 # Craft: art direction for singular sites
 
+**Scope:** `design-range.md` takes precedence. Style recipes below are contextual guidance, not bans on other gallery styles. Aesthetic detector findings are documented design decisions when intentional; factual, rights, readability, accessibility and functional defects remain blockers.
+
 **Load at:** Phases 4 and 5.
 
 **The measurable floor under these principles** (colour harmony, depth and light, composition and geometry, with checking scripts) lives in `aesthetics.md`. Craft says what to aim for; the floor says what must never go wrong.
@@ -21,7 +23,7 @@ Sites look **modern** unless the user asks for something else. Modern doesn't me
 
 **Retro, heritage, hand-drawn or illustrated storybook styles** are used only when the user asks for them, or when their particulars point strongly that way *and* they pick that concept. Even then, execute them with modern polish: crisp rendering, fluid motion and a clean layout. The governing idea, the particulars and the diversity rules still apply: modern is the register, not a template.
 
-## 1. One idea in at least four systems
+## 1. One coherent idea across the relevant systems
 
 Name the governing idea in one word or phrase (light, paper, depth, ink, tide, signal, growth). Then make it visible in at least four of these systems:
 
@@ -38,8 +40,8 @@ Name the governing idea in one word or phrase (light, paper, depth, ink, tide, s
 
 ## 2. The hero is a composed picture (and never the formula)
 
-- **Never the formula.** A big headline, a one-paragraph subline and one or two buttons beside an image is the default hero and is banned as the dominant composition (`hero.md`). Choose a hero type from the concept (a product you can touch, a full-bleed photograph with one line set into it, a working tool, a menu or board that is the hero, an editorial cover, a scene, a poster) and its action from how the customers buy (`primary-action.md`).
-- **One-colour headlines.** No highlighted two-tone word in the headline. Emphasis comes from scale, weight, position or the art touching the letters.
+- **Choose the composition.** A headline, explanation and actions beside an image can be appropriate; avoid repetitive default execution, not the structure itself (`hero.md`). Choose a hero type from the concept (a product you can touch, a full-bleed photograph with one line set into it, a working tool, a menu or board that is the hero, an editorial cover, a scene, a poster) and its action from how the customers buy (`primary-action.md`).
+- **Intentional headlines.** One-colour and multi-colour display type are both available. Emphasis comes from scale, weight, position or the art touching the letters.
 
 - **One focal point**, placed on purpose. The brightest or highest-contrast thing on the screen is the subject (the sun, the product, the lamp), not a button.
 - **Make the art and the headline touch.** The art affects the type (light crosses it, a waterline cuts it, a figure stands between two words), or the type is part of the art. That single move makes a hero feel authored.
@@ -65,7 +67,7 @@ A scene assembled from flat, square-on rectangles (façade, window, door, panels
 Hours, addresses, prices and calls to action placed as a web card on top of the art break the illusion and compete with the focal point. That is "UI pasted on a painting".
 
 - **Put the information into the scene's own surfaces:** painted on the glass, lettered on the transom or awning, chalked on a board standing *in* the scene (drawn in the scene's perspective and light, casting a shadow), on a paper notice taped inside the window, stamped on a tag.
-- **If an interface panel is unavoidable,** make it part of the world: same material, same light direction, a real shadow in the scene. Keep it off the focal point, and keep it compact. On phones, hero information and controls take no more than about 35% of the first screen, and the art stays the largest thing.
+- **If an interface panel is unavoidable,** make it part of the world: same material, same light direction, a real shadow in the scene. Keep it off the focal point, and keep it compact. On phones, allocate space to the visitor task; an art-led scene and an information-led page need different proportions. Essential information and controls must remain readable.
 - **One focal point.** If the name, the art and an info panel all compete, demote two of them.
 
 ## 5. Material: make everything from the world
@@ -176,3 +178,4 @@ Motion has four jobs. Give each one a style that fits the concept:
 - **Delight is small and specific:** a flour puff on the order button, a fox that blinks, a shooting star after a minute, a light that flickers when a sign is "broken".
 - **Characters**, when a concept has one, follow the classic principles: anticipation, squash and stretch, arcs and idle life (blink, ear flick). They are focusable buttons with keyboard feedback.
 - **Sound is seasoning:** off by default on business sites, with a visible toggle and a gesture to start. The page must feel complete when muted.
+

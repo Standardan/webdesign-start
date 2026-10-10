@@ -1,5 +1,7 @@
 # Concepts: from particulars to a singular idea
 
+**Scope:** `design-range.md` takes precedence. Style recipes below are contextual guidance, not bans on other gallery styles. Aesthetic detector findings are documented design decisions when intentional; factual, rights, readability, accessibility and functional defects remain blockers.
+
 **Load at:** Phase 2.
 
 A concept is the decision that makes a site unlike any other. It answers six questions:
@@ -14,6 +16,10 @@ A concept is the decision that makes a site unlike any other. It answers six que
 | **Signature moment** | What will people remember and describe to a friend? | The headline lights up where the beam crosses it |
 
 If you cannot fill all six, you don't have a concept yet.
+
+## Default for business previews
+
+Use the single-direction business mode in SKILL.md: briefly consider business type, customer task and available assets, choose one appropriate style and build one preview. No mandatory three candidates, exploration spread, alternative render or parallel concept worker. The broader exercises below are only for explicit requests to explore alternatives. Stock photos, cartoons and other media are legitimate clearly identified placeholders; missing real photos alone is not a blocker.
 
 ## Procedure
 
@@ -139,3 +145,8 @@ End with a recommendation (which one and why) and an invitation: "Pick one, mix 
 - **C. "The Line":** a *poster/type-led* concept. A giant condensed "THE LINE" set as a queue of letters that shuffle forward with scroll. A saturated tomato ground and flour-white type. Each bread is a ticket stub you tear off to see details. Loud and local, with a counter for "loaves left today" (clearly a placeholder until connected to real data).
 
 The three differ on format, ground, type voice, hero technique and motion. Each uses at least two particulars, and none relies on time of day.
+
+
+## Business-fit and medium check
+
+Before choosing the single real-business direction, complete `photography.md` §0 briefly. State the business fit and how imagery can be sourced honestly; do not create three candidates to satisfy this check. If alternatives are explicitly requested, make their composition and visitor experience genuinely different. Compare recent renders, not just ledger labels. A favourite example is a quality reference; never convert its medium into a universal rule. Photography is a legitimate lead medium, illustration is a deliberate option, and neither needs to appear in every project.

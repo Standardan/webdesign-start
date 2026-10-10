@@ -1,5 +1,7 @@
 # Registers: world, product, interface
 
+**Scope:** `design-range.md` takes precedence. Style recipes below are contextual guidance, not bans on other gallery styles. Aesthetic detector findings are documented design decisions when intentional; factual, rights, readability, accessibility and functional defects remain blockers.
+
 **Load at:** Phase 1 (with `discovery.md`), and again in Phases 2 and 4.
 
 Not every site should be a world. A bakery can be a little lit scene you step into, but a SaaS dashboard, an Apple-style product launch or a developer tool should feel precise, clean and fast, with no invented place, no story set at golden hour, and no metaphor to decode. The **register** is the first thing discovery settles, because it changes what "concept", "material", "hero" and "depth" mean.
@@ -73,3 +75,4 @@ Time of day (golden hour, blue hour, dusk to night, sunrise, "a night of baking"
 - **States are part of the design:** loading skeletons, empty states with a next step, errors with recovery, and success feedback.
 - **Micro-interactions carry the delight:** crisp hover and press, smooth sorting and filtering, command palette, keyboard shortcuts, live updates that settle rather than jump.
 - Format recipe: `formats/app-interface.md` (dashboards and product apps), plus `command-console.md`, `live-bento.md` and `data-reference.md`.
+

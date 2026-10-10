@@ -6,6 +6,8 @@ A **format** is the kind of experience a site is: something you read, step into,
 
 Every format renders in a **contemporary** design language by default (`../craft.md`, "Contemporary by default"). Many gallery study pages use period or illustrated styles: study their *architecture*, not their era. Period styling (for example most of the heritage-brand variants) is used only when the user asks for it.
 
+All 100 numbered examples remain eligible inspiration; the full mapping below is not a shortlist. Choose one suitable direction using the existing index; do not generate or render alternatives for each format. `../design-range.md` overrides stylistic bans and universal interaction quotas.
+
 Formats group into three **registers** (`../registers.md`): **world** (a place, story or object), **product** (an Apple-style launch or showcase) and **interface** (dashboards and apps). Discovery settles the register first, so a user leaning toward a dashboard or a sleek product page is never offered an invented world.
 
 Formats give the architecture, never the hero. Whichever format leads, the first frame is an experience taken from the concept and never the formula of a headline, a subline and buttons beside an image (`../hero.md`), and its action comes from how the business's customers buy (`../primary-action.md`). A format used in the last four sites is a signal to choose a different hero type for this one (`../better-every-time.md`).
@@ -116,3 +118,4 @@ For showing a user examples and for calibration. See `../research.md` for how to
 - **Everyday tool:** 040, 046, 090.
 
 Some pages appear twice because they sit between formats. That's normal, and it's how combinations work.
+

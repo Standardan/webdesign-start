@@ -1,14 +1,16 @@
-# The hero is an experience, never the formula
+# The hero fits the business and the visitor
+
+**Scope:** `design-range.md` takes precedence. Style recipes below are contextual guidance, not bans on other gallery styles. Aesthetic detector findings are documented design decisions when intentional; factual, rights, readability, accessibility and functional defects remain blockers.
 
 **Load at:** Phase 2 (when giving each concept its hero), Phase 3 (the paragraph's hero slot), Phase 4 (building the first frame), Phase 7 (`scripts/layout_audit.js`, code `HERO`).
 
-## The default hero, named and banned
+## Diagnose a default composition; do not ban it
 
 > **The formula hero:** a big headline, a one-paragraph subline and one or two buttons, stacked in one block, with an image beside it or behind it.
 
 Everyone has seen it, so nobody feels it. It is the first frame of the average business site, and it is what a model produces when the concept stops at "make it look nice". Sites built with it look alike even when the palette, type and illustration all differ, because the *composition* is the same: text block on one side, picture on the other, a button under a sentence.
 
-**The rule:** the formula is never the dominant composition of the first frame. A first frame may contain a headline, a line of text and a button, but one of three things must be true:
+**The rule:** judge whether the composition serves this business. A headline, explanation and action beside an image is a valid option; generic repetition is the problem. These alternatives are inspiration, not requirements:
 
 1. **The first frame is something you look at or use**, and the words are small, set into it, or secondary (a product, a photograph, a scene, a working tool, a board, a poster).
 2. **The words are the picture** (a typographic poster whose size and placement are the composition), with the action placed as part of it, or absent.
@@ -67,7 +69,7 @@ If the answers are a photograph and a tool, the hero is that photograph with tha
 ## Writing the headline when there is one
 
 - A headline is a line a person would say. It can be the product's name, a price, a time ("Ovens lit at 3:30"), or a fact only this business has.
-- **One colour.** No two-tone highlighted word or phrase (`HEADLINE2`). Emphasis comes from size, weight, position, line breaks, or the picture touching the type.
+- **Deliberate colour.** A single-colour or two-tone headline can work (`HEADLINE2` is a diagnostic). Emphasis comes from size, weight, position, line breaks, or the picture touching the type.
 - The line and the art touch (`craft.md` §2): overlap, a cut, a shadow across the letters, a window in the type.
 - No eyebrow above it, no grey subline beneath it (`layout-cadence.md`).
 
@@ -77,4 +79,5 @@ Recompose, don't shrink. On a phone the first screen is the picture or tool at f
 
 ## Review
 
-In the first-frame test (`review.md`), add: name the hero type, name the first thing the eye lands on, name the first thing the hand can do. If the answers are "a headline", "a headline" and "tap the button", the formula has won. Re-open Phase 2.
+In the first-frame test (`review.md`), add: name the hero type, name the first thing the eye lands on, name the first thing the hand can do. If the answers are "a headline", "a headline" and "tap the button", check whether that clear conventional structure is appropriate. Improve actual weaknesses; do not reopen the direction merely to escape a detector.
+

@@ -1,6 +1,6 @@
 ---
 name: webdesign-start
-description: Guided website design and build workflow that turns a vague idea into a singular, showcase-grade website. It asks plain-language questions, invents three distinct concepts, writes a dense creative-direction prompt with exact palette, type, hero art and signature interactions, builds and screenshot-reviews the first frame, then builds and reviews the full site. Use whenever the user wants to design or build a website, landing page, portfolio, online store or web-app UI; redesign or restyle one; wants a creative-direction prompt for a site; or types /webdesign-start. Do NOT use for backend-only work, APIs, or non-visual tasks.
+description: Guided website design and build workflow that turns a vague idea into a singular, showcase-grade website. It chooses one business-appropriate direction by default, writes a dense creative-direction prompt with exact palette, type, hero art and signature interactions, builds and screenshot-reviews the first frame, then builds and reviews the full site. Use whenever the user wants to design or build a website, landing page, portfolio, online store or web-app UI; redesign or restyle one; wants a creative-direction prompt for a site; or types /webdesign-start. Do NOT use for backend-only work, APIs, or non-visual tasks.
 ---
 
 # webdesign-start
@@ -11,22 +11,34 @@ Your job is to lead a person who is not a designer to a website that looks like 
 
 That gallery works because every page starts from **a specific creative-direction paragraph**, not from a template, a component kit or a menu of safe defaults. This skill exists to get that paragraph out of an ordinary conversation, then build it faithfully and check the result from screenshots.
 
+## Reference range and precedence
+
+Read `references/design-range.md` before choosing a style or interpreting aesthetic audits. All 100 gallery examples are eligible inspiration. Choose one business-fit direction; the gallery is not a demand to build every style or three alternatives. Aesthetic recipes and detector codes are contextual diagnostics, while real factual, rights, mobile, accessibility and functional defects still block completion.
+
 ## What makes the difference (keep this in mind at every step)
 
 1. **One idea, everywhere.** Every site gets a governing idea taken from its subject: light leaving a lamp, cut paper, a descent through water, an instrument panel. The hero, the progress indicator, the buttons, the ornaments, the transitions and the copy all express it. An effect you could paste into an unrelated site is decoration, not direction.
 2. **The site is a thing.** Decide what kind of artefact the site *is*: a magazine feature, a specimen cabinet, a lit diorama, an instrument, a poster, a field guide, a menu card. The layout comes from that object, never from "hero + three cards + CTA".
 3. **Crafted, not assembled.** Beautiful modern components (animated heroes, text effects, scroll scenes, 3D, polished controls) are core building blocks, chosen per surface and always restyled to this site's tokens and concept (`references/component-sourcing.md`). The rest is made for this site too: scenes, the client's photography treated by the concept, the copy. Stock imagery and components left in their demo styling never carry the look.
-4. **Modern by default.** Sites speak today's design language (confident type, full-bleed composition, real depth and light, fluid motion) unless the user asks for a period, heritage or illustrated style (`references/craft.md`, "Contemporary by default").
+4. **Business fit before style.** Contemporary, heritage, flat graphic, photographic, illustrated, editorial and interface approaches are all available; choose what fits the audience and purpose (`references/design-range.md`).
 5. **Exact values, decided up front.** Named colours with hex values, named type treatments, a named hero, named interactions. A vague brief produces the model's average, and the average looks the same every time.
-6. **Beautiful before anyone touches it.** The first frame must already be finished and alive (idle motion, pre-warmed simulations) at both phone and desktop sizes.
+6. **Finished before interaction.** The first frame must be complete at phone and desktop sizes. Static compositions are valid; idle motion is optional, and a chosen simulation should start in a useful state.
 7. **Judge the render, not the code.** Look at screenshots at 1440 and 390 wide, compare them with the paragraph slot by slot, fix the weakest thing, and repeat.
 8. **Written by a person.** Copy sounds like the business owner talking: specific, plain, no em dashes, no stock AI phrases. Layout varies how sections open instead of stamping a tiny tracked label over a giant headline over a grey paragraph everywhere (`references/human-copy.md`, checked by `scripts/copy_audit.js`). Structure comes from the concept's objects too, not from a section template (`references/layout-cadence.md`, checked by `scripts/layout_audit.js`).
-9. **Never ugly.** Every page clears the beauty floor in `references/aesthetics.md`: harmonious colour, real depth and one consistent light, clean geometry and a clear focal point. The floor is measured with the scripts in `scripts/` and calibrated against the 100 gallery pages, none of which look ugly.
-10. **The first frame is an experience, never the formula.** A big headline, a one-paragraph subline and one or two buttons beside an image is the default hero, and it is banned as the dominant composition. The hero is something you look at or use, chosen from the concept (a product you can touch, an art-directed photograph with one line set into it, a working tool, a menu that is the hero, a poster) (`references/hero.md`, checked by `HERO` in `scripts/layout_audit.js`). No two-tone highlighted word in the headline.
+9. **Coherent and usable.** Apply `references/aesthetics.md` in the selected format. Do not infer universal palette, texture or lighting laws from the gallery; use `design-range.md` to distinguish design diagnostics from real defects.
+10. **The first frame serves the visitor.** It may be a photograph, illustration, typographic composition, conventional headline/action layout, menu, grid or tool. Avoid thoughtless repetition, not useful structures. `HERO` and other style codes are diagnostics under `references/design-range.md`, not automatic vetoes.
 11. **The primary action comes from how this business's customers buy.** A florist's customers order bouquets, a salon's book a slot, an estimator's request a quote. The phone is not the default; it is correct and tappable wherever it appears, and primary only when calling really is how the business is bought (`references/primary-action.md`).
 12. **Photographs are designed, not dropped in.** Chosen as a set, cropped and masked by the concept, graded together, broken out of uniform rectangles, and responsive to the interface (`references/photography.md`).
-13. **Interactions change the content.** Select a pie and you see that pie (its photo, price and description). A selection that leaves the picture unchanged is broken (`references/techniques.md` §9).
-14. **Every site is better than the last.** A portfolio ledger prevents repeated hero types and devices, a side-by-side against the best earlier sites must be won before shipping, and a retro writes at least one concrete improvement back into the skill (`references/better-every-time.md`).
+13. **Promised interactions work.** If a control promises a different item, its relevant content changes. A static reading/browsing/contact page needs no invented selector or game (`references/techniques.md` §9).
+14. **Every site is better than the last.** A portfolio ledger prevents repeated hero types and devices, a lightweight check against recent work catches sameness without a ranking tournament, and a retro writes at least one concrete improvement back into the skill (`references/better-every-time.md`).
+
+## Single-direction business mode (default)
+
+For real-business sites and speculative previews, choose **one business-appropriate direction and build one preview**. Spend a few sentences on the business type, visitor task, available assets and why the style fits. There is no required set of three candidates, rendered alternatives, parallel concept builders or repeated blind-ranking agents. Stock photography, original illustration/cartoon, typography, diagrams and mixed media are all valid preview placeholders when appropriate; identify stand-ins truthfully and respect source rights. Missing authentic photography does not itself block an honest concept preview.
+
+This mode takes precedence over exploration spreads, three-concept examples, mandatory comparison tournaments and minimum review-loop counts in the references. Reuse known research and ask only genuinely blocking questions. Build the first frame and the rest of the **same** preview, not separate alternatives. Do one focused desktop/mobile and full-scroll QA pass, including facts, assets, accessibility and functional interactions; fix actual defects and rerun affected checks. Reuse evidence for unchanged work. A genuine failed check remains failed; budget limits never create a pass. A different direction or full rebuild needs a real blocker or the user's request, not a comparison loss. Keep existing direction/first-frame approval checkpoints unless the user or project's authorized preview process waived them.
+
+Broader discovery, multiple written concepts, alternate renders or independent ranking studies are available **only when explicitly requested**. Even then, agree the scope first; written options do not authorize building multiple sites. A liked example is a quality reference, not a mandatory template or medium.
 
 ## Operating principles
 
@@ -34,6 +46,7 @@ That gallery works because every page starts from **a specific creative-directio
 - **Harvest before asking.** Never ask for something the user already said, something an existing `DESIGN-BRIEF.md` answers, or something visible in the repo.
 - **Show progress.** Say which step you are on and what comes next, in one line.
 - **The creative-direction paragraph is the contract.** Every build decision traces to it. If it doesn't answer a question, either decide in the spirit of the concept or ask.
+- **Quality references are not style mandates.** Praise for one example establishes a craft bar, not a requirement to copy its medium, scene, light, palette or layout. Use the latest explicit direction; do not infer a universal illustration or photography rule from one approved site.
 - **Honesty is not negotiable.** Never invent testimonials, client logos, metrics, awards or reviews for a real business. Fictional brands, people and data are allowed only when labelled as fictional. Facts must be accurate or hedged.
 - **Accessibility is part of beauty.** Contrast, keyboard access, focus styles, reduced motion and real text are required, not optional polish (`references/build-standards.md`).
 
@@ -62,17 +75,17 @@ Once per engagement, before discovery, run `scripts/update_skill.py` with an ava
 ```
 Phase 0  Intake        route the request, harvest what's known
 Phase 1  Discovery     the narrowing game: plain-language questions → Discovery Notes
-Phase 2  Concepts      three divergent concepts; the user picks, mixes or redirects
+Phase 2  Direction     one fitting direction; wider written exploration only if requested
 Phase 3  Direction     the Creative Direction Paragraph + Quality Contract → DESIGN-BRIEF.md
             [GATE: the user approves the direction]
 Phase 4  First frame   build the hero viewport at full craft, screenshot, review
             [CHECKPOINT: the user reacts to the rendered first frame]
-Phase 5  Build         the rest of the site, every section with its own device
+Phase 5  Build         the rest of the same site, forms suited to the content
 Phase 6  Polish        the last layer: chrome, every frame, type, controls, detail, rhythm
-Phase 7  Review        screenshot loops at every scroll depth, gates, side-by-side, ledger, retro, report
+Phase 7  Review        one focused QA pass, targeted fixes/rechecks, ledger and report
 ```
 
-Announce each transition in one line ("Discovery done. Next I'll sketch three very different concepts for you to react to.").
+Announce each transition in one line ("Discovery done. Next I'll choose a direction that fits the business.").
 
 ---
 
@@ -86,13 +99,13 @@ Announce each transition in one line ("Discovery done. Next I'll sketch three ve
    - **"Just write me the prompt"**: run Phases 1–3 and deliver the paragraph plus Quality Contract as a copy-paste prompt (`references/creative-direction.md`, "Prompt-only delivery").
 2. **Read the portfolio ledger** if one exists (`references/better-every-time.md`): the hero types, devices, palettes and type pairings of the sites built recently, so this one does not repeat them. If there are earlier sites but no ledger, create it from them before Phase 2.
 3. **Harvest the opening message**: what is being built, for whom, the main visitor action, any brand assets, any sites or things the user admires, and any specifics about the business (place, history, craft, signature product). Mark each item known or unknown.
-4. **Frame the engagement in two or three sentences**: a few quick question rounds, then three concepts to react to, then a written direction for approval, then a rendered first frame before the full build.
+4. **Frame the engagement in two or three sentences**: a short business/asset check, one written direction for approval, then the first frame and the rest of the same build. Broader exploration is opt-in.
 
-If the user says "just build it" or "surprise me", still ask Round 1 of discovery (you cannot design for an unknown audience and business). Then generate the three concepts internally, pick the strongest, show its paragraph in one message, and continue unless the user objects.
+If the user says "just build it" or "surprise me", reuse known business and audience facts, ask only if a missing fact blocks the work, choose one direction and continue within the authorized scope. Do not generate three candidates internally as a hidden extra cost.
 
 ## Phase 1 — Discovery (the narrowing game)
 
-Read `references/discovery.md` and `references/formats/index.md` now. The user will never say "I want a living-scene site"; they'll just describe what they have. Discovery works like twenty questions played by a creative director:
+For single-direction business mode, harvest the business, audience, primary action and asset status, record a few sentences, then proceed. Do not run the exploration spread or question quota below. For explicitly requested broader exploration, read `references/discovery.md` and `references/formats/index.md` now. The user will never say "I want a living-scene site"; they'll just describe what they have. Discovery works like twenty questions played by a creative director:
 
 - **Listen first.** Harvest every signal from how they describe it.
 - **Open the range before narrowing.** Right after the fundamentals, show the **exploration spread**: 8 very different ideas for *their* subject, each a different experience from the gallery's 21 (step into a place, play, make, generate, flip pages, learn how it works, watch something live, a product launch…), with a gallery page for each. Users can't ask for things they've never imagined. Their picks move the hypothesis board, and an unexpected pick must reach the concepts.
@@ -110,19 +123,19 @@ For a business site, also read `references/strategic-loops.md` (strategy essenti
 
 ## Phase 2 — Concepts
 
-Read `references/concept.md` and `references/hero.md` now (and `references/photography.md` when the business has photography to show). Generate **three genuinely different concepts**: all in the user's register, normally two from the leading formats on the hypothesis board and one from the wildcard. At most one concept may be themed on time of day, and only if time is genuinely the subject. They must differ in format, ground (light or dark), type voice, hero technique and motion signature, per the diversity grid in that file. Each concept gets:
+Read `references/concept.md` and `references/hero.md` now (and `references/photography.md` for every real-business site, before deciding its visual medium). In single-direction business mode, record one fitting direction using the fields below; there is no required alternative or three-candidate exercise. In explicitly requested broader exploration only, generate **three genuinely different written concepts**: all in the user's register, normally two from the leading formats on the hypothesis board and one from the wildcard. At most one concept may be themed on time of day, and only if time is genuinely the subject. They must differ in format, ground (light or dark), type voice, hero technique and motion signature, per the diversity grid in that file. Each concept gets:
 
 - a name and one-line idea;
 - what the site *is* (the artefact or world);
 - the style anchor (one movement, era, tradition or physical material);
-- a 4–5 colour palette with names and hex values;
-- the hero picture, described so the user can see it, and its **hero type** from `hero.md` (never the formula; each concept uses a different hero type, none repeating the ledger's last four);
+- a deliberate palette with names and hex values; no colour-count quota;
+- the hero picture, described so the user can see it, and its **hero type** from `hero.md` (composition selected for the business; recent repetition is a diagnostic);
 - the primary action for this business and what the visitor can do in the first frame (`primary-action.md`);
-- for a real business: **where is the product** in the first frame, and at least one concept is photography-led or product-led;
+- for a real business: **where is the product or service evidence** in the first frame; complete the asset and medium decision in `photography.md` §0 before choosing concepts. Consider whether photographs would help customers judge the business; do not silently substitute illustration because sourcing is inconvenient;
 - one signature moment;
 - why it fits this business, in terms of the user's own answers.
 
-Check each concept against the ledger (`better-every-time.md` §2) before showing it: a concept that repeats a recent hero type or signature device is replaced. Present them vividly in plain language. If rendering is available and cheap, you may add a rough first-frame sketch of each. Let the user pick one, merge two, or redirect. Allow at most two rounds of revision; after that, recommend one and move on.
+Check the chosen direction against recent work (`better-every-time.md` §2), without new render work or forced novelty. The remainder of this paragraph applies only to requested broader exploration: check each concept before showing it: a concept that repeats a recent hero type or signature device is replaced. Present them vividly in plain language. Render alternatives only if the user explicitly requested them; cheap availability is not authorization for extra previews. Let the user pick one, merge two, or redirect. Allow at most two rounds of revision; after that, recommend one and move on.
 
 Never present the median. If a concept could belong to any business in the category, replace it.
 
@@ -130,7 +143,7 @@ Never present the median. If a concept could belong to any business in the categ
 
 Read `references/creative-direction.md` and `references/brief-template.md` now.
 
-1. Write the **Creative Direction Paragraph** for the chosen concept: one dense paragraph of about 150–250 words (per page for multi-page sites, under a short site-wide paragraph). Use the slot order and checklist in `creative-direction.md`: name and tagline, artefact type, style anchor, ground and palette with hex values, the hero and how it is drawn, sections each with its own device, domain-verb interactions, delight, a typography treatment, a mobile recomposition, and one restraint sentence.
+1. Write the **Creative Direction Paragraph** for the chosen concept: one dense paragraph of about 150–250 words (per page for multi-page sites, under a short site-wide paragraph). Use the slot order and checklist in `creative-direction.md`: name and tagline, artefact type, style anchor, ground and palette with hex values, the hero and how its images or art are sourced and composed, sections each with its own device, domain-verb interactions, delight, a typography treatment, a mobile recomposition, and one restraint sentence.
 2. Attach the **Quality Contract**, the fixed engineering and finish floor from the same file, unchanged.
 3. Read `references/aesthetics.md`. Build the palette with its colour rules, write the tokens to `.webdesign-start/tokens.json` and run `scripts/palette_check.py` until it passes. Fill in the beauty floor declarations (depth family, light, projection, focal area, radii, rotation, phone pattern).
 4. Plan the components surface by surface (`references/component-sourcing.md`), copy every promise into the build ledger, and save everything in `DESIGN-BRIEF.md` using `brief-template.md`.
@@ -141,19 +154,19 @@ Read `references/creative-direction.md` and `references/brief-template.md` now.
 
 Read `references/craft.md`, `references/hero.md`, `references/component-sourcing.md`, `references/techniques.md`, `references/build-standards.md` and the chosen format's file in `references/formats/` now, plus the file for any format a section borrows.
 
-Build the **first viewport plus one following section** at full finish: the real hero, restyled components, real palette, real type, real copy, idle motion, and the reduced-motion variant. Render at 1440×900 and 390×844, name the hero type, the first thing the eye lands on and the first thing the hand can do (`hero.md`), run `scripts/layout_audit.js` (no `HERO` finding), then run the beauty floor gate (`references/aesthetics.md` §5: palette, squint and composition checks, then side by side with two same-format gallery pages), the first-frame test, and a cold critique from `references/review.md`. The following section must already continue the concept's world, because that is where sites most often fall back to a template. Fix and re-render until it passes. Then show the screenshots to the user and name which paragraph slot each visible choice comes from. **Pause for their reaction** unless they waived the checkpoint.
+Build the **first viewport plus one following section** at full finish: the real hero, restyled components, real palette, real type, real copy, any useful chosen motion, and its reduced-motion variant. Render at 1440×900 and 390×844, name the hero type, the first thing the eye lands on and the first thing the hand can do (`hero.md`), run `scripts/layout_audit.js` and classify findings under `references/design-range.md`, then run the beauty floor gate (`references/aesthetics.md` §5: palette, squint and composition checks, then a lightweight visual comparison only if useful; no required gallery tournament in single-direction mode), the first-frame test, and the focused review from `references/review.md` (a separate critic only when requested). The following section must already continue the concept's world, because that is where sites most often fall back to a template. Fix and re-render until it passes. Then show the screenshots to the user and name which paragraph slot each visible choice comes from. **Pause for their reaction** unless they waived the checkpoint.
 
 ## Phase 5 — Build
 
 Build the rest of the site against the paragraph. Read `references/human-copy.md` before writing copy.
 
-- Every section gets **its own device**, taken from the concept (a plate with a caption, a pinned scene, a dial, a stamped ticket), never a generic grid of cards.
+- Each section uses a form suited to its content. A quiet text section, grid, card group, table or bespoke device is valid; no decorative-device quota.
 - **Build against the build ledger** in the brief: every section, interaction, delight, mobile rule and the footer. Nothing promised is left out, and every nav link resolves.
-- Carry the governing idea into at least four systems (hero, navigation or progress, controls, transitions, ornaments) and **into every section**: each one happens somewhere in the concept's world, never as a generic web section (`references/craft.md`, "The idea survives the scroll").
-- Information lives inside the world, not in cards pasted over the art (`references/craft.md`, "Information lives inside the world").
+- Carry the direction coherently across relevant content, type, imagery and controls, without forcing a world metaphor or a four-system quota.
+- Information follows the chosen register: integrate it into a scene when useful, or use clear panels and typography for editorial/interface designs.
 - Follow the chosen format file's architecture and use the recipes in `techniques.md`. A scroll-played section in any format uses `formats/scroll-journey.md` (pinned scenes). Build each surface with the component chosen in the brief's component plan, restyled to the tokens and concept (`references/component-sourcing.md`). Where no component fits, build it from `techniques.md`.
 - Write real copy in the concept's voice, the way the owner would say it: no em dashes, no stock AI phrases, varied sentence length (`references/human-copy.md`). Vary how sections open and what form each takes: the label → big heading → paragraph stack appears once at most, and no stock structure (three equal cards, numbered step row, twin pricing, accordion FAQ, dark CTA band) unless the concept puts it there (`references/layout-cadence.md`). When real content is missing, use clearly marked placeholders and list them in the report. Never write filler.
-- Photography is designed into the layout (`references/photography.md`): chosen as a set, cropped and masked by the concept, graded together, with full-bleed moments and no uniform grid of rectangles.
+- Photography is selected and composed for the business (`references/photography.md`); crops, grids, masks, grading and full-bleed moments are optional choices, with truthful placeholder identity.
 - Every selection or state changes what you see: choose a pie, and its photo, price and description change (`references/techniques.md` §9). Preload, crossfade, keyboard and touch included.
 - Re-render as you go, not only at the end.
 
@@ -178,22 +191,22 @@ Read `references/polish.md` now. The build is complete; this pass makes it feel 
    - section rhythm;
    - the last details.
 4. Fix, re-render and repeat until both audits are clean and a full scroll finds nothing to fix. Keep a polish log for the report.
-5. Any exception to a check (an audit finding you want to keep, a larger focal area) is **named to the user and agreed**, never granted silently in the brief.
+5. Record deliberate aesthetic choices under `references/design-range.md`; they do not require another approval round within the brief. Unresolved factual, rights, accessibility, functional or agreed-performance defects are still blockers.
 
 ## Phase 7 — Review
 
-Read `references/review.md` now and run the full loop:
+Read `references/review.md` now. In single-direction business mode run one focused pass below, fix actual defects and rerun affected checks; do not spawn default rankers or repeat clean work to meet a loop count:
 
 1. Screenshot every page at 1440 and 390 wide **at every 50–75% of a viewport through the whole page**, plus states and mid-animation frames.
 2. **Completeness gate:** run the dead-link and empty-section check and tick every item of the build ledger. Anything missing gets built before any visual review.
-3. **Cold critique:** judge the screenshots as a demanding art director who hasn't read the paragraph, and list the five worst problems. Use a separate reviewer (a subagent or fresh session) if your environment has one.
-4. **Beauty floor gate** (`references/aesthetics.md` §5) at both sizes and every scroll depth, plus a clean `page_audit.js`, `copy_audit.js` and `layout_audit.js` (a remaining layout finding needs a named reason in the report). Any failure is fixed before anything else.
+3. **Cold critique:** judge the screenshots as a demanding art director who hasn't read the paragraph, and list the five worst problems. A separate reviewer is optional only when requested; do not create extra review agents merely because they are available.
+4. **Beauty floor gate** (`references/aesthetics.md` §5) at both sizes and every scroll depth, plus a clean `page_audit.js`, `copy_audit.js` and `layout_audit.js` (a remaining layout finding needs a named reason in the report). Real defects are fixed before completion; document intentional aesthetic decisions without relabelling raw tool output as CLEAN.
 5. Compare the render with the Creative Direction Paragraph **slot by slot**: PASS, PARTIAL or FAIL, with the evidence.
 6. Run the first-frame test (including the silhouette and squint tests), the sameness check, the Quality Contract audit and the accessibility checks.
-7. Fix the worst finding and re-render. Repeat until a loop finds nothing worth fixing, and do at least two loops.
+7. Fix the worst finding and re-render. Rerun affected checks after fixes. Do not require a minimum number of full passes or repeat a clean pass.
 8. **Better every time** (`references/better-every-time.md`), mandatory before the report:
    - **Ledger:** append this site's entry (format, hero type, primary action, signature devices, interactions that change content, palette family, type pairing) to the portfolio ledger, and confirm none of the hero type or devices repeat the recent sites.
-   - **Side-by-side:** screenshot the first frame and signature moment next to the 2 or 3 best earlier sites at 1440 and 390. The new site must win on the first frame **and** on at least one signature moment. If it loses or ties, fix it and compare again. Use `scripts/contact_sheet.py --blind` and a separate reviewer for the first-frame ranking (`references/better-every-time.md` §3).
+   - **Portfolio check:** use available recent screenshots/ledger entries to spot repeated composition or an inappropriate medium. Record one concrete observation; no blind ranker tournament, mandatory win, fresh reference rebuild or repeated comparisons in single-direction business mode. Follow `references/better-every-time.md` §3.
    - **Retro:** write at least one concrete improvement back into the skill's repository (a recipe, rule, check, example or doc fix), with a `CHANGELOG.md` line. If the repository is not available, write it to `.webdesign-start/skill-backlog.md`. No client or lead data goes into a public skill.
 9. Report to the user:
    - what was built;
@@ -211,6 +224,7 @@ Never report a FAIL as done.
 
 | File | Load at | Contains |
 |---|---|---|
+| `references/design-range.md` | Intake, Phase 2 and review | All 100 remain eligible; one direction; aesthetic diagnostics versus actual defects |
 | `references/discovery.md` | Phase 1 | The narrowing game: hypothesis board, splitting questions, particulars, world questions, stopping rule, Discovery Notes |
 | `references/registers.md` | Phases 1, 2 and 4 | World, product and interface registers: how to detect them, what each concept part means in each, light and time as tools not themes |
 | `references/formats/index.md` | Phases 1–2 | Every format with its signals, the questions that split formats, all 100 gallery pages by format |
@@ -233,3 +247,4 @@ Never report a FAIL as done.
 | `references/photography.md` | Phases 2 to 7 | Photographs as design: choosing a set, finding matching sets, crops and masks, cut-outs, scale, grade, sequences, responding to the interface, technical floor |
 | `references/better-every-time.md` | Phases 0, 2, 3 and 7 | The portfolio ledger, the no-repeat rule, the side-by-side critique against the best earlier sites, the retro that writes an improvement back into the skill |
 | `references/review.md` | Phases 4 and 7 | The screenshot loop, first-frame test, sameness tells, slot audit, report format |
+

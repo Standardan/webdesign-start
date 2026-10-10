@@ -2,6 +2,10 @@
 
 **Load at:** Phase 1, before asking anything. Also load `formats/index.md`.
 
+## Default for business previews
+
+Use the single-direction business mode in SKILL.md: briefly consider business type, customer task and available assets, choose one appropriate style and build one preview. No mandatory three candidates, exploration spread, alternative render or parallel concept worker. The broader exercises below are only for explicit requests to explore alternatives. Stock photos, cartoons and other media are legitimate clearly identified placeholders; missing real photos alone is not a blocker.
+
 The user doesn't know what they want, and they shouldn't have to. They will never say "I want a living-scene site with a paper material". They'll say "a website for my bakery" or "something for my music". Discovery works like a good game of twenty questions played by a creative director:
 
 - **Listen first.** Let them describe it in their own words, then extract every signal.
@@ -181,3 +185,4 @@ Read this back and get a "yes, that's it" before Phase 2.
 **Practicals:** pages [..] · functions [..] · build mode [single file / project, stack] · deadline [..]
 **Assumed:** [anything you decided for them]
 ```
+

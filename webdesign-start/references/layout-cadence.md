@@ -1,5 +1,7 @@
 # Layout cadence (no template structure)
 
+**Scope:** `design-range.md` takes precedence. Style recipes below are contextual guidance, not bans on other gallery styles. Aesthetic detector findings are documented design decisions when intentional; factual, rights, readability, accessibility and functional defects remain blockers.
+
 **Load at:** Phase 3 (when writing the section devices), Phase 5 (while building sections), Phase 6 and Phase 7 (run `scripts/layout_audit.js`).
 
 `human-copy.md` fixes the words. This file fixes the structure. A page can have human words and still read as machine-made because every section is the same shape: a small label, a giant headline and a grey subline, then three equal cards, a numbered step row, two price cards, an accordion FAQ and a dark call-to-action band, in the order hero, services, about, process, call to action. Visitors never name it, they just feel they have seen it.
@@ -53,8 +55,9 @@ These are tells, not bans. A single numbered row, one trio of cards or a dark cl
 Run `scripts/layout_audit.js` in the rendered page at 1440×900 with **default motion** (don't emulate reduced motion, and don't scroll first, or `REVEAL` can't see what is hidden at load). Paste it into the console or evaluate it with your browser tool. It returns `CLEAN` or one line per finding with the code and evidence.
 
 - Fix by restructuring, not by renaming classes or hiding the evidence from the audit.
-- A finding that the concept truly demands (for example four numbered bays on a floor plan) may stay if the review report names it and says why. Exceptions are never self-granted for more than one or two codes; if five codes remain, the page is a template.
+- A finding that the concept truly demands (for example four numbered bays on a floor plan) may stay if the review report names it and says why. The count of style codes is not an automatic failure. Judge the actual composition under `design-range.md` and preserve raw results.
 - Run it again after fixes. Required before the review report, together with `copy_audit.js`.
-- `HERO`, `HEADLINE2` and `PAPERDEV` are not exceptions to grant: a remaining one means the first frame or the device repeats the house habit. Change the design.
+- `HERO`, `HEADLINE2` and `PAPERDEV` are aesthetic diagnostics too. Keep a deliberate business-appropriate choice with a concise reason; do not add complexity just to silence these codes.
 
 Thresholds came from rendered pages that read as AI-made (many findings each) against redesigned pages that read as made by a person (clean or one or two findings). If you change a threshold, re-run both kinds.
+

@@ -1,8 +1,14 @@
 # Review: judge the render, not the code
 
+**Scope:** `design-range.md` takes precedence. Style recipes below are contextual guidance, not bans on other gallery styles. Aesthetic detector findings are documented design decisions when intentional; factual, rights, readability, accessibility and functional defects remain blockers.
+
 **Load at:** Phase 4 (first frame) and Phase 7 (full review). Also for audit-only requests.
 
 Every benchmark gallery page was rendered at 1440×900 and 390×844 and accepted only after its screenshots were reviewed. Run the same gate. Code that looks right often renders wrong.
+
+## Single-direction business review
+
+One focused pass covers desktop/mobile first frames, the full scroll, facts, source rights and placeholder identity, accessibility, and the useful interaction. Fix actual defects and rerun affected checks only. Do not require two clean full loops, parallel critics, three ranker runs or benchmark wins. Reuse evidence for unchanged content. A failed factual, mobile, rights or functional check stays failed until resolved; never auto-accept to save usage. Additional exploration or independent ranking is opt-in. The more expansive review exercises below apply only when explicitly requested; this default takes precedence.
 
 ## The loop
 
@@ -14,11 +20,11 @@ Every benchmark gallery page was rendered at 1440×900 and 390×844 and accepted
    - Use whatever you have: a browser pane, a headless browser (Playwright or Puppeteer), or the project's own tooling. If nothing can render, say so and ask the user for screenshots. Never claim a visual check you didn't do.
 2. **Completeness gate first** (below). A site missing promised sections is not reviewed for beauty until it's complete.
 3. **Look like the owner would.** Before checking any list, write the one thing that most reads as generic or unfinished.
-4. **Cold critique.** Review the screenshots as a demanding art director who has *not* read the paragraph, and list the five worst problems. If your environment can run a separate reviewer (a subagent or a fresh session), give it only the screenshots and ask for exactly that. The builder is the worst judge of their own work.
-5. **Beauty floor gate** (`aesthetics.md` §5): run `palette_check.py` on the tokens and screenshot, `squint_check.py` on the first frame, and `composition_audit.js` in the page, at both sizes. Then compare side by side with two same-format gallery pages. Any failure is fixed before anything else.
+4. **Cold critique.** Review the screenshots as a demanding art director who has *not* read the paragraph, and list the five worst problems. If your environment can run a separate reviewer (a subagent or a fresh session), use it only when an independent critique was requested; give it the screenshots and ask for exactly that. The builder is the worst judge of their own work.
+5. **Beauty floor gate** (`aesthetics.md` §5): run `palette_check.py` on the tokens and screenshot, `squint_check.py` on the first frame, and `composition_audit.js` in the page, at both sizes. Use existing references only if needed to diagnose a concrete weakness; no comparison tournament. Any failure is fixed before anything else.
 6. **Audit** with the sections below.
 7. **Fix the worst finding first**, then re-render.
-8. **Repeat** until a loop finds nothing worth fixing. Run at least two full loops for Phase 7. Record how many loops ran and what each caught.
+8. **Repeat** until a loop finds nothing worth fixing. There is no minimum loop count; rerun affected checks after fixes. Record how many loops ran and what each caught.
 
 ## Completeness gate
 
@@ -47,19 +53,19 @@ At both sizes, with no interaction:
 - [ ] One clear focal point, and it's the subject, not a button or a gradient.
 - [ ] The governing idea is readable without the words.
 - [ ] The art and the headline relate (light, overlap, cut, scale), not just sit side by side.
-- [ ] It is already alive: idle motion running, simulations pre-warmed, nothing blank while waiting for scroll.
+- [ ] It is complete before interaction; motion is optional, simulations useful when chosen, no essential content blank while waiting for scroll.
 - [ ] The phone frame is recomposed, not a squeezed desktop. Nothing important is hidden or crowded. The title doesn't cover the subject.
 - [ ] Texture and light are present (unless emptiness is the concept).
 - [ ] The type has a treatment: scale contrast, a chosen case and tracking, and it isn't default-looking.
 - [ ] **Silhouette test:** filled black, the scene's shapes are not just nested rectangles (`craft.md` §3).
 - [ ] **Squint test:** one clear brightest area at the focal point, a readable light-to-dark structure, and no dead zones of flat colour.
-- [ ] **Information lives in the world:** no web card pasted over the art. On phones, info and controls take no more than about 35% of the first screen (`craft.md` §4).
+- [ ] **Information lives in the world:** no web card pasted over the art. On phones, information/art proportions follow the customer task (`design-range.md`).
 - [ ] **Lettering is real:** any named lettering tradition shows its specific marks, not a system font with a gradient and bevel. Text inside the art uses the world's lettering.
 - [ ] **Each fact appears once** in the viewport.
-- [ ] **Not the formula (`hero.md`):** name the hero type, the first thing the eye lands on and the first thing the hand can do. If the answers are "a headline", "a headline" and "tap the button", it fails. `layout_audit.js` shows no `HERO`, and the headline is one colour (`HEADLINE2`).
+- [ ] **Not the formula (`hero.md`):** name the hero type, the first thing the eye lands on and the first thing the hand can do. Those answers can be appropriate for a clear business landing page; assess execution and visitor needs. Record `HERO`/`HEADLINE2` as design diagnostics, not automatic failures.
 - [ ] **Primary action (`primary-action.md`):** state this business's primary action in one sentence, what a visitor can do in the first frame without a click, and where the phone appears. For any business that is not an emergency trade, a phone number as the largest control is a FAIL.
-- [ ] **The product is in the first frame** for commerce, food and trades sites: you can see what is sold, made or done. A concept made only of diagrams, maps or labels fails.
-- [ ] **Photographs are designed (`photography.md`):** a consistent set (light, angle, palette, grade), shaped or cropped by the concept, one full-bleed moment per page, no uniform grid of equal rectangles, nothing square-and-generic beside a flow it does not match.
+- [ ] **The product is in the first frame** for commerce, food and trades sites: you can see what is sold, made or done. Diagrams, maps, labels or typography can lead when that is appropriate and the offer remains clear.
+- [ ] **Images serve the business (`photography.md` §0):** the medium fits the visual job; authentic versus illustrative assets and rights are recorded; stand-ins are visibly disclosed; subjects survive mobile cropping. No mandatory masks, grading or full-bleed quota. Look at all images, not just asset filenames.
 
 ## Slot audit (against the Creative Direction Paragraph)
 
@@ -83,7 +89,7 @@ A PARTIAL needs an explanation the user can accept. A FAIL is never "done".
 
 ## Sameness check
 
-Fail the build if the render shows any of these, unless the paragraph calls for it by name:
+Use these as prompts to diagnose careless repetition. They do not fail a build merely for containing a valid style or structure; apply `design-range.md`:
 - **The house look:** a cream ground, a heavy ink serif headline, one rationed accent, tracked-caps labels, fade-up reveals. Or a dark violet-blue glow with glass cards. Or hero, three cards, testimonials, CTA band.
 - **Kit assembly:** a section that looks like a component-library demo: a component left in its demo styling, an overused effect with no reason (`component-sourcing.md`), equal-weight card grids, icon-in-circle features, stat tiles or a testimonial carousel.
 - **Time of day nobody asked for:** a site themed on golden hour, blue hour, dusk to night or sunrise when time isn't its subject.
@@ -114,7 +120,7 @@ Fail the build if the render shows any of these, unless the paragraph calls for 
 ## Quality Contract audit
 
 Check each of the 11 clauses (`creative-direction.md`) with evidence:
-- **Crafted, not assembled:** stock photographs not labelled as stand-ins or not art-directed (mixed set, plain rectangles, no grade), icon-pack decoration, or a component still in its library demo styling (default colours, radius, copy, effect intensity)?
+- **Crafted, not assembled:** stock/generated images without truthful visible disclosure or verified rights, or careless image assembly (incoherent subjects or crops), icon-pack decoration, or a component still in its library demo styling (default colours, radius, copy, effect intensity)?
 - **Four systems** carrying the idea.
 - **First frame** at both sizes, an experience (not the formula) with the business's real primary action.
 - **Recomposed:** check 360, 390, 768, 1440 and 1920 widths, with no horizontal scroll.
@@ -147,7 +153,7 @@ These slipped past even strong pages. Look for them specifically:
 
 After the loops are clean and before the report (`better-every-time.md`):
 1. **Ledger.** Append this site's entry and confirm no hero type in the last four, and no signature device in more than two of the last ten.
-2. **Side-by-side.** Screenshot this site's first frame and signature moment beside the 2 or 3 best earlier sites at 1440×900 and 390×844. It must win on the first frame **and** one signature moment against each. A tie or loss goes back to Phase 4 or 5.
+2. **Portfolio check.** Reuse available screenshots/ledger entries, note one concrete similarity or business-fit finding, and fix genuine defects. No default rankers, mandatory wins or alternate preview builds (`better-every-time.md` §3).
 3. **Retro.** Write one concrete improvement into the skill (a recipe, rule, check or example) through its repository, with a `CHANGELOG.md` line.
 
 ## Report format
@@ -173,3 +179,10 @@ After the loops are clean and before the report (`better-every-time.md`):
 ```
 
 For audit-only requests, report findings ranked by severity, each with a screenshot reference and a concrete fix. Don't build.
+
+
+## Medium-neutral business review
+
+For real-business work, review the brief's asset/medium decision alongside screenshots. Judge authenticity, business fit, clarity of the customer's next step, original composition, finish, accessibility and mobile behavior separately. A comparison winner is not permission to invent business imagery; a loss to photography is not automatically “rater bias.” Describe the observable problem. Do not instruct the next iteration to stay illustrated merely because an earlier favourite was illustrated. Review full pages and interactions as well as first-frame thumbnails.
+
+Compare with the last five available previews to detect a repeated scene system hiding behind different names. Log the medium, composition, palette/type, section rhythm and signature interaction. If the evidence needed to judge actual work is missing, flag that limitation instead of covering it with decorative drawing. Keep all existing acceptance and user-approval gates; this review supplies better evidence, not an automatic pass.

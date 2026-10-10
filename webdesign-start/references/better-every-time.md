@@ -2,7 +2,7 @@
 
 **Load at:** Phase 2 (read the ledger before concepts), Phase 7 (the final step), and whenever a site is finished.
 
-A skill that produces fine sites produces similar sites. The way out is a memory and a bar. Every site this skill builds is recorded; every new concept is checked against what was built recently; every new site has to beat the best earlier ones before it ships; and every site ends by writing one improvement back into the skill. The next site should look better than the last one. This is not optional polish. It is the last step of Phase 7 and part of the report.
+A skill that produces fine sites produces similar sites. The way out is a memory and a bar. Every site this skill builds is recorded; every new concept is checked against what was built recently; every new site is checked for business fit and avoidable sameness; and every site ends by writing one improvement back into the skill. The next site should look better than the last one. This is not optional polish. It is the last step of Phase 7 and part of the report.
 
 ## 1. The portfolio ledger
 
@@ -42,26 +42,15 @@ Before Phase 2 concepts (read the ledger) and again at the creative-direction ga
 - **Palette family** and **type pairing:** must differ from the last 3 sites.
 - **Primary action framing:** a phone-first first frame twice in a row is a repeat.
 
-If the ledger says a choice is a repeat, pick another before writing the paragraph. The first concept to be rejected for this reason is a good sign, not a loss.
+In single-direction business mode these are warning signals, not automatic vetoes: keep a repeated choice when it genuinely best serves the business and note why. Do not build alternatives for novelty alone. In requested exploration, if the ledger says a choice is a repeat, consider another before writing the paragraph. The first concept to be rejected for this reason is a good sign, not a loss.
 
 If no ledger exists yet, create it from the sites already built in the workspace (look at their briefs or code and fill what is known) before concepts.
 
-## 3. The side-by-side critique (before shipping)
+## 3. Lightweight portfolio check (default)
 
-The new site must beat the best earlier sites. This is a visual check on rendered screenshots, not a feeling.
+For single-direction business mode, use existing screenshots or ledger notes to identify a repeated composition, medium or device that does not serve this business. Record one useful observation. Do not build alternatives, regenerate benchmark renders, spawn blind rankers, require a win or restart a direction because of a subjective comparison. The same preview proceeds through one focused desktop/mobile/full-scroll review; fix actual defects and rerun the affected checks. Facts, rights, mobile readability, accessibility and functional failures cannot be excused by a budget or a pleasing screenshot.
 
-1. **Pick the comparison set:** the 2 to 3 best earlier sites in the ledger (the owner's favourites if named; otherwise the ones with the strongest first frames), preferring ones of a different format so the comparison is about quality, not type.
-2. **Screenshot all of them** at 1440×900 and 390×844: the first frame, and the signature moment of each.
-3. **Place the new site next to each one** (a contact sheet or two images side by side). Judge in this order:
-   - **First frame:** which would you screenshot and send? Which has the clearer focal point, the better picture, the more distinct composition?
-   - **One signature moment:** which has the memorable thing, and does the new site's moment do something theirs cannot?
-   - **Sameness:** does the new site look like a sibling of any of them? (Same hero type, same device, same layout skeleton, same palette family.)
-   For a blind check, make the sheet with `python3 scripts/contact_sheet.py --blind -o sheet.png frame1.png frame2.png ...` (one sheet for 1440 frames, one for 390 frames; the script prints the key, keep it from the reviewer) and give it to a separate reviewer with only this question: rank these by "the first frame I would screenshot and send to a friend", then list each one's three worst problems. A new site that ranks below an earlier one has lost, however good it looks to you: change the first frame and run it again. (A studio's own site whose hero displays other sites ranked fourth of five in nine rounds, always behind the bespoke originals it displayed: a hero made of someone else's screenshots cannot beat them on a static first frame. Give such a site its own art direction, a physical object and a voice, not only a frame around the work.)
-4. **The new site must win** on at least the first frame **and** one signature moment against every site in the comparison set. If it loses or ties, **fix it before shipping**: change the hero, sharpen the moment, push the photography, and compare again. Record the loop count.
-5. If there are fewer than two earlier sites, compare against two gallery pages in the same format (`aesthetics.md` §4) instead, and say so.
-6. A separate reviewer helps (a subagent or fresh session with only the screenshots, asked "which of these is best, and why?"). The builder is a poor judge of their own work.
-
-Write the verdict in the report in one line per comparison: what the new site does that the older one does not.
+A liked reference establishes craft, not a style mandate. Authentic photos, disclosed stock, cartoons and mixed media can all fit. For explicitly requested comparative research only, agree a bounded comparison set and review it once. Name concrete strengths and defects rather than enforcing an endless “must beat the best” tournament. No change to owner approval, publishing or other external-action permissions.
 
 ## 4. The retro (one concrete improvement, written back)
 
@@ -90,3 +79,8 @@ Add to the review report (`review.md`):
 **Side-by-side:** [site A] first frame: [what wins]; [site B] signature moment: [what wins]. Loops: [n].
 **Retro:** [the improvement written back, with the file and the CHANGELOG line].
 ```
+
+
+## Medium and business-fit evidence
+
+Add **Visual medium / asset status** (authentic photography, disclosed stock stand-ins, generated illustration, drawing, typography or a purposeful mix), **Composition / section rhythm**, and **Business-fit evidence** to each new ledger entry. These are observations, not a menu to rotate through. Before concepts compare the most recent five screenshots when available. Different concept names do not establish diversity. Record why any repeated treatment is warranted by the customer task. A single favourite establishes finish, not mandatory materials or imagery. Apply the medium-neutral business review in `review.md` to side-by-side critiques.

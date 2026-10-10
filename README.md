@@ -2,7 +2,7 @@
 
 **The problem this solves:** ask an AI for "a website for my bakery" and you get the average bakery website: a hero, three cards, a testimonial strip, safe fonts and a gradient. Ask it for *"Starter No. 1983 — A Ledger of Slow Bread", a bound baker's ledger with an engraved starter jar whose bubbles rise, cotton-paper cream #f4eee2, letterpress red only for dates and the order button…* and you get something nobody has seen before.
 
-This skill closes that gap for people who aren't designers. You never have to know what kind of site you want. Describe it however it comes to you, and the skill narrows it down like a game of twenty questions. It asks plain-language questions about what makes the business unlike others and what world it lives in, invents three distinct concepts to react to, and writes a dense **creative-direction paragraph** with exact palette, type, hand-drawn hero art, a device for every section and named interactions. It then builds from that paragraph, using beautiful modern components restyled for the concept, and checks the rendered result from screenshots. Sites are contemporary by default; vintage or illustrated styles only when you ask.
+This skill closes that gap for people who aren't designers. You never have to know what kind of site you want. Describe it however it comes to you, and the skill narrows it down like a game of twenty questions. It asks plain-language questions about what makes the business unlike others and what world it lives in, chooses one direction that fits the business, and writes a dense **creative-direction paragraph** with exact palette, type, business-appropriate imagery, a device for every section and named interactions. It then builds from that paragraph, using beautiful modern components restyled for the concept, and checks the rendered result from screenshots. All reference styles remain available; the business, audience and purpose determine the direction.
 
 The benchmark is the [Claude Opus 5.5 · 100 HTML Files](https://miaai-lab.github.io/Claude-Opus-5.5-100-HTML-Files/) gallery: 100 pages, each made from one such paragraph, none alike. The skill's workflow, craft rules and review gates come from close teardowns of that gallery.
 
@@ -14,19 +14,15 @@ Works with **Claude Code, Cursor, Codex, Windsurf, Grok, and any assistant that 
 /webdesign-start
    ↓
 Phase 0  Intake        reads what you already said; never re-asks
-Phase 1  Discovery     describe it your way; see an exploration spread of 8 very different ideas for
-                       your subject (a world, a product launch, a dashboard, a game, a generator…);
-                       then a narrowing game settles the register, the kind of site and your particulars
-Phase 2  Concepts      three genuinely different concepts, each with a palette, hero picture
-                       and signature moment; pick one, mix two, or redirect
+Phase 1  Discovery     a short business, visitor and asset check; reuse known context
+Phase 2  Concepts      one appropriate direction; alternatives only if explicitly requested
 Phase 3  Direction     the Creative Direction Paragraph + fixed Quality Contract → DESIGN-BRIEF.md
    ── gate: you approve the direction ──
 Phase 4  First frame   the hero screen built at full finish, rendered at desktop and phone size
    ── checkpoint: you react to the real render ──
-Phase 5  Build         every section gets its own device; the governing idea runs through everything
+Phase 5  Build         each section gets a content-appropriate form; the governing idea runs through everything
 Phase 6  Polish        the last layer: human copy, chrome, every frame, type, controls, detail, rhythm
-Phase 7  Review        screenshots through the whole page, beauty gates, slot-by-slot audit, then the
-                       final step: portfolio ledger, side-by-side against the best earlier sites, retro
+Phase 7  Review        screenshots through the whole page, beauty gates, slot-by-slot audit, then targeted fixes/rechecks, a lightweight portfolio check and a concise retro
 ```
 
 Just want the prompt? Ask for it. The skill runs Phases 1–3 and hands you the paragraph plus Quality Contract as one copyable block, for any model or designer.
@@ -51,12 +47,13 @@ webdesign-start/
 │                                #   openings, numbered rows, card groups, twin pricing, FAQ accordions,
 │                                #   CTA bands, uniform reveals, stock section order
 └── references/                  # loaded progressively, only when a phase needs them
+    ├── design-range.md          # all100 eligible; style diagnostics, one business-fit direction
     ├── discovery.md             # exploration spread + the narrowing game: hypothesis board, questions
     ├── registers.md             # world, product (Apple-style) or interface (dashboards): what changes
     ├── strategic-loops.md       # strategy essentials for business sites: promise, action, proof,
     │                            #   must-have content per site type
     ├── research.md              # learning from sites you love without cloning; the gallery as a study set
-    ├── concept.md               # three concepts from the board, style anchors, the diversity grid
+    ├── concept.md               # one fitting direction; optional requested exploration
     ├── creative-direction.md    # the paragraph template, checklist, examples, Quality Contract
     ├── brief-template.md        # the short DESIGN-BRIEF.md template
     ├── craft.md                 # art direction: one idea in four systems, hero composition,
@@ -72,7 +69,7 @@ webdesign-start/
     │                            #   controls and states, rendering detail, device fidelity, rhythm
     ├── human-copy.md            # no AI tells: punctuation, stock phrases, section cadence
     ├── layout-cadence.md        # no template structure: forms from the concept, varied openings/scale/rhythm
-    ├── hero.md                  # the formula hero banned; a catalogue of real hero types tied to the concept
+    ├── hero.md                  # hero composition choices; diagnostics for generic execution
     ├── primary-action.md        # business type to primary action to where the phone belongs (never phone-first)
     ├── photography.md           # photographs as design: matched sets, masks, cut-outs, grade, selection swaps
     ├── better-every-time.md     # portfolio ledger, no-repeat rule, side-by-side critique, the retro
@@ -128,7 +125,7 @@ Put the `webdesign-start` folder where the assistant can read it, then paste the
 
 ## Design lineage
 
-Version 2 rebuilds the skill around the benchmark gallery [Claude Opus 5.5 · 100 HTML Files](https://github.com/MiaAI-Lab/Claude-Opus-5.5-100-HTML-Files). Close teardowns of its strongest pages and an analysis of all 100 prompts showed where the variety and finish come from. Each page starts from a dense creative-direction paragraph plus an identical quality block. The signature visuals are made, not sourced, and every page was reviewed from screenshots before acceptance. The skill turns that method into a guided workflow. It links to the gallery as a study set and does not copy its code or prompts.
+Version 2 rebuilds the skill around the benchmark gallery [Claude Opus 5.5 · 100 HTML Files](https://github.com/MiaAI-Lab/Claude-Opus-5.5-100-HTML-Files). Close teardowns of its strongest pages and an analysis of all 100 prompts showed where the variety and finish come from. Each page starts from a dense creative-direction paragraph plus an identical quality block. The signature visuals are deliberately composed, whether original art or responsibly sourced photography, and every page was reviewed from screenshots before acceptance. The skill turns that method into a guided workflow. It links to the gallery as a study set and does not copy its code or prompts.
 
 Earlier versions (1.x) centred on reference-site measurement, style and palette menus, mandatory component catalogs and a seven-loop strategy process. They produced dependable but similar-looking sites. The useful parts survive in lighter form: plain-language discovery, honesty rules, strategy essentials for business sites, the accessibility floor and the render-and-fix loop. The original design-principles layer was inspired by [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill), and the strategy essentials descend from the seven-loop framework adapted from prompts attributed to Farhan (`@Farhan_Ai3`).
 
@@ -146,6 +143,18 @@ product film (Apple-style launch) · app interface (dashboards) · editorial lon
 
 A site can combine them: a product showcase with one scroll-journey section, or a heritage brand with a small maker tool.
 
+## The whole reference collection remains available
+
+All 100 numbered studies are mapped in `references/formats/index.md`; none is excluded by its palette, flatness, typography, grid or medium. `references/design-range.md` takes precedence over aesthetic recipes: flat colors, pure black/white, multiple accents, conventional headline/action layouts, cards and expressive type are valid choices when appropriate. Style-audit codes are diagnostics; misleading content, missing rights, unreadable/mobile-broken layouts and nonworking promised controls remain real failures. The offline gallery is inspiration, not a ban on photography or a source of assets to copy.
+
+## One preview, appropriate to the business
+
+For real-business work and speculative previews, the default is one direction and one build. A few sentences about the business, its customers and available assets are enough to choose the style. No mandatory three candidates, parallel preview builds, blind-ranking agents or repeated clean QA loops. One focused desktop/mobile/full-scroll pass still checks facts, rights, accessibility and interactions; fix real defects and rerun affected checks. Broader written concepts or alternate renders are opt-in. Stock photos, cartoons and other media are all valid clearly identified preview placeholders. A favourite site is a quality reference, not a template for every business.
+
+## Business imagery and variety
+
+For real-business sites, choose the visual medium after an asset and rights check, before concepts. Photography, illustration, typography and mixed media are all legitimate; a favourite example establishes craft, not a house style. Record authentic versus illustrative assets, visibly disclose stand-ins and compare recent renders for repeated composition. Never invent realistic business premises, staff or work to fill a photo gap. There is no universal image quota, mask, full-bleed hero or photo-versus-illustration recipe.
+
 ## Tips for best results
 
 - **Just describe it.** You don't need design words or a clear idea. The skill asks what it needs.
@@ -155,3 +164,4 @@ A site can combine them: a product showcase with one scroll-journey section, or 
 - **React to the concepts freely.** "A's palette with C's idea" is a great answer.
 - **Judge the first-frame render, not the description.** That checkpoint exists so you can redirect before the full build.
 - **Keep `DESIGN-BRIEF.md` in the repo.** Future requests like "add a pricing page" read it and stay in the same world.
+

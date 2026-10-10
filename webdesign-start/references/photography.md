@@ -1,10 +1,23 @@
 # Photography art direction
 
-**Load at:** Phase 2 (choosing the hero), Phase 3 (the paragraph's imagery), Phases 4 and 5 (building), Phase 6 and 7 (review). Use whenever a site carries photographs, whether the client's own or stock.
+**Load at:** Phase 2 (choosing the hero), Phase 3 (the paragraph's imagery), Phases 4 and 5 (building), Phase 6 and 7 (review). Read §0 before concepts for every real-business site, even when no photographs have been supplied. Read the rest when the chosen direction uses photographs.
 
 A photograph dropped into a rectangle is content. A photograph that the layout was drawn around is design. Small-business sites live or die on this: the photos are usually all they have, and a generic square image of bread next to a headline looks like every other bakery site. This file turns photographs into part of the interface.
 
-**The rule:** every photograph is placed, cropped and graded because of the concept, and at least one moment per page lets the photograph break the grid. Photos that sit in uniform rectangles in a uniform grid fail.
+**The rule:** select and compose photographs for the business and the concept. Natural rectangular photographs, calm spacing and orderly galleries are valid when they help people inspect the work. Reject careless stock-folder assembly, not rectangles themselves. Masks, grading, cut-outs and full-bleed moments are optional techniques, never a replacement template.
+
+## 0. Choose the medium from the business and the available evidence
+
+Run this before concepts for every real-business site, including businesses with no supplied photos. The goal is to show customers what they need to judge, not to apply a photo quota or an illustrated house style.
+
+1. **Name the visual job.** What must a visitor see to decide: the food's texture, the actual work, the room, the product details, the people, or a process? Separate visual evidence from atmosphere. A drawn object or generated photo is not evidence of a business's real work or premises.
+2. **Inventory before inventing.** Record available owner-supplied/authorized images, gaps, source links, rights or permission, and whether each image depicts this business or is a generic stand-in. A public website or social post is not permission to reuse its images. Ask for assets when required; do not contact third parties or buy licences without authorization.
+3. **Choose deliberately.** Photography, illustration, typography, diagrams and mixed media are all valid. For food, hospitality, interiors, craft, fitness or portfolio businesses, test a photographic direction when the real thing is what sells. Illustration can clarify a process, support a playful brand, or make an honest conceptual world. It must not be the automatic fallback whenever authentic photos are missing. Nor should every site become a full-bleed stock hero.
+4. **If authentic assets are unavailable**, choose appropriately licensed, verified generic photography with a visible near-image label such as “Illustrative photo; not this business's work,” or a clearly conceptual non-photographic direction. Place disclosures on or directly beside hero, work, team or premises imagery when it might be mistaken for the actual business; a buried footer/credits note alone is insufficient. Never label a borrowed or generated photo as the actual team, dish, result, premises, equipment or customer. Do not fabricate a shop interior in photorealistic AI and imply it is real. No invented before/after evidence. For a preview, stock, cartoons and other imagery may all be placeholders: name missing authentic assets, label the proposed direction clearly and keep going when an honest preview is possible. Only hold a claim that cannot be presented truthfully.
+5. **Make the decision reviewable in a few sentences.** In the brief record: visual job; one chosen medium and why; actual assets versus stand-ins; asset IDs/source/license/permission and visible disclosures; desktop/mobile focal crop; missing images before launch. In autonomous preview mode answer this from verified research, not fictional business facts.
+6. **Check variety at portfolio level.** Reuse the ledger or last five already-available first frames; do not commission new builds, renders or rankers for this check. Record the medium, composition, palette, type, section rhythm and main interaction, not merely the concept names. If the new idea is another lit SVG shop, instrument panel, or stock photo plus headline, change its structure before building unless the business provides a clear reason. Do not force a different medium where authenticity or customer needs justify repeating one.
+
+These are decisions, not a fixed image count, style menu or quota. A restrained editorial photo layout can be more distinctive and useful than a complicated scene. Quiet space and accurate photography need not be covered in grain, masks, glows or animation to demonstrate craft.
 
 ## 1. Choose photos as a set, not one at a time
 
@@ -15,7 +28,7 @@ A page of individually good photos looks like a stock folder. A set looks like a
 - **One palette.** Pull the 3 to 5 dominant colours from the set and make them the site's palette (`aesthetics.md` §1). Reject a photo that fights it, or grade it into line (§4).
 - **One depth of field and one texture of surface** (shallow and creamy, or sharp and graphic).
 - **Same subject distance for like things.** All the pies at the same scale and angle if they will swap in one frame (§7).
-- **Count:** a small business needs five to nine photos used well, not thirty used timidly.
+- **Count:** use the number the content needs. One strong authentic image is better than padding the page with unrelated stand-ins.
 
 ### Finding matching sets
 
@@ -33,13 +46,13 @@ When no photo set exists, say so, and choose a different hero (a drawn or render
 The crop is a design decision, not a fit.
 
 - **Crop with intent.** Cut into the subject where the concept says so: the crust, the petal, the weld, the face. Hold the focal point at a deliberate position (a third, an edge, dead centre only when symmetry is the idea).
-- **Masks from the world.** Shape the photograph with the concept's own form: an arch for a doorway, a circle for a plate, a tall slot for a window, a torn edge, a wave, a notch, a single diagonal cut. Use `clip-path` or an SVG mask (`techniques.md` §9). Rectangles are allowed; a page made entirely of them is not.
+- **Masks from the world.** Shape the photograph with the concept's own form: an arch for a doorway, a circle for a plate, a tall slot for a window, a torn edge, a wave, a notch, a single diagonal cut. Use `clip-path` or an SVG mask (`techniques.md` §9). Rectangles are allowed, including an orderly photographic portfolio when that best supports inspection.
 - **Cut-outs.** Isolate the product from its background (a loaf, a bouquet, a mug) and let it overlap type, sections or other images. Use a transparent PNG/WebP or an SVG/CSS mask. A cut-out with a believable contact shadow lifts a page above stock.
 - **Scale contrast.** One photograph huge and several small, never six equal ones. A tiny detail beside a full-bleed image says "craft".
-- **Full-bleed moments.** At least one edge-to-edge photograph per page where text steps back to a single line or nothing.
+- **Full-bleed moments.** Use an edge-to-edge photograph when its scale serves the subject. It is optional, not a per-page quota.
 - **Overlap with type.** Headline over the photograph's quiet area, or type behind a cut-out subject and in front of its background, so letters pass in front of and behind the object (`craft.md` §2).
 - **Frames that are not boxes.** Overlapping prints with real shadows, a photo cropped by the section edge, a strip film, a window cut in a colour block.
-- **No uniform grid.** Three or four equal tiles with equal gaps is the stock gallery. Vary size, aspect, and rhythm, or compose the set into one picture (a collage with overlap).
+- **Purposeful galleries.** An orderly grid can help compare real work. Avoid repetitive filler; choose uniform or varied proportions for the browsing task, not to satisfy a universal anti-grid rule.
 - **Aspect families.** Pick two or three ratios for the site (for instance tall 4:5, wide 16:9, a square used rarely) and use them with intent. Avoid the default square.
 
 ## 3. Sequences and composition
@@ -97,3 +110,4 @@ When the interface picks one thing from many (pies, services, bouquets, rooms, f
 - Decorative photos where a diagram or the real thing would sell better.
 - Text unreadable on a bright part of the picture on mobile.
 - A selection list whose picture does not change.
+

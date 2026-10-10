@@ -14,9 +14,9 @@ Write one paragraph (not bullets) with these slots, roughly in this order. Palet
 
 1. **Verb, name and tagline.** "Design 'Name — tagline', …". The tagline states the concept in a few words.
 2. **Artefact type and subject.** What the site *is* ("a scroll journey following one loaf from starter to oven", "an Apple-style launch film for a speaker", "the customer dashboard of an invoicing app"), not just its topic. Mark fictional subjects as fictional.
-3. **Register and style anchor.** State the register (world, product or interface; `registers.md`) and exactly one design language, movement, tradition or material ("Swiss-precise product film", "soft-industrial Scandinavian", "calm editorial data"). Contemporary by default (`craft.md`).
-4. **Ground and palette.** Describe the ground as a material or surface, with its hex ("studio white #fbfbfd", "flour paper #f6f1e8", "graphite #121316"). Then add 3–5 colours, each a *named thing* plus hex ("anodised sage #8fa89a, crust #9a5a2b, signal orange #ff6a2b"). Give the one accent a stated job ("signal orange only for the primary action and focus").
-5. **Hero.** One specific picture made for this site, and how it is made: a restyled component, a canvas or WebGL scene, CSS 3D, SVG, or photography art-directed by the concept (`photography.md`). Name its **hero type** from `hero.md` (a product you can touch, a full-bleed photograph with one line set into it, a working tool, a board that is the hero, a typographic poster…). It is never the formula: a headline, a subline and buttons beside an image. Include what it does on its own before any interaction, how it relates to the headline, and the **primary action** it carries for this kind of business (`primary-action.md`; the phone only where calling is how customers buy).
+3. **Register and style anchor.** State the register (world, product or interface; `registers.md`) and exactly one design language, movement, tradition or material ("Swiss-precise product film", "soft-industrial Scandinavian", "calm editorial data"). Choose for the subject and audience (`design-range.md`).
+4. **Ground and palette.** Describe the ground as a material or surface, with its hex ("studio white #fbfbfd", "flour paper #f6f1e8", "graphite #121316"). Then add the colours the direction needs, each a *named thing* plus hex ("anodised sage #8fa89a, crust #9a5a2b, signal orange #ff6a2b"). Give each accent a stated job ("signal orange only for the primary action and focus").
+5. **Hero.** One specific picture made for this site, and how it is made: a restyled component, a canvas or WebGL scene, CSS 3D, SVG, or photography art-directed by the concept (`photography.md`). Name its **hero type** from `hero.md` (a product you can touch, a full-bleed photograph with one line set into it, a working tool, a board that is the hero, a typographic poster…). A headline, explanation and actions beside an image is also a valid composition. Include its finished initial state and any useful optional motion, how it relates to the headline, and the **primary action** it carries for this kind of business (`primary-action.md`; the phone only where calling is how customers buy).
 6. **Sections, each with its own device.** "The design as a pinned turn of the speaker; battery life as one huge number that counts once; finishes as a live colour swap; specs as a clean compare table." Never just a list of section names.
 7. **Interactions named with domain verbs.** 2–4 of them, each with its visible result (a selection changes what you see: its photo, price and description): "Feed the starter (click the jar: bubbles rise and the level climbs)"; "Score the loaf (drag across the dough; the cut blooms open)". Style ordinary controls as in-world objects.
 8. **Delight.** 1–2 small surprises: idle life, a hover detail, an easter egg.
@@ -33,17 +33,17 @@ For multi-page sites, write a short **site paragraph** (name, artefact, anchor, 
 - [ ] A quoted name with a tagline that states the concept.
 - [ ] An artefact type, not just "a website for X".
 - [ ] Exactly one style anchor.
-- [ ] Ground described as a material, 3–6 hex colours each named after a real thing, one accent with one stated job.
+- [ ] Ground and palette deliberately specified; accent roles clear without a universal hue count or material requirement.
 - [ ] A single hero picture made for this site, with idle behaviour, so the first frame is beautiful before any interaction.
 - [ ] A named hero type from `hero.md` that is not the formula and does not repeat the portfolio ledger's last four (`better-every-time.md`).
 - [ ] A primary action taken from how this business's customers buy (`primary-action.md`), with the phone placed where it belongs.
-- [ ] Photography art-directed into the layout: set, crops or masks, grade, at least one full-bleed moment (`photography.md`).
+- [ ] For a real business, the asset/medium decision is recorded (`photography.md` §0); photographs have verified rights, truthful identity and planned mobile crops. Masks, grading and full-bleed treatments are optional.
 - [ ] Any selection or state change shows different content, not just a highlight (`techniques.md` §9).
-- [ ] How the hero is made (component, scene, 3D, SVG, treated photography).
-- [ ] 2–4 key components named, each with its restyle.
-- [ ] Contemporary register, unless the user asked for a period or illustrated style.
-- [ ] Every section has its own device.
-- [ ] 2–4 interactions named with the domain's verbs, each with a visible result.
+- [ ] How the hero is made or sourced (component, scene, 3D, SVG, photography), why that medium fits, and which images are authentic, licensed stand-ins or generated illustrations.
+- [ ] Any needed components named and styled consistently; no component-count quota.
+- [ ] Style/register chosen for the business and audience; the full reference range remains available.
+- [ ] Each section has a content-appropriate form; custom devices are optional.
+- [ ] Any promised interactions have useful, visible results; no interaction-count quota. A static reading/contact page is valid.
 - [ ] At least one delight detail.
 - [ ] A typography *treatment*, not only a family name.
 - [ ] A specific mobile recomposition sentence.
@@ -51,7 +51,7 @@ For multi-page sites, write a short **site paragraph** (name, artefact, anchor, 
 - [ ] Uses at least two of the business's particulars.
 - [ ] Real facts, or fiction labelled as fiction; copy voice stated.
 - [ ] Passes the house-look check in `concept.md`.
-- [ ] The palette passes `scripts/palette_check.py` and the colour rules in `aesthetics.md` (one accent hue, value-separated families, ramps that lean yellow as they lighten).
+- [ ] Palette/contrast checked; intentional style findings recorded under `design-range.md`, with raw audit output preserved. No universal accent quota.
 
 ## Worked examples (original, illustrative)
 
@@ -79,21 +79,22 @@ Append this block **unchanged** to every paragraph, in the brief and in any prom
 QUALITY CONTRACT (applies to every page of this site)
 1. Crafted, not assembled. The signature visuals are made for this site: premium components restyled
    to its tokens and concept, drawn or rendered scenes, or photography art-directed into the layout
-   (chosen as a set, masked and cropped by the concept, graded together). Stock photographs are stand-ins,
-   labelled as such. No decorative icon packs, and no component left in its library demo styling.
-2. One governing idea. The idea in the paragraph is visible in at least four systems: the hero, navigation
-   or progress, interactive controls, and transitions or ornaments.
-3. A beautiful first frame. At 1440×900 and 390×844 the first viewport is finished and alive before any
-   interaction: idle motion is running, simulations are pre-warmed, and nothing waits for scroll to look good.
-   It is an experience from the concept, never a headline, a subline and buttons beside an image, and its
-   primary action is the one this business's customers actually use (the phone only where calling is how they buy).
+   (chosen and composed for the business; cropping, masks and grading only where useful). Asset rights
+   and authentic versus illustrative identity are recorded; stock/generated stand-ins are visibly labelled. No decorative icon packs, and no component left in its library demo styling.
+2. One coherent direction. The idea is expressed across the relevant content, imagery, typography and
+   controls; no quota of ornaments, systems or invented interactions.
+3. A finished first frame. At 1440×900 and 390×844 the first viewport is complete and usable before
+   interaction. Static and animated compositions are equally valid; essential content never waits for scroll.
+   The composition and primary action fit this business's customers, whether image-led, typographic,
+   conventional, editorial or a working interface.
 4. Recomposed, not scaled. Phones get their own composition of the hero and sections, from 360px to large
-   desktops, with no horizontal scroll.
+   desktops, without unintended page overflow. Deliberate scoped horizontal experiences remain accessible
+   by keyboard/touch and have a usable phone presentation.
 5. Exact values. The palette, type treatments, spacing rhythm and easing come from the paragraph and are
-   defined once as tokens; there are no ad-hoc colours or default fonts.
-6. Motion with manners. Animation uses transform and opacity through requestAnimationFrame or CSS, pauses
-   when the tab is hidden or the element is off-screen, caps canvas DPR at 2, and has a designed calmer
-   variant under prefers-reduced-motion.
+   defined once as tokens; there are no unplanned colours or fonts; a deliberate system-font stack is valid.
+6. Motion with manners. Prefer transform/opacity for DOM animation; canvas, WebGL and SVG techniques
+   are valid when suited to the chosen experience. Pause work when hidden/off-screen, budget canvas
+   resolution and render cost, and provide a usable calmer variant under prefers-reduced-motion.
 7. Accessible. Semantic HTML, WCAG AA text contrast, visible :focus-visible styles in the site's own
    language, keyboard access to every interaction, pointer events for mouse and touch, touch equivalents
    for anything hover-driven, labels on controls, alt text or role="img" descriptions on meaningful art.
@@ -103,16 +104,13 @@ QUALITY CONTRACT (applies to every page of this site)
    or reviews for a real business; missing content uses clearly marked placeholders.
 9. Robust. No console errors; storage access is wrapped in try/catch; sound, if any, is synthesised or
    supplied, starts only after a user gesture and has a visible mute toggle.
-10. Showcase grade. Visually impressive, bookmark-worthy and full of small, specific, true-to-the-world
-    details, and clearly distinct from generic templates and from this skill's other work in concept, layout,
-    palette, typography and motion: no hero type or signature device repeated from the recent sites, and every
-    selection or state change shows different content, not just a highlight.
-11. Beautiful by measure. One accent hue; no two opposite hues covering large areas at the same darkness;
-    tinted neutrals; warm colours on dark grounds used as light, not dull surfaces. One key light, with every
-    shadow and highlight consistent with it; grounded objects with contact shadows; one projection and one
-    horizon in drawn scenes, with no near-straight "almost" angles. The subject is the strongest thing on the
-    screen when squinting. Edges exactly aligned or clearly apart; a real type scale; no stray rotations or
-    stretched lettering. Never weaker in colour, depth or composition than the benchmark gallery's pages.
+10. Business-appropriate craft. Distinctive, deliberate composition, typography and imagery that help
+    this audience understand and act. Recent repetition is a diagnostic, not a forced-novelty rule.
+    Any promised selection changes its relevant content; no bespoke interaction or animation quota.
+11. Quality in context. Apply design-range.md: flat or dimensional, quiet or colorful, typographic,
+    photographic or illustrated styles are all eligible. Audit palette/composition/layout patterns as
+    diagnostics and preserve raw findings with reasons for deliberate choices. Real unreadability,
+    mobile breakage, missing rights, false claims and nonworking promised controls remain blockers.
 ```
 
 The build mode (`build-standards.md`) adds its own constraints: single-file or project, and the offline variant's no-external-requests rule.
@@ -127,3 +125,4 @@ When the user wants a prompt to take elsewhere (another model, a design tool, a 
 4. one line on review: "Before finishing, render at 1440×900 and 390×844, compare with this brief item by item, and fix what doesn't match."
 
 Put it in one fenced block so it can be copied cleanly.
+
