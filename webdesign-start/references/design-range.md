@@ -49,3 +49,9 @@ Actual defects still block completion: misleading business claims or imagery; mi
 ## 5. Cost-aware completion
 
 Build one preview. Run one focused desktop/mobile/full-scroll pass, including facts, assets, contrast/accessibility, load behavior and functional promises. Reuse unchanged evidence, fix concrete defects and rerun affected checks. No parallel concept builders, default blind rankers, minimum clean-loop count or obligatory rebuild after a subjective comparison. A failure remains failed until resolved or explicitly handled under the user's authority; cost constraints do not auto-approve it.
+
+## 6. References plus well-chosen components
+
+Use reference traits to set the art direction and compatible components to execute it well (`component-sourcing.md`). One chosen business-fit direction remains the unit of work. No effects-library mandate or component-count quota. `review.md` defines one focused independent rendered craft check (or disclosed self-review), with concrete evidence and at most two correction attempts per defect before unresolved escalation. This takes precedence over older review-loop or fixed-style checklist recipes.
+
+Rendered visual craft is a primary acceptance gate alongside technical/honesty constraints: impressive business-specific composition, coherent assets and polished first-frame/full-page/mobile execution. Generic or unfinished results need concrete corrections; passing scripts alone is insufficient.

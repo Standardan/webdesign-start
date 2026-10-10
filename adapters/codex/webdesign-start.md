@@ -6,3 +6,5 @@ Summary: for real-business sites and previews, briefly consider the business typ
 
 Keep the single direction and screenshot review. Direction/first-frame approval checkpoints apply unless the user or authorized project workflow waived them. If you cannot render pages in this environment, say so and review the code against `webdesign-start/references/review.md` instead.
 
+
+Use `references/component-sourcing.md` to pair reference-led art direction with compatible elegant components, verifying source/version/license and real control states. Visual craft is a primary acceptance gate: inspect actual desktop/mobile/full-page renders for business-specific composition, typography, spacing, imagery, coherence and finish. Use one focused independent reviewer when available; disclose self-review or unverified rendering otherwise. After two correction attempts at the same defect, escalate it as unresolved, never auto-pass. Keep one preview and no ranking tournament.

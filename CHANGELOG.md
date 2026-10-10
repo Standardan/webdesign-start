@@ -2,6 +2,14 @@
 
 All notable changes to the webdesign-start skill. Versions follow semver: major = workflow-breaking restructure, minor = new rules/sections/capabilities, patch = fixes and wording.
 
+## 2.8.0 — 2026-10-10
+
+- Pair business-appropriate reference art direction with compatible, deliberately styled components. Add a researched GitHub source shortlist, source/license/stack checks, truthful loading feedback and progressive-enhancement/performance safeguards; no mandatory library or effect quota.
+- Deliberately strengthen Quality Contract clause 10: make impressive business-specific rendered craft a primary acceptance gate, alongside factual, rights, accessibility and functional requirements. Generic or unfinished output cannot pass on technical checks alone.
+- Replace contradictory fixed-style review checklists with an evidence-based rendered craft rubric across desktop/mobile/full scroll and relevant states. One focused independent review when available, disclosed self-review fallback, no ranking tournament or extra preview builds.
+- Make reusable retros conditional on an actual lesson; no mandatory repository edits or release per preview.
+- Bound repeated correction to two attempts per defect before unresolved escalation. Hard facts, rights, accessibility and functional failures remain blockers; subjective aesthetics are judged against the chosen direction rather than one template.
+
 ## 2.7.0 — 2026-10-10
 
 - Restore the full 100-example reference range with `design-range.md`: style recipes and aesthetic audit codes are contextual diagnostics, not universal bans. Flat/graphic surfaces, grids, multiple accents, expressive type and conventional compositions remain available. Preserve real truthfulness, rights, accessibility, mobile, functional and agreed-performance blockers.

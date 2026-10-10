@@ -165,3 +165,9 @@ For real-business sites, choose the visual medium after an asset and rights chec
 - **Judge the first-frame render, not the description.** That checkpoint exists so you can redirect before the full build.
 - **Keep `DESIGN-BRIEF.md` in the repo.** Future requests like "add a pricing page" read it and stay in the same world.
 
+
+### Reference-led components and rendered craft review
+
+Choose one business-fit direction from the full reference range, then use compatible elegant components where they help. The source shortlist in `webdesign-start/references/component-sourcing.md` is inspiration, not a required stack. Review actual desktop/mobile/full-page renders for composition, typography, spacing, imagery, coherence, finish and interaction states. One focused independent reviewer when available; disclose self-review otherwise. Fix concrete defects, rerun affected checks and escalate unresolved defects after two correction attempts. No extra concept previews or ranking tournament.
+
+Impressive, business-specific visual craft is a primary acceptance gate. A technically correct but generic or unfinished preview is not complete.

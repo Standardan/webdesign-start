@@ -30,7 +30,11 @@ Read `references/design-range.md` before choosing a style or interpreting aesthe
 11. **The primary action comes from how this business's customers buy.** A florist's customers order bouquets, a salon's book a slot, an estimator's request a quote. The phone is not the default; it is correct and tappable wherever it appears, and primary only when calling really is how the business is bought (`references/primary-action.md`).
 12. **Photographs are designed, not dropped in.** Chosen as a set, cropped and masked by the concept, graded together, broken out of uniform rectangles, and responsive to the interface (`references/photography.md`).
 13. **Promised interactions work.** If a control promises a different item, its relevant content changes. A static reading/browsing/contact page needs no invented selector or game (`references/techniques.md` §9).
-14. **Every site is better than the last.** A portfolio ledger prevents repeated hero types and devices, a lightweight check against recent work catches sameness without a ranking tournament, and a retro writes at least one concrete improvement back into the skill (`references/better-every-time.md`).
+14. **Every site is better than the last.** A portfolio ledger prevents repeated hero types and devices, a lightweight check against recent work catches sameness without a ranking tournament, and a retro records a reusable lesson when one was learned (`references/better-every-time.md`).
+
+## Progressive loading without lowering the bar
+
+Keep the brief and primary visual-craft, truthfulness, rights, accessibility, functionality and approval rules in context. Read only the reference sections needed for the current phase, chosen format and selected components; filenames below are lookup targets, not full-file ingestion quotas. Inspect the actual chosen reference visuals when needed, but do not scan all 100 examples, all component catalogs or the full project history per preview. Reuse verified facts and current evidence; give reviewers a compact brief and current captures rather than duplicate entire conversations/source bundles.
 
 ## Single-direction business mode (default)
 
@@ -60,7 +64,7 @@ Broader discovery, multiple written concepts, alternate renders or independent r
 | File writes | Save `DESIGN-BRIEF.md` at the project root | Print the brief in chat and ask the user to save it |
 | Python 3 (+ Pillow) | Run `scripts/palette_check.py` and `scripts/squint_check.py` (`references/aesthetics.md`) | Apply the same rules by eye and say the check was done by eye |
 | A place to keep the portfolio ledger | `.webdesign-start/ledger.md` in the project or workspace, else `~/.webdesign-start/ledger.md` (`references/better-every-time.md`) | Print the ledger entry in the report and ask the user to save it |
-| The skill's own repository | Write the retro improvement into it (edit, CHANGELOG line, release per its `AGENTS.md`) | Write the proposed change to `.webdesign-start/skill-backlog.md` and say so in the report |
+| The skill's own repository | Propose a reusable improvement when one was learned; edit/publish only within authorization | Keep any useful proposal in `.webdesign-start/skill-backlog.md`; no fabricated lesson or mandatory release |
 | Existing codebase | Detect the stack and existing brand assets first | Ask the user which build mode they want (`references/build-standards.md`) |
 
 ## Staying current
@@ -97,7 +101,7 @@ Announce each transition in one line ("Discovery done. Next I'll choose a direct
    - **Small change to an existing site** (one section, one component, a restyle): skip discovery. Read the brief or infer the site's governing idea, material, palette and type from the code, state that reading in one line, make the change in that language (`references/craft.md`), then review that slice with screenshots.
    - **Audit or critique only**: go to Phase 7 and report against `references/review.md` without building.
    - **"Just write me the prompt"**: run Phases 1–3 and deliver the paragraph plus Quality Contract as a copy-paste prompt (`references/creative-direction.md`, "Prompt-only delivery").
-2. **Read the portfolio ledger** if one exists (`references/better-every-time.md`): the hero types, devices, palettes and type pairings of the sites built recently, so this one does not repeat them. If there are earlier sites but no ledger, create it from them before Phase 2.
+2. **Read the portfolio ledger** if one exists (`references/better-every-time.md`): the hero types, devices, palettes and type pairings of the sites built recently, so this one does not repeat them. If no ledger exists, seed only compact design metadata from already available recent records; do not reopen, read or render the whole prior portfolio. Missing history does not block this build.
 3. **Harvest the opening message**: what is being built, for whom, the main visitor action, any brand assets, any sites or things the user admires, and any specifics about the business (place, history, craft, signature product). Mark each item known or unknown.
 4. **Frame the engagement in two or three sentences**: a short business/asset check, one written direction for approval, then the first frame and the rest of the same build. Broader exploration is opt-in.
 
@@ -145,7 +149,7 @@ Read `references/creative-direction.md` and `references/brief-template.md` now.
 
 1. Write the **Creative Direction Paragraph** for the chosen concept: one dense paragraph of about 150–250 words (per page for multi-page sites, under a short site-wide paragraph). Use the slot order and checklist in `creative-direction.md`: name and tagline, artefact type, style anchor, ground and palette with hex values, the hero and how its images or art are sourced and composed, sections each with its own device, domain-verb interactions, delight, a typography treatment, a mobile recomposition, and one restraint sentence.
 2. Attach the **Quality Contract**, the fixed engineering and finish floor from the same file, unchanged.
-3. Read `references/aesthetics.md`. Build the palette with its colour rules, write the tokens to `.webdesign-start/tokens.json` and run `scripts/palette_check.py` until it passes. Fill in the beauty floor declarations (depth family, light, projection, focal area, radii, rotation, phone pattern).
+3. Read `references/aesthetics.md`. Build the palette with its colour rules, write the tokens to `.webdesign-start/tokens.json` and run `scripts/palette_check.py`, preserving raw output and classifying aesthetic findings under `references/design-range.md`. Record only the relevant beauty-floor decisions for the chosen direction; no forced depth, light or rotation recipe.
 4. Plan the components surface by surface (`references/component-sourcing.md`), copy every promise into the build ledger, and save everything in `DESIGN-BRIEF.md` using `brief-template.md`.
 5. Name the hero type, the primary action and the signature devices in the brief, and check them against the ledger (`references/better-every-time.md`). A repeat is changed before approval.
 6. Show the user the paragraph, a rendered palette swatch strip (so they judge real colours, not hex codes), and a plain-language digest (what they will see on first load, what moves, what they can do). **Stop for approval.** Treat any critique as a paragraph edit, then show it again.
@@ -154,7 +158,7 @@ Read `references/creative-direction.md` and `references/brief-template.md` now.
 
 Read `references/craft.md`, `references/hero.md`, `references/component-sourcing.md`, `references/techniques.md`, `references/build-standards.md` and the chosen format's file in `references/formats/` now, plus the file for any format a section borrows.
 
-Build the **first viewport plus one following section** at full finish: the real hero, restyled components, real palette, real type, real copy, any useful chosen motion, and its reduced-motion variant. Render at 1440×900 and 390×844, name the hero type, the first thing the eye lands on and the first thing the hand can do (`hero.md`), run `scripts/layout_audit.js` and classify findings under `references/design-range.md`, then run the beauty floor gate (`references/aesthetics.md` §5: palette, squint and composition checks, then a lightweight visual comparison only if useful; no required gallery tournament in single-direction mode), the first-frame test, and the focused review from `references/review.md` (a separate critic only when requested). The following section must already continue the concept's world, because that is where sites most often fall back to a template. Fix and re-render until it passes. Then show the screenshots to the user and name which paragraph slot each visible choice comes from. **Pause for their reaction** unless they waived the checkpoint.
+Build the **first viewport plus one following section** at full finish: the real hero, restyled components, real palette, real type, real copy, any useful chosen motion, and its reduced-motion variant. Render at 1440×900 and 390×844, name the hero type, the first thing the eye lands on and the first thing the hand can do (`hero.md`), run `scripts/layout_audit.js` and classify findings under `references/design-range.md`, then run the beauty floor gate (`references/aesthetics.md` §5: palette, squint and composition checks, then a lightweight visual comparison only if useful; no required gallery tournament in single-direction mode), the builder’s first-frame craft checkpoint from `references/review.md`. Reserve the one independent review for Phase 7 and carry this checkpoint evidence forward; do not start a second reviewer here. The following section must already continue the concept's world, because that is where sites most often fall back to a template. Fix and re-render affected surfaces, escalating after two attempts at the same defect without declaring it passed. Then show the screenshots to the user and name which paragraph slot each visible choice comes from. **Pause for their reaction** unless they waived the checkpoint.
 
 ## Phase 5 — Build
 
@@ -174,7 +178,7 @@ Build the rest of the site against the paragraph. Read `references/human-copy.md
 
 Read `references/polish.md` now. The build is complete; this pass makes it feel finished. It is a real pass, roughly a fifth of the build effort.
 
-1. Run `scripts/copy_audit.js` (em dashes, stock phrases, tracked-label overuse, repeated section stacks) and fix every finding by rewriting (`references/human-copy.md`). Then run `scripts/layout_audit.js` at 1440×900 with default motion (eyebrows, same-shaped section openings, numbered rows, equal card groups, twin pricing, accordion FAQs, dark CTA bands, uniform reveals, stock section order) and fix every finding by restructuring (`references/layout-cadence.md`). The audit also flags a hero-sized link or button (`BIGHIT`), an extended display face at headline or numeral size (`WIDEFACE`), the formula hero (`HERO`), a two-tone headline (`HEADLINE2`) and paper ticket, receipt, stamp or tag devices (`PAPERDEV`).
+1. Run `scripts/copy_audit.js` (em dashes, stock phrases, tracked-label overuse, repeated section stacks) and fix every finding by rewriting (`references/human-copy.md`). Then run `scripts/layout_audit.js` at 1440×900 with default motion (eyebrows, same-shaped section openings, numbered rows, equal card groups, twin pricing, accordion FAQs, dark CTA bands, uniform reveals, stock section order) and classify findings under `references/design-range.md`; fix actual defects and document deliberate aesthetic choices (`references/layout-cadence.md`). The audit also flags a hero-sized link or button (`BIGHIT`), an extended display face at headline or numeral size (`WIDEFACE`), the formula hero (`HERO`), a two-tone headline (`HEADLINE2`) and paper ticket, receipt, stamp or tag devices (`PAPERDEV`).
 2. Run `scripts/page_audit.js` at 1440×900 and 390×844. It scrolls the whole page and reports:
    - chrome collisions and floating panels over content;
    - lone words and cut-off text;
@@ -190,37 +194,26 @@ Read `references/polish.md` now. The build is complete; this pass makes it feel 
    - device fidelity (each device the paragraph names really is that thing);
    - section rhythm;
    - the last details.
-4. Fix, re-render and repeat until both audits are clean and a full scroll finds nothing to fix. Keep a polish log for the report.
+4. Fix concrete defects and re-render affected surfaces. Reuse this evidence in Phase 7; no separate clean-loop quota. Stop after two correction attempts at the same defect and escalate it as unresolved. Keep a concise polish log.
 5. Record deliberate aesthetic choices under `references/design-range.md`; they do not require another approval round within the brief. Unresolved factual, rights, accessibility, functional or agreed-performance defects are still blockers.
 
 ## Phase 7 — Review
 
-Read `references/review.md` now. In single-direction business mode run one focused pass below, fix actual defects and rerun affected checks; do not spawn default rankers or repeat clean work to meet a loop count:
+**Visual craft is a primary acceptance gate:** the result must be an impressive, coherent, business-specific custom design in the actual first frame, full page and mobile render. Generic or unfinished output is not complete merely because technical audits pass. Preserve factual, rights, accessibility and functional gates alongside this standard.
 
-1. Screenshot every page at 1440 and 390 wide **at every 50–75% of a viewport through the whole page**, plus states and mid-animation frames.
-2. **Completeness gate:** run the dead-link and empty-section check and tick every item of the build ledger. Anything missing gets built before any visual review.
-3. **Cold critique:** judge the screenshots as a demanding art director who hasn't read the paragraph, and list the five worst problems. A separate reviewer is optional only when requested; do not create extra review agents merely because they are available.
-4. **Beauty floor gate** (`references/aesthetics.md` §5) at both sizes and every scroll depth, plus a clean `page_audit.js`, `copy_audit.js` and `layout_audit.js` (a remaining layout finding needs a named reason in the report). Real defects are fixed before completion; document intentional aesthetic decisions without relabelling raw tool output as CLEAN.
-5. Compare the render with the Creative Direction Paragraph **slot by slot**: PASS, PARTIAL or FAIL, with the evidence.
-6. Run the first-frame test (including the silhouette and squint tests), the sameness check, the Quality Contract audit and the accessibility checks.
-7. Fix the worst finding and re-render. Rerun affected checks after fixes. Do not require a minimum number of full passes or repeat a clean pass.
-8. **Better every time** (`references/better-every-time.md`), mandatory before the report:
-   - **Ledger:** append this site's entry (format, hero type, primary action, signature devices, interactions that change content, palette family, type pairing) to the portfolio ledger, and confirm none of the hero type or devices repeat the recent sites.
-   - **Portfolio check:** use available recent screenshots/ledger entries to spot repeated composition or an inappropriate medium. Record one concrete observation; no blind ranker tournament, mandatory win, fresh reference rebuild or repeated comparisons in single-direction business mode. Follow `references/better-every-time.md` §3.
-   - **Retro:** write at least one concrete improvement back into the skill's repository (a recipe, rule, check, example or doc fix), with a `CHANGELOG.md` line. If the repository is not available, write it to `.webdesign-start/skill-backlog.md`. No client or lead data goes into a public skill.
-9. Report to the user:
-   - what was built;
-   - the slot-by-slot verdict;
-   - what the loops caught and fixed;
-   - the portfolio line, the side-by-side verdict and the retro;
-   - placeholders and assets still needed;
-   - anything deliberately deferred.
+Read `references/review.md` now. Run one focused independent rendered review when a reviewer is available; otherwise disclose a separate self-review. No parallel rankers or alternative preview builds.
 
-Never report a FAIL as done.
+1. Inspect actual desktop/mobile first frames, the full scroll and relevant interaction/reduced-motion states. Reuse unchanged evidence.
+2. Verify completeness, facts, rights, accessibility, functional promises and agreed performance. Preserve raw audit output; contextual aesthetic findings are not universal bans.
+3. Assess composition, typography, spacing, imagery/color, coherence/business fit, detail, interaction states and mobile usefulness against the chosen reference traits. Record concrete visual evidence, not merely “modern” or a script PASS.
+4. Fix concrete weaknesses and rerun affected checks. After two attempts at the same defect, escalate with evidence; the defect remains unresolved. No minimum full-loop count or automatic acceptance.
+5. Record a concise portfolio observation when evidence exists and a reusable lesson if learned. Report review evidence, strongest craft decision, remaining weaknesses, component/asset provenance and any blockers. Never mark unverified or failed work complete.
 
 ---
 
 ## Reference index (load progressively)
+
+Load only the phase-relevant sections and chosen format/component needed for the current decision; reuse facts already read. “Read now” is not a requirement to ingest every linked file in full. Keep a compact brief as the handoff, not repeated source bundles. The full 100-example range is available without browsing all 100 on each build.
 
 | File | Load at | Contains |
 |---|---|---|

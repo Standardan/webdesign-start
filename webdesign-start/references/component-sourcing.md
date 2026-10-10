@@ -1,62 +1,45 @@
-# Components: the modern building blocks
+# Components: reference-led craft
 
-**Load at:** Phase 3 (to plan the component set in the brief) and Phases 4–5 (to build with it).
+**Load at:** Phase 3 when selecting components, Phases 4–5 when implementing one, or a focused control/interaction improvement. Read only the documentation/source needed for the selected component, never ingest whole repositories or every catalog. Do not install dependencies for a prompt-only or audit-only task.
 
-Beautiful, well-engineered components are a core ingredient of a striking modern site: animated heroes, text effects, backgrounds, cards, scroll sections, 3D scenes, and polished controls. The concept still decides the look. Components are how it gets delivered at a high finish, quickly. The skill's job is to **choose the right component for each surface, then restyle and compose it so the result looks designed for this site**, never like a library demo.
+The reference supplies the art direction; selected components supply dependable, elegant execution. Choose **one business-appropriate direction and build one preview**. A beautiful button, well-designed loading bar or accessible dialog can support any suitable reference. No library, effect, animation, glass surface, bento layout or component count is mandatory. Simple native HTML/CSS may be the best choice.
 
-## Sources (no priority; pick the best fit per surface)
+## Research shortlist, not a prescribed stack
 
-| Source | Strong for | Stack |
-|---|---|---|
-| **shadcn/ui** (ui.shadcn.com) | Accessible, restyleable foundations: dialogs, menus, forms, tabs, sheets, command palettes, charts | React + Tailwind (Radix) |
-| **Aceternity UI** (ui.aceternity.com) | Hero effects, spotlight and glow cards, parallax and scroll sections, 3D cards, text reveals | React + Tailwind + Motion |
-| **Magic UI** (magicui.design) | Animated text, marquees, number tickers, shine borders, device mockups, backgrounds | React + Tailwind + Motion |
-| **React Bits** (reactbits.dev) | Text animations, interactive backgrounds, cursor effects, image and gallery effects | React (many with vanilla/CSS versions) |
-| **Motion Primitives** (motion-primitives.com) | Refined motion building blocks: morphing dialogs, text effects, carousels, in-view reveals | React + Motion |
-| **Origin UI** (originui.com) | Large set of polished inputs, buttons, navigation and form patterns | React + Tailwind |
-| **beUI** (github.com/starc007/ui-components) | Clean modern components and micro-interactions | React + Tailwind |
-| **Uiverse** (uiverse.io) | Buttons, toggles, loaders, cards, inputs in plain HTML/CSS | HTML + CSS (ports anywhere) |
-| **ThreeUI Community** (github.com/MengTo/threeui), three.js, React Three Fiber | Real 3D and shader scenes when the concept needs them | WebGL |
-| **GSAP** (gsap.com) and **Motion** (motion.dev) | Scroll-driven timelines, pinned scenes, complex choreography | Any |
+Observed on official GitHub pages **2026-10-10**; stars are approximate snapshots and change. They are discovery signals, not proof of quality, security, accessibility or a suitable license. Verify the selected version and exact component before adoption.
 
-Library names, URLs and contents change. When you have web access, open the source and check the current component before using it. Without web access, use what you know, say so, and prefer patterns you can build accurately.
+| Repository | Stars at review | Useful role and stack | License boundary to verify |
+|---|---:|---|---|
+| [shadcn/ui](https://github.com/shadcn-ui/ui) | ~125.3k | React/Tailwind component source: buttons, forms, dialogs, progress, spinner/skeleton. Current variants may use different accessible foundations; inspect the chosen implementation. | MIT core; preserve notices and inspect dependencies. |
+| [daisyUI](https://github.com/saadeghi/daisyui) | ~42.6k | Framework-agnostic Tailwind/CSS; static-friendly buttons, loading, progress and controls. | MIT core; check separately purchased assets. |
+| [Magic UI](https://github.com/magicuidesign/magicui) | ~22.6k | React/Tailwind/Motion; selective polished CTAs, progress and microinteractions. | MIT core; Pro blocks/templates have separate terms. |
+| [Motion](https://github.com/motiondivision/motion) | ~33.9k | JS/React/Vue animation engine for purposeful transitions and feedback; not a component library. | MIT core; Motion+ examples/APIs have separate terms. |
+| [Radix Primitives](https://github.com/radix-ui/primitives) | ~19.4k | Unstyled React behavior foundations for freely art-directed dialogs, menus and progress. | MIT core; do not discard keyboard/focus behavior when styling. |
+| [Headless UI](https://github.com/tailwindlabs/headlessui) | ~28.8k | Unstyled React/Vue menus, dialogs and comboboxes. | MIT core; not drop-in static HTML. |
+| [Flowbite](https://github.com/themesberg/flowbite) | ~9.4k | HTML/Tailwind/JS buttons, spinners, progress, skeletons and navigation. | MIT core; premium blocks/templates/Figma products separate. |
+| [React Bits](https://github.com/DavidHDev/react-bits) | ~48.8k | React JS/TS with CSS/Tailwind variants; expressive text, backgrounds and interactions when the direction benefits. | [MIT + Commons Clause](https://github.com/DavidHDev/react-bits/blob/main/LICENSE.md), not unrestricted MIT: application/site use is allowed including commercial, but selling/sublicensing/redistributing components themselves, bundles or ports is restricted. Assess the intended use before copying. |
 
-## Choosing components
+[Aceternity UI](https://ui.aceternity.com) is an additional official website source of React/Tailwind/Motion examples. An official high-star repository and universal license were not established in this review; inspect exact terms instead of treating clones or paid examples as freely reusable. The shortlist is open: another well-supported source may fit better.
 
-1. **List the surfaces** from the Creative Direction Paragraph: hero, headline treatment, background, navigation, each section's device, cards or product displays, the signature interaction, calls to action, forms and controls, footer.
-2. **For each surface, consider 2–3 candidates across sources** and pick the one whose *behaviour* best serves the concept. Judge the mechanics (how it moves, responds, reveals), not the demo's colours.
-3. **Record the plan in the brief** (`brief-template.md`, "Component plan"): surface → component → source → how it will be restyled.
-4. **Compose, don't stack.** Two or three strong components working together in one composition beat ten effects in a row. Each viewport still has one leading motion.
+## Select only what the site needs
 
-## Restyling: make it this site's component
+1. Start with the chosen reference traits, visitor task and existing stack. Identify the specific needed surface or state, not an empty slot to fill with an effect.
+2. Reuse a compatible component family or native control where practical. Do not migrate a static site to React, combine several CSS frameworks, or pull in WebGL just to make a button. No required candidate counts or extra rendered previews.
+3. Check the exact repository/package/version, maintenance signals, dependencies and component license. Keep required notices; do not copy paid code without the user's applicable license. Stars do not override these checks. Avoid unverified CLI/install commands.
+4. Record a short plan only for components actually used: surface → source/version or native implementation → purpose → styling/state changes → license/dependency note. Do not build an exhaustive catalog inventory.
+5. Integrate with the site's tokens, typography, proportions and behavior. Keep defaults that genuinely fit; remove demo copy, fake logos and unrelated visual effects. Compose the page as a whole instead of stacking impressive demos.
 
-A component in its demo styling is the fastest way to a generic site. For every component:
+Without source access, use an already verified dependency or a straightforward native implementation and disclose what remains unverified. Do not invent a license or current compatibility claim.
 
-- **Tokens:** replace every colour, radius, shadow, font and easing with the brief's tokens. There are no library defaults left.
-- **Material and idea:** give it the concept's material and light (paper, glass, metal, light-as-accent). A spotlight card in a bakery might become warm oven light sweeping across a tag.
-- **Content:** real copy and real data, never the demo's lorem, avatars or fake logos.
-- **Motion:** tune durations and easing to the concept's motion vocabulary (`craft.md` §13). Lower the intensity of effects that are loud by default.
-- **Scale and placement:** change proportions and position so the composition follows the concept's silhouette, not the demo page's.
-- **Accessibility:** keep or add keyboard support, focus styles, labels, reduced-motion variants and touch equivalents. Many demo components lack some of these, so check each one.
+## Elegant controls must tell the truth
 
-## Overused effects (use only when motivated and restyled)
+Inspect relevant default, hover, keyboard focus, pressed/selected, disabled, loading, success, error and empty states. Maintain appropriate semantics, labels, focus management and usable touch targets. Prevent accidental duplicate submissions without trapping recovery. Decorative shine is optional; readable labels and clear feedback are essential.
 
-These appear on thousands of sites. Use one only when the concept gives it a reason, and transform its look:
+- A determinate progress bar reports measured progress with an accessible value. Unknown duration uses an indeterminate indicator, never a fabricated percentage or premature success.
+- A spinner/skeleton corresponds to actual pending work. Keep layout stable, announce meaningful status accessibly, and provide an error/retry path where appropriate. Do not insert fake delays merely to showcase an animation.
+- Motion must have a reduced-motion equivalent; essential content and primary actions remain usable when decorative scripts/effects fail. Stop unnecessary hidden/offscreen animation. Avoid focus/touch behavior that works only with a mouse.
+- Respect the project's loading/interaction budget. Prefer small CSS/DOM solutions for simple controls; heavier canvas/WebGL or animation engines need a task-specific benefit, graceful fallback and mobile performance evidence. Import only what is needed; do not install every shortlisted library.
 
-- aurora or gradient-blob backgrounds; beams, meteors, sparkles and grid-glow backgrounds;
-- spotlight or glow-follow cards in a bento grid;
-- shimmer or animated-border buttons;
-- infinite logo marquees;
-- typewriter or word-rotating headlines;
-- 3D tilt cards;
-- dot or globe heroes without real data (`formats/living-data-hero.md`).
+## Review the composition, not the catalog
 
-## Build-mode notes
-
-- **Project mode (React, Next.js, Vite, Tailwind):** install or copy components the way each library documents, keep them in the project's component folder, and wire them to the shared tokens.
-- **Single-file mode:** port the component's technique to plain HTML, CSS and JavaScript (most effects are CSS, canvas or a small script). Libraries such as GSAP or three.js can load from a CDN unless the user needs the file fully offline.
-- **Licences:** check each source's licence before copying code, keep required notices, and never copy paid or "pro" components without the user's licence.
-
-## What stays made for the site
-
-Components deliver the look; they don't replace the concept. The governing idea, the palette, the typography, the copy, and any illustration or photography treatment the concept depends on are still decided for this site. Where no component fits a surface, build it from `techniques.md`.
+Follow `review.md`: actual desktop/mobile/full-scroll renders, one focused independent craft review when available, concrete findings and targeted rechecks. Judge hierarchy, type, spacing, imagery, consistency and state quality together. A collection of famous components is not evidence of beauty. Reject mismatched demo styles, irrelevant effects, weak copy or a polished hero attached to unfinished sections. All reference styles remain available under `design-range.md`; quiet, dense, playful and expressive designs can each be excellent.

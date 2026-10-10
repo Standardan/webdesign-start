@@ -21,3 +21,5 @@ Here's my project: [DESCRIBE YOUR PROJECT IN ONE OR TWO SENTENCES, or just say "
 
 Tip: if the assistant cannot read files, paste `SKILL.md` and `references/discovery.md` into the chat, and provide the other reference files when it reaches the phase that needs them.
 
+
+Use `references/component-sourcing.md` to pair reference-led art direction with compatible elegant components, verifying source/version/license and real control states. Visual craft is a primary acceptance gate: inspect actual desktop/mobile/full-page renders for business-specific composition, typography, spacing, imagery, coherence and finish. Use one focused independent reviewer when available; disclose self-review or unverified rendering otherwise. After two correction attempts at the same defect, escalate it as unresolved, never auto-pass. Keep one preview and no ranking tournament.

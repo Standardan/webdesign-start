@@ -2,7 +2,7 @@
 
 **Load at:** Phase 2 (read the ledger before concepts), Phase 7 (the final step), and whenever a site is finished.
 
-A skill that produces fine sites produces similar sites. The way out is a memory and a bar. Every site this skill builds is recorded; every new concept is checked against what was built recently; every new site is checked for business fit and avoidable sameness; and every site ends by writing one improvement back into the skill. The next site should look better than the last one. This is not optional polish. It is the last step of Phase 7 and part of the report.
+A skill that produces fine sites produces similar sites. The way out is a memory and a bar. Every site this skill builds is recorded; every new concept is checked against what was built recently; every new site is checked for business fit and avoidable sameness; and reusable lessons are recorded when learned, without mandatory skill edits or releases. The next site should look better than the last one. This is not optional polish. It is the last step of Phase 7 and part of the report.
 
 ## 1. The portfolio ledger
 
@@ -29,7 +29,7 @@ Never put client or customer data in the ledger if the ledger lives in a public 
 - **Retro:** added §9 recipe "selection swaps the photograph" to techniques.md (v2.6.0)
 ```
 
-Use short, consistent values so entries compare. If the file does not exist, create it with a one-line header.
+Use short, consistent values so entries compare. Read only recent relevant entries. If the file does not exist, create it with a one-line header and seed only design metadata already available; do not reopen or render an entire prior portfolio. Missing history is not a build blocker.
 
 **Ledger hygiene when more than one agent or session builds in the same workspace.** Read the file before you write; add your block at the end and never replace the file or paste a fresh draft over it; do not run `git checkout -- .webdesign-start/ledger.md` or any other restore on a shared ledger (it throws away other sessions' uncommitted entries). If you must reconcile two versions, merge their blocks, keep every block, and say so in the report. One block per site and one per rebuild; a rebuilt site gets a new block, the old one stays as history.
 
@@ -52,23 +52,9 @@ For single-direction business mode, use existing screenshots or ledger notes to 
 
 A liked reference establishes craft, not a style mandate. Authentic photos, disclosed stock, cartoons and mixed media can all fit. For explicitly requested comparative research only, agree a bounded comparison set and review it once. Name concrete strengths and defects rather than enforcing an endless “must beat the best” tournament. No change to owner approval, publishing or other external-action permissions.
 
-## 4. The retro (one concrete improvement, written back)
+## 4. The retro (only a useful lesson)
 
-At the end of every site, before the report, write down what made this build harder than it should have been, or what you did that worked and the next build should do every time. Then **write at least one concrete improvement into the skill**:
-
-- a technique or recipe in `techniques.md`,
-- a rule or check in a reference file,
-- a new audit code or threshold in a script,
-- a worked example, or a failure added to `review.md`'s list,
-- a correction to a doc that cost time.
-
-Do this through the skill's own repository (`AGENTS.md`: edit the repo, add a `CHANGELOG.md` line, bump the patch or minor version when releasing), never by editing an installed copy that self-updates. If the skill repository is not available in this environment, write the proposed change in the project's backlog (`.webdesign-start/skill-backlog.md`) with the file, the wording and the reason, and say so in the report.
-
-Rules for the retro:
-- **Concrete means a change you could diff:** "add `clip-path` arch mask recipe to `techniques.md` §9" counts; "be more careful with photos" does not.
-- **No client or lead data** goes into the public skill. Use fictional examples.
-- **One is the minimum.** If the build exposed more, write more.
-- **Record it in the ledger's Retro line** and in the report.
+Record a concise reusable lesson if the build exposed one. Do not invent a lesson or force a skill edit/release after every preview. A specific proposed recipe, check or correction may go into the project backlog. Editing or publishing the skill requires applicable authorization and its repository's validation/release process, never an installed-copy workaround. Keep private client/lead data out of public examples. State “no new reusable lesson” when appropriate.
 
 ## 5. In the report
 
@@ -77,7 +63,7 @@ Add to the review report (`review.md`):
 ```markdown
 **Portfolio:** ledger at [path]; hero type [x] (last four: …); devices [x, y] not repeated; palette family [x]; type pairing [x].
 **Side-by-side:** [site A] first frame: [what wins]; [site B] signature moment: [what wins]. Loops: [n].
-**Retro:** [the improvement written back, with the file and the CHANGELOG line].
+**Retro:** [useful lesson/proposal if any; authorized change if actually made].
 ```
 
 

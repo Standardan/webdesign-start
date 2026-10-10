@@ -143,3 +143,7 @@ The default for real-business sites/previews is one direction and one build afte
 ## Reference-range precedence
 
 `webdesign-start/references/design-range.md` governs style choices and audit interpretation. Keep all 100 mapped examples eligible inspiration without copying their code/prompts/assets. Numeric palette/composition and layout-style codes are contextual diagnostics, never substitutes for real accessibility, rights, factual or functional checks. Do not alter detector thresholds without their separate validation; preserve raw output and document intentional choices.
+
+## Component and rendered-craft maintenance
+
+Keep component sourcing and review evidence aligned with the one-preview/full-range policy. Verify repository popularity claims with a date; licenses and selected code versions matter more than stars. Preserve functional loading states, reduced motion, progressive enhancement and budget checks. Review rules must assess rendered composition and coherence without reintroducing a house aesthetic, effect quota or ranker loop. Two failed correction attempts trigger unresolved escalation, never acceptance.

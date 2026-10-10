@@ -104,8 +104,10 @@ QUALITY CONTRACT (applies to every page of this site)
    or reviews for a real business; missing content uses clearly marked placeholders.
 9. Robust. No console errors; storage access is wrapped in try/catch; sound, if any, is synthesised or
    supplied, starts only after a user gesture and has a visible mute toggle.
-10. Business-appropriate craft. Distinctive, deliberate composition, typography and imagery that help
-    this audience understand and act. Recent repetition is a diagnostic, not a forced-novelty rule.
+10. Business-appropriate craft is a primary acceptance gate. The first impression and full desktop/mobile
+    page must be impressive, coherent and polished in composition, typography, imagery and control states.
+    Generic or unfinished work fails even when scripts pass; give concrete rendered evidence and fixes.
+    Recent repetition is a diagnostic, not a forced-novelty rule.
     Any promised selection changes its relevant content; no bespoke interaction or animation quota.
 11. Quality in context. Apply design-range.md: flat or dimensional, quiet or colorful, typographic,
     photographic or illustrated styles are all eligible. Audit palette/composition/layout patterns as
@@ -122,7 +124,7 @@ When the user wants a prompt to take elsewhere (another model, a design tool, a 
 1. the paragraph (or the site paragraph and page paragraphs);
 2. the Quality Contract;
 3. the build-mode line ("Deliver one self-contained HTML file…" or the project's stack);
-4. one line on review: "Before finishing, render at 1440×900 and 390×844, compare with this brief item by item, and fix what doesn't match."
+4. one line on review: "Before finishing, render at 1440×900 and 390×844, compare with this brief item by item, and review visual craft as a primary gate. Fix concrete defects; after two attempts at the same defect, escalate it as unresolved."
 
 Put it in one fenced block so it can be copied cleanly.
 
