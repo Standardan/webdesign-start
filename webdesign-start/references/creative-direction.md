@@ -17,11 +17,11 @@ Write one paragraph (not bullets) with these slots, roughly in this order. Palet
 3. **Register and style anchor.** State the register (world, product or interface; `registers.md`) and exactly one design language, movement, tradition or material ("Swiss-precise product film", "soft-industrial Scandinavian", "calm editorial data"). Choose for the subject and audience (`design-range.md`).
 4. **Ground and palette.** Describe the ground as a material or surface, with its hex ("studio white #fbfbfd", "flour paper #f6f1e8", "graphite #121316"). Then add the colours the direction needs, each a *named thing* plus hex ("anodised sage #8fa89a, crust #9a5a2b, signal orange #ff6a2b"). Give each accent a stated job ("signal orange only for the primary action and focus").
 5. **Hero.** One specific picture made for this site, and how it is made: a restyled component, a canvas or WebGL scene, CSS 3D, SVG, or photography art-directed by the concept (`photography.md`). Name its **hero type** from `hero.md` (a product you can touch, a full-bleed photograph with one line set into it, a working tool, a board that is the hero, a typographic poster…). A headline, explanation and actions beside an image is also a valid composition. Include its finished initial state and any useful optional motion, how it relates to the headline, and the **primary action** it carries for this kind of business (`primary-action.md`; the phone only where calling is how customers buy).
-6. **Sections, each with its own device.** "The design as a pinned turn of the speaker; battery life as one huge number that counts once; finishes as a live colour swap; specs as a clean compare table." Never just a list of section names.
-7. **Interactions named with domain verbs.** 2–4 of them, each with its visible result (a selection changes what you see: its photo, price and description): "Feed the starter (click the jar: bubbles rise and the level climbs)"; "Score the loaf (drag across the dough; the cut blooms open)". Style ordinary controls as in-world objects.
-8. **Delight.** 1–2 small surprises: idle life, a hover detail, an easter egg.
-9. **Key components.** The 2–4 components that carry the look, named by behaviour and source, and how each is restyled ("a spotlight card from Aceternity, relit as warm oven light"; "Magic UI number ticker for loaves left, in tabular Geist Mono"). The full surface-by-surface plan goes in the brief (`component-sourcing.md`).
-10. **Typography treatment.** The character and the *treatment*: scale, case, tracking, numerals, drawn lettering. Name the fonts (contemporary web fonts by default; system stacks only for the offline single-file variant).
+6. **Sections, each with a content-appropriate form.** "The design as a pinned turn of the speaker; battery life as one huge number that counts once; finishes as a live colour swap; specs as a clean compare table." State how content is organized; a quiet list, table or text section is valid. Custom devices are optional.
+7. **Interactions named with domain verbs.** Only those the visitor needs, each with its visible result (a selection changes what you see: its photo, price and description): "Feed the starter (click the jar: bubbles rise and the level climbs)"; "Score the loaf (drag across the dough; the cut blooms open)". Style controls coherently for the chosen register; they need not become physical props.
+8. **Delight.** An optional purposeful detail, such as a well-finished selected state; no surprise or animation quota.
+9. **Key components.** Any components that carry the look, named by behaviour and source, and how each is restyled ("a spotlight card from Aceternity, relit as warm oven light"; "Magic UI number ticker for loaves left, in tabular Geist Mono"). The full surface-by-surface plan goes in the brief (`component-sourcing.md`).
+10. **Typography treatment.** The character and the *treatment*: scale, case, tracking, numerals, drawn lettering. Name the fonts and loading/fallback plan. Licensed local or embedded web fonts, authorized hosted fonts and system stacks are all options within the delivery constraints; see `build-standards.md`.
 11. **Mobile recomposition.** What changes and what stays prominent on a phone ("the speaker stays at 50% of the screen in every chapter; turns become four stills").
 12. **Restraint.** One sentence that sets a ceiling: "Quiet and precise; nothing gaudy; legibility of the menu first."
 
@@ -34,8 +34,8 @@ For multi-page sites, write a short **site paragraph** (name, artefact, anchor, 
 - [ ] An artefact type, not just "a website for X".
 - [ ] Exactly one style anchor.
 - [ ] Ground and palette deliberately specified; accent roles clear without a universal hue count or material requirement.
-- [ ] A single hero picture made for this site, with idle behaviour, so the first frame is beautiful before any interaction.
-- [ ] A named hero type from `hero.md` that is not the formula and does not repeat the portfolio ledger's last four (`better-every-time.md`).
+- [ ] A single hero picture made for this site, with a finished initial state, so the first frame works before any optional interaction.
+- [ ] A composition chosen for the visitor task, with a business-fit check for salient resemblance to recent work (`better-every-time.md`); familiar arrangements remain eligible.
 - [ ] A primary action taken from how this business's customers buy (`primary-action.md`), with the phone placed where it belongs.
 - [ ] For a real business, the asset/medium decision is recorded (`photography.md` §0); photographs have verified rights, truthful identity and planned mobile crops. Masks, grading and full-bleed treatments are optional.
 - [ ] Any selection or state change shows different content, not just a highlight (`techniques.md` §9).
@@ -44,7 +44,7 @@ For multi-page sites, write a short **site paragraph** (name, artefact, anchor, 
 - [ ] Style/register chosen for the business and audience; the full reference range remains available.
 - [ ] Each section has a content-appropriate form; custom devices are optional.
 - [ ] Any promised interactions have useful, visible results; no interaction-count quota. A static reading/contact page is valid.
-- [ ] At least one delight detail.
+- [ ] Any promised detail is purposeful and finished; no decorative quota.
 - [ ] A typography *treatment*, not only a family name.
 - [ ] A specific mobile recomposition sentence.
 - [ ] A restraint sentence.

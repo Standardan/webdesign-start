@@ -15,13 +15,13 @@ Record the answer in the brief.
 **Single-file mode:**
 - One `index.html` with CSS in `<style>` and JavaScript in `<script>`.
 - Web fonts may load from Google Fonts, and small libraries (GSAP, three.js, Motion) from a CDN (jsDelivr or cdnjs). Components are ported to plain HTML, CSS and JavaScript (`component-sourcing.md`).
-- **Offline variant**, when the user needs it to work with no network: no external requests at all, system font stacks only (`craft.md` §9), and display lettering drawn in SVG where the look depends on it. This matches the benchmark gallery's conditions.
+- **Offline variant**, when the user needs it to work with no network: no external requests. Use system stacks or appropriately licensed fonts/images embedded in the file; a bundled offline project may use local files. Record embedding/redistribution rights, preserve notices, budget payload size and test from disk. Do not force SVG lettering or system fonts merely because network requests are unavailable.
 - Works when opened directly from disk (`file://`), with fonts falling back gracefully when offline.
 
 **Project mode** (an existing codebase, or a new one when the user chooses it):
 - Detect and follow the existing stack, conventions and file layout. Never add a framework the project doesn't use without asking.
 - For a new project, propose a modern stack that suits the component plan (for example Next.js or Vite with React, Tailwind and Motion) and confirm it with the user.
-- Web fonts: self-host where possible, use `font-display: swap`, subset if you can, and preload only the display face.
+- Web fonts: self-host where permitted by the font license, use `font-display: swap`, subset only when permitted, and preload only needed faces. Verify local/embedded font bytes load under the actual CSP and delivery mode, preserve license notices and inspect fallback metrics. A blocked hosted request calls for a supported licensed asset path or deliberate fallback, not an automatic aesthetic downgrade. Never relax security or acquire assets without authorization.
 - Real photography is allowed and encouraged when it exists. Treat it by the concept: duotone, cut-out, framed as plates, graded to the palette, cropped with intent. Serve modern formats with sizes and `srcset`. Stock photographs are stand-ins: chosen as a matched set and art-directed into the layout like the client's own (`photography.md`), labelled as stand-ins in the report, and never presented as the client's work. Photography is placed with real `<img>` elements, sized, lazy-loaded below the fold, preloaded where a selection will swap it in (`photography.md` §6).
 - Component libraries are first-class (`component-sourcing.md`). Other libraries are allowed for real needs (routing, forms, data, a 3D engine).
 - Keep the tokens (colours, type, easing, spacing) in one place: CSS custom properties, or the project's theme file, and wire every component to them.

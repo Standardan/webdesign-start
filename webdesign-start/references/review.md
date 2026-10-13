@@ -37,7 +37,7 @@ For each dimension, give **strong / needs work / unverified**, with a screenshot
 
 ### The intentionality test
 
-Name the chosen reference traits and explain where they appear in the finished composition. Then identify the strongest craft decision and the most important remaining weakness, if any. “Looks modern,” “premium,” “no AI slop” or “all audits passed” alone are not evidence.
+Connect the compact business-fit direction to the actual render: visitor task, useful imagery, type character, palette roles and composition. Name any chosen reference traits and explain where they appear. Familiar choices need a concrete benefit here; “intentional” alone is not a rationale. Then identify the strongest craft decision and the most important remaining weakness, if any. “Looks modern,” “premium,” “no AI slop” or “all audits passed” alone are not evidence.
 
 Look specifically for a pile of unrelated library demos; repeated stock sections with no content reason; competing effects; vague filler copy; generic images that do not explain the offer; inconsistent tokens; weak hierarchy; and a beautiful hero followed by unfinished sections. Familiar patterns are not inherently defects. Judge whether their execution is intentional, cohesive and appropriate here. Do not ban gradients, cards, grids, serif type, illustration or any other legitimate ingredient.
 
@@ -47,7 +47,7 @@ A genuine **needs work** finding requires a concrete fix before calling the desi
 
 Fix the highest-impact defect first and re-render/recheck only affected surfaces and dependent behavior. No mandatory clean-loop count, alternative builds or three-ranker tournament. After at most **two correction attempts for the same defect**, stop cycling and escalate with the current screenshot, what was tried, remaining impact and a proposed next decision. It remains unresolved; escalation or exhausted budget is never acceptance. Additional rebuilds/exploration require a real blocker or explicit owner request.
 
-Record one useful recent-portfolio comparison only when existing evidence is available; it is a sameness diagnostic, not a required win. Save a concise ledger entry and a generalizable lesson if one was learned, keeping private client data out of public guidance.
+In this same review, compare a few already available recent screenshots using `better-every-time.md` §3. Record repeated combinations and whether they serve the business. No fresh comparator rendering, additional review session or ranking. If unavailable, disclose that limit and use ledger notes. Inspect headline color/italic emphasis across the full scroll, including headings beyond the first viewport and content revealed by controls. Save a concise ledger entry and a generalizable lesson if one was learned, keeping private client data out of public guidance.
 
 ## 4. Review record
 

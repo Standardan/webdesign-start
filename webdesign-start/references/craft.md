@@ -15,7 +15,7 @@ Sites look **modern** unless the user asks for something else. Modern doesn't me
 - **Type:** contemporary families chosen for the concept (sharp neo-grotesks, refined geometrics, high-contrast modern serifs, variable fonts), set with confidence: large display sizes, tight tracking at scale, precise hierarchy. Pick faces for this site, not the same favourites every time.
 - **Layout:** asymmetric grids, full-bleed media, generous negative space, deliberate overlap, and precise alignment. Composition carries the energy, not ornament.
 - **Depth and light:** soft, realistic shadows, layered translucency, subtle 3D, and light as the accent. No skeuomorphic bevels, no glossy clip-art shading, no faux-vintage textures unless asked for.
-- **Imagery:** photography art-directed into the layout (`photography.md`: a matched set, concept-driven crops and masks, cut-outs, scale contrast, one grade, full-bleed moments, never a grid of equal squares), 3D or rendered-looking objects, motivated generative visuals, or clean modern illustration (flat planes, subtle gradients, crisp edges).
+- **Imagery:** photography art-directed into the layout (`photography.md`: a matched set, concept-driven crops and masks, cut-outs, scale contrast, one grade, full-bleed moments, natural rectangles or equal grids when useful), 3D or rendered-looking objects, motivated generative visuals, or clean modern illustration (flat planes, subtle gradients, crisp edges).
 - **Motion:** fluid and physical: springs, scroll-linked scenes, crisp micro-interactions. Fast feedback, unhurried reveals.
 - **Components:** premium modern components, restyled to the concept (`component-sourcing.md`).
 
@@ -25,7 +25,7 @@ Sites look **modern** unless the user asks for something else. Modern doesn't me
 
 ## 1. One coherent idea across the relevant systems
 
-Name the governing idea in one word or phrase (light, paper, depth, ink, tide, signal, growth). Then make it visible in at least four of these systems:
+Name the governing idea in one word or phrase (light, paper, depth, ink, tide, signal, growth). Then carry it through the relevant systems below; no four-system quota applies:
 
 | System | Example: "light leaving a lamp" | Example: "cut paper" |
 |---|---|---|
@@ -38,29 +38,17 @@ Name the governing idea in one word or phrase (light, paper, depth, ink, tide, s
 
 **Test:** remove the words. Could you still tell what the site is about? Reject any effect that could be pasted into an unrelated site.
 
-## 2. The hero is a composed picture (and never the formula)
+## 2. Compose the first frame for the task
 
-- **Choose the composition.** A headline, explanation and actions beside an image can be appropriate; avoid repetitive default execution, not the structure itself (`hero.md`). Choose a hero type from the concept (a product you can touch, a full-bleed photograph with one line set into it, a working tool, a menu or board that is the hero, an editorial cover, a scene, a poster) and its action from how the customers buy (`primary-action.md`).
-- **Intentional headlines.** One-colour and multi-colour display type are both available. Emphasis comes from scale, weight, position or the art touching the letters.
+Choose the composition from what visitors need to see or do (`hero.md`, `primary-action.md`). Familiar headline/image arrangements, a browsing grid, a typographic opening or an image-led scene can all work. Inspect the actual reading order and mobile recomposition; do not select a named hero type just to avoid a detector.
 
-- **One focal point**, placed on purpose. The brightest or highest-contrast thing on the screen is the subject (the sun, the product, the lamp), not a button.
-- **Make the art and the headline touch.** The art affects the type (light crosses it, a waterline cuts it, a figure stands between two words), or the type is part of the art. That single move makes a hero feel authored.
-- **Compose a scene with a camera, not a picture that scales.** Draw the scene larger than the frame (extra sky above, extra ground below). Choose crops for at least three aspect bands (wide, near-square, portrait) so the focal subject and the copy area land where you intend on every screen. On phones, recompose: pull back, move the subject, change the count of elements.
-- **Object-first budget** for object and instrument concepts: the subject takes 60–80% of the first viewport, the brand sits small in a corner, and everything else lives in one band attached to the object.
-- **Build depth from cheap layers**: 6–15 planes, each a few shapes with gradients. Distant layers are lighter, cooler and lower-contrast. Use one key light and one counter-light of different temperatures, a rim highlight on edges facing the light, and 5 or more tiny living details on their own loops (a bird, smoke, a blinking light, a twinkle).
-- **Seed the randomness** so the first frame is identical on every load. Offer "regenerate" only when it is part of the concept.
+Typography and imagery should relate through scale, alignment and meaning. They need not overlap or touch. A useful action may be the strongest element. For a spatial scene, plan crops and consistent perspective; for a flat graphic or quiet page, preserve its clarity without adding layers, light or motion to meet a quota. Seed randomness if used so the initial state is reliable.
 
-## 3. Scenes, not diagrams (the boxy trap)
+## 3. Finish the chosen illustration language
 
-A scene assembled from flat, square-on rectangles (façade, window, door, panels, a sign, a blank neighbouring wall) reads as a diagram of a place, not a place. It is the most common way a drawn hero fails. Before and after drawing, apply these rules:
+When the brief calls for a realistic place or object, check viewpoint, contact, perspective, material behavior, scale and coherent lighting. Accidental floating objects or contradictory projections need correction. When it calls for a flat illustration, diagram or collage, assess crisp shapes, meaningful detail and composition on those terms. Rectangles, clean edges and quiet fields are not inherently unfinished.
 
-- **Pick a viewpoint with depth.** A slight three-quarter angle, a low eye level, a two-point perspective, or at least a frontal view with real depth cues: a recessed window reveal, a step up to the door, an awning that projects and casts a shadow, a kerb and a street running away.
-- **Overlap and occlude.** Things in front hide parts of things behind: a lamp post crosses the window, a plant pot overlaps the door frame, a foreground element crops the frame edge. With no occlusion there is no depth.
-- **Break the rectangles.** Real edges are worn, rounded, shadowed and interrupted. Add mouldings, sills, weathering, hanging objects, and irregular silhouettes (plants, people, signs on brackets, bicycles) that break the straight lines.
-- **Light makes the space.** One strong light source (a lit window, a streetlamp, the low sun) with falloff: it pools on the ground, rims the edges it touches, and reflects in glass. Everything not lit falls into graded shadow, never one flat fill.
-- **No dead zones.** Every region of the first frame has a value gradient, texture or purpose. A flat block of one colour (an empty neighbouring wall, a plain sky, a bare pavement) reads as unfinished. Grade it, texture it, put something in it, or crop it out.
-- **The silhouette test:** fill every shape with black and look at the outline. If it describes nested rectangles, redraw with depth, overlap and irregular edges.
-- **The squint test:** squint at the screenshot. There should be one clear brightest area (the focal point) and a readable light-to-dark structure, not an even field of mid-tones.
+Use silhouette and squint checks when they answer a real question about recognition or hierarchy. Add props, texture or shadows only when they improve the intended scene, not because a benchmark had more of them. Compare the illustration with its selected traits, not a requirement to make every hero photorealistic.
 
 ## 4. Information lives inside the world
 
@@ -78,27 +66,20 @@ Hours, addresses, prices and calls to action placed as a web card on top of the 
 - **Controls as hardware or objects:** small tracked labels, hairline boxes, an LED dot for "on", detents on sliders, a dial for navigation (an elevator dial in a hotel, for example).
 - **Objects, not clip art.** A single radial gradient with a white highlight on a smooth outline reads as clip art. Render objects the way their material behaves: matte things (bread, clay, wood, paper) get soft, broken shading, texture and colour variation, with specular highlights only where the material shines. Silhouettes are irregular (a loaf is lopsided, a croissant uneven). Place objects in the scene's light, with contact shadows and the scene's colour temperature, not floating on a flat ground.
 
-## 6. Light
+## 6. Light when useful
 
-- **One accent, used as light rather than fill.** Rims, glows, hairlines, numerals, focus rings and the one primary action. It covers a small share of the pixels (often under 5%) and never fills large surfaces.
-- **Tint every shadow** toward the palette (warm brown by day, indigo at night). Never use neutral grey-black.
-- **Light carries information.** Glow strength follows speed or activity. A lamp brightens a room variable. A torch reveals nearby things.
-- **Fake the world cheaply but completely:** a vignette, a soft bloom behind the subject, a light pool on an implied floor, a specular band that stays fixed while the surface moves.
+For a lit scene, keep the source, shadows and reflections coherent (`aesthetics.md` §2). Neutral and tinted shadows are both valid. A glow may communicate a real state or support a chosen atmosphere, but large color fields, flat graphics and plain controls do not need simulated light. No accent-area or light-count quota applies.
 
-## 7. Texture is the default
+## 7. Texture when useful
 
-A flat, perfect fill reads as generated. Almost every strong page has a surface: paper grain, film grain, laid lines, concrete, felt, wood, enamel speckle, a dot grid, scanlines.
-- Put texture **on objects** (each paper layer, each panel) where possible, so it moves with them, not only on the screen.
-- Keep it subtle: grain at about 4–16% opacity, with multiply on light grounds and overlay or screen on dark ones.
-- Tint the grain toward the palette's darkest colour, never pure grey.
-- Leave a surface flat only when the emptiness is the point (a black void for scale).
+Texture can support a material or photographic treatment. Choose its scale, contrast and color so it does not obscure content. Flat surfaces are equally valid, without declaring an exception. Avoid adding paper grain, cork, pinheads or wood merely to make an otherwise generic layout appear custom.
 
 ## 8. Palette
 
-- **4–6 colours, each named after a real thing in the subject**, with exact hex values. The names keep the palette honest: "crema #c8a27a" belongs to a coffee roaster; "primary-500" belongs to no one.
-- **Tinted grounds:** warm off-whites (#f4eee2, #f6f1e7) or tinted blacks (#070b1f, #0c0612) instead of pure white or black, unless the concept is stark by design.
-- **Proportions:** roughly 60% ground, 30–35% secondary surfaces or dark scenes, and the rest for ink and accent. State the accent's job in one sentence and hold to it.
-- **Alternate grounds on long pages** (light scene, dark scene) and join them with shaped edges (waves, torn paper, steps) rather than straight cuts.
+- **Choose palette roles for the business and imagery**, with exact values and clear token names. No color-count quota; semantic names such as surface, reading, action or category are valid.
+- **Grounds:** white, black, grey, tinted or saturated surfaces are all available. Choose for content and contrast; no warm-paper or tinted-black default.
+- **Proportions:** choose color areas for hierarchy, brand and imagery. State roles and verify contrast; no fixed percentage split applies.
+- **Section grounds:** maintain coherence and useful rhythm. Continuous grounds, straight edges and changes of color are all options; no alternating-band or shaped-edge requirement.
 - **Theme by state** when the concept has states (weather, day and night, zones): redefine the full set of colour tokens per state and fade between them. Keep meaning-bearing colours (scales, status, brand) fixed across states, and check each state's screenshot for colour that changed meaning.
 
 ## 9. Typography
@@ -121,28 +102,21 @@ Type carries much of a site's character. Choose a **treatment**, not just a fami
   - Instrument mono: `ui-monospace, "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace`
   - Rounded: `ui-rounded, "SF Pro Rounded", "Nunito", "Varela Round", system-ui, sans-serif`
   Check how the stack falls back on Windows and Linux. If the fallback loses the character, draw the display type in SVG or load a web font.
-- **Web fonts** are welcome in both build modes (except the offline variant). Choose contemporary families for this concept, not for popularity or habit, and not the same favourites on every project.
+- **Web fonts**, licensed for their actual delivery, are welcome in both build modes; offline files may embed them and offline projects may bundle them (`build-standards.md`). Choose contemporary families for this concept, not for popularity or habit, and not the same favourites on every project.
 
-## 10. Sections: every one has its own device
+## 10. Give each section a useful form
 
-A section is a small idea, not a container. For each section, name its device:
-- **Print devices:** a plate with a caption and number, a pull quote that breaks the column, a marginal note, a footnote that pops up, a colophon.
-- **Object devices:** the business's own objects (a bread bag, a hang tag on a bouquet, a work order, a menu board, a delivery van's route sheet). Paper tickets, receipts, stamps and tags are the skill's most-repeated house habit: they are not a default, and `PAPERDEV` flags two or more. Use one only when the concept truly is that object, and not twice in a row across the portfolio.
-- **Instrument devices:** a dial, a gauge, a timeline with named phases, a readout with units, an exploded view.
-- **Scene devices:** a pinned scene scrubbed by scroll, a day/night change, a camera move.
-- **Data as editorial:** a value paired with a sentence, hairline meters instead of progress bars, shared scales across repeated items, charts that label only the extremes and "now".
+Choose the form from its content: a quiet text passage, repeated list, comparison table, image sequence, card group or bespoke device. Repetition can help comparison and scanning. Paper props, meters, scenes and animated set pieces are optional techniques, not proof of custom design.
 
-**Rhythm across sections:** vary scale, density or layout at least every 2–3 sections, never build four sections in a row from the same block, and give long pages a full-bleed set piece roughly every three screens (`polish.md` §8).
-
-Avoid equal-weight card grids, icon-in-circle features, stat tiles and testimonial carousels unless the concept turns them into something (a bento where every tile *does* something live is the exception that earns it).
+Inspect rhythm across the full scroll. Correct monotonous default sections or arbitrary changes that distract from the task, without a fixed cadence or full-bleed quota. Restyle sourced components coherently and polish ordinary controls as carefully as prominent artwork.
 
 ## 11. The idea survives the scroll
 
 The governing idea must not stop at the hero. When section two becomes a generic web section (small tracked label, big serif headline with one italic accent word, a paragraph in the right column, three equal cards), the site has dropped its concept.
 
-- **Every section happens somewhere in the world:** further inside the shop, on the counter, at the oven, on the doorstep, up close on the glass. Plan the sequence of sections as a camera moving through one place or one story, and keep its light, material and palette.
+- **For a chosen spatial/story direction, sections can happen within its world:** further inside the shop, on the counter, at the oven, on the doorstep, up close on the glass. Plan the sequence of sections as a camera moving through one place or one story, and keep its light, material and palette.
 - **Continuity test:** screenshot each section on its own, with the header hidden. Could you tell it belongs to the same world as the hero? If not, restage it.
-- **Transitions are part of the world** (stepping through the door, the light changing, turning a page), not a hard cut to a plain background.
+- **Transitions:** a spatial story may continue through a camera or lighting change; a clean section boundary may better serve other content. Neither needs decoration.
 
 ## 12. Copy and world detail
 
@@ -172,9 +146,9 @@ Motion has four jobs. Give each one a style that fits the concept:
 ## 14. Signature interactions and delight
 
 - **Name interactions with the domain's verbs** ("Feed the starter", "Move the sun", "Release the pendulums", "Still the water"), and give each a visible, satisfying result.
-- **At least one interaction should teach something true** about the craft (first crack in a roast, lamination layers, a shadow at a given hour).
+- **When an interaction serves the task, it can teach something true** about the craft (first crack in a roast, lamination layers, a shadow at a given hour).
 - **A selection changes the content.** Pick a pie and its photograph, price and description change; pick a service and its time, price and gallery change; hover a menu line and its picture appears (`techniques.md` §9). An interface whose picture does not respond to its choices feels dead.
-- **For business sites, give one signature object per page** the full tactile treatment (a membership card, a product, a pricing plan, a menu) and keep the rest calm. Removing the effect must leave a working, conventional page.
+- **For business sites, add tactile treatment only where useful.** No signature-object quota applies. Removing an optional effect must leave the page working.
 - **Delight is small and specific:** a flour puff on the order button, a fox that blinks, a shooting star after a minute, a light that flickers when a sign is "broken".
 - **Characters**, when a concept has one, follow the classic principles: anticipation, squash and stretch, arcs and idle life (blink, ear flick). They are focusable buttons with keyboard feedback.
 - **Sound is seasoning:** off by default on business sites, with a visible toggle and a gesture to start. The page must feel complete when muted.

@@ -11,7 +11,7 @@ A concept is the decision that makes a site unlike any other. It answers six que
 | **Governing idea** | What single phenomenon from the subject runs through everything? | Light leaving a lamp |
 | **Artefact** | What *is* the site, as an object or world? | A printed magazine feature |
 | **Style anchor** | Which one movement, era, tradition or material gives it a coherent visual language? | Late-19th-century engraving and book typography |
-| **Palette** | Which 4–5 named colours, with hex values, come from the subject's materials? | Cream paper, ink navy, signal red, fog grey |
+| **Palette** | Which palette roles and values serve this subject, imagery and visitor? | Text, background, imagery and navigation colors chosen together |
 | **Hero** | What single picture, made for this site, fills the first frame, and how does it move on its own? | A lighthouse whose beam sweeps across the headline |
 | **Signature moment** | What will people remember and describe to a friend? | The headline lights up where the beam crosses it |
 
@@ -24,10 +24,10 @@ Use the single-direction business mode in SKILL.md: briefly consider business ty
 ## Procedure
 
 1. **Reread the particulars** from the Discovery Notes. The concept must use at least two of them. A concept that ignores the particulars could belong to any business in the category.
-2. **Read the portfolio ledger** (`better-every-time.md`): hero types, signature devices, palette families and type pairings of the last sites. Concepts must not repeat them.
+2. **Read the portfolio ledger** (`better-every-time.md`): hero types, signature devices, palette families and type pairings of the last sites. Consider salient similarities and their business reason; no recently used ingredient is automatically forbidden.
 3. **Brainstorm 8–10 raw ideas quickly**, spread across the leading formats and the wildcard on the hypothesis board. Take them from the particulars (the 3 a.m. start, the river, the 40-year-old starter), from the world answers (the object, the time, the feeling) and from the craft's own vocabulary.
 4. **Pick three that pass the diversity grid** (below).
-5. **Develop each to all six parts**, then write it up for the user in the presentation format. Give each a **hero type** from `hero.md` (never the formula: headline, subline and buttons beside an image), the **primary action** for this kind of business (`primary-action.md`), and an answer to "where is the product?". For a real business with something to show, at least one concept is photography-led or product-led (`photography.md`).
+5. **Develop each to all six parts**, then write it up for the user in the presentation format. Give each a **hero type** from `hero.md` (familiar headline/image compositions remain eligible when useful), the **primary action** for this kind of business (`primary-action.md`), and an answer to "where is the product?". For a real business with something to show, at least one concept is photography-led or product-led (`photography.md`).
 6. **Test each one:** could it be described in a sentence a stranger would repeat? Could it belong to a competitor? If it could, replace it.
 
 ## Registers first
@@ -132,7 +132,7 @@ Write each concept for a non-designer, vividly, in about 120–160 words:
 **Why it fits you:** [ties to two or more of their particulars and answers]
 ```
 
-Every concept palette already follows the colour rules in `aesthetics.md` §1 (one accent hue, value-separated families, tinted neutrals). Run `scripts/palette_check.py` on each before presenting it, and show each palette as rendered swatches, not just hex codes.
+Choose palette roles for the business and the imagery under `aesthetics.md` §1, with no default neutral temperature or accent count. Check contrast and preserve raw `palette_check.py` findings with rendered dispositions. Show the chosen palette as swatches. Alternative concepts/palettes are only for explicitly requested exploration.
 
 End with a recommendation (which one and why) and an invitation: "Pick one, mix two ('A's palette with C's idea'), or tell me what's missing."
 

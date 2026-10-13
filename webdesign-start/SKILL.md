@@ -127,7 +127,7 @@ For a business site, also read `references/strategic-loops.md` (strategy essenti
 
 ## Phase 2 — Concepts
 
-Read `references/concept.md` and `references/hero.md` now (and `references/photography.md` for every real-business site, before deciding its visual medium). In single-direction business mode, record one fitting direction using the fields below; there is no required alternative or three-candidate exercise. In explicitly requested broader exploration only, generate **three genuinely different written concepts**: all in the user's register, normally two from the leading formats on the hypothesis board and one from the wildcard. At most one concept may be themed on time of day, and only if time is genuinely the subject. They must differ in format, ground (light or dark), type voice, hero technique and motion signature, per the diversity grid in that file. Each concept gets:
+Read `references/concept.md` and `references/hero.md` now (and `references/photography.md` for every real-business site, before deciding its visual medium). In single-direction business mode, first record 3–5 sentences connecting the visitor task, useful imagery, type character, palette roles and composition to this business, including a reason for any salient recent-work resemblance. Record one fitting direction using the fields below; there is no required alternative or three-candidate exercise. In explicitly requested broader exploration only, generate **three genuinely different written concepts**: all in the user's register, normally two from the leading formats on the hypothesis board and one from the wildcard. At most one concept may be themed on time of day, and only if time is genuinely the subject. They must differ in format, ground (light or dark), type voice, hero technique and motion signature, per the diversity grid in that file. Each concept gets:
 
 - a name and one-line idea;
 - what the site *is* (the artefact or world);
@@ -151,7 +151,7 @@ Read `references/creative-direction.md` and `references/brief-template.md` now.
 2. Attach the **Quality Contract**, the fixed engineering and finish floor from the same file, unchanged.
 3. Read `references/aesthetics.md`. Build the palette with its colour rules, write the tokens to `.webdesign-start/tokens.json` and run `scripts/palette_check.py`, preserving raw output and classifying aesthetic findings under `references/design-range.md`. Record only the relevant beauty-floor decisions for the chosen direction; no forced depth, light or rotation recipe.
 4. Plan the components surface by surface (`references/component-sourcing.md`), copy every promise into the build ledger, and save everything in `DESIGN-BRIEF.md` using `brief-template.md`.
-5. Name the hero type, the primary action and the signature devices in the brief, and check them against the ledger (`references/better-every-time.md`). A repeat is changed before approval.
+5. Name the hero type, the primary action and the signature devices in the brief, and check them against the ledger (`references/better-every-time.md`). Record why a salient repeat helps this visitor, or correct a habit-driven choice; no novelty quota or extra candidate build.
 6. Show the user the paragraph, a rendered palette swatch strip (so they judge real colours, not hex codes), and a plain-language digest (what they will see on first load, what moves, what they can do). **Stop for approval.** Treat any critique as a paragraph edit, then show it again.
 
 ## Phase 4 — First frame
@@ -178,7 +178,7 @@ Build the rest of the site against the paragraph. Read `references/human-copy.md
 
 Read `references/polish.md` now. The build is complete; this pass makes it feel finished. It is a real pass, roughly a fifth of the build effort.
 
-1. Run `scripts/copy_audit.js` (em dashes, stock phrases, tracked-label overuse, repeated section stacks) and fix every finding by rewriting (`references/human-copy.md`). Then run `scripts/layout_audit.js` at 1440×900 with default motion (eyebrows, same-shaped section openings, numbered rows, equal card groups, twin pricing, accordion FAQs, dark CTA bands, uniform reveals, stock section order) and classify findings under `references/design-range.md`; fix actual defects and document deliberate aesthetic choices (`references/layout-cadence.md`). The audit also flags a hero-sized link or button (`BIGHIT`), an extended display face at headline or numeral size (`WIDEFACE`), the formula hero (`HERO`), a two-tone headline (`HEADLINE2`) and paper ticket, receipt, stamp or tag devices (`PAPERDEV`).
+1. Run `scripts/copy_audit.js` (em dashes, stock phrases, tracked-label overuse, repeated section stacks) and fix every finding by rewriting (`references/human-copy.md`). Then run `scripts/layout_audit.js` at 1440×900 with default motion (eyebrows, same-shaped section openings, numbered rows, equal card groups, twin pricing, accordion FAQs, dark CTA bands, uniform reveals, stock section order) and classify findings under `references/design-range.md`; fix actual defects and document deliberate aesthetic choices (`references/layout-cadence.md`). The audit also flags a hero-sized link or button (`BIGHIT`), an extended display face at headline or numeral size (`WIDEFACE`), the formula hero (`HERO`), color/gradient emphasis in headings across the document (`HEADLINE2`) and paper ticket, receipt, stamp or tag devices (`PAPERDEV`).
 2. Run `scripts/page_audit.js` at 1440×900 and 390×844. It scrolls the whole page and reports:
    - chrome collisions and floating panels over content;
    - lone words and cut-off text;
@@ -207,7 +207,7 @@ Read `references/review.md` now. Run one focused independent rendered review whe
 2. Verify completeness, facts, rights, accessibility, functional promises and agreed performance. Preserve raw audit output; contextual aesthetic findings are not universal bans.
 3. Assess composition, typography, spacing, imagery/color, coherence/business fit, detail, interaction states and mobile usefulness against the chosen reference traits. Record concrete visual evidence, not merely “modern” or a script PASS.
 4. Fix concrete weaknesses and rerun affected checks. After two attempts at the same defect, escalate with evidence; the defect remains unresolved. No minimum full-loop count or automatic acceptance.
-5. Record a concise portfolio observation when evidence exists and a reusable lesson if learned. Report review evidence, strongest craft decision, remaining weaknesses, component/asset provenance and any blockers. Never mark unverified or failed work complete.
+5. In that same review, compare a few already available recent screenshots per `better-every-time.md` §3; no new comparator captures or review agents. Record a concrete business-fit/similarity observation, or disclose missing comparison evidence, and a reusable lesson if learned. Report review evidence, strongest craft decision, remaining weaknesses, component/asset provenance and any blockers. Never mark unverified or failed work complete.
 
 ---
 
@@ -235,9 +235,9 @@ Load only the phase-relevant sections and chosen format/component needed for the
 | `references/component-sourcing.md` | Phases 3–5 | Modern component sources, choosing per surface, restyling, overused effects, build-mode notes |
 | `references/human-copy.md` | Phases 3, 5, 6 and 7 | Human copy and layout cadence: no em dashes, no stock AI phrases, tracked labels as metadata only, varied section openings; uses `scripts/copy_audit.js` |
 | `references/layout-cadence.md` | Phases 3, 5, 6 and 7 | Each section takes its form from the concept; varied openings, scale and rhythm; the structural AI tells and their fixes (including `HERO`, `HEADLINE2`, `PAPERDEV`); uses `scripts/layout_audit.js` |
-| `references/hero.md` | Phases 2, 3, 4 and 7 | The formula hero, named and banned; a catalogue of real hero types tied to concept and format; the questions that find one; uses `HERO` and `HEADLINE2` in `scripts/layout_audit.js` |
+| `references/hero.md` | Phases 2, 3, 4 and 7 | Hero composition and generic-execution diagnostics; a catalogue of real hero types tied to concept and format; the questions that find one; uses `HERO` and `HEADLINE2` in `scripts/layout_audit.js` |
 | `references/primary-action.md` | Phases 1, 3, 4 and 7 | Business type to primary action to where the phone belongs (florist, bakery, restaurant, trades, emergency trades, salon, gym, retail and more); never phone by default |
 | `references/photography.md` | Phases 2 to 7 | Photographs as design: choosing a set, finding matching sets, crops and masks, cut-outs, scale, grade, sequences, responding to the interface, technical floor |
-| `references/better-every-time.md` | Phases 0, 2, 3 and 7 | The portfolio ledger, the no-repeat rule, the side-by-side critique against the best earlier sites, the retro that writes an improvement back into the skill |
+| `references/better-every-time.md` | Phases 0, 2, 3 and 7 | Portfolio memory, business-fit resemblance check with existing images and useful lessons |
 | `references/review.md` | Phases 4 and 7 | The screenshot loop, first-frame test, sameness tells, slot audit, report format |
 

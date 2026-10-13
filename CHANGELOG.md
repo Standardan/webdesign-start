@@ -1,5 +1,13 @@
 # Changelog
 
+## 2.9.0 — 2026-10-13
+
+- Replace mandatory palette, depth, texture and composition recipes with business-fit craft decisions; remove the warm-neutral/red/serif ledger default. All 100 references and familiar/two-tone designs remain eligible.
+- Record one compact direction and assess resemblance using a few existing recent screenshots inside the same final review. No alternative builds, benchmark victories or extra review loops.
+- Align brief, concept, craft and workflow instructions; support licensed local/embedded fonts and photographs without weakening rights, CSP or truthful-placeholder requirements. Approval sequence and fixed Quality Contract are unchanged.
+- Extend HEADLINE2 to mounted visible headings across the document with locations and counts, preserving detection thresholds and contextual interpretation. Add rendered desktop/mobile regression coverage.
+
+
 All notable changes to the webdesign-start skill. Versions follow semver: major = workflow-breaking restructure, minor = new rules/sections/capabilities, patch = fixes and wording.
 
 ## 2.8.0 — 2026-10-10

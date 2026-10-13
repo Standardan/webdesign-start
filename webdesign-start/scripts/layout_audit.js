@@ -69,12 +69,21 @@
       if (ctas.length >= 1 && ctas.length <= 4 && controls < 2 && !poster && dominant) F.push(`HERO the first frame is the formula: headline ${clip(heroHead.textContent, 26)}, a ${words(sub.textContent)}-word subline and ${ctas.length} button${ctas.length > 1 ? 's' : ''} (${ctas.slice(0, 2).map(c => clip(c.textContent, 16)).join(' + ')}) stacked in one block. Make the first frame an experience from the concept: a product you can touch, a full-bleed photograph with one line set into it, a working tool, a menu or board that is the hero, an editorial cover, a typographic poster with no button (hero.md)`); }
   }
 
-  // ---- HEADLINE2: two-tone headline (one or two words in another colour, a gradient, or a dimmed half) ----
-  const twoTone = []; for (const h of [...document.querySelectorAll('h1,h2,[role=heading]')].filter(h => shown(h) && !srOnly(h) && absTop(h) < VH)) { const total = words(h.textContent); if (total < 3) continue; const base = fgOf(h);
-    for (const c of h.querySelectorAll('span,em,i,b,strong,mark,u,a')) { const wc = words(c.textContent); if (wc < 1 || wc / total > .6 || !shown(c)) continue; const q = cs(c), v = fgOf(c);
+  // ---- HEADLINE2: partial colour/gradient emphasis, across the rendered document ----
+  // Keep the existing colour-distance and word-share thresholds. This is a review prompt, not a colour ban.
+  // Do not scroll here: REVEAL needs the initial state. Unmounted/lazy content needs a later affected check.
+  const headlineVisible = e => {
+    if (!shown(e) || srOnly(e) || e.closest('[hidden],[aria-hidden=true]')) return false;
+    for (let n = e; n; n = n.parentElement) if (+cs(n).opacity === 0) return false;
+    return true;
+  };
+  const headlineCandidates = [...document.querySelectorAll('h1,h2,h3,h4,h5,h6,[role=heading]')]
+    .filter(h => headlineVisible(h) && words(h.textContent) >= 3);
+  const twoTone = []; for (const h of headlineCandidates) { const total = words(h.textContent), base = fgOf(h);
+    for (const c of h.querySelectorAll('span,em,i,b,strong,mark,u,a')) { const wc = words(c.textContent); if (wc < 1 || wc / total > .6 || !headlineVisible(c)) continue; const q = cs(c), v = fgOf(c);
       const d = Math.hypot(v[0] - base[0], v[1] - base[1], v[2] - base[2]); const clipText = /text/.test(q.webkitBackgroundClip || q.backgroundClip || '') && (q.backgroundImage || '') !== 'none';
-      if (d > 70 || clipText) { twoTone.push(`${clip(c.textContent, 16)} in ${clipText ? 'a gradient' : 'another colour'}`); break; } } }
-  if (twoTone.length) F.push(`HEADLINE2 two-tone headline (${twoTone.slice(0, 2).join('; ')}): set the headline in one colour and let size, weight, position or the art carry the emphasis`);
+      if (d > 70 || clipText) { twoTone.push({ h, accent: `${clip(c.textContent, 16)} in ${clipText ? 'a gradient' : 'another colour'}` }); break; } } }
+  if (twoTone.length) F.push(`HEADLINE2 ${twoTone.length} of ${headlineCandidates.length} rendered headings (3+ words) use partial colour/gradient emphasis; ${twoTone.filter(x => absTop(x.h) >= VH).length} below the first viewport (${twoTone.slice(0, 4).map(x => `${tag(x.h)} at document y=${Math.round(absTop(x.h))}px ${clip(x.h.textContent, 28)}: ${x.accent}`).join('; ')}). Review repeated emphasis against the business direction and recent screenshots; keep it when it conveys a useful distinction or fits the identity. This diagnostic does not require single-colour headings.`);
 
   // ---- PAPERDEV: ticket, receipt, stamp or tag used as the page's device ----
   const paperRe = /(^|[\s_-])(ticket|stub|tstub|receipt|stamp|stamped|gift-?tag|price-?tag|luggage|voucher|coupon|punch-?card|slip|tag)(?=$|[\s_-]|\d)/i;

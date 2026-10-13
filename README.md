@@ -1,8 +1,8 @@
 # webdesign-start — A Guided Web Design Skill for AI Coding Assistants
 
-**The problem this solves:** ask an AI for "a website for my bakery" and you get the average bakery website: a hero, three cards, a testimonial strip, safe fonts and a gradient. Ask it for *"Starter No. 1983 — A Ledger of Slow Bread", a bound baker's ledger with an engraved starter jar whose bubbles rise, cotton-paper cream #f4eee2, letterpress red only for dates and the order button…* and you get something nobody has seen before.
+**The problem this solves:** unrelated businesses can receive the same warm-paper palette, accent-word headline and split hero, even when each build has a different concept name. Custom design starts with what this visitor needs to judge or do, then chooses imagery, typography, color and composition together.
 
-This skill closes that gap for people who aren't designers. You never have to know what kind of site you want. Describe it however it comes to you, and the skill narrows it down like a game of twenty questions. It asks plain-language questions about what makes the business unlike others and what world it lives in, chooses one direction that fits the business, and writes a dense **creative-direction paragraph** with exact palette, type, business-appropriate imagery, a device for every section and named interactions. It then builds from that paragraph, using beautiful modern components restyled for the concept, and checks the rendered result from screenshots. All reference styles remain available; the business, audience and purpose determine the direction.
+This skill makes that reasoning concrete in one compact direction and an approved **creative-direction paragraph**. It builds one site, uses suitable components restyled to that direction, and reviews actual desktop/mobile/full-page screenshots. All 100 reference examples remain available; none is a mandatory template. Existing recent screenshots help identify habit-driven resemblance inside the same focused review, without alternative builds or ranking tournaments.
 
 The benchmark is the [Claude Opus 5.5 · 100 HTML Files](https://miaai-lab.github.io/Claude-Opus-5.5-100-HTML-Files/) gallery: 100 pages, each made from one such paragraph, none alike. The skill's workflow, craft rules and review gates come from close teardowns of that gallery.
 
@@ -41,7 +41,7 @@ webdesign-start/
 ├── scripts/copy_audit.js        # copy that sounds human: em dashes, stock AI phrases,
 │                                #   tracked-label overuse, repeated label/heading/paragraph stacks
 ├── scripts/blank_check.py       # near-blank frame check for generated or screenshot-derived art
-├── scripts/contact_sheet.py     # blind side-by-side sheet of first frames for the better-every-time critique
+├── scripts/contact_sheet.py     # optional comparison-sheet utility; no default ranking tournament
 ├── scripts/layout_audit.js      # structure that doesn't read as a template: the formula hero, two-tone
 │                                #   headlines, paper ticket/receipt/stamp/tag devices, eyebrows, same-shaped
 │                                #   openings, numbered rows, card groups, twin pricing, FAQ accordions,
@@ -72,7 +72,7 @@ webdesign-start/
     ├── hero.md                  # hero composition choices; diagnostics for generic execution
     ├── primary-action.md        # business type to primary action to where the phone belongs (never phone-first)
     ├── photography.md           # photographs as design: matched sets, masks, cut-outs, grade, selection swaps
-    ├── better-every-time.md     # portfolio ledger, no-repeat rule, side-by-side critique, the retro
+    ├── better-every-time.md     # portfolio memory, business-fit resemblance check and useful lessons
     ├── aesthetics.md            # the beauty floor: colour harmony, depth and light, composition,
     │                            #   gallery calibration; measured on all 100 gallery pages
     └── formats/                 # 25 build recipes, one per kind of site, loaded only when chosen
