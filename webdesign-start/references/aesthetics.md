@@ -10,7 +10,6 @@
 | Focal value structure | `squint_check.py` | Useful for a composition with a dominant visual subject; not a required brightest-object arrangement for every page. |
 | Alignment and hierarchy | `composition_audit.js` | Inspect desktop/mobile; numeric findings prompt a rendered check, not automatic reformatting. |
 | Whole-page polish | `page_audit.js` | Inspect full scroll for clipping, collisions, missing content and weak finishing. |
-| Recent-work resemblance | `better-every-time.md` §3 | In the existing review, reuse a few available recent screenshots. No fresh benchmark renders or tournament. |
 
 ## 1. Colour
 
@@ -18,7 +17,7 @@
 
 Start with the business, existing brand, imagery and visitor task. Choose grounds, text, controls and any category/state colors together. Neutral white, grey, black, tinted surfaces and large saturated fields are all available. There is no default warm-paper ground, accent count, hue-family quota or accent-area cap.
 
-Name each color's job and verify the actual adjacent colors, including hover, focus and disabled states. Use WCAG AA contrast for applicable text and controls; do not rely on color alone for meaning. A palette may have no chromatic accent, one or several. Repeated cream/red or another familiar pairing needs the same business-fit reasoning as any choice, not a ban or an automatic pass.
+Name each color's job and verify the actual adjacent colors, including hover, focus and disabled states. Use WCAG AA contrast for applicable text and controls; do not rely on color alone for meaning. A palette may have no chromatic accent, one or several. Every role should trace to a signal from the business (`craft.md` §8); a familiar pairing with no such signal is a habit, not a decision.
 
 ### 1.2 Dark grounds
 
@@ -142,7 +141,7 @@ Recompose for the visitor's priorities: preserve useful content, legible imagery
 
 ## 4. Reference calibration
 
-All 100 examples remain eligible through `formats/index.md`; use only relevant traits, not a shortlist or copied design. A liked reference establishes a standard of care, not a template. Compare the chosen traits with the render when useful. In the existing final review, use a few already available recent screenshots to assess avoidable resemblance as described in `better-every-time.md` §3. Missing comparison images do not justify fresh benchmark captures, extra reviewers or alternative builds.
+All 100 examples remain eligible through `formats/index.md`; use only relevant traits, not a shortlist or copied design. A liked reference establishes a standard of care, not a template. Full client sites assess avoidable resemblance with a few existing screenshots (`better-every-time.md` §3); preview mode does no comparison.
 
 ## 5. The gate
 
@@ -152,6 +151,5 @@ At the builder checkpoint and final review, inspect current desktop/mobile first
 - Useful mobile priorities and readable crops, labels and controls.
 - No unresolved material visual defect, fabricated fact, rights issue, access barrier or broken function.
 - Honest raw diagnostic output with concise rendered dispositions; a script PASS is not a craft verdict.
-- A business-fit explanation for salient similarities when recent comparison evidence exists, without novelty quotas or benchmark victories.
 
 Use the one independent review in `review.md`, not an extra gate or panel. Correct concrete defects and rerender affected surfaces. After two attempts at the same defect, escalate it as unresolved; cost limits never convert failure to acceptance.

@@ -1,8 +1,8 @@
 # Better every time: the portfolio ledger, the side-by-side and the retro
 
-**Load at:** Phase 2 (read the ledger before concepts), Phase 7 (the final step), and whenever a site is finished.
+**Load at:** full client sites and the owner's own sites only: Phase 2 (read the ledger before concepts) and Phase 7 (the final step). **Preview mode never loads this file**: no ledger, no resemblance check, no side-by-side. A preview avoids sameness by deriving palette and type from the business's own signals while building (`craft.md` §8–9).
 
-A skill that produces fine sites produces similar sites. The way out is a memory and a bar. Every site this skill builds is recorded; every new concept is checked against what was built recently; every new site is checked for business fit and avoidable sameness; and reusable lessons are recorded when learned, without mandatory skill edits or releases. Each site should meet the craft bar on its own business terms. This is not optional polish. It is the last step of Phase 7 and part of the report.
+A skill that produces fine sites can produce similar sites. For client sites the answer is a memory: every site is recorded, new concepts are checked against recent work for business fit, and reusable lessons are kept when learned, without mandatory skill edits or releases.
 
 ## 1. The portfolio ledger
 
@@ -31,19 +31,13 @@ Use short, consistent values so entries compare. Read only recent relevant entri
 
 **Ledger hygiene when more than one agent or session builds in the same workspace.** Read the file before you write; add your block at the end and never replace the file or paste a fresh draft over it; do not run `git checkout -- .webdesign-start/ledger.md` or any other restore on a shared ledger (it throws away other sessions' uncommitted entries). If you must reconcile two versions, merge their blocks, keep every block, and say so in the report. One block per site and one per rebuild; a rebuilt site gets a new block, the old one stays as history.
 
-## 2. Check resemblance before building
+## 2. Check resemblance (client sites)
 
-Read recent relevant ledger entries; do not reopen the whole portfolio. Briefly check composition, palette roles, type treatment, image medium and recurring devices. Judge combinations: changing an illustration while retaining the same cream ground, accent phrase and split hero may leave the overall design effectively unchanged.
+Read recent relevant ledger entries only. Briefly check composition, palette roles, type treatment, image medium and recurring devices, judging combinations: a new illustration on the same cream ground, accent phrase and split hero may leave the design effectively unchanged. No ingredient is banned and no novelty is required. Keep a familiar choice when this business and visitor benefit, and state the benefit.
 
-There is no required number of distinct fonts, colors or layouts and no ban on a recently used ingredient. Keep a familiar choice when the business and visitor benefit; state that concrete benefit. Avoid arbitrary novelty, color rotation and hidden alternative builds. A new name for the concept is not evidence of a new composition.
+## 3. Recent-work check inside the existing review (client sites)
 
-## 3. Recent-work check inside the existing review
-
-When available, pass two or three already available recent screenshots with their business/revision labels into the one final review. Use fewer if that is all that exists. Include first frames and relevant lower-page/mobile views already on hand; do not regenerate comparators or run ranking agents. If no images exist, use ledger notes and disclose that the visual comparison is unavailable; missing portfolio history is not a build blocker.
-
-Name the strongest repeated combination and ask: does it help this visitor judge the offer or act, or is it our familiar styling with a different noun? Check headline accents below the fold, type treatment, image framing, section sequence and controls as well as palette. Record a short finding with the actual screenshot references. “Deliberate,” “premium” and “different business” alone do not justify resemblance.
-
-A liked reference sets a quality benchmark: clarity, finish, coherent imagery and useful interaction. Its colors, fonts, materials and layout are not a house template. Correct a concrete generic or weak choice in the same preview when needed; do not require a comparison win, alternate preview or random redesign. Preserve the two-attempt escalation limit and all hard checks in `review.md`.
+Pass two or three already available recent screenshots (first frames, plus relevant lower-page or mobile views) into the one final review; use ledger notes if none exist. Do not regenerate comparators or run ranking agents. Name the strongest repeated combination and ask whether it helps this visitor judge the offer or act, or is just our familiar styling with a different noun. Check headline accents below the fold, type, image framing, section sequence and controls as well as palette. Record a short finding with screenshot references. A liked reference sets a quality bar (clarity, finish, useful interaction), not a house template; correct a concrete generic choice in the same build, with no comparison win, alternate build or random redesign required.
 
 ## 4. The retro (only a useful lesson)
 
@@ -51,15 +45,12 @@ Record a concise reusable lesson if the build exposed one. Do not invent a lesso
 
 ## 5. In the report
 
-Add to the review report (`review.md`):
+Add to the client-site review report (`review.md`):
 
 ```markdown
-**Portfolio:** ledger at [path]; hero type [x] (last four: …); devices [x, y] not repeated; palette family [x]; type pairing [x].
-**Side-by-side:** [site A] first frame: [what wins]; [site B] signature moment: [what wins]. Loops: [n].
+**Portfolio:** ledger at [path]; hero type [x] (last four: …); devices [x, y]; palette family [x]; type pairing [x].
+**Recent-work check:** [site]: [what repeats and why it serves this visitor, or what was corrected].
 **Retro:** [useful lesson/proposal if any; authorized change if actually made].
 ```
 
-
-## Medium and business-fit evidence
-
-Add **Visual medium / asset status** (authentic photography, disclosed stock stand-ins, generated illustration, drawing, typography or a purposeful mix), **Composition / section rhythm**, and **Business-fit evidence** to each new ledger entry. These are observations, not a menu to rotate through. Before concepts compare the most recent five screenshots when available. Different concept names do not establish diversity. Record why any repeated treatment is warranted by the customer task. A single favourite establishes finish, not mandatory materials or imagery. Apply the medium-neutral business review in `review.md` to side-by-side critiques.
+Add **Visual medium / asset status** and **Composition / section rhythm** to each ledger entry. These are observations, not a menu to rotate through; a single favourite establishes finish, not mandatory materials or imagery.

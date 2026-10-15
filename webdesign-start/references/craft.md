@@ -48,6 +48,12 @@ Typography and imagery should relate through scale, alignment and meaning. They 
 
 When the brief calls for a realistic place or object, check viewpoint, contact, perspective, material behavior, scale and coherent lighting. Accidental floating objects or contradictory projections need correction. When it calls for a flat illustration, diagram or collage, assess crisp shapes, meaningful detail and composition on those terms. Rectangles, clean edges and quiet fields are not inherently unfinished.
 
+**Readability test for any drawn scene, once, at 390 wide:** name each object from its silhouette alone, as a stranger would.
+- An object that could be taken for something else (a costume for a garment bag, a lamp for a razor) needs another shape, a companion object that shows its use, or a caption.
+- Drawn people tend to read as mannequins or avatar icons. Prefer the trade's own objects and tools; draw a figure only with a real pose and a task.
+- The scene fills its frame with purposeful content: no small subject floating in empty ground, and no outlined empty rectangles (they read as missing images).
+- If an object still misreads after one redraw, switch that element to disclosed photography or plain typography (`photography.md` §0) instead of redrawing again.
+
 Use silhouette and squint checks when they answer a real question about recognition or hierarchy. Add props, texture or shadows only when they improve the intended scene, not because a benchmark had more of them. Compare the illustration with its selected traits, not a requirement to make every hero photorealistic.
 
 ## 4. Information lives inside the world
@@ -76,6 +82,15 @@ Texture can support a material or photographic treatment. Choose its scale, cont
 
 ## 8. Palette
 
+**Derive it from the business; do not default.** Before choosing any value, note up to five signals (a line each):
+1. colours already on its sign, logo, vehicle, storefront or photographs (sample real pixels from any supplied asset);
+2. the trade's materials and objects (leather and brass, flour, steel, turf, glass);
+3. the place: region, local brick or stone, the light and season it works in;
+4. the audience and mood (a children's class, a late-night shop, an emergency call-out);
+5. the lettering on its signage (condensed gothic, slab, script, high-contrast serif, hand-painted, rounded).
+
+Write each palette role with the signal it came from ("ground from the storefront brick, action from the sign's red"). A role with no signal was chosen by habit, so go back to the signals. Ground, accent, display face and headline treatment are four separate decisions. When the same ground, accent hue, serif display and single recoloured headline word turn up together without a signal behind them, that is the house look; change it by re-reading the signals, not by looking at other sites. Headline emphasis, if any, comes from scale, weight or line breaks. Recolouring one word is used only when the business's own lettering does it.
+
 - **Choose palette roles for the business and imagery**, with exact values and clear token names. No color-count quota; semantic names such as surface, reading, action or category are valid.
 - **Grounds:** white, black, grey, tinted or saturated surfaces are all available. Choose for content and contrast; no warm-paper or tinted-black default.
 - **Proportions:** choose color areas for hierarchy, brand and imagery. State roles and verify contrast; no fixed percentage split applies.
@@ -84,7 +99,7 @@ Texture can support a material or photographic treatment. Choose its scale, cont
 
 ## 9. Typography
 
-Type carries much of a site's character. Choose a **treatment**, not just a family.
+Type carries much of a site's character. Choose a **treatment**, not just a family. Take the display voice from the signage lettering and the trade (signal 5 above): match its letter class and era to a family or system stack you have confirmed will actually render (`build-standards.md` first-pass check 1), and choose the text face for legibility at phone size.
 - **Scale with purpose.** Big display type is for the one thing that matters on a screen, set against a real text size and a real middle size. Small tracked caps are for genuine metadata (a time, a unit, a status, a legend), at most 3–4 per page; they are not a decoration to put above every heading. A tiny tracked label over a giant headline over a grey paragraph, repeated section after section, is the most common AI tell (`human-copy.md` §3). The same goes for structure: each section takes its form from the concept's objects (`layout-cadence.md`).
 - **Two or three voices at most:** a display voice, a text voice and, only when the content has real readings or metadata, a mono or small-caps label voice.
 - **Book-level details in text:** a 60–66 character measure, line-height 1.5–1.7, old-style numerals in prose, tabular numerals in data, small caps for labels, indented paragraphs or generous paragraph spacing, `text-wrap: balance` on headings, hanging punctuation for pull quotes, a drop cap when the genre has one.

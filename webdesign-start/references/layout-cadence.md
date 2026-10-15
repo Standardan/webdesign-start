@@ -25,7 +25,7 @@ The sections' order is also a choice: put first what this visitor needs to decid
 | `FADED` | Readable text (6+ words) caught part-way faded: computed opacity between 0.05 and 0.6 at load | Do not fade reading text; slide it with `transform`, full colour at rest (`polish.md` §3b) |
 | `BIGHIT` | A link or button covers most of the first viewport (an invisible hero-sized hit target) | The big picture is not a control (`hero.md`). Only labelled controls and small prints open things |
 | `WIDEFACE` | An ultra-wide or extended face at display size (a multi-line headline over 40px, or any text over 80px) | A readable serif or normal-width grotesk (`polish.md` §3). Extended faces only for a short label |
-| `PAPERDEV` | Two or more paper ticket, receipt, stamp or tag devices on the page | Take the device from the business's own objects, and use at most one. Check the portfolio ledger (`better-every-time.md`) |
+| `PAPERDEV` | Two or more paper ticket, receipt, stamp or tag devices on the page | Take the device from the business's own objects, and use at most one |
 | `EYEBROW` | Tracked or mono small label directly above a heading (including a label drawn in SVG or built in script) | Put the fact in the heading. Labels stay for real metadata (a time, a unit, a status), never above headings |
 | `SUBLINE` | Heading, then a dim grey paragraph, opening several sections | Let the heading stand, or put the detail inside the content |
 | `OPENER`, `HEADINGS` | Sections open with the same shape; every section after the hero opens with a visible heading | At least two sections open with content, media, a figure or nothing. Hidden or aria-label-only headings count as headless |

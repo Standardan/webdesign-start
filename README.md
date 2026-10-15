@@ -2,7 +2,7 @@
 
 **The problem this solves:** unrelated businesses can receive the same warm-paper palette, accent-word headline and split hero, even when each build has a different concept name. Custom design starts with what this visitor needs to judge or do, then chooses imagery, typography, color and composition together.
 
-This skill makes that reasoning concrete in one compact direction and an approved **creative-direction paragraph**. It builds one site, uses suitable components restyled to that direction, and reviews actual desktop/mobile/full-page screenshots. All 100 reference examples remain available; none is a mandatory template. Existing recent screenshots help identify habit-driven resemblance inside the same focused review, without alternative builds or ranking tournaments.
+This skill makes that reasoning concrete in one compact direction and an approved **creative-direction paragraph**. It builds one site, uses suitable components restyled to that direction, and reviews actual desktop/mobile/full-page screenshots. All 100 reference examples remain available; none is a mandatory template. Palette and type are derived from the business's own signals while building, and a first-pass checklist catches the usual first-build defects (unloaded fonts, mobile overflow, unsupported claims). Client sites also check recent screenshots for habit-driven resemblance; speculative previews do one objective pass and never compare. No alternative builds or ranking tournaments.
 
 The benchmark is the [Claude Opus 5.5 · 100 HTML Files](https://miaai-lab.github.io/Claude-Opus-5.5-100-HTML-Files/) gallery: 100 pages, each made from one such paragraph, none alike. The skill's workflow, craft rules and review gates come from close teardowns of that gallery.
 
@@ -22,7 +22,7 @@ Phase 4  First frame   the hero screen built at full finish, rendered at desktop
    ── checkpoint: you react to the real render ──
 Phase 5  Build         each section gets a content-appropriate form; the governing idea runs through everything
 Phase 6  Polish        the last layer: human copy, chrome, every frame, type, controls, detail, rhythm
-Phase 7  Review        screenshots through the whole page, beauty gates, slot-by-slot audit, then targeted fixes/rechecks, a lightweight portfolio check and a concise retro
+Phase 7  Review        screenshots through the whole page, beauty gates, slot-by-slot audit, then targeted fixes/rechecks; client sites add a lightweight portfolio check and a concise retro, previews one objective pass
 ```
 
 Just want the prompt? Ask for it. The skill runs Phases 1–3 and hands you the paragraph plus Quality Contract as one copyable block, for any model or designer.
@@ -153,7 +153,7 @@ For real-business work and speculative previews, the default is one direction an
 
 ## Business imagery and variety
 
-For real-business sites, choose the visual medium after an asset and rights check, before concepts. Photography, illustration, typography and mixed media are all legitimate; a favourite example establishes craft, not a house style. Record authentic versus illustrative assets, visibly disclose stand-ins and compare recent renders for repeated composition. Never invent realistic business premises, staff or work to fill a photo gap. There is no universal image quota, mask, full-bleed hero or photo-versus-illustration recipe.
+For real-business sites, choose the visual medium after an asset and rights check, before concepts. Photography, illustration, typography and mixed media are all legitimate; a favourite example establishes craft, not a house style. Record authentic versus illustrative assets, visibly disclose stand-ins, and keep the page and assets note in agreement. Never invent realistic business premises, staff or work to fill a photo gap. There is no universal image quota, mask, full-bleed hero or photo-versus-illustration recipe.
 
 ## Tips for best results
 

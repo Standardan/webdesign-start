@@ -33,6 +33,10 @@ Write the way the business owner would say it to a customer at the counter: spec
 - One idea per sentence. Cut adjectives that any competitor could use.
 - Headlines say something a customer wants to know ("Leaks fixed today, most of Millbrook") rather than a mood ("Your comfort, our commitment").
 
+## 2b. Only verified facts
+
+Copy states only what the verified source facts support. Operational details count as facts: payment terms ("pay at the door", deposits, accepted methods), booking or availability ("no online booking", "walk-ins welcome"), response promises ("we answer every call", "same day"), hours, prices, staff, years, licences and awards. So do claims of absence. If a detail is not in the sources, write the supported version ("$10 drop-in", "call for class details") or leave it out. Keep a short claim-to-source list while writing and check the finished page against it. Never put "preview", "no website yet" or similar framing into the business's own on-page copy.
+
 ## 3. Layout cadence
 
 The other tell is structural: every section built from the same three parts.

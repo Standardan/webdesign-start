@@ -35,7 +35,7 @@ For multi-page sites, write a short **site paragraph** (name, artefact, anchor, 
 - [ ] Exactly one style anchor.
 - [ ] Ground and palette deliberately specified; accent roles clear without a universal hue count or material requirement.
 - [ ] A single hero picture made for this site, with a finished initial state, so the first frame works before any optional interaction.
-- [ ] A composition chosen for the visitor task, with a business-fit check for salient resemblance to recent work (`better-every-time.md`); familiar arrangements remain eligible.
+- [ ] A composition chosen for the visitor task (client sites also note any salient resemblance to recent work, `better-every-time.md`); familiar arrangements remain eligible.
 - [ ] A primary action taken from how this business's customers buy (`primary-action.md`), with the phone placed where it belongs.
 - [ ] For a real business, the asset/medium decision is recorded (`photography.md` §0); photographs have verified rights, truthful identity and planned mobile crops. Masks, grading and full-bleed treatments are optional.
 - [ ] Any selection or state change shows different content, not just a highlight (`techniques.md` §9).

@@ -32,7 +32,7 @@ _Status: [draft | approved YYYY-MM-DD] · webdesign-start [version]_
 - **Signature devices, if useful:** […] (recent repetition is a fit check, not an automatic veto)
 - **Imagery** (`photography.md`): [authorized actual / licensed stock / cartoon or other illustrative placeholder / mix] · source/rights: […] · truthful disclosure: […] · phone crop: […] · missing launch assets: […]
 - **Functional promises:** [navigation/contact/browsing or useful custom controls; no gimmick quota]
-- **Recent-work check** (`better-every-time.md`): [relevant ledger notes; two or three existing screenshot/revision links if available; salient similarities and business reason or correction. No fresh comparator captures.]
+- **Palette and type signals** (`craft.md` §8–9): [each palette role and the type voice, with the business signal it came from]. Full client sites add a **recent-work check** (`better-every-time.md`); preview mode omits it.
 
 ## Build mode
 

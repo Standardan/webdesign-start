@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.10.0 — 2026-10-15
+
+- Add a first-pass checklist (`build-standards.md`) for the defects that most often fail a first build: declared fonts that never load under the delivery CSP or offline wrapper, horizontal overflow at phone widths (and why `overflow-x:hidden` on `html`/`body` is not a fix), unreadably small disclosures, unsupported claims, page/assets-note mismatches, drawn art that misreads, unverified outbound links.
+- Derive palette and type from the business's own signals (sign colours, trade materials, place, audience, signage lettering) with each role traced to a signal (`craft.md` §8–9), instead of comparing with other sites. Add a drawn-scene readability test (`craft.md` §3) and an only-verified-facts rule covering payment, booking and response claims (`human-copy.md` §2b).
+- Preview mode (speculative builds) no longer compares with recent work, other sites or a benchmark, reads or writes no ledger, and reviews once on six objective checks (facts, rights and disclosure, assets load, no overflow or cut text at 1440 and 390, links and controls, contrast and keyboard). Named defects get targeted fixes in the same build; taste and resemblance never trigger a redesign. Full client sites keep the ledger, recent-work check, craft rubric and approval checkpoints. Quality Contract and phase gates unchanged.
+
+
 ## 2.9.0 — 2026-10-13
 
 - Replace mandatory palette, depth, texture and composition recipes with business-fit craft decisions; remove the warm-neutral/red/serif ledger default. All 100 references and familiar/two-tone designs remain eligible.

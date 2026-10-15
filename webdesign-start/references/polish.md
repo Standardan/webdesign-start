@@ -124,4 +124,4 @@ Long pages need rhythm, or they become one repeated block:
 
 ## Whole-page calibration
 
-Finish with the whole-page version of the gallery comparison (`aesthetics.md` §4). Scroll your page and two same-format gallery pages side by side, section by section, not just the first frame. At each point, ask which feels more finished, and why. Fix every "theirs", then compare again.
+Finish by scrolling your own page section by section at both widths, not just the first frame, and fix every concrete defect. Full client sites may also set it beside two same-format gallery pages (`aesthetics.md` §4); preview mode does not.

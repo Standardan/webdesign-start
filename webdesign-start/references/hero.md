@@ -59,7 +59,6 @@ If the answers are a photograph and a tool, the hero is that photograph with tha
 - **A tool strip under a formula hero** (three fields under the subline). The tool must be the main object.
 - **A carousel of formula heroes.**
 - **A hero whose picture is a mockup** (a laptop or phone frame): see `MOCKUP`.
-- **The same hero type twice in a row across the portfolio.** Check the ledger (`better-every-time.md`).
 
 ## When `HERO` fires on a page that is not a formula hero
 

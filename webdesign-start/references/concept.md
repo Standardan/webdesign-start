@@ -24,7 +24,7 @@ Use the single-direction business mode in SKILL.md: briefly consider business ty
 ## Procedure
 
 1. **Reread the particulars** from the Discovery Notes. The concept must use at least two of them. A concept that ignores the particulars could belong to any business in the category.
-2. **Read the portfolio ledger** (`better-every-time.md`): hero types, signature devices, palette families and type pairings of the last sites. Consider salient similarities and their business reason; no recently used ingredient is automatically forbidden.
+2. **Full client sites: read the portfolio ledger** (`better-every-time.md`) and consider salient similarities and their business reason. Skip in preview mode.
 3. **Brainstorm 8–10 raw ideas quickly**, spread across the leading formats and the wildcard on the hypothesis board. Take them from the particulars (the 3 a.m. start, the river, the 40-year-old starter), from the world answers (the object, the time, the feeling) and from the craft's own vocabulary.
 4. **Pick three that pass the diversity grid** (below).
 5. **Develop each to all six parts**, then write it up for the user in the presentation format. Give each a **hero type** from `hero.md` (familiar headline/image compositions remain eligible when useful), the **primary action** for this kind of business (`primary-action.md`), and an answer to "where is the product?". For a real business with something to show, at least one concept is photography-led or product-led (`photography.md`).

@@ -2,6 +2,23 @@
 
 **Load at:** Phases 4 and 7, small visual changes and audit-only requests. `design-range.md` governs the full style range. This is a rendered craft review, not a numeric beauty certificate.
 
+## Preview mode: one objective pass
+
+A preview is a speculative build with no client in the loop. It is built right (`build-standards.md` first-pass checklist, `craft.md` §8–9), then checked once, on objective defects only. No comparison with other sites or earlier builds, no ranking, no second opinion on taste.
+
+Capture 1440×900 and 390×844 first frames and the full scroll, then check:
+
+1. **Facts:** every name, number, hour, price, policy and operational claim traces to the verified source facts; nothing invented or implied (`human-copy.md` §2b). Structured data matches visible copy.
+2. **Rights and disclosure:** stand-ins and original art are labelled beside the image, readable at phone size, and agree with the assets note.
+3. **Assets load:** every image, font and script reports loaded under the delivery constraints; no console errors; no fallback-font surprise.
+4. **Layout:** no horizontal overflow, cut-off or overlapping text at 1440 and 390; the primary action sits fully inside the 390×844 first screen.
+5. **Function:** every link resolves, every promised control changes what it promises, forms are inert or labelled as previews.
+6. **Access:** text contrast, visible focus, keyboard reach, reduced motion.
+
+Fix each named failure in the same build with a targeted change, recheck only what changed, and stop after two attempts at one defect (escalate it as unresolved). Craft observations that are not one of the six checks (an object that is "a bit generic", resemblance to something else, a preference) go into the report as notes and never trigger a redesign, a new direction or another review. Report evidence per check.
+
+Preview mode stops here. The rest of this file is for full client sites.
+
 ## Primary acceptance gate: impressive custom design
 
 The product is a beautiful, business-specific website. A compelling first impression and polished full-page/mobile experience are primary acceptance criteria, not optional polish after technical checks. Generic, incoherent or unfinished output fails this gate even if every script passes. Identify the concrete localized weakness and correct it within the focused revision budget. Hard factual, rights, accessibility and functional requirements remain necessary; neither gate substitutes for the other.
@@ -47,7 +64,7 @@ A genuine **needs work** finding requires a concrete fix before calling the desi
 
 Fix the highest-impact defect first and re-render/recheck only affected surfaces and dependent behavior. No mandatory clean-loop count, alternative builds or three-ranker tournament. After at most **two correction attempts for the same defect**, stop cycling and escalate with the current screenshot, what was tried, remaining impact and a proposed next decision. It remains unresolved; escalation or exhausted budget is never acceptance. Additional rebuilds/exploration require a real blocker or explicit owner request.
 
-In this same review, compare a few already available recent screenshots using `better-every-time.md` §3. Record repeated combinations and whether they serve the business. No fresh comparator rendering, additional review session or ranking. If unavailable, disclose that limit and use ledger notes. Inspect headline color/italic emphasis across the full scroll, including headings beyond the first viewport and content revealed by controls. Save a concise ledger entry and a generalizable lesson if one was learned, keeping private client data out of public guidance.
+In this same review, compare a few already available recent screenshots using `better-every-time.md` §3, with no fresh comparator rendering, extra session or ranking. Inspect headline color/italic emphasis across the full scroll, including headings beyond the first viewport and content revealed by controls. Save a concise ledger entry and a generalizable lesson if one was learned, keeping private client data out of public guidance.
 
 ## 4. Review record
 

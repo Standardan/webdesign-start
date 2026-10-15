@@ -14,7 +14,7 @@ Record the answer in the brief.
 
 **Single-file mode:**
 - One `index.html` with CSS in `<style>` and JavaScript in `<script>`.
-- Web fonts may load from Google Fonts, and small libraries (GSAP, three.js, Motion) from a CDN (jsDelivr or cdnjs). Components are ported to plain HTML, CSS and JavaScript (`component-sourcing.md`).
+- Web fonts may load from Google Fonts, and small libraries (GSAP, three.js, Motion) from a CDN (jsDelivr or cdnjs), only when the page will be served with network access and no blocking CSP; otherwise embed (first-pass check 1). Components are ported to plain HTML, CSS and JavaScript (`component-sourcing.md`).
 - **Offline variant**, when the user needs it to work with no network: no external requests. Use system stacks or appropriately licensed fonts/images embedded in the file; a bundled offline project may use local files. Record embedding/redistribution rights, preserve notices, budget payload size and test from disk. Do not force SVG lettering or system fonts merely because network requests are unavailable.
 - Works when opened directly from disk (`file://`), with fonts falling back gracefully when offline.
 
@@ -97,10 +97,18 @@ No raw colour or font values are allowed elsewhere, except inside drawn art, whe
 - External requests (fonts, CDNs, APIs) are intentional and listed in the brief. The offline single-file variant makes none.
 - Include a print stylesheet when the content is something people print (recipes, menus, itineraries).
 
-## Before handing to review
+## First-pass checklist (run once, before hand-off to review)
 
-- Tokens are defined and used, and there are no stray colours or fonts.
-- The first viewport at 1440×900 and 390×844 is finished before any interaction.
-- Reduced motion has been checked by emulation.
-- Keyboard-only navigation works through every interaction.
-- Then run `review.md`.
+These are the defects that most often fail a first build. Each is checkable in the render. Fix them while building so review finds nothing.
+
+1. **Declared fonts are the rendered fonts.** In the rendered page list `[...document.fonts].map(f => f.family + ' ' + f.status)`: every face you declare must say `loaded`. A remote font link that the delivery environment blocks (CSP, offline wrapper, no network) never loads and the page silently shows generic fallbacks. Fix by embedding or self-hosting a licensed face (base64 `woff2` or a relative file, verified under the actual CSP), or by dropping the family and writing the stack for the system face that really renders, then judging the screenshot in that face. For a system stack, the first name you rely on must exist on the render machine. List every font in the assets note.
+2. **No horizontal overflow, ever.** At 360, 390, 768 and 1440 `document.documentElement.scrollWidth <= innerWidth`. To find an offender: `[...document.querySelectorAll('*')].filter(e => e.getBoundingClientRect().right > innerWidth + 1)`. Fix the cause (fixed or `min-width` widths, flex children without `min-width:0`, SVG with a fixed width, `100vw` plus padding, long unbroken strings, side padding missing on a section). Never hide it with `overflow-x:hidden` on `html` or `body`: it clips content and breaks `position:sticky`.
+3. **Phone first screen:** at 390×844 the primary action is fully visible without scrolling and sits before any large illustration; no control is cut off at the bottom edge.
+4. **Small text floor:** nothing under 12px on a phone. Disclosures and notes beside art are at least 13px with their own space, never squeezed into a corner of the artwork.
+5. **Facts trace to a source.** Every name, number, hour, price, policy and operational statement (payment, booking, response, availability, "no X") is in the verified facts or is removed (`human-copy.md` §2b). JSON-LD says what the visible page says.
+6. **Page and assets note agree.** Every image, font, icon and illustration the page uses is listed with source and rights; the note lists nothing the page does not use; every stand-in is labelled beside the image in words that match the note.
+7. **Drawn art reads at phone size** (`craft.md` §3): each object is recognisable from its silhouette; no empty outlined frames; SVG layers are in paint order (later in the source paints on top).
+8. **Links and controls:** every link and anchor resolves; an outbound link you cannot verify is removed; every promised control changes what it promises, by mouse, touch and keyboard.
+9. Tokens are defined and used with no stray colours or fonts, reduced motion has been checked by emulation, and the first viewports at 1440×900 and 390×844 are finished before any interaction.
+
+Then run `review.md`.
