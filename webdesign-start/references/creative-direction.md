@@ -28,10 +28,10 @@ Inputs: the verified facts, the two or three gallery prompts you fetched, the pr
 2. **Ground and palette:** the ground as a material with a hex; each colour a named thing with a hex and a stated job, each traced to a signal from the business (its sign, trade materials, place, audience). Say what the accent is *only* used for.
 3. **Type:** display and text stacks that will actually render (system stacks, or a face you embed; `build-standards.md` check 1) and the treatment: scale, case, tracking, numerals.
 4. **Hero:** one specific picture and how it is made, what the headline says, and the **primary action** sitting fully inside the first 390×844 screen. Name its hero type from `hero.md` only if that helps.
-5. **Sections, each named by a device and carrying real content:** what they do (services), verified proof (or none), where and when, how to book or contact. Write the form each content type takes; a plain list or table is a valid form.
-6. **Interactions as verbs with visible results,** only what the visitor needs (two to four). A selection changes what is shown, not just a highlight.
+5. **Sections, each named by a different device (a work-order card, a menu board, a before/after slider, a map strip) and carrying real content:** what they do (services), verified proof (or none), where and when, how to book or contact. Write the form each content type takes; a plain list or table is a valid form.
+6. **Interactions as verbs with visible results,** two to four that make the page feel alive and serve the visitor. A selection changes what is shown, not just a highlight.
 7. **One delight,** optional and finished.
-8. **Phone sentence** and **restraint sentence.**
+8. **Phone sentence:** how the composition recomposes for a phone, keeping the hero idea intact.
 
 For a multi-page site write a short site paragraph (name, artefact, anchor, palette, type, navigation) and one paragraph per page.
 
@@ -42,7 +42,7 @@ Checklist before you build:
 - [ ] Every colour is a named thing with a hex and a job, traced to a business signal.
 - [ ] A hero that is a picture, with the primary action inside the first phone screen.
 - [ ] Each section named by a device plus the real content it holds. Nothing that needs a fact you do not have.
-- [ ] Two to four interactions as verbs with visible results; a phone sentence; a restraint sentence.
+- [ ] Two to four interactions as verbs with visible results; one delight; a phone sentence; every section a different device.
 - [ ] No claim the verified facts do not support (phone, hours, prices, reviews, years, awards, booking or payment methods).
 
 ## The builder bundle
@@ -85,12 +85,16 @@ BUSINESS QUALITY CONTRACT (applies to every page of this site)
    13px or larger. No copied photos or logos.
 7. Usable. Semantic HTML, working links (tel: and map links only for supplied facts), labelled
    controls with tap targets of 44px or more, visible :focus-visible, keyboard access, alt text.
-8. Calm motion. Transform and opacity only; prefers-reduced-motion gives a still version; nothing
-   essential waits for animation or scroll.
+8. Smooth motion. requestAnimationFrame with transform and opacity; prefers-reduced-motion gives a
+   calmer version; nothing essential waits for animation or scroll.
 9. Self-contained. One index.html with inline CSS and JS and no external request that can fail, unless
    the project says otherwise. No console errors; storage access inside try/catch.
-10. Beautiful and original. A composed first frame, not an assembled one; copy written the way the
-    owner talks (no lorem ipsum, no em dashes, no stock AI phrases); every control does what it says.
+10. Showcase grade. Premium finish: a deliberate palette and spacing, polished micro-interactions, a
+    beautiful first frame before any interaction, and delightful details throughout. Every section
+    is its own device; never repeat a small label over a big heading over cards down the page.
+    Visually impressive and bookmark-worthy: the best-looking site of any business in its town.
+    Copy written the way the owner talks (no lorem ipsum, no em dashes, no stock AI phrases); every
+    control does what it says.
 ```
 
 The build mode (`build-standards.md`) may add constraints. Full client sites add the approval checkpoints, component plan and polish pass described in `SKILL.md`.
