@@ -2,7 +2,7 @@
 
 **Load at:** Phase 4.
 
-These standards set the engineering floor under the Quality Contract. They stop an ambitious site from shipping broken. They are not a style guide: the look comes from the Creative Direction Paragraph.
+These standards set the engineering floor under the Business Quality Contract. They stop an ambitious site from shipping broken. They are not a style guide: the look comes from the Creative Direction Paragraph.
 
 ## Build modes
 

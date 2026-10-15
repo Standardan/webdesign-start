@@ -1,5 +1,16 @@
 # Changelog
 
+## 3.0.0 — 2026-10-15
+
+Prompt-first restructure. Workflow change: the default path (and preview mode) is now facts, pick two or three gallery pages, one creative-direction paragraph, the fixed Business Quality Contract, one build from that bundle, one objective check. Client sites keep discovery, the paragraph approval gate, the first-frame checkpoint, polish and the full review; the old Phase 1–7 numbers survive only for client sites.
+
+- New `references/gallery.md`: all 100 gallery pages with links to each prompt, our own one-line summaries, format, local-business fit, a shortlist by business type and a pick guide. Lookup order for the prompt text: a local mirror (`data/cache/gallery-prompts/` or `WEBDESIGN_GALLERY_DIR`), the raw GitHub link, then the summaries. No gallery text is copied into the skill (the gallery has no licence).
+- `creative-direction.md` rewritten: how the gallery prompts are written, in our words; the paragraph slots; the builder bundle (paragraph, contract, verified facts, build line, handed to a fresh builder context); two original examples. **The fixed Quality Contract (11 clauses) is replaced by a shorter fixed Business Quality Contract (10 clauses)** for real local businesses: verified facts only, first screen at 390x844, fonts that load, no sideways scroll from 360px, legible text, honest art labels, usable controls, calm motion, self-contained file, beautiful and original.
+- SKILL.md cut from about 5,100 to about 1,400 words. Discovery, concepts, registers, design-range, formats index and the portfolio ledger reduced to short client-site notes; the exploration spread, three-concept presentation, diversity grid and hypothesis board are removed.
+- Removed `scripts/contact_sheet.py` (blind-ranking utility). Preview mode keeps the one objective pass; keeps the 2.10.0 first-pass checklist, palette and type from business signals, and verified-facts rule.
+- Adapters, README and AGENTS.md updated. No `REQUIRED_PATHS` file was removed or renamed.
+
+
 ## 2.10.0 — 2026-10-15
 
 - Add a first-pass checklist (`build-standards.md`) for the defects that most often fail a first build: declared fonts that never load under the delivery CSP or offline wrapper, horizontal overflow at phone widths (and why `overflow-x:hidden` on `html`/`body` is not a fix), unreadably small disclosures, unsupported claims, page/assets-note mismatches, drawn art that misreads, unverified outbound links.

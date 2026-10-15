@@ -1,18 +1,10 @@
 # Format map
 
-**Load at:** Phase 1 (to keep hypotheses while narrowing) and Phase 2 (to shape concepts). Load an individual format file only once it is a serious candidate.
+**Load at:** client sites, once the paragraph calls for a kind of experience (a pinned scroll section, a page-flip, a configurator). A preview does not load this file or the format files: the paragraph and the picked gallery prompts carry the architecture.
 
-A **format** is the kind of experience a site is: something you read, step into, flip through, play, use, or watch. The user never has to name one. Discovery (`../discovery.md`) listens for the signals below, keeps 2–4 formats as working hypotheses, and asks the questions that separate them. The format decides the architecture. The concept (`../concept.md`) decides everything that makes it singular: the idea, the material, the palette, the type and the art.
+A **format** is the kind of experience a site is: something you read, step into, flip through, play, use, or watch. The user never names one. The format decides the architecture of a section or a site; the paragraph (`../creative-direction.md`) decides everything that makes it singular. Every format renders in a contemporary language by default (`../craft.md`); many gallery pages use period styles, so study their architecture, not their era.
 
-Every format renders in a **contemporary** design language by default (`../craft.md`, "Contemporary by default"). Many gallery study pages use period or illustrated styles: study their *architecture*, not their era. Period styling (for example most of the heritage-brand variants) is used only when the user asks for it.
-
-All 100 numbered examples remain eligible inspiration; the full mapping below is not a shortlist. Choose one suitable direction using the existing index; do not generate or render alternatives for each format. `../design-range.md` overrides stylistic bans and universal interaction quotas.
-
-Formats group into three **registers** (`../registers.md`): **world** (a place, story or object), **product** (an Apple-style launch or showcase) and **interface** (dashboards and apps). Discovery settles the register first, so a user leaning toward a dashboard or a sleek product page is never offered an invented world.
-
-Formats give the architecture, never the hero. Whichever format leads, the first frame is an experience taken from the concept and never the formula of a headline, a subline and buttons beside an image (`../hero.md`), and its action comes from how the business's customers buy (`../primary-action.md`). A format used in the last four sites is a signal to choose a different hero type for this one (`../better-every-time.md`).
-
-A site can combine formats. Usually one **primary format** shapes the first frame and overall form, and one or two **borrowed pieces** from other formats add a section: a product page with one scroll-journey section, or a heritage brand with a small maker tool.
+Formats group into three **registers** (`../registers.md`): world, product and interface. Formats give the architecture, never the hero: the first frame is taken from the concept and the business's primary action (`../hero.md`, `../primary-action.md`). A site can combine formats: one primary format shapes the first frame and one or two borrowed pieces add a section.
 
 ## The formats
 
@@ -44,78 +36,6 @@ A site can combine formats. Usually one **primary format** shapes the first fram
 | **Playable** | A small game, puzzle or playable instrument | "something fun to play", "a little game", "people can make music" | `playable.md` | 033, 038, 070, 080, 092 |
 | **Everyday tool** | A useful single-purpose app made beautiful | "a recipe with timers", "a tracker", "a handy tool our customers use" | `everyday-tool.md` | 040, 046, 090 |
 
-## Experiences (what a visitor can *do*)
+## Gallery pages by format
 
-The 100 gallery pages cover far more than "a website about X". Grouped by what the visitor gets to do, they span 21 experiences. The exploration round in discovery (`../discovery.md`) draws from this whole list, so users see the full range before anything narrows.
-
-| The visitor gets to… | Formats | Gallery examples |
-|---|---|---|
-| **Step into a place** | living scene, themed interface | 018, 051, 061, 062, 039, 016 |
-| **Watch, breathe and calm down** | ambient experience, single-screen art | 001, 005, 041, 059, 074, 091 |
-| **Travel through something by scrolling** | scroll journey | 022, 047, 063, 014 |
-| **Read a story or feature** | editorial long-read, interactive story | 008, 077, 098, 072 |
-| **Flip through pages** | book / page-flip | 087, 098 |
-| **Hold and turn an object** | instrument, product showcase, product film, signature reveal | 024, 057, 082, 032, 010, 017 |
-| **Watch a product launch** | product film | 024, 082 |
-| **Buy something beautifully** | product showcase | 082, 024, 035 |
-| **Open, unwrap or get a reading** | signature reveal | 032, 053 |
-| **Play a game or puzzle** | playable | 033, 038, 070 |
-| **Make music or sound** | playable, instrument | 007, 026, 080, 092 |
-| **Draw, write or compose** | maker tool | 021, 023, 029, 064, 075, 009 |
-| **Design or configure their own** | maker tool | 025, 035, 049, 071 |
-| **Get something unique, generated for them** | generative studio | 034, 037, 045, 065, 066, 078, 084, 086, 094, 097 |
-| **Browse a collection** | collection or cabinet | 011, 028, 031, 043, 069 |
-| **Learn how something works** | explainer / simulation | 004, 013, 027, 030, 042, 052, 055, 056, 093, 095, 100 |
-| **Look things up** | data reference | 020, 028, 036 |
-| **Watch something live** | living data hero, command console, live bento | 012, 044, 060, 076, 083, 089 |
-| **Use a tool again and again** | everyday tool, app interface | 040, 046, 050, 088, 090 |
-| **Be hit by one bold statement** | poster or type-led | 003, 006, 014, 054, 058, 081, 096 |
-| **See someone's work** | live bento, book, collection, poster | 068, 087, 043, 081, 096 |
-
-A business site doesn't have to pick just one. It can have a primary experience and borrow one more as a section: a bakery site with a small "score your own loaf" toy, or a law firm with a clear "how a case works" explainer.
-
-## Separating signals (the questions that split formats)
-
-These are the axes discovery uses to narrow. Each plain-language question pushes toward some formats and away from others.
-
-| Axis | Plain question | Pushes toward |
-|---|---|---|
-| **Register** (ask first when unclear) | "Should it feel like stepping into a world or story, like a sleek product launch, or like a tool people use?" | World → scene, journey, editorial, book, story, heritage, ambient, poster · Product → product film, showcase, instrument, reveal · Tool → app interface, console, bento, data reference, everyday tool |
-| **Main activity** | "When someone visits, what will they mostly *do*?" | Read → editorial, story, book · Look and feel → scene, ambient, single-screen, poster · Buy → product, reveal · Browse → collection, data reference, bento · Play or make → playable, maker, generative · Understand → explainer, journey, instrument · Use regularly → everyday tool, console |
-| **Time spent** | "A quick glance, a few minutes, or coming back often?" | Glance → single-screen, poster, reveal · Minutes → journey, story, scene, product · Often → tool, console, bento, reference |
-| **Shape** | "Should it fit on one screen like a poster, unfold as you scroll, or turn like pages?" | One screen → single-screen, scene, instrument, ambient · Scroll → journey, editorial, product · Pages → book, story |
-| **The star** | "Is there one thing that must be the star?" | A product → product, instrument, reveal · A place → scene, heritage · Work or pieces → collection, book, bento · Numbers or reach → data hero, reference, console · An idea or story → editorial, journey, story, explainer · A feeling → ambient, single-screen, poster |
-| **Energy** | "Calm and quiet, or loud and bold?" | Calm → ambient, scene, heritage, editorial · Bold → poster, themed interface, playable, reveal |
-| **Hands-on** | "Should visitors be able to touch, play or make something?" | Yes, make → maker, generative · Yes, play → playable, explainer · Just a little → scene, reveal, instrument · No → editorial, poster, collection |
-| **Structure** | "Is there a natural path: through time, depth, steps, a process?" | Yes → journey, story, explainer · No → scene, collection, bento |
-
-## All 100 gallery pages by format
-
-For showing a user examples and for calibration. See `../research.md` for how to use the gallery.
-
-- **Editorial long-read:** 008.
-- **Scroll journey:** 022, 047, 063. Also 014 (kinetic pinned scenes).
-- **Book / page-flip:** 087, 098.
-- **Interactive story:** 077, 098, 072.
-- **Living scene:** 012, 018, 051, 061, 062.
-- **Ambient experience:** 001, 002, 005, 026, 041, 059, 067, 073, 074, 091, 099.
-- **Single-screen art:** 088, 044, 090.
-- **Instrument:** 017, 024, 057, 007, 004.
-- **Product showcase:** 082, 024, 035.
-- **Signature reveal:** 032, 053.
-- **Heritage brand:** 015, 085.
-- **Collection or cabinet:** 011, 028, 031, 039, 043, 069.
-- **Poster or type-led:** 003, 006, 010, 014, 054, 058, 081, 096.
-- **Themed interface:** 016, 019, 048, 050.
-- **Live bento:** 068.
-- **Command console:** 060, 076, 089.
-- **Living data hero:** 083, 012.
-- **Data reference:** 020, 028, 036.
-- **Explainer / simulation:** 004, 013, 027, 030, 042, 052, 055, 056, 093, 095, 100.
-- **Maker tool:** 009, 021, 023, 025, 029, 049, 064, 071, 075.
-- **Generative studio:** 034, 037, 045, 065, 066, 078, 079, 084, 086, 094, 097.
-- **Playable:** 033, 038, 070, 080, 092, 007.
-- **Everyday tool:** 040, 046, 090.
-
-Some pages appear twice because they sit between formats. That's normal, and it's how combinations work.
-
+Every one of the 100 gallery pages carries its primary format in `../gallery.md`, with a link to the prompt that made it and how well its idea fits a local business. Some pages sit between two formats; that is how combinations work.

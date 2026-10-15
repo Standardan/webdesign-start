@@ -1,37 +1,41 @@
 # webdesign-start — A Guided Web Design Skill for AI Coding Assistants
 
-**The problem this solves:** unrelated businesses can receive the same warm-paper palette, accent-word headline and split hero, even when each build has a different concept name. Custom design starts with what this visitor needs to judge or do, then chooses imagery, typography, color and composition together.
-
-This skill makes that reasoning concrete in one compact direction and an approved **creative-direction paragraph**. It builds one site, uses suitable components restyled to that direction, and reviews actual desktop/mobile/full-page screenshots. All 100 reference examples remain available; none is a mandatory template. Palette and type are derived from the business's own signals while building, and a first-pass checklist catches the usual first-build defects (unloaded fonts, mobile overflow, unsupported claims). Client sites also check recent screenshots for habit-driven resemblance; speculative previews do one objective pass and never compare. No alternative builds or ranking tournaments.
-
-The benchmark is the [Claude Opus 5.5 · 100 HTML Files](https://miaai-lab.github.io/Claude-Opus-5.5-100-HTML-Files/) gallery: 100 pages, each made from one such paragraph, none alike. The skill's workflow, craft rules and review gates come from close teardowns of that gallery.
+**The problem this solves:** a model given one specific paragraph can build a distinct, finished site, as the [Claude Opus 5.5 · 100 HTML Files](https://miaai-lab.github.io/Claude-Opus-5.5-100-HTML-Files/) gallery shows: 100 pages, each made from one dense prompt and no skill. Given a loose request ("a site for my tire shop") the same model produces the average. This skill closes the gap. It takes the verified facts, has the model read two or three of the gallery's prompts, writes **one creative-direction paragraph** for the real business in the same density and voice, appends a short fixed **Business Quality Contract**, and builds once from exactly that bundle, ideally in a fresh builder context. A single objective check at desktop and phone size catches the usual first-build defects (unloaded fonts, mobile overflow, unsupported claims). No alternative builds, comparisons or redesign rounds for previews.
 
 Works with **Claude Code, Cursor, Codex, Windsurf, Grok, and any assistant that can read files**. The workflow is Markdown. Automatic updates use one bundled Python 3 standard-library script.
 
 ## The workflow
 
 ```
-/webdesign-start
+/webdesign-start  (a loose request is enough)
    ↓
-Phase 0  Intake        reads what you already said; never re-asks
-Phase 1  Discovery     a short business, visitor and asset check; reuse known context
-Phase 2  Concepts      one appropriate direction; alternatives only if explicitly requested
-Phase 3  Direction     the Creative Direction Paragraph + fixed Quality Contract → DESIGN-BRIEF.md
-   ── gate: you approve the direction ──
-Phase 4  First frame   the hero screen built at full finish, rendered at desktop and phone size
-   ── checkpoint: you react to the real render ──
-Phase 5  Build         each section gets a content-appropriate form; the governing idea runs through everything
-Phase 6  Polish        the last layer: human copy, chrome, every frame, type, controls, detail, rhythm
-Phase 7  Review        screenshots through the whole page, beauty gates, slot-by-slot audit, then targeted fixes/rechecks; client sites add a lightweight portfolio check and a concise retro, previews one objective pass
+Facts      only verified facts; unknown stays unknown; the primary action from how customers buy
+Pick       two or three gallery pages (references/gallery.md); read their full prompts
+Paragraph  one 150-250 word creative-direction paragraph + the fixed Business Quality Contract
+Build      once, from paragraph + contract + facts, ideally in a fresh builder context
+Check      one objective pass at 1440x900 and 390x844; fix named defects only
 ```
 
-Just want the prompt? Ask for it. The skill runs Phases 1–3 and hands you the paragraph plus Quality Contract as one copyable block, for any model or designer.
+That is the whole preview path. **Full client sites** add the checkpoints below, and keep the old phase numbers in the references:
+
+```
+Phase 1  Discovery     a short interview; never re-asks
+Phases 2-3  Paragraph  paragraph + contract -> DESIGN-BRIEF.md
+   -- gate: you approve the direction --
+Phase 4  First frame   the hero screen at full finish, rendered at desktop and phone size
+   -- checkpoint: you react to the real render --
+Phase 5  Build         the rest of the same site
+Phase 6  Polish        human copy, chrome, every frame, type, controls, detail, rhythm
+Phase 7  Review        screenshots through the whole page, rubric, targeted fixes, short ledger entry
+```
+
+Just want the prompt? Ask for it: the skill hands you the paragraph plus Business Quality Contract as one copyable block, for any model or designer.
 
 ## What's inside
 
 ```
 webdesign-start/
-├── SKILL.md                     # the orchestrator: phases, gates, environment fallbacks
+├── SKILL.md                     # the orchestrator: the default flow, client-site checkpoints, fallbacks
 ├── scripts/update_skill.py      # safe Phase 0 updater: validates, swaps, rolls back on failure
 ├── scripts/palette_check.py     # colour harmony check (tokens + optional screenshot)
 ├── scripts/squint_check.py      # is the subject the strongest thing on screen?
@@ -41,20 +45,20 @@ webdesign-start/
 ├── scripts/copy_audit.js        # copy that sounds human: em dashes, stock AI phrases,
 │                                #   tracked-label overuse, repeated label/heading/paragraph stacks
 ├── scripts/blank_check.py       # near-blank frame check for generated or screenshot-derived art
-├── scripts/contact_sheet.py     # optional comparison-sheet utility; no default ranking tournament
 ├── scripts/layout_audit.js      # structure that doesn't read as a template: the formula hero, two-tone
 │                                #   headlines, paper ticket/receipt/stamp/tag devices, eyebrows, same-shaped
 │                                #   openings, numbered rows, card groups, twin pricing, FAQ accordions,
 │                                #   CTA bands, uniform reveals, stock section order
 └── references/                  # loaded progressively, only when a phase needs them
-    ├── design-range.md          # all100 eligible; style diagnostics, one business-fit direction
-    ├── discovery.md             # exploration spread + the narrowing game: hypothesis board, questions
+    ├── gallery.md               # the 100 gallery pages: prompt links, summaries, local-business fit, how to pick
+    ├── design-range.md          # style diagnostics versus real defects (client sites)
+    ├── discovery.md             # short client-site interview
     ├── registers.md             # world, product (Apple-style) or interface (dashboards): what changes
     ├── strategic-loops.md       # strategy essentials for business sites: promise, action, proof,
     │                            #   must-have content per site type
     ├── research.md              # learning from sites you love without cloning; the gallery as a study set
     ├── concept.md               # one fitting direction; optional requested exploration
-    ├── creative-direction.md    # the paragraph template, checklist, examples, Quality Contract
+    ├── creative-direction.md    # how the gallery prompts work, the paragraph, examples, Business Quality Contract
     ├── brief-template.md        # the short DESIGN-BRIEF.md template
     ├── craft.md                 # art direction: one idea in four systems, hero composition,
     │                            #   material, light, texture, palette, type, copy, motion
@@ -145,7 +149,7 @@ A site can combine them: a product showcase with one scroll-journey section, or 
 
 ## The whole reference collection remains available
 
-All 100 numbered studies are mapped in `references/formats/index.md`; none is excluded by its palette, flatness, typography, grid or medium. `references/design-range.md` takes precedence over aesthetic recipes: flat colors, pure black/white, multiple accents, conventional headline/action layouts, cards and expressive type are valid choices when appropriate. Style-audit codes are diagnostics; misleading content, missing rights, unreadable/mobile-broken layouts and nonworking promised controls remain real failures. The offline gallery is inspiration, not a ban on photography or a source of assets to copy.
+All 100 pages are indexed in `references/gallery.md` (and mapped to formats there); none is excluded by its palette, flatness, typography, grid or medium. `references/design-range.md` governs how audits are read: flat colors, pure black/white, multiple accents, conventional headline/action layouts, cards and expressive type are valid choices when appropriate. Style-audit codes are diagnostics; misleading content, missing rights, unreadable/mobile-broken layouts and nonworking promised controls remain real failures. The offline gallery is inspiration, not a ban on photography or a source of assets to copy.
 
 ## One preview, appropriate to the business
 

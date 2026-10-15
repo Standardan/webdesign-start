@@ -64,7 +64,7 @@ A genuine **needs work** finding requires a concrete fix before calling the desi
 
 Fix the highest-impact defect first and re-render/recheck only affected surfaces and dependent behavior. No mandatory clean-loop count, alternative builds or three-ranker tournament. After at most **two correction attempts for the same defect**, stop cycling and escalate with the current screenshot, what was tried, remaining impact and a proposed next decision. It remains unresolved; escalation or exhausted budget is never acceptance. Additional rebuilds/exploration require a real blocker or explicit owner request.
 
-In this same review, compare a few already available recent screenshots using `better-every-time.md` §3, with no fresh comparator rendering, extra session or ranking. Inspect headline color/italic emphasis across the full scroll, including headings beyond the first viewport and content revealed by controls. Save a concise ledger entry and a generalizable lesson if one was learned, keeping private client data out of public guidance.
+In this same review, compare a few already available recent screenshots using `better-every-time.md` "Recent-work check", with no fresh comparator rendering, extra session or ranking. Inspect headline color/italic emphasis across the full scroll, including headings beyond the first viewport and content revealed by controls. Save a concise ledger entry and a generalizable lesson if one was learned, keeping private client data out of public guidance.
 
 ## 4. Review record
 

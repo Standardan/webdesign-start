@@ -21,9 +21,9 @@ _Status: [draft | approved YYYY-MM-DD] · webdesign-start [version]_
 
 [The Creative Direction Paragraph, or the site paragraph followed by one paragraph per page.]
 
-## Quality Contract
+## Business Quality Contract
 
-[The Quality Contract block from creative-direction.md, unchanged.]
+[The Business Quality Contract block from creative-direction.md, unchanged.]
 
 ## Hero, action and portfolio
 
