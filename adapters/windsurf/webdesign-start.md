@@ -2,7 +2,7 @@
 description: Guided design of a singular website — one business-fit direction, full reference range, and a screenshot-reviewed build
 ---
 
-Read the file `webdesign-start/SKILL.md` in this project (locate the `webdesign-start` folder if it is not at the root) and follow its workflow exactly, starting with its default flow.
+Read the file `webdesign-start/SKILL.md` in this project (locate the `webdesign-start` folder if it is not at the root) and follow its workflow exactly, starting with its default flow. Open the run record first (`python scripts/run_check.py init <route> --project .`), fill each step's receipt as it finishes, pass `run_check.py check --through contract` before building, and finish only when `run_check.py check` is clean or the run is honestly reported as unverified.
 
 Summary (v3, prompt-first): collect only verified facts; pick two or three pages from `references/gallery.md` and read their full prompts (local mirror `data/cache/gallery-prompts/` or `WEBDESIGN_GALLERY_DIR` first, then the raw GitHub links, then the summaries); write one 150-250 word creative-direction paragraph for the business in the gallery's density and voice; append the fixed Business Quality Contract from `references/creative-direction.md`; build once from that bundle (paragraph, contract, verified facts), in a fresh builder context when possible; then do one objective check at 1440x900 and 390x844 and fix only named defects. No alternatives, comparisons or redesign rounds for previews. Full client sites add discovery, an approval gate on the paragraph, a first-frame checkpoint, polish and a full review. Never copy gallery prompts, code or assets into the skill or a site.
 

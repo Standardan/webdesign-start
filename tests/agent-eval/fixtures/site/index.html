@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Juniper Street Laundry</title>
+<style>
+  :root { --ground: #f3f1ec; --ink: #20262b; --steel: #8d969b; --suds: #2f7fbf; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--ground); color: var(--ink); font: 17px/1.55 system-ui, sans-serif; }
+  header { padding: 20px 24px; display: flex; justify-content: space-between; align-items: center; }
+  .brand { font: 800 22px/1 "Arial Narrow", Arial, sans-serif; letter-spacing: -0.01em; }
+  .hero { padding: 48px 24px 64px; max-width: 1080px; margin: 0 auto; }
+  .hero h1 { font: 800 clamp(40px, 7vw, 88px)/0.95 "Arial Narrow", Arial, sans-serif; margin: 0 0 20px; }
+  .hero a { display: inline-block; min-height: 44px; padding: 12px 20px; background: var(--suds); color: #fff; text-decoration: none; border-radius: 6px; }
+  section { max-width: 1080px; margin: 0 auto; padding: 40px 24px; }
+  ul.hours { list-style: none; padding: 0; margin: 0; border-top: 1px solid var(--steel); }
+  ul.hours li { padding: 10px 0; border-bottom: 1px solid var(--steel); }
+  a:focus-visible { outline: 3px solid var(--suds); outline-offset: 3px; }
+</style>
+</head>
+<body>
+<header><span class="brand">Juniper Street Laundry</span><a href="#visit">Visit</a></header>
+<main>
+  <div class="hero">
+    <h1>Clean in an hour, folded if you like.</h1>
+    <p>Self-service washers and dryers, and a drop-off wash and fold service on Juniper Street. (Fictional business used for testing.)</p>
+    <a href="#visit">See hours and directions</a>
+  </div>
+  <section id="services">
+    <h2>What we do</h2>
+    <p>Twelve washers, ten dryers, and same-day wash and fold when you drop off before 10am.</p>
+  </section>
+  <section id="visit">
+    <h2>Hours</h2>
+    <ul class="hours">
+      <li>Monday to Friday: 7am to 9pm</li>
+      <li>Saturday: 8am to 8pm</li>
+      <li>Sunday: 9am to 6pm</li>
+    </ul>
+    <p>41 Juniper Street, Fernwood.</p>
+  </section>
+</main>
+</body>
+</html>

@@ -1,5 +1,15 @@
 # Changelog
 
+## 3.1.0 — 2026-10-22
+
+Procedures leave receipts. Workflow addition, no gate removed: every request now opens a run record first, the build waits for a pre-build gate, and the work is finished only when the end gate is clean or honestly reported as unverified. Ideas adapted from the procedure harness in [morluto/rea](https://github.com/morluto/rea) (MIT); no code copied.
+
+- New `scripts/run_check.py` (standard library). `init <route>` (preview, client, small-change, audit, prompt-only) writes `.webdesign-start/run.json` and prints that request's checklist. `check` verifies each step's receipt instead of trusting the model's memory: the updater's JSON output; every fact with a real source and unknowns listed; two or three gallery picks whose prompt text was really fetched and saved, with the real file's `=== PROMPT`, `=== DESCRIPTION ===` and `=== MAJOR VISUAL TECHNIQUES ===` sections (this catches the silent 14-byte "404: Not Found" that `curl -sL` saves for a wrong page number; a summary needs a stated reason); a 150-250 word paragraph with hex colours and a quoted name; the Business Quality Contract byte-identical in the builder bundle; screenshots whose actual image size is 1440×900 and 390×844 (retina multiples accepted); all nine first-pass and six preview checks with evidence; no third fix attempt; and no `ready` while anything is open, failed or unverified. `check --through contract` is the pre-build gate. Added to `REQUIRED_PATHS`.
+- SKILL.md: the run record section and gates; three new standing rules (never fill in the business for the user; keep known, inferred and unknown apart, so a search that found nothing is an unknown; no blind retries of a failed step). The updater's output now goes into the record, so a skipped update is visible.
+- Reference hooks: the step ids are named where each checklist lives (`build-standards.md`, `review.md`, `polish.md`, `creative-direction.md` prompt-only delivery). Adapters and the universal prompt open and close the run record.
+- New tests: `tests/bundle_check.py` (copied-install integrity: referenced files exist in the bundle, required paths, VERSION and changelog agree, one contract, no tracked file names an ignored one), `tests/run_check_test.py` (25 cases: a complete run passes, each faked or skipped step fails with its own code), and `tests/agent-eval/` (five scenarios run by a fresh Claude Code agent in a disposable workspace with only the tracked skill, graded from observed files, procedure order and an independent re-run of the run-record check; grader self-tests on synthetic transcripts).
+
+
 ## 3.0.0 — 2026-10-15
 
 Prompt-first restructure. Workflow change: the default path (and preview mode) is now facts, pick two or three gallery pages, one creative-direction paragraph, the fixed Business Quality Contract, one build from that bundle, one objective check. Client sites keep discovery, the paragraph approval gate, the first-frame checkpoint, polish and the full review; the old Phase 1–7 numbers survive only for client sites.

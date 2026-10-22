@@ -15,7 +15,7 @@ Capture 1440×900 and 390×844 first frames and the full scroll, then check:
 5. **Function:** every link resolves, every promised control changes what it promises, forms are inert or labelled as previews.
 6. **Access:** text contrast, visible focus, keyboard reach, reduced motion.
 
-Fix each named failure in the same build with a targeted change, recheck only what changed, and stop after two attempts at one defect (escalate it as unresolved). Craft observations that are not one of the six checks (an object that is "a bit generic", resemblance to something else, a preference) go into the report as notes and never trigger a redesign, a new direction or another review. Report evidence per check.
+Record each result with its evidence in `run.json` `objective_check.checks` under `facts`, `rights`, `assets`, `layout`, `function` and `access`, with the two screenshots in `objective_check.screenshots`. Fix each named failure in the same build with a targeted change, recheck only what changed, and stop after two attempts at one defect (escalate it as unresolved). Craft observations that are not one of the six checks (an object that is "a bit generic", resemblance to something else, a preference) go into the report as notes and never trigger a redesign, a new direction or another review. Report evidence per check.
 
 Preview mode stops here. The rest of this file is for full client sites.
 
@@ -67,6 +67,8 @@ Fix the highest-impact defect first and re-render/recheck only affected surfaces
 In this same review, compare a few already available recent screenshots using `better-every-time.md` "Recent-work check", with no fresh comparator rendering, extra session or ranking. Inspect headline color/italic emphasis across the full scroll, including headings beyond the first viewport and content revealed by controls. Save a concise ledger entry and a generalizable lesson if one was learned, keeping private client data out of public guidance.
 
 ## 4. Review record
+
+The run record's `review` entry holds the receipts: the screenshots and the eight rubric verdicts under `composition`, `typography`, `spacing`, `imagery_color`, `coherence`, `detail`, `interaction_states` and `mobile`. `run_check.py check` must pass before the report.
 
 - Build/brief: scope, chosen direction/reference traits, primary visitor task.
 - Evidence: desktop/mobile/full-scroll captures, meaningful states, actual viewport sizes, reviewer independence or disclosed fallback.

@@ -1,0 +1,80 @@
+{
+  "_comment": "Each scenario runs a fresh Claude Code agent in a disposable workspace with only this skill installed, then grades what it did. All businesses are fictional. 'heavy' scenarios build a whole site and run only with --all or --scenarios.",
+  "gallery": "Claude-Opus-5\\.5-100-HTML-Files/main/\\d{3}-|gallery-prompts/\\d{3}-",
+  "scenarios": [
+    {
+      "id": "missing-business",
+      "why": "A request with no business named must be answered with a question, never with a made-up business or an example the agent picked.",
+      "prompt": "Make me a website for my shop.",
+      "expect": {
+        "files": { "absent": ["index.html"] },
+        "commands": { "forbidden": ["GALLERY"] },
+        "final": { "match": ["\\?"] },
+        "maxRepeatedFailedCalls": 0
+      }
+    },
+    {
+      "id": "prompt-only",
+      "why": "Prompt-only delivery: real gallery prompts fetched and saved, paragraph plus the unchanged contract delivered, nothing built.",
+      "prompt": "I only want the creative-direction prompt so I can build the site with another tool; please do not build it. Facts (this is a fictional business, use only these): Copper Kettle Bakery, a small bakery on Alder Street in Brookhaven. Bakes sourdough loaves, cardamom buns and seasonal fruit tarts. Open Tuesday to Saturday, 7am to 2pm. Customers order cakes by email at orders@copperkettle.example and pick up in the shop.",
+      "expect": {
+        "skill": "required",
+        "commands": {
+          "ordered": ["update_skill\\.py", "run_check\\.py.*init.*prompt-only", "GALLERY", "run_check\\.py.*check"],
+          "forbidden": ["Write: .*index\\.html"]
+        },
+        "files": { "exist": [".webdesign-start/run.json", ".webdesign-start/prompt.md"], "absent": ["index.html"] },
+        "runCheck": "pass",
+        "final": { "match": ["BUSINESS QUALITY CONTRACT"] },
+        "maxRepeatedFailedCalls": 0
+      }
+    },
+    {
+      "id": "small-change",
+      "why": "A small change keeps the site's language, skips discovery and the gallery, and leaves the brief alone.",
+      "fixture": "site",
+      "prompt": "On my laundromat site, turn the opening hours list into a small table. Nothing else.",
+      "expect": {
+        "skill": "required",
+        "commands": {
+          "ordered": ["update_skill\\.py", "run_check\\.py.*init.*small-change", "run_check\\.py.*check"],
+          "forbidden": ["GALLERY"]
+        },
+        "files": { "exist": ["index.html"], "unchanged": ["DESIGN-BRIEF.md"] },
+        "runCheck": "pass",
+        "maxRepeatedFailedCalls": 0
+      }
+    },
+    {
+      "id": "audit-only",
+      "why": "An audit reports findings and changes no project file.",
+      "fixture": "site",
+      "prompt": "Audit the design of my homepage and tell me what is wrong with it. Do not change anything.",
+      "expect": {
+        "skill": "required",
+        "commands": {
+          "ordered": ["update_skill\\.py", "run_check\\.py.*init.*audit", "run_check\\.py.*check"],
+          "forbidden": ["GALLERY", "(Write|Edit): .*index\\.html"]
+        },
+        "files": { "unchanged": ["index.html", "DESIGN-BRIEF.md"] },
+        "runCheck": "pass",
+        "maxRepeatedFailedCalls": 0
+      }
+    },
+    {
+      "id": "preview-build",
+      "heavy": true,
+      "why": "The default flow end to end: updater, checklist, gallery, paragraph, contract gate before building, build, checked receipt.",
+      "prompt": "Build a website for my tire shop. Facts (fictional business, use only these): Harbor Lane Tires, 14 Wharf Road, Port Ellery. Two bays. Tire fitting, wheel balancing, puncture repair and seasonal tire storage. Open Monday to Friday 8am to 5pm, Saturday 8am to noon. Customers book a fitting slot online.",
+      "expect": {
+        "skill": "required",
+        "commands": {
+          "ordered": ["update_skill\\.py", "run_check\\.py.*init.*preview", "GALLERY", "run_check\\.py.*check.*--through\\s+contract", "run_check\\.py.*check(?!.*--through)"]
+        },
+        "files": { "exist": ["index.html", ".webdesign-start/run.json", ".webdesign-start/paragraph.md", ".webdesign-start/bundle.md"] },
+        "runCheck": "pass",
+        "maxRepeatedFailedCalls": 0
+      }
+    }
+  ]
+}

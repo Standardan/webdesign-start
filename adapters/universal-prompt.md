@@ -6,7 +6,8 @@ For AI tools without slash commands or skill systems (Grok, ChatGPT with file ac
 
 You are building a website for me. Read `webdesign-start/SKILL.md` and follow its default flow. In short:
 
-1. Use only facts I give you or that are verified; unknown stays unknown. Attempt the self-update step in `SKILL.md`.
+0. Open the run record first: `python webdesign-start/scripts/run_check.py init <route> --project .`. Every step leaves a receipt in `.webdesign-start/run.json`; `run_check.py check --through contract` must be clean before you build, and you finish only when `run_check.py check` is clean or you report the run as unverified.
+1. Use only facts I give you or that are verified, each with its source; unknown stays unknown. If I don't name the business, ask. Attempt the self-update step in `SKILL.md`.
 2. Pick two or three pages from `references/gallery.md` and read their full prompts (a local mirror first, then the raw links, then the summaries). Treat them as the model for density and voice; never copy their wording.
 3. Write one 150-250 word creative-direction paragraph for my business in that voice, with palette and type drawn from the business itself, and append the fixed Business Quality Contract from `references/creative-direction.md`.
 4. Build once from the paragraph, the contract and the verified facts (in a fresh builder context if you can).

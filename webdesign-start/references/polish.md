@@ -14,7 +14,7 @@ This phase exists to close that gap on purpose, not by luck. Treat it as a real 
 
 ## How to run it
 
-Run `scripts/copy_audit.js` first and rewrite every finding (`human-copy.md`), then `scripts/layout_audit.js` at 1440×900 with default motion and restructure every finding (`layout-cadence.md`); copy and structure tells are the fastest way a polished page still reads as machine-made. A `HERO` finding means the first frame is still the formula (`hero.md`): change what the first frame is, don't trim the subline.
+Run `scripts/copy_audit.js` first and rewrite every finding (`human-copy.md`), then `scripts/layout_audit.js` at 1440×900 with default motion and restructure every finding (`layout-cadence.md`); copy and structure tells are the fastest way a polished page still reads as machine-made. A `HERO` finding means the first frame is still the formula (`hero.md`): change what the first frame is, don't trim the subline. Save each audit's final output (after your fixes) to a file and record it in `run.json` `polish.audits` under `copy_audit`, `layout_audit` and `page_audit`.
 
 
 1. **Run the page audit** (`scripts/page_audit.js`) at 1440×900 and at 390×844. It scrolls the whole page and reports:

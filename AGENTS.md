@@ -24,6 +24,8 @@ This file is a living contributor guide. Update it whenever the repository struc
 - `webdesign-start/references/aesthetics.md` and `webdesign-start/scripts/palette_check.py`, `squint_check.py`, `composition_audit.js`: the beauty floor (colour, depth and light, composition and geometry) with deterministic checks. Heuristics are contextual and do not establish laws across all 100 examples. Keep thresholds stable unless separately validated; document style dispositions without erasing raw output.
 - `webdesign-start/references/strategic-loops.md`, `research.md`, `brief-template.md`, `build-standards.md`: strategy essentials, reference handling, the brief template and the engineering floor. **These four filenames must not be renamed or removed**: the updater bundled with older installs refuses any download that lacks them (see `REQUIRED_PATHS` in `scripts/update_skill.py`).
 - `webdesign-start/scripts/update_skill.py`: the self-updater. Its `REQUIRED_PATHS` lists files every future release must contain.
+- `webdesign-start/scripts/run_check.py` (v3.1.0): the run record. `init <route>` writes `.webdesign-start/run.json` in the user's project and prints that route's checklist; `check` verifies every step's receipt (updater output, sourced facts, saved gallery prompt text, paragraph range, byte-identical contract, real screenshot sizes, check results with evidence, the two-attempt rule, an honest final status). Its step ids are named in `build-standards.md` (first pass), `review.md` (preview checks and rubric) and `polish.md` (audits); keep them aligned.
+- `tests/bundle_check.py`, `tests/run_check_test.py`, `tests/agent-eval/` (v3.1.0): bundle integrity, the run-record checker's tests, and the agent evaluation (scenarios, a pure grader with its own tests, and a runner that drives a fresh Claude Code agent in a disposable workspace).
 - `webdesign-start/VERSION`: release version and date in `<semver> <YYYY-MM-DD>` format.
 - `adapters/`: thin entry points for specific assistants plus the universal prompt.
 - `README.md`: public overview, installation instructions and workflow summary.
@@ -42,7 +44,8 @@ This file is a living contributor guide. Update it whenever the repository struc
 9. **Crafted, not assembled; modern by default.** Premium modern components are a core ingredient, chosen per surface and always restyled to the site's tokens and concept (`component-sourcing.md`). A component left in its demo styling is a failure. Sites use a contemporary design language unless the user asks for a period, heritage or illustrated style. Never reintroduce mandatory catalog inventories or catalog lineage for every surface.
 10. **The Creative Direction Paragraph is the contract** and the Business Quality Contract block is fixed text. Change it only deliberately, in one place (`creative-direction.md`), and note it in the changelog.
 11. **Judge the render, completely.** Visual claims require screenshots at 1440×900 and 390×844 when rendering is available. If it isn't, the skill must say so and never claim a visual check it didn't do. Every promise in the brief is checked against the render (the build ledger) before any beauty review, and nothing is logged as done without being seen.
-12. **References are ingredients.** Record what the user loves in their own words and translate each trait into the concept; never clone a reference's layout, copy or imagery. The benchmark gallery has no published licence: link to it and cite page numbers, but don't copy its code or prompts into the skill.
+12. **Procedures leave receipts.** A step the skill requires must produce evidence `run_check.py` can verify (a file, a command's output, a quoted user decision), not a promise to remember. When adding a required step, add its id, its receipt rule and a failing test in `tests/run_check_test.py`; when adding a route or changing what a request should do, add or update an agent-eval scenario. A check that has never been seen to fail on a broken input is not trusted.
+13. **References are ingredients.** Record what the user loves in their own words and translate each trait into the concept; never clone a reference's layout, copy or imagery. The benchmark gallery has no published licence: link to it and cite page numbers, but don't copy its code or prompts into the skill.
 
 ## Editing conventions
 
@@ -71,14 +74,20 @@ When changing install paths or supported tools, update both the README and the c
 
 ## Validation
 
-The focused rendered audit regression is `tests/headline-audit.cjs`. Run with an existing Playwright install: `NODE_PATH=/path/to/node_modules node tests/headline-audit.cjs`. Optional `CHROMIUM_EXECUTABLE` selects an existing browser; `BASELINE_LAYOUT_AUDIT` compares all unrelated findings with the prior script. No package/browser download is required. Validate documentation changes with focused checks:
+Run these on every change (no network, no packages, seconds):
+
+- `python tests/bundle_check.py`: every file the skill names exists inside the bundle, `REQUIRED_PATHS` are present, `VERSION` matches the newest changelog entry, the contract appears once, nothing tracked names an ignored file.
+- `python tests/run_check_test.py`: the run-record checker passes a complete run and fails each skipped or faked step with its own code.
+- `node --test tests/agent-eval/grade.test.mjs`: the evaluation grader passes a compliant transcript and fails each procedure violation.
+
+For behavioral changes, run the agent evaluation: `node tests/agent-eval/run.mjs` (cheap scenarios) or `--all` (adds a full preview build). It needs a signed-in `claude` CLI, spends real tokens (capped by `--budget`) and grades from evidence the runner observes itself, never from the agent's report. Report which scenarios ran, their cost and every failed check. If the CLI is unavailable, say the evaluation did not run, then walk the same scenarios by hand and label that review as unexecuted reasoning.
+
+The focused rendered audit regression is `tests/headline-audit.cjs`. Run with an existing Playwright install: `NODE_PATH=/path/to/node_modules node tests/headline-audit.cjs`. Optional `CHROMIUM_EXECUTABLE` selects an existing browser; `BASELINE_LAYOUT_AUDIT` compares all unrelated findings with the prior script. No package/browser download is required. Also:
 
 1. Search for stale terminology, phase numbers, filenames, version strings, and install paths with `rg`.
-2. Read the edited section in context and follow its links to confirm every referenced file exists.
-3. Compare the README workflow with `webdesign-start/SKILL.md` and the relevant reference files.
-4. For behavioral changes, mentally run at least these paths: a new site from a vague request ("a website for my bakery") where the user never names a format, an existing approved brief, a small UI edit, an audit-only request, and a prompt-only request.
-5. When a change affects output quality, test it on a real request and compare the rendered first frame with the benchmark gallery at the same size.
-6. Inspect `git diff --check` and `git diff` before handoff.
+2. Compare the README workflow with `webdesign-start/SKILL.md` and the relevant reference files.
+3. When a change affects output quality, test it on a real request and compare the rendered first frame with the benchmark gallery at the same size.
+4. Inspect `git diff --check` and `git diff` before handoff.
 
 If repeatable validation becomes substantial, add a small deterministic checker and document its command here.
 
@@ -101,6 +110,8 @@ Beauty-floor and polish scripts: after changing `palette_check.py`, `squint_chec
 
 - **Sixteen sites that all felt alike (2026-10, v2.6.0):** every site passed the copy, page and layout audits and the owner still said "everything feels so similar". The sameness was the first frame: a big headline, a paragraph and a phone button beside an image, with the phone prioritised even for a florist and a bakery that sell online; square generic stock photos beside a flow they did not match; a pie list that never changed the picture; and the same ticket, stamp and tag devices across sites. Fixes: the formula hero named and banned with a catalogue of alternatives (`HERO`), primary action by business type, photography art direction, selection recipes, `HEADLINE2` and `PAPERDEV`, and the portfolio ledger, side-by-side critique and retro as a mandatory last step so each site must beat the last. Lesson for the repository: page-level audits cannot see portfolio-level sameness, so the skill now keeps a memory of what it has built.
 - **A studio's own site (2026-10, v2.6.1):** the first draft had a real new idea (a fan of the studio's sample sites you run a pointer along) and still ranked fourth of five in a blind first-frame review, behind the older sites and ahead only of the site it replaced. Causes: the chosen object was small in the frame, the ground was the purple-indigo gradient reviewers read as a stock AI look, and the headline competed with it. Fixes written back: the hand-of-cards recipe with its three traps (hit-testing moving cards, upscaled text, tap that selects and opens), the `HERO` note on interactive diagrams, wide display faces and lone words, a web-studio row in `primary-action.md`, ledger hygiene for parallel agents, and `contact_sheet.py` so the blind ranking is a routine step rather than a one-off.
+
+- **A stale install nobody noticed (2026-10, v3.1.0):** the copy Claude Code actually loaded was still v2.3.0 three weeks and six releases later, although every version since 1.5.0 told the model to run the self-updater at the start of each engagement. The instruction existed; nothing checked that it ran, so it was skipped silently and every later improvement never reached real builds. The same gap explained the owner's broader complaint that steps "just don't happen". Fix, after studying the procedure harness in [morluto/rea](https://github.com/morluto/rea): the run record and `run_check.py` (every step leaves a receipt a script verifies, a pre-build gate, an end gate, honest `unverified`), rules for known/inferred/unknown facts, asking when no business is named, and no blind retries, plus `bundle_check.py` and an agent evaluation that runs a fresh agent against scenarios instead of mentally walking them. Lesson for the repository: an instruction without a receipt is a suggestion.
 
 ## Skill evolution
 

@@ -101,4 +101,4 @@ The build mode (`build-standards.md`) may add constraints. Full client sites add
 
 ## Prompt-only delivery
 
-When the user wants a prompt to take elsewhere, deliver the paragraph (or site and page paragraphs), the contract, the build line, and this review line: "Before finishing, render at 1440×900 and 390×844 and check every contract item against the page. Fix named defects; after two attempts at one defect, report it as unresolved." Put it in one fenced block so it copies cleanly.
+When the user wants a prompt to take elsewhere, deliver the paragraph (or site and page paragraphs), the contract, the build line, and this review line: "Before finishing, render at 1440×900 and 390×844 and check every contract item against the page. Fix named defects; after two attempts at one defect, report it as unresolved." Put it in one fenced block so it copies cleanly, and save the same block to `.webdesign-start/prompt.md` for the run record.

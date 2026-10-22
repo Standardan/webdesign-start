@@ -41,6 +41,7 @@ REQUIRED_PATHS = (
     "references/polish.md",
     "references/registers.md",
     "scripts/update_skill.py",
+    "scripts/run_check.py",
 )
 VERSION_RE = re.compile(
     r"^(?P<version>\d+\.\d+\.\d+)\s+(?P<date>\d{4}-\d{2}-\d{2})$"

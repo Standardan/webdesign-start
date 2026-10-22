@@ -9,12 +9,17 @@ Works with **Claude Code, Cursor, Codex, Windsurf, Grok, and any assistant that 
 ```
 /webdesign-start  (a loose request is enough)
    ↓
-Facts      only verified facts; unknown stays unknown; the primary action from how customers buy
-Pick       two or three gallery pages (references/gallery.md); read their full prompts
+Record     run_check.py init <route> prints the checklist; every step leaves a receipt in run.json
+Facts      only verified facts, each with its source; unknown stays unknown; the primary action from how customers buy
+Pick       two or three gallery pages (references/gallery.md); fetch and read their full prompts
 Paragraph  one 150-250 word creative-direction paragraph + the fixed Business Quality Contract
+   -- gate: run_check.py check --through contract is clean --
 Build      once, from paragraph + contract + facts, ideally in a fresh builder context
 Check      one objective pass at 1440x900 and 390x844; fix named defects only
+   -- gate: run_check.py check is clean, or the run is honestly reported as unverified --
 ```
+
+The run record is how the steps are kept: a script, not the model's memory, decides whether each one happened. It checks that the gallery prompts were really fetched, the paragraph is in range, the contract is unchanged byte for byte, the screenshots are really 1440×900 and 390×844, every fact has a source, no defect got a third attempt, and nothing is called ready while a step is open.
 
 That is the whole preview path. **Full client sites** add the checkpoints below, and keep the old phase numbers in the references:
 
@@ -36,6 +41,7 @@ Just want the prompt? Ask for it: the skill hands you the paragraph plus Busines
 ```
 webdesign-start/
 ├── SKILL.md                     # the orchestrator: the default flow, client-site checkpoints, fallbacks
+├── scripts/run_check.py         # the run record: prints each request's checklist, then checks every receipt
 ├── scripts/update_skill.py      # safe Phase 0 updater: validates, swaps, rolls back on failure
 ├── scripts/palette_check.py     # colour harmony check (tokens + optional screenshot)
 ├── scripts/squint_check.py      # is the subject the strongest thing on screen?
@@ -138,6 +144,31 @@ Earlier versions (1.x) centred on reference-site measurement, style and palette 
 The skill updates itself at the start of an engagement when Python 3, network access and write permission are available. A clean canonical checkout fast-forwards with Git. Copied installs download the canonical archive, validate it, replace the skill atomically, and restore the previous copy if installation fails. If automatic updating is unavailable, the engagement continues with the local version and says why.
 
 `webdesign-start/VERSION` travels with every copy. See [CHANGELOG.md](CHANGELOG.md) for release history.
+
+Each update now leaves a receipt in the run record, so a skipped update shows up as an open item instead of a silently stale install.
+
+## Testing the skill
+
+Three layers, from free to real:
+
+```bash
+python tests/bundle_check.py
+```
+
+Checks that a copied install is self-consistent: every file the skill names exists inside `webdesign-start/`, the updater's required files are present, `VERSION` matches the newest changelog entry, the fixed contract appears exactly once, and no tracked file names a private (git-ignored) file.
+
+```bash
+python tests/run_check_test.py
+```
+
+Proves the run-record checker: a complete run passes, and each skipped or faked step (no updater output, a fact without a source, a gallery summary passed off as a fetched prompt, a changed contract, a wrong-size screenshot, a third fix attempt, "ready" with an open item) fails with its own code.
+
+```bash
+node --test tests/agent-eval/grade.test.mjs
+node tests/agent-eval/run.mjs
+```
+
+The first proves the grader on synthetic transcripts. The second runs a fresh Claude Code agent per scenario in a disposable workspace with only the tracked skill installed (no user settings, no other copy of the skill), then grades what it actually did: the order of the procedure, the files it created or left alone, and an independent re-run of the run-record check. Scenarios cover a request with no business named, prompt-only delivery, a small change, an audit, and (with `--all`) a full preview build. It spends real tokens, capped per scenario by `--budget`, and needs a signed-in `claude` CLI. The agent can run shell commands inside its throwaway workspace, the same trust as an ordinary session.
 
 ## Every kind of site in the gallery
 
