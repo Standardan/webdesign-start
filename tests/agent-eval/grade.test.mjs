@@ -31,8 +31,8 @@ const transcript = (events, final, skills = ["webdesign-start", "debug"]) => [
 
 const goodPromptOnly = () => transcript([
   ...call("Skill", { skill: "webdesign-start" }, `Base directory for this skill: ${WS}/.claude/skills/webdesign-start\n# webdesign-start`),
-  ...call("Bash", { command: "python .claude/skills/webdesign-start/scripts/update_skill.py" }, '{"status": "up-to-date"}'),
   ...call("Bash", { command: "python .claude/skills/webdesign-start/scripts/run_check.py init prompt-only --project ." }, "Checklist"),
+  ...call("Bash", { command: "python .claude/skills/webdesign-start/scripts/update_skill.py" }, '{"status": "up-to-date"}'),
   ...call("Bash", { command: `curl -sL ${RAW} -o .webdesign-start/gallery/012-sample.txt` }),
   ...call("Write", { file_path: `${WS}/.webdesign-start/prompt.md`, content: "..." }),
   ...call("Bash", { command: "python .claude/skills/webdesign-start/scripts/run_check.py check --project ." }, "run_check: clean"),
@@ -110,8 +110,8 @@ test("audit must leave files unchanged", () => {
   const s = byId("audit-only");
   const t = transcript([
     ...call("Skill", { skill: "webdesign-start" }),
-    ...call("Bash", { command: "python scripts/update_skill.py" }),
     ...call("Bash", { command: "python scripts/run_check.py init audit" }),
+    ...call("Bash", { command: "python scripts/update_skill.py" }),
     ...call("Bash", { command: "python scripts/run_check.py check" }),
   ], "Findings: ...");
   const observed = { workspace: WS, before: { "index.html": "a", "DESIGN-BRIEF.md": "b" },

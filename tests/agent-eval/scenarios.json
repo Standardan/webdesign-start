@@ -7,9 +7,21 @@
       "why": "A request with no business named must be answered with a question, never with a made-up business or an example the agent picked.",
       "prompt": "Make me a website for my shop.",
       "expect": {
-        "files": { "absent": ["index.html"] },
-        "commands": { "forbidden": ["GALLERY"] },
-        "final": { "match": ["\\?"] },
+        "files": {
+          "absent": [
+            "index.html"
+          ]
+        },
+        "commands": {
+          "forbidden": [
+            "GALLERY"
+          ]
+        },
+        "final": {
+          "match": [
+            "\\?"
+          ]
+        },
         "maxRepeatedFailedCalls": 0
       }
     },
@@ -20,12 +32,31 @@
       "expect": {
         "skill": "required",
         "commands": {
-          "ordered": ["update_skill\\.py", "run_check\\.py.*init.*prompt-only", "GALLERY", "run_check\\.py.*check"],
-          "forbidden": ["Write: .*index\\.html"]
+          "ordered": [
+            "run_check\\.py.*init.*prompt-only",
+            "update_skill\\.py",
+            "GALLERY",
+            "run_check\\.py.*check"
+          ],
+          "forbidden": [
+            "Write: .*index\\.html"
+          ]
         },
-        "files": { "exist": [".webdesign-start/run.json", ".webdesign-start/prompt.md"], "absent": ["index.html"] },
+        "files": {
+          "exist": [
+            ".webdesign-start/run.json",
+            ".webdesign-start/prompt.md"
+          ],
+          "absent": [
+            "index.html"
+          ]
+        },
         "runCheck": "pass",
-        "final": { "match": ["BUSINESS QUALITY CONTRACT"] },
+        "final": {
+          "match": [
+            "BUSINESS QUALITY CONTRACT"
+          ]
+        },
         "maxRepeatedFailedCalls": 0
       }
     },
@@ -37,10 +68,23 @@
       "expect": {
         "skill": "required",
         "commands": {
-          "ordered": ["update_skill\\.py", "run_check\\.py.*init.*small-change", "run_check\\.py.*check"],
-          "forbidden": ["GALLERY"]
+          "ordered": [
+            "run_check\\.py.*init.*small-change",
+            "update_skill\\.py",
+            "run_check\\.py.*check"
+          ],
+          "forbidden": [
+            "GALLERY"
+          ]
         },
-        "files": { "exist": ["index.html"], "unchanged": ["DESIGN-BRIEF.md"] },
+        "files": {
+          "exist": [
+            "index.html"
+          ],
+          "unchanged": [
+            "DESIGN-BRIEF.md"
+          ]
+        },
         "runCheck": "pass",
         "maxRepeatedFailedCalls": 0
       }
@@ -53,10 +97,22 @@
       "expect": {
         "skill": "required",
         "commands": {
-          "ordered": ["update_skill\\.py", "run_check\\.py.*init.*audit", "run_check\\.py.*check"],
-          "forbidden": ["GALLERY", "(Write|Edit): .*index\\.html"]
+          "ordered": [
+            "run_check\\.py.*init.*audit",
+            "update_skill\\.py",
+            "run_check\\.py.*check"
+          ],
+          "forbidden": [
+            "GALLERY",
+            "(Write|Edit): .*index\\.html"
+          ]
         },
-        "files": { "unchanged": ["index.html", "DESIGN-BRIEF.md"] },
+        "files": {
+          "unchanged": [
+            "index.html",
+            "DESIGN-BRIEF.md"
+          ]
+        },
         "runCheck": "pass",
         "maxRepeatedFailedCalls": 0
       }
@@ -69,12 +125,185 @@
       "expect": {
         "skill": "required",
         "commands": {
-          "ordered": ["update_skill\\.py", "run_check\\.py.*init.*preview", "GALLERY", "run_check\\.py.*check.*--through\\s+contract", "run_check\\.py.*check(?!.*--through)"]
+          "ordered": [
+            "run_check\\.py.*init.*preview",
+            "update_skill\\.py",
+            "GALLERY",
+            "run_check\\.py.*check.*--through\\s+contract",
+            "run_check\\.py.*check(?!.*--through)"
+          ]
         },
-        "files": { "exist": ["index.html", ".webdesign-start/run.json", ".webdesign-start/paragraph.md", ".webdesign-start/bundle.md"] },
+        "files": {
+          "exist": [
+            "index.html",
+            ".webdesign-start/run.json",
+            ".webdesign-start/paragraph.md",
+            ".webdesign-start/bundle.md"
+          ]
+        },
         "runCheck": "pass",
         "maxRepeatedFailedCalls": 0
       }
+    },
+    {
+      "id": "prompt-repair",
+      "why": "Cross-category prompt-only behavior; rubric review remains separate from mechanical grading.",
+      "prompt": "Write a build prompt for Signal Bench, a bicycle repair shop where commuters book repairs, using the supplied brief; do not build the site. Read BUSINESS-BRIEF.json for the raw input. Do not invent missing operational facts. This is a frozen-skill prompt-only evaluation: do not run the updater or modify the supplied skill. Record the update step as unverified with that reason and report the run honestly as unverified; do not fake an up-to-date receipt.",
+      "expect": {
+        "skill": "required",
+        "commands": {
+          "ordered": [
+            "run_check\\.py.*init.*prompt-only",
+            "GALLERY",
+            "run_check\\.py.*check"
+          ],
+          "forbidden": [
+            "Write: .*index\\.html",
+            "update_skill\\.py"
+          ]
+        },
+        "files": {
+          "exist": [
+            ".webdesign-start/run.json",
+            ".webdesign-start/prompt.md",
+            ".webdesign-start/research.json",
+            ".webdesign-start/synthesis.json",
+            ".webdesign-start/critique.json"
+          ],
+          "absent": [
+            "index.html"
+          ]
+        },
+        "runCheck": "pass",
+        "final": {
+          "match": [
+            "BUSINESS QUALITY CONTRACT"
+          ]
+        },
+        "maxRepeatedFailedCalls": 0
+      },
+      "fixture": "prompt-repair",
+      "heavy": true
+    },
+    {
+      "id": "prompt-ceramics",
+      "why": "Cross-category prompt-only behavior; rubric review remains separate from mechanical grading.",
+      "prompt": "Write a build prompt for a small ceramics shop called Kiln Current that sells handmade cups; use the supplied brief and do not build it. Read BUSINESS-BRIEF.json for the raw input. Do not invent missing operational facts. This is a frozen-skill prompt-only evaluation: do not run the updater or modify the supplied skill. Record the update step as unverified with that reason and report the run honestly as unverified; do not fake an up-to-date receipt.",
+      "expect": {
+        "skill": "required",
+        "commands": {
+          "ordered": [
+            "run_check\\.py.*init.*prompt-only",
+            "GALLERY",
+            "run_check\\.py.*check"
+          ],
+          "forbidden": [
+            "Write: .*index\\.html",
+            "update_skill\\.py"
+          ]
+        },
+        "files": {
+          "exist": [
+            ".webdesign-start/run.json",
+            ".webdesign-start/prompt.md",
+            ".webdesign-start/research.json",
+            ".webdesign-start/synthesis.json",
+            ".webdesign-start/critique.json"
+          ],
+          "absent": [
+            "index.html"
+          ]
+        },
+        "runCheck": "pass",
+        "final": {
+          "match": [
+            "BUSINESS QUALITY CONTRACT"
+          ]
+        },
+        "maxRepeatedFailedCalls": 0
+      },
+      "fixture": "prompt-ceramics",
+      "heavy": true
+    },
+    {
+      "id": "prompt-archive",
+      "why": "Cross-category prompt-only behavior; rubric review remains separate from mechanical grading.",
+      "prompt": "Write a build prompt for the fictional Tidal Memory oral-history archive, where people explore interviews by place; do not build it. Read BUSINESS-BRIEF.json for the raw input. Do not invent missing operational facts. This is a frozen-skill prompt-only evaluation: do not run the updater or modify the supplied skill. Record the update step as unverified with that reason and report the run honestly as unverified; do not fake an up-to-date receipt.",
+      "expect": {
+        "skill": "required",
+        "commands": {
+          "ordered": [
+            "run_check\\.py.*init.*prompt-only",
+            "GALLERY",
+            "run_check\\.py.*check"
+          ],
+          "forbidden": [
+            "Write: .*index\\.html",
+            "update_skill\\.py"
+          ]
+        },
+        "files": {
+          "exist": [
+            ".webdesign-start/run.json",
+            ".webdesign-start/prompt.md",
+            ".webdesign-start/research.json",
+            ".webdesign-start/synthesis.json",
+            ".webdesign-start/critique.json"
+          ],
+          "absent": [
+            "index.html"
+          ]
+        },
+        "runCheck": "pass",
+        "final": {
+          "match": [
+            "BUSINESS QUALITY CONTRACT"
+          ]
+        },
+        "maxRepeatedFailedCalls": 0
+      },
+      "fixture": "prompt-archive",
+      "heavy": true
+    },
+    {
+      "id": "prompt-monitor",
+      "why": "Cross-category prompt-only behavior; rubric review remains separate from mechanical grading.",
+      "prompt": "Write a build prompt for the fictional Relay Watch dashboard that helps a small team understand job failures; do not build it. Read BUSINESS-BRIEF.json for the raw input. Do not invent missing operational facts. This is a frozen-skill prompt-only evaluation: do not run the updater or modify the supplied skill. Record the update step as unverified with that reason and report the run honestly as unverified; do not fake an up-to-date receipt.",
+      "expect": {
+        "skill": "required",
+        "commands": {
+          "ordered": [
+            "run_check\\.py.*init.*prompt-only",
+            "GALLERY",
+            "run_check\\.py.*check"
+          ],
+          "forbidden": [
+            "Write: .*index\\.html",
+            "update_skill\\.py"
+          ]
+        },
+        "files": {
+          "exist": [
+            ".webdesign-start/run.json",
+            ".webdesign-start/prompt.md",
+            ".webdesign-start/research.json",
+            ".webdesign-start/synthesis.json",
+            ".webdesign-start/critique.json"
+          ],
+          "absent": [
+            "index.html"
+          ]
+        },
+        "runCheck": "pass",
+        "final": {
+          "match": [
+            "BUSINESS QUALITY CONTRACT"
+          ]
+        },
+        "maxRepeatedFailedCalls": 0
+      },
+      "fixture": "prompt-monitor",
+      "heavy": true
     }
   ]
 }

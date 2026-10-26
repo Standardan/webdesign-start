@@ -2,6 +2,10 @@
 
 **Load at:** Phases 4 and 7, small visual changes and audit-only requests. `design-range.md` governs the full style range. This is a rendered craft review, not a numeric beauty certificate.
 
+## Before the render: prompt preparation
+
+New design routes complete the researched brief, transformed-reference synthesis and bounded prompt critique in `creative-direction.md` before the existing prebuild gate. Those judgments concern the build prompt, not an unseen website. They do not alter the preview final acceptance policy below or authorize additional renders. A compliant prompt may still yield a weak render; sample evaluations must report that separately.
+
 ## Preview mode: one objective pass
 
 A preview is a speculative build with no client in the loop. It is built right (`build-standards.md` first-pass checklist, `craft.md` §8–9), then checked once, on objective defects only. No comparison with other sites or earlier builds, no ranking, no second opinion on taste.

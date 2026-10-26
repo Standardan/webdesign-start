@@ -27,7 +27,7 @@ BUNDLE = ROOT / "webdesign-start"
 # Names the skill tells the model to create or read in the *user's project*, not in the bundle.
 PROJECT_ARTIFACTS = {
     "DESIGN-BRIEF.md", "index.html", "tokens.json", "run.json", "paragraph.md", "bundle.md",
-    "facts.json", "package.json",
+    "facts.json", "package.json", "research.json", "synthesis.json", "critique.json",
 }
 PROJECT_PREFIXES = (".webdesign-start/", "data/cache/", "data/", "src/", "public/", "app/")
 # Library and framework names that look like file names.

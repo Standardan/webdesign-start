@@ -1,6 +1,6 @@
 # webdesign-start — A Guided Web Design Skill for AI Coding Assistants
 
-**The problem this solves:** a model given one specific paragraph can build a distinct, finished site, as the [Claude Opus 5.5 · 100 HTML Files](https://miaai-lab.github.io/Claude-Opus-5.5-100-HTML-Files/) gallery shows: 100 pages, each made from one dense prompt and no skill. Given a loose request ("a site for my tire shop") the same model produces the average. This skill closes the gap. It takes the verified facts, has the model read two or three of the gallery's prompts, writes **one creative-direction paragraph** for the real business in the same density and voice, appends a short fixed **Business Quality Contract**, and builds once from exactly that bundle, ideally in a fresh builder context. A single objective check at desktop and phone size catches the usual first-build defects (unloaded fonts, mobile overflow, unsupported claims). No alternative builds, comparisons or redesign rounds for previews.
+**The problem this solves:** a model given one specific paragraph can build a distinct, finished site, as the [Claude Opus 5.5 · 100 HTML Files](https://miaai-lab.github.io/Claude-Opus-5.5-100-HTML-Files/) gallery shows: 100 pages, each made from one dense prompt and no skill. Given a loose request ("a site for my tire shop") the same model produces the average. This skill closes the gap. It researches audience, decisions and feasible assets; transforms principles from two or three complete reference prompts; writes and critiques **one concrete creative direction**, appends a short fixed **Business Quality Contract**, and builds once from exactly that bundle, ideally in a fresh builder context. A single objective check at desktop and phone size catches the usual first-build defects (unloaded fonts, mobile overflow, unsupported claims). No alternative builds, comparisons or redesign rounds for previews.
 
 Works with **Claude Code, Cursor, Codex, Windsurf, Grok, and any assistant that can read files**. The workflow is Markdown. Automatic updates use one bundled Python 3 standard-library script.
 
@@ -10,18 +10,20 @@ Works with **Claude Code, Cursor, Codex, Windsurf, Grok, and any assistant that 
 /webdesign-start  (a loose request is enough)
    ↓
 Record     run_check.py init <route> prints the checklist; every step leaves a receipt in run.json
-Facts      only verified facts, each with its source; unknown stays unknown; the primary action from how customers buy
-Pick       two or three gallery pages (references/gallery.md); fetch and read their full prompts
-Paragraph  one 150-250 word creative-direction paragraph + the fixed Business Quality Contract
+Research   verified facts plus audience, decision, differentiation and assets; label inferences and unknowns
+Study      read two or three complete gallery prompts; record principle, fit, transformation and rejection
+Direction  one coherent original builder prompt, no word/color/interaction/device quota
+Critique   one bounded evidence-backed prompt critique, at most one targeted revision, hash-bound receipts
+Bundle     final direction + fixed Business Quality Contract + verified facts + build line
    -- gate: run_check.py check --through contract is clean --
 Build      once, from paragraph + contract + facts, ideally in a fresh builder context
 Check      one objective pass at 1440x900 and 390x844; fix named defects only
    -- gate: run_check.py check is clean, or the run is honestly reported as unverified --
 ```
 
-The run record is how the steps are kept: a script, not the model's memory, decides whether each one happened. It checks that the gallery prompts were really fetched, the paragraph is in range, the contract is unchanged byte for byte, the screenshots are really 1440×900 and 390×844, every fact has a source, no defect got a third attempt, and nothing is called ready while a step is open.
+The run record is how the steps are kept: a script, not the model's memory, decides whether each one happened. It checks that the gallery prompts were really fetched, research and critique receipts are current and the entire final prompt reaches the builder, the contract is unchanged byte for byte, the screenshots are really 1440×900 and 390×844, every fact has a source, no defect got a third attempt, and nothing is called ready while a step is open.
 
-That is the whole preview path. **Full client sites** add the checkpoints below, and keep the old phase numbers in the references:
+Mechanical checks establish evidence completeness, not aesthetic quality. The prebuild critique is a recorded judgment, tested by independent prompt evaluation and sample renders rather than automatic beauty scoring. That is the whole preview path. **Full client sites** add the checkpoints below, and keep the old phase numbers in the references:
 
 ```
 Phase 1  Discovery     a short interview; never re-asks
@@ -62,7 +64,8 @@ webdesign-start/
     ├── registers.md             # world, product (Apple-style) or interface (dashboards): what changes
     ├── strategic-loops.md       # strategy essentials for business sites: promise, action, proof,
     │                            #   must-have content per site type
-    ├── research.md              # learning from sites you love without cloning; the gallery as a study set
+    ├── research.md              # compact researched brief and reference transformation
+    ├── prompt-evidence.md       # research/synthesis/critique fields and hash lineage
     ├── concept.md               # one fitting direction; optional requested exploration
     ├── creative-direction.md    # how the gallery prompts work, the paragraph, examples, Business Quality Contract
     ├── brief-template.md        # the short DESIGN-BRIEF.md template
@@ -194,9 +197,9 @@ For real-business sites, choose the visual medium after an asset and rights chec
 
 - **Just describe it.** You don't need design words or a clear idea. The skill asks what it needs.
 - **Tell it what's true only of you.** "A two-chair barbershop in a 1920s bank vault in Austin, booked out for weeks" gives the concept far more to work with than "a barbershop website".
-- **Answer the object question honestly.** "If your website were a physical object, what would it be?" often *is* the concept.
+- **Supply what matters.** Audience, real content and usable assets matter more than choosing a visual metaphor. The skill does the research and synthesis.
 - **Name things you love, including things that aren't websites.** Say what exactly you love about each. The skill records the trait and translates it; it won't clone the source.
-- **React to the concepts freely.** "A's palette with C's idea" is a great answer.
+- **React to the chosen direction.** Say which specific decisions work or miss the goal; alternatives are optional, not a required tournament.
 - **Judge the first-frame render, not the description.** That checkpoint exists so you can redirect before the full build.
 - **Keep `DESIGN-BRIEF.md` in the repo.** Future requests like "add a pricing page" read it and stay in the same world.
 
@@ -205,4 +208,12 @@ For real-business sites, choose the visual medium after an asset and rights chec
 
 Choose one business-fit direction from the full reference range, then use compatible elegant components where they help. The source shortlist in `webdesign-start/references/component-sourcing.md` is inspiration, not a required stack. Review actual desktop/mobile/full-page renders for composition, typography, spacing, imagery, coherence, finish and interaction states. One focused independent reviewer when available; disclose self-review otherwise. Fix concrete defects, rerun affected checks and escalate unresolved defects after two correction attempts. No extra concept previews or ranking tournament.
 
-Impressive, business-specific visual craft is a primary acceptance gate. A technically correct but generic or unfinished preview is not complete.
+For full client sites, impressive, business-specific visual craft is a primary acceptance gate. Speculative previews retain the objective-only final policy described above; the new prompt critique happens before building and does not quietly change that policy. Weak rendered craft remains an honest reported limitation, not proof that receipt checks establish beauty.
+
+## Version 4: prompt-contract compatibility
+
+Version 4.0.0 introduces `prompt_contract_version: 2` for new design routes. The outer run-record schema remains 1, but old design records lack required research, synthesis and critique evidence and are not silently migrated. The fixed Business Quality Contract's creative clause now permits useful repetition instead of requiring a different device per section; factual, accessibility and technical clauses are unchanged.
+
+Do not replace a pinned production skill with these files piecemeal. Consumers must test the new checker, contract bytes, receipt fields and authorized artifact operations together. A consumer pinned to a reviewed v3.1 semantic contract remains on that contract until separately integrated. Publishing version 4 does not itself update production pins, verify deployed adoption, activate a new preview craft gate or release any hold. Installed copies using the updater may fetch main; pinned integrations require their own compatible update.
+
+Prompt quality validation: see `tests/prompt-quality/README.md`. It separates deterministic procedure checks from blind judgments of specificity, coherence, relevance, feasibility, differentiation and factual fidelity. Rendered fidelity remains unverified until actual screenshots are reviewed.

@@ -1,0 +1,20 @@
+{
+  "id": "ceramics",
+  "request": "Write a build prompt for a small ceramics shop called Kiln Current that sells handmade cups; use the supplied brief and do not build it.",
+  "category": "retail",
+  "facts": [
+    "Kiln Current is fictional.",
+    "The collection contains three named cups: Loop, Low Tide and Pebble.",
+    "All are sold by inquiry; stock, price and checkout are unconfirmed."
+  ],
+  "assets": [
+    "Owner-supplied product cutouts are available in principle, but no files are attached."
+  ],
+  "unknowns": [
+    "Material, dimensions, availability and prices are unknown."
+  ],
+  "constraints": [
+    "No simulated working checkout or fabricated material claims.",
+    "Product comparisons may use supplied names, not invented attributes."
+  ]
+}

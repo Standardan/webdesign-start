@@ -1,0 +1,20 @@
+{
+  "id": "repair",
+  "request": "Write a build prompt for Signal Bench, a bicycle repair shop where commuters book repairs, using the supplied brief; do not build the site.",
+  "category": "service",
+  "facts": [
+    "Signal Bench is a fictional bicycle repair shop.",
+    "Commuter repairs include punctures, brakes and drivetrain servicing.",
+    "The primary action is an inquiry using the supplied contact form; the form is a prototype, not a booking system."
+  ],
+  "assets": [
+    "Two owner-supplied workshop photographs are described but not provided; do not claim inspected images."
+  ],
+  "unknowns": [
+    "Prices, opening hours and turnaround times are unknown."
+  ],
+  "constraints": [
+    "No invented customer quotes or same-day guarantee.",
+    "Use a disclosed generic image or a no-photo fallback if rendering."
+  ]
+}

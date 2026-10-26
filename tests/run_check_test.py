@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import copy
 import io
+import hashlib
 import json
 import re
 import struct
@@ -77,6 +78,35 @@ def good_run(project: Path) -> dict:
     s["gallery"].update(status="done", picks=[
         {"page": "012-workshop-manual", "role": "structure", "source": "raw", "path": ".webdesign-start/gallery/012-workshop-manual.txt"},
         {"page": "047-ticket-counter", "role": "tone", "source": "mirror", "path": ".webdesign-start/gallery/047-ticket-counter.txt"}])
+    research = {
+        "request": record["request"], "primary_action": s["primary_action"]["value"],
+        "facts": record["facts"],
+        "unknowns": [{"question": q, "handling": "Omit from public copy until supplied."} for q in record["unknowns"]],
+        **{key: {"statement": "Specific visitor or asset decision for this tire shop.",
+                 "basis": "inferred", "evidence": "Reasoning from user-supplied trade and services, not a verified claim."}
+           for key in run_check.RESEARCH_FIELDS},
+    }
+    (d / "research.json").write_text(json.dumps(research), encoding="utf-8")
+    synthesis = {
+        "research_sha256": hashlib.sha256((d / "research.json").read_bytes()).hexdigest(),
+        "gallery_evidence": [{"page": pick["page"], "source": pick["source"], "path": pick["path"],
+                              "sha256": hashlib.sha256((project / pick["path"]).read_bytes()).hexdigest()}
+                             for pick in s["gallery"]["picks"]],
+        "transformations": [{"page": pick["page"], "principle": "Make service decisions visible.",
+                             "business_fit": "Visitor needs fitting information.", "adaptation": "Use real tire-size guidance.",
+                             "rejected": "Do not copy fictional proof or visual assets."} for pick in s["gallery"]["picks"]],
+        "direction": {key: "Specific composed decision; static where appropriate." for key in run_check.DIRECTION_FIELDS},
+    }
+    (d / "synthesis.json").write_text(json.dumps(synthesis), encoding="utf-8")
+    critique = {
+        "paragraph_sha256": hashlib.sha256((d / "paragraph.md").read_bytes()).hexdigest(),
+        "synthesis_sha256": hashlib.sha256((d / "synthesis.json").read_bytes()).hexdigest(),
+        "checks": {key: {"result": "pass", "evidence": "Specific observation of the prompt, not a render claim.", "passage": "Mobile: the tire sits above the booking strip"} for key in run_check.PROMPT_CHECKS},
+        "revisions": 0,
+    }
+    (d / "critique.json").write_text(json.dumps(critique), encoding="utf-8")
+    for key in ("research", "synthesis", "critique"):
+        s[key]["status"] = "done"
     s["paragraph"].update(status="done")
     s["contract"].update(status="done")
     s["build"].update(status="done", builder="fresh")
@@ -161,9 +191,203 @@ class RunCheckTest(unittest.TestCase):
     def test_one_pick_is_not_enough(self):
         self.assertCode(self.mutate(lambda r: r["steps"]["gallery"]["picks"].pop()), "GALLERY")
 
-    def test_short_paragraph(self):
-        (self.project / ".webdesign-start/paragraph.md").write_text(" ".join(PARAGRAPH.split()[:120]), encoding="utf-8")
+    def test_all_prebuild_prerequisites_must_be_done(self):
+        steps = run_check.ROUTES["preview"][:run_check.ROUTES["preview"].index("contract") + 1]
+        for step in steps:
+            for state in ("pending", "unverified", "failed", "skipped"):
+                with self.subTest(step=step, state=state):
+                    r = copy.deepcopy(self.record)
+                    r["steps"][step].update(status=state, note="Cannot complete.")
+                    self.assertCode(r, "OPEN", "--through", "contract")
+
+    def test_one_character_is_not_a_prompt(self):
+        (self.project / ".webdesign-start/paragraph.md").write_text("x")
         self.assertCode(self.record, "PARAGRAPH")
+
+    def test_synthesis_detects_gallery_content_change(self):
+        p = self.project / ".webdesign-start/gallery/012-workshop-manual.txt"
+        p.write_text(p.read_text() + "Changed mechanism")
+        self.assertCode(self.record, "SYNTHESIS")
+
+    def test_synthesis_detects_gallery_source_change(self):
+        self.record["steps"]["gallery"]["picks"][0]["source"] = "mirror"
+        self.assertCode(self.record, "SYNTHESIS")
+
+    def test_summary_fallback_evidence_is_bound(self):
+        picks = self.record["steps"]["gallery"]["picks"]
+        picks[0] = {"page": picks[0]["page"], "source": "summary", "reason": "Mirror absent; raw fetch failed.", "summary": "Workshop layout explained in our own words."}
+        self.edit_receipt("synthesis", lambda r: r["gallery_evidence"].__setitem__(0, dict(picks[0])))
+        synthesis = self.project / ".webdesign-start/synthesis.json"
+        self.edit_receipt("critique", lambda r: r.update(synthesis_sha256=hashlib.sha256(synthesis.read_bytes()).hexdigest()))
+        status, out = check(self.project, self.record)
+        self.assertEqual(status, 0, out)
+        picks[0]["summary"] = "A different summary."
+        self.assertCode(self.record, "SYNTHESIS")
+
+    def test_critique_passage_must_be_in_final_prompt(self):
+        self.edit_receipt("critique", lambda r: r["checks"]["mobile"].update(passage="This text is not in the prompt."))
+        self.assertCode(self.record, "CRITIQUE")
+
+    def test_critique_passage_cannot_be_empty(self):
+        self.edit_receipt("critique", lambda r: r["checks"]["specificity"].update(passage=" "))
+        self.assertCode(self.record, "CRITIQUE")
+
+    def test_empty_paragraph(self):
+        (self.project / ".webdesign-start/paragraph.md").write_text("# Heading only\n", encoding="utf-8")
+        self.assertCode(self.record, "PARAGRAPH")
+
+    def edit_receipt(self, name, change):
+        path = self.project / f".webdesign-start/{name}.json"
+        data = json.loads(path.read_text())
+        change(data)
+        path.write_text(json.dumps(data))
+
+    def test_required_design_steps_each_block(self):
+        for key in ("research", "synthesis", "critique"):
+            with self.subTest(key=key):
+                record = copy.deepcopy(self.record)
+                del record["steps"][key]
+                self.assertCode(record, "OPEN", "--through", "contract")
+
+    def test_unverified_and_failed_design_receipts_block_gate(self):
+        for key in ("research", "synthesis", "critique"):
+            for status in ("unverified", "failed"):
+                with self.subTest(key=key, status=status):
+                    record = copy.deepcopy(self.record)
+                    record["steps"][key].update(status=status, note="Cannot complete this evidence.")
+                    self.assertCode(record, "OPEN", "--through", "contract")
+
+    def test_research_request_change_invalidates_brief(self):
+        self.record["request"] = "A different website request"
+        self.assertCode(self.record, "RESEARCH")
+
+    def test_design_request_cannot_be_empty(self):
+        self.record["request"] = ""
+        self.assertCode(self.record, "RESEARCH")
+
+    def test_research_action_change_invalidates_brief(self):
+        self.record["steps"]["primary_action"]["value"] = "Visit in person rather than book"
+        self.assertCode(self.record, "RESEARCH")
+
+    def test_research_requires_basis_and_reason(self):
+        self.edit_receipt("research", lambda r: r["audience"].update(basis="guess", evidence=""))
+        self.assertCode(self.record, "RESEARCH")
+
+    def test_research_requires_handled_unknowns(self):
+        self.edit_receipt("research", lambda r: r.update(unknowns=[]))
+        self.assertCode(self.record, "RESEARCH")
+
+    def test_research_facts_cannot_drift(self):
+        self.record["facts"].append({"fact": "New factual statement", "source": "user"})
+        self.assertCode(self.record, "RESEARCH")
+
+    def test_research_claimed_verification_needs_real_evidence(self):
+        self.edit_receipt("research", lambda r: r["asset_strategy"].update(basis="verified", evidence="assumed"))
+        self.assertCode(self.record, "RESEARCH")
+
+    def test_synthesis_hash_rejects_stale_research(self):
+        self.edit_receipt("research", lambda r: r["audience"].update(statement="Changed audience"))
+        self.assertCode(self.record, "SYNTHESIS")
+
+    def test_synthesis_requires_current_gallery_ids(self):
+        self.edit_receipt("synthesis", lambda r: r["transformations"][0].update(page="999-other"))
+        self.assertCode(self.record, "SYNTHESIS")
+
+    def test_synthesis_rejects_duplicate_reference(self):
+        self.edit_receipt("synthesis", lambda r: r["transformations"].__setitem__(1, r["transformations"][0]))
+        self.assertCode(self.record, "SYNTHESIS")
+
+    def test_synthesis_requires_rejection_and_mobile_decision(self):
+        self.edit_receipt("synthesis", lambda r: (r["transformations"][0].update(rejected=""), r["direction"].pop("mobile")))
+        self.assertCode(self.record, "SYNTHESIS")
+
+    def test_critique_binds_final_prompt(self):
+        path = self.project / ".webdesign-start/paragraph.md"
+        path.write_text(path.read_text() + " Changed mobile composition.")
+        self.assertCode(self.record, "CRITIQUE")
+
+    def test_critique_binds_direction(self):
+        self.edit_receipt("synthesis", lambda r: r["direction"].update(idea="Changed idea"))
+        self.assertCode(self.record, "CRITIQUE")
+
+    def test_critique_failure_or_unverified_cannot_pass(self):
+        for result in ("fail", "unverified"):
+            self.edit_receipt("critique", lambda r: r["checks"]["coherence"].update(result=result))
+            self.assertCode(self.record, "CRITIQUE", "--through", "contract")
+
+    def test_critique_needs_specific_evidence(self):
+        self.edit_receipt("critique", lambda r: r["checks"]["factual_fidelity"].update(evidence=""))
+        self.assertCode(self.record, "CRITIQUE")
+
+    def test_critique_correction_is_bounded(self):
+        self.edit_receipt("critique", lambda r: r.update(revisions=2))
+        self.assertCode(self.record, "CRITIQUE")
+
+    def test_critique_boolean_is_not_count(self):
+        self.edit_receipt("critique", lambda r: r.update(revisions=True))
+        self.assertCode(self.record, "CRITIQUE")
+
+    def test_claimed_correction_requires_changed_prior_prompt(self):
+        self.edit_receipt("critique", lambda r: r.update(revisions=1, prior_paragraph_path=".webdesign-start/paragraph.md", revision_note="Changed nothing"))
+        self.assertCode(self.record, "CRITIQUE")
+
+    def test_documented_single_correction_passes(self):
+        (self.project / ".webdesign-start/paragraph-before.md").write_text("Earlier prompt with a named issue.")
+        self.edit_receipt("critique", lambda r: r.update(revisions=1, prior_paragraph_path=".webdesign-start/paragraph-before.md", revision_note="Clarified mobile composition."))
+        status, out = check(self.project, self.record)
+        self.assertEqual(status, 0, out)
+
+    def test_malformed_receipts_fail_without_traceback(self):
+        for key, code in (("research", "RESEARCH"), ("synthesis", "SYNTHESIS"), ("critique", "CRITIQUE")):
+            path = self.project / f".webdesign-start/{key}.json"
+            prior = path.read_bytes()
+            for content in ("[]", "{broken", "null"):
+                path.write_text(content)
+                self.assertCode(self.record, code)
+            path.write_bytes(prior)
+
+    def test_short_unquoted_monochrome_prompt_is_not_syntax_failure(self):
+        # This checks absence of arbitrary style quotas, not that this prompt is good.
+        path = self.project / ".webdesign-start/paragraph.md"
+        path.write_text("Create a quiet monochrome catalogue with no motion. Keep original specimen photographs large; place buying details beside each specimen. On mobile, photos precede their corresponding details.")
+        checker = run_check.Checker(self.project, self.record)
+        checker.v_paragraph("paragraph", self.record["steps"]["paragraph"])
+        self.assertEqual(checker.findings, [])
+
+    def test_prompt_transport_bound(self):
+        (self.project / ".webdesign-start/paragraph.md").write_text("x" * 32769)
+        self.assertCode(self.record, "PARAGRAPH")
+
+    def test_entire_prompt_must_reach_builder(self):
+        b = self.project / ".webdesign-start/bundle.md"
+        b.write_text(b.read_text().replace("Plain, exact, calm.", "A different ending."))
+        self.assertCode(self.record, "CONTRACT")
+
+    def test_design_contract_version_required(self):
+        for version in (None, 1, "2", True, 3):
+            with self.subTest(version=version):
+                record = copy.deepcopy(self.record)
+                if version is None:
+                    record.pop("prompt_contract_version")
+                else:
+                    record["prompt_contract_version"] = version
+                self.assertCode(record, "CONTRACT_VERSION", "--through", "contract")
+
+    def test_init_sets_contract_version_only_for_design_routes(self):
+        for route in run_check.ROUTES:
+            record = run_check.template(route, self.project)
+            self.assertEqual(record["schema"], 1)
+            if route in {"preview", "client", "prompt-only"}:
+                self.assertEqual(record["prompt_contract_version"], 2)
+            else:
+                self.assertNotIn("prompt_contract_version", record)
+
+    def test_non_design_routes_do_not_gain_research(self):
+        for route in ("audit", "small-change"):
+            record = run_check.template(route, self.project)
+            for key in ("research", "synthesis", "critique"):
+                self.assertNotIn(key, record["steps"])
+
 
     def test_contract_must_be_unchanged(self):
         b = self.project / ".webdesign-start/bundle.md"
@@ -230,11 +454,27 @@ class RunCheckTest(unittest.TestCase):
         (self.project / ".webdesign-start/paragraph.md").unlink()
         self.assertCode(self.record, "EVIDENCE", "--through", "contract")
 
+    def test_init_instructions_match_route_gates(self):
+        for route in run_check.ROUTES:
+            with self.subTest(route=route), tempfile.TemporaryDirectory() as directory:
+                output = io.StringIO()
+                with redirect_stdout(output):
+                    status = run_check.main(["init", route, "--project", directory])
+                self.assertEqual(status, 0)
+                if route in {"preview", "client"}:
+                    self.assertIn("Before building run: check --through contract", output.getvalue())
+                else:
+                    self.assertNotIn("Before building run:", output.getvalue())
+                if route == "prompt-only":
+                    self.assertIn("Do not build in this route", output.getvalue())
+                    self.assertIn("After saving delivery run: check", output.getvalue())
+
     def test_prompt_only_route(self):
         record = run_check.template("prompt-only", self.project)
         self.assertNotIn("contract", record["steps"])
-        for step in ("update", "facts", "primary_action", "gallery", "paragraph"):
+        for step in ("update", "facts", "primary_action", "research", "gallery", "synthesis", "paragraph", "critique"):
             record["steps"][step] = self.record["steps"][step]
+        record["request"] = self.record["request"]
         record["facts"], record["unknowns"] = self.record["facts"], []
         prompt = self.project / ".webdesign-start/prompt.md"
         prompt.write_text("```\n" + PARAGRAPH + "\n\n" + run_check.canonical_contract() + "\n```\n", encoding="utf-8")

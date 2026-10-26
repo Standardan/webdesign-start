@@ -1,0 +1,20 @@
+{
+  "id": "archive",
+  "request": "Write a build prompt for the fictional Tidal Memory oral-history archive, where people explore interviews by place; do not build it.",
+  "category": "cultural-archive",
+  "facts": [
+    "The collection is fictional.",
+    "Three interview titles and their supplied place tags are listed in the brief.",
+    "Primary action is browsing interview summaries, not donating or subscribing."
+  ],
+  "assets": [
+    "Supplied interview metadata, no portraits or audio recordings."
+  ],
+  "unknowns": [
+    "Recording rights and complete transcripts are not supplied."
+  ],
+  "constraints": [
+    "Do not fabricate real people, quotations, audio or place histories.",
+    "Map navigation needs a usable list alternative."
+  ]
+}

@@ -12,7 +12,7 @@ steps are remembered. Standard library only.
 Routes: preview, client, small-change, audit, prompt-only.
 
 Finding codes: JSON STATUS OPEN NOTE SKIP EVIDENCE UPDATE FACTS GALLERY PARAGRAPH CONTRACT BUILD
-CHECKS SHOT APPROVAL AUDITS RUBRIC DEFECT FINAL. A clean result means every receipt exists and
+CHECKS SHOT APPROVAL AUDITS RUBRIC DEFECT FINAL RESEARCH SYNTHESIS CRITIQUE CONTRACT_VERSION. A clean result means every receipt exists and
 agrees with the rules; it does not judge taste.
 """
 from __future__ import annotations
@@ -31,13 +31,13 @@ RECORD_DIR = ".webdesign-start"
 RECORD_NAME = "run.json"
 
 ROUTES: dict[str, list[str]] = {
-    "preview": ["update", "facts", "primary_action", "gallery", "paragraph", "contract",
+    "preview": ["update", "facts", "primary_action", "research", "gallery", "synthesis", "paragraph", "critique", "contract",
                 "build", "first_pass", "objective_check"],
-    "client": ["update", "discovery", "facts", "primary_action", "gallery", "paragraph", "contract",
+    "client": ["update", "discovery", "facts", "primary_action", "research", "gallery", "synthesis", "paragraph", "critique", "contract",
                "approval", "first_frame", "build", "polish", "review", "ledger"],
     "small-change": ["update", "read_context", "change", "review_slice"],
     "audit": ["update", "audit_findings"],
-    "prompt-only": ["update", "facts", "primary_action", "gallery", "paragraph", "delivery"],
+    "prompt-only": ["update", "facts", "primary_action", "research", "gallery", "synthesis", "paragraph", "critique", "delivery"],
 }
 
 STEP_HELP = {
@@ -45,6 +45,9 @@ STEP_HELP = {
     "discovery": "short interview done; summary in 'note'",
     "facts": "every fact in top-level 'facts' has a source; unconfirmed items go in 'unknowns'",
     "primary_action": "the primary action and why, in 'value'",
+    "research": "save research.json: audience, decision, differentiation, assets and handled unknowns; distinguish evidence from inference",
+    "synthesis": "save synthesis.json: hash-bound research, transformations of the picked references and one direction",
+    "critique": "save critique.json: final prompt/synthesis hashes and one bounded evidence-backed critique; non-pass stays open",
     "gallery": "2-3 'picks'; save each fetched prompt text to a file and give its 'path'",
     "paragraph": "write the paragraph to 'path' (default .webdesign-start/paragraph.md)",
     "contract": "write the builder bundle (paragraph + unchanged contract + facts + build line) to 'path'",
@@ -68,6 +71,10 @@ FIRST_PASS = ["fonts", "overflow", "phone_first_screen", "small_text", "facts_tr
 PREVIEW_CHECKS = ["facts", "rights", "assets", "layout", "function", "access"]
 RUBRIC = ["composition", "typography", "spacing", "imagery_color", "coherence", "detail",
           "interaction_states", "mobile"]
+RESEARCH_FIELDS = ["audience", "primary_decision", "differentiation", "asset_strategy"]
+DIRECTION_FIELDS = ["idea", "first_frame", "typography", "imagery", "sequence", "interaction", "mobile"]
+PROMPT_CHECKS = ["specificity", "coherence", "reference_transformation", "asset_feasibility", "mobile", "factual_fidelity"]
+MAX_PROMPT_BYTES = 32768
 AUDIT_SCRIPTS = ["copy_audit", "layout_audit", "page_audit"]
 GALLERY_MARKERS = [r"^=== PROMPT", r"^=== DESCRIPTION ===", r"^=== MAJOR VISUAL TECHNIQUES ==="]
 STATUSES = {"pending", "done", "skipped", "unverified", "failed"}
@@ -233,27 +240,174 @@ class Checker:
                     else:
                         pick["_sha256"] = hashlib.sha256(p.read_bytes()).hexdigest()[:12]
             elif source == "summary":
+                if not self.text(pick.get("summary")):
+                    self.find("GALLERY", step, f"{page} summary fallback needs the exact summary text used in 'summary'")
                 if not str(pick.get("reason", "")).strip():
                     self.find("GALLERY", step, f"{page} uses the one-line summary: say why the mirror and the raw link both failed")
             else:
                 self.find("GALLERY", step, f"{page} 'source' must be mirror, raw or summary")
         return ", ".join(f"{p.get('page', '?')[:3]}:{s}" for p, s in zip(picks, sources))
 
+    def json_receipt(self, step, entry, code):
+        p = self.existing(step, entry.get("path", f"{RECORD_DIR}/{step}.json"), f"{step} receipt")
+        if p is None:
+            return None
+        try:
+            if p.stat().st_size > 65536:
+                raise ValueError("receipt exceeds 64 KiB")
+            value = json.loads(p.read_text(encoding="utf-8"))
+            if not isinstance(value, dict):
+                raise ValueError("receipt must be a JSON object")
+            return value
+        except (ValueError, OSError) as exc:
+            self.find(code, step, f"invalid receipt: {exc}")
+            return None
+
+    @staticmethod
+    def text(value):
+        return isinstance(value, str) and bool(value.strip())
+
+    def bound_hash(self, step, receipt, field, target_step, code):
+        entry = (self.record.get("steps") or {}).get(target_step) or {}
+        suffix = "md" if target_step == "paragraph" else "json"
+        p = self.existing(step, entry.get("path", f"{RECORD_DIR}/{target_step}.{suffix}"), f"{target_step} hash target")
+        if p is not None:
+            digest = hashlib.sha256(p.read_bytes()).hexdigest()
+            if receipt.get(field) != digest:
+                self.find(code, step, f"{field} does not match current {target_step} bytes; reconsider and recheck dependent evidence")
+
+    def v_research(self, step, e):
+        r = self.json_receipt(step, e, "RESEARCH")
+        if r is None:
+            return "missing or invalid"
+        request = self.record.get("request")
+        if not self.text(request) or r.get("request") != request:
+            self.find("RESEARCH", step, "request must exactly match the nonempty top-level user request; refresh research when intent changes")
+        primary_action = (self.record.get("steps") or {}).get("primary_action", {}).get("value")
+        if not self.text(primary_action) or r.get("primary_action") != primary_action:
+            self.find("RESEARCH", step, "primary_action must match the current primary_action.value; reconsider direction when the action changes")
+        for key in RESEARCH_FIELDS:
+            item = r.get(key)
+            if not isinstance(item, dict) or not self.text(item.get("statement")):
+                self.find("RESEARCH", step, f"{key} needs a concrete statement")
+                continue
+            if item.get("basis") not in {"verified", "inferred", "unknown"} or not self.text(item.get("evidence")):
+                self.find("RESEARCH", step, f"{key} needs basis (verified/inferred/unknown) and evidence or reasoning")
+            elif item.get("basis") == "verified" and item["evidence"].strip().lower() in VAGUE_SOURCES:
+                self.find("RESEARCH", step, f"{key} claims verification without a source")
+        # A snapshot, not a second independently editable set of business facts.
+        if r.get("facts") != self.record.get("facts"):
+            self.find("RESEARCH", step, "facts must match the current sourced top-level facts; refresh the brief after factual changes")
+        unknowns = r.get("unknowns")
+        if not isinstance(unknowns, list):
+            self.find("RESEARCH", step, "unknowns must list question/handling objects (empty is allowed)")
+            unknowns = []
+        questions = []
+        for item in unknowns:
+            if not isinstance(item, dict) or not self.text(item.get("question")) or not self.text(item.get("handling")):
+                self.find("RESEARCH", step, "each unknown needs question and handling; do not turn missing facts into assertions")
+            else:
+                questions.append(item["question"])
+        for question in self.record.get("unknowns") or []:
+            if question not in questions:
+                self.find("RESEARCH", step, f"top-level unknown {question!r} has no handling in the brief")
+        return "research receipt checked; judgment not machine-graded"
+
+    def v_synthesis(self, step, e):
+        r = self.json_receipt(step, e, "SYNTHESIS")
+        if r is None:
+            return "missing or invalid"
+        self.bound_hash(step, r, "research_sha256", "research", "SYNTHESIS")
+        picks = (self.record.get("steps") or {}).get("gallery", {}).get("picks") or []
+        pages = [p.get("page") for p in picks if isinstance(p, dict)]
+        expected_evidence = []
+        for pick in picks:
+            if not isinstance(pick, dict):
+                continue
+            item = {"page": pick.get("page"), "source": pick.get("source")}
+            if pick.get("source") in {"raw", "mirror"}:
+                item["path"] = pick.get("path")
+                path = self.existing(step, pick.get("path"), "gallery evidence hash target")
+                item["sha256"] = hashlib.sha256(path.read_bytes()).hexdigest() if path is not None else None
+            elif pick.get("source") == "summary":
+                item.update(reason=pick.get("reason"), summary=pick.get("summary"))
+            expected_evidence.append(item)
+        actual_evidence = r.get("gallery_evidence")
+        if (not isinstance(actual_evidence, list) or
+                sorted(json.dumps(v, sort_keys=True) for v in actual_evidence) !=
+                sorted(json.dumps(v, sort_keys=True) for v in expected_evidence)):
+            self.find("SYNTHESIS", step, "gallery_evidence must match current pick provenance and exact raw SHA256 or summary/reason; re-read changed references")
+        transforms = r.get("transformations")
+        if not isinstance(transforms, list):
+            self.find("SYNTHESIS", step, "transformations must be a list")
+            transforms = []
+        seen = []
+        for item in transforms:
+            if not isinstance(item, dict):
+                self.find("SYNTHESIS", step, "each transformation must be an object")
+                continue
+            seen.append(item.get("page"))
+            for key in ("page", "principle", "business_fit", "adaptation", "rejected"):
+                if not self.text(item.get(key)):
+                    self.find("SYNTHESIS", step, f"transformation needs {key}; record an original adaptation, not a copied recipe")
+        if len(seen) != len(set(str(v) for v in seen)) or sorted(str(v) for v in seen) != sorted(str(v) for v in pages):
+            self.find("SYNTHESIS", step, "transformations must match each current gallery pick exactly once")
+        direction = r.get("direction")
+        for key in DIRECTION_FIELDS:
+            if not isinstance(direction, dict) or not self.text(direction.get(key)):
+                self.find("SYNTHESIS", step, f"one direction needs {key}; an explained static/no-image choice is valid")
+        return "reference and direction receipts checked; originality requires judgment"
+
     def v_paragraph(self, step, e):
         p = self.existing(step, e.get("path", f"{RECORD_DIR}/paragraph.md"), "paragraph file")
         if p is None:
             return "missing"
-        text = p.read_text(encoding="utf-8")
-        body = "\n".join(l for l in text.splitlines() if not l.lstrip().startswith("#"))
-        words = len(re.findall(r"\S+", body))
-        pages = int(self.record.get("pages", 1) or 1)
-        if pages == 1 and not 150 <= words <= 250:
-            self.find("PARAGRAPH", step, f"{words} words: one page needs one paragraph of 150 to 250 words")
-        if len(set(re.findall(r"#[0-9a-fA-F]{6}\b|#[0-9a-fA-F]{3}\b", body))) < 3:
-            self.find("PARAGRAPH", step, "fewer than three hex colours: every colour is a named thing with a hex and a job")
-        if not re.search(r"[\"“][^\"”]{2,}[\"”]", body):
-            self.find("PARAGRAPH", step, "no quoted name: open with the verb and the business's quoted name")
-        return f"{words} words"
+        try:
+            data = p.read_bytes()
+            if not data or len(data) > MAX_PROMPT_BYTES:
+                raise ValueError("prompt must be nonempty and at most 32 KiB (a transport bound, not a quality score)")
+            text = data.decode("utf-8")
+            body = "\n".join(l for l in text.splitlines() if not l.lstrip().startswith("#"))
+            if (sum(not c.isspace() for c in body) < 40 or not any(c.isalnum() for c in body)
+                    or any(ord(c) < 32 and c not in "\n\r\t" for c in body)):
+                raise ValueError("prompt needs readable text with at least 40 non-whitespace characters; this is a sanity floor, not a quality score")
+        except (ValueError, OSError) as exc:
+            self.find("PARAGRAPH", step, str(exc))
+            return "invalid"
+        return f"{len(body.split())} words; creative quality is not inferred from length/colours"
+
+    def v_critique(self, step, e):
+        r = self.json_receipt(step, e, "CRITIQUE")
+        if r is None:
+            return "missing or invalid"
+        self.bound_hash(step, r, "paragraph_sha256", "paragraph", "CRITIQUE")
+        self.bound_hash(step, r, "synthesis_sha256", "synthesis", "CRITIQUE")
+        paragraph_entry = (self.record.get("steps") or {}).get("paragraph") or {}
+        paragraph_path = self.path(paragraph_entry.get("path", f"{RECORD_DIR}/paragraph.md"))
+        try:
+            paragraph_text = paragraph_path.read_text(encoding="utf-8") if paragraph_path.is_file() else ""
+        except (ValueError, OSError):
+            paragraph_text = ""
+        checks = r.get("checks")
+        for key in PROMPT_CHECKS:
+            item = checks.get(key) if isinstance(checks, dict) else None
+            if not isinstance(item, dict) or item.get("result") not in CHECK_RESULTS or not self.text(item.get("evidence")):
+                self.find("CRITIQUE", step, f"{key} needs pass/fail/unverified and specific evidence")
+            else:
+                if item["result"] != "pass":
+                    self.find("CRITIQUE", step, f"{key} is {item['result']}; do not build from an unready prompt")
+                if not self.text(item.get("passage")) or item["passage"] not in paragraph_text:
+                    self.find("CRITIQUE", step, f"{key} needs an exact nonempty passage from the final prompt anchoring the observation")
+        revisions = r.get("revisions")
+        if type(revisions) is not int or revisions not in {0, 1}:
+            self.find("CRITIQUE", step, "revisions must be 0 or 1: one bounded correction, then report unresolved")
+        elif revisions == 1:
+            prior = self.existing(step, r.get("prior_paragraph_path"), "pre-correction prompt")
+            if not self.text(r.get("revision_note")):
+                self.find("CRITIQUE", step, "one correction needs a revision_note explaining the addressed issue")
+            if prior is not None and hashlib.sha256(prior.read_bytes()).hexdigest() == r.get("paragraph_sha256"):
+                self.find("CRITIQUE", step, "claimed correction has identical before/after bytes")
+        return "bounded critique receipt checked; not proof of aesthetic quality"
 
     def v_contract(self, step, e):
         p = self.existing(step, e.get("path", f"{RECORD_DIR}/bundle.md"), "builder bundle")
@@ -266,7 +420,6 @@ class Checker:
         pp = self.path(para)
         if pp.is_file():
             first = normalize(pp.read_text(encoding="utf-8"))
-            first = next((l for l in first.split("\n") if l and not l.startswith("#")), "")[:80]
             if first and first not in bundle:
                 self.find("CONTRACT", step, "the bundle does not contain the approved paragraph")
         return "contract intact" if not any(f.startswith("CONTRACT") for f in self.findings) else "changed"
@@ -349,7 +502,7 @@ class Checker:
             self.find("CONTRACT", step, "the delivered prompt does not contain the contract unchanged")
         para = self.path(self.record.get("steps", {}).get("paragraph", {}).get("path", f"{RECORD_DIR}/paragraph.md"))
         if para.is_file():
-            first = next((l for l in normalize(para.read_text(encoding="utf-8")).split("\n") if l and not l.startswith("#")), "")[:80]
+            first = normalize(para.read_text(encoding="utf-8"))
             if first and first not in delivered:
                 self.find("CONTRACT", step, "the delivered prompt does not contain the paragraph")
         return "delivered"
@@ -364,6 +517,10 @@ class Checker:
         if route not in ROUTES:
             self.find("JSON", "-", f"unknown route '{route}'")
             return
+        if route in {"preview", "client", "prompt-only"} and (
+                type(self.record.get("prompt_contract_version")) is not int
+                or self.record.get("prompt_contract_version") != 2):
+            self.find("CONTRACT_VERSION", "-", "design routes require prompt_contract_version 2; review and refresh evidence with the pinned checker, never auto-migrate old receipts")
         order = ROUTES[route]
         if through is not None:
             if through not in order:
@@ -394,6 +551,10 @@ class Checker:
                 self.find("NOTE", step, f"a '{status}' step needs a 'note' saying why")
             if status == "skipped":
                 self.find("SKIP", step, "a required step was skipped; do it, or finish as unresolved")
+            if through == "contract" and status != "done":
+                self.find("OPEN", step, f"prebuild requires done; {status} cannot authorize a build")
+            if step in {"research", "synthesis", "critique"} and status in {"unverified", "failed"}:
+                self.find("OPEN", step, f"{status} design evidence cannot satisfy the prebuild gate")
             detail = ""
             if status in {"done", "failed"}:
                 validator = validators.get(step) or getattr(self, f"v_{step}")
@@ -444,6 +605,9 @@ def template(route: str, project: Path) -> dict:
         extra = {
             "update": {"output": ""}, "primary_action": {"value": ""},
             "gallery": {"picks": [{"page": "", "role": "structure", "source": "raw", "path": f"{RECORD_DIR}/gallery/NNN-slug.txt"}]},
+            "research": {"path": f"{RECORD_DIR}/research.json"},
+            "synthesis": {"path": f"{RECORD_DIR}/synthesis.json"},
+            "critique": {"path": f"{RECORD_DIR}/critique.json"},
             "paragraph": {"path": f"{RECORD_DIR}/paragraph.md"}, "contract": {"path": f"{RECORD_DIR}/bundle.md"},
             "build": {"files": ["index.html"], "builder": ""}, "change": {"files": []},
             "first_pass": {"checks": {k: {"result": "", "evidence": ""} for k in FIRST_PASS}},
@@ -459,6 +623,7 @@ def template(route: str, project: Path) -> dict:
         steps[step] = entry
     return {
         "schema": 1, "route": route, "skill_version": version,
+        **({"prompt_contract_version": 2} if route in {"preview", "client", "prompt-only"} else {}),
         "created": _dt.datetime.now().isoformat(timespec="seconds"),
         "request": "", "pages": 1, "facts": [], "unknowns": [],
         "steps": steps, "defects": [], "final": {"status": "pending", "note": ""},
@@ -488,7 +653,13 @@ def main(argv: list[str] | None = None) -> int:
         print(f"run_check: wrote {record_path}\nChecklist for route '{args.route}':")
         for i, step in enumerate(ROUTES[args.route], 1):
             print(f"  {i:>2}. {step:<16} {STEP_HELP[step]}")
-        print("Fill each step as it finishes. Before building run: check --through contract. At the end run: check")
+        print("Fill each step as it finishes.")
+        if args.route in {"preview", "client"}:
+            print("Before building run: check --through contract. At the end run: check")
+        elif args.route == "prompt-only":
+            print("Do not build in this route. After saving delivery run: check (no --through contract).")
+        else:
+            print("At the end run: check")
         return 0
 
     try:

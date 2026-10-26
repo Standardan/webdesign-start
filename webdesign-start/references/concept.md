@@ -2,18 +2,18 @@
 
 **Load at:** client sites, when the idea is not yet clear. A preview does not need this file: the paragraph in `creative-direction.md` is where the idea gets decided, from the business's own facts and signals.
 
-A concept answers six questions, which become the first sentences of the paragraph:
+A concept answers six questions, which help decide the direction (not a fixed prompt order):
 
 | Part | Question |
 |---|---|
 | **Governing idea** | What single thing from the subject runs through everything (light leaving a lamp, a flour-dusted counter, a job-site estimate sheet)? |
 | **Artefact** | What *is* the page as an object (a feature article, a menu card, a drawing sheet, a booking ledger)? |
-| **Style anchor** | Which one language, tradition or material gives it a coherent look? Exactly one; two dilute each other. |
+| **Style anchor** | Which one language, tradition or material gives it a coherent look? Use a coherent language; do not mash references together without a reason. |
 | **Palette** | Which roles and values serve this subject, imagery and visitor, each traced to a business signal (`craft.md` §8)? |
 | **Hero** | What picture, made for this site, fills the first frame, and what does the visitor do there (`primary-action.md`, `hero.md`)? |
 | **Signature moment** | What will a customer remember and describe? |
 
-If you cannot fill all six, you do not have a concept yet. Use at least two particulars of this business (a place, a craft, a product, a habit). A concept that could belong to any business in its category is not finished.
+These are prompts for thought, not a required metaphor, signature object or item count. Ground the direction in consequential particulars of this business. A concept that could belong to any business in its category is not finished.
 
 ## Style anchors (vocabulary, not a menu)
 

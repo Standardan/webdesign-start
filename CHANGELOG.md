@@ -1,5 +1,14 @@
 # Changelog
 
+## 4.0.0 — 2026-10-26
+
+- Separate prompt-only author execution limits from eventual builder instructions; render QA applies when implementing, never to a prompt artifact. Route-aware initialization directs prompt-only delivery to the final check, not the preview/client contract gate.
+
+- Preserve the REA-inspired harness while requiring compact researched brief, transformed reference principles, one concrete direction and one bounded prebuild critique. Evidence hashes bind research, synthesis and final prompt; inferences and unknowns remain distinct from factual content.
+- Remove creative word/color/interaction/device quotas. The fixed Business Quality Contract clause 10 now permits useful repeated patterns within a coherent direction instead of demanding a new device in every section. Other clauses are unchanged. Preview final review remains objective-only; no additional customer build or new live craft gate is enabled.
+- Add cross-category prompt evaluation guidance, fixtures and explicit distinction between procedural passes, judged prompt quality and actual rendered fidelity.
+- Design records require `prompt_contract_version: 2`; old records need real new evidence, not fabricated migration. This is a major release because the required receipt fields and canonical contract are incompatible with v3.1 consumers. Pinned consumers (including semantic broker adapters) require separately tested contract/checker integration; publishing the source does not verify installation or runtime adoption.
+
 ## 3.1.0 — 2026-10-22
 
 Procedures leave receipts. Workflow addition, no gate removed: every request now opens a run record first, the build waits for a pre-build gate, and the work is finished only when the end gate is clean or honestly reported as unverified. Ideas adapted from the procedure harness in [morluto/rea](https://github.com/morluto/rea) (MIT); no code copied.

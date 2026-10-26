@@ -1,70 +1,59 @@
-# The Creative Direction Paragraph
+# From researched intent to a builder prompt
 
-**Load at:** Phase 2, when you write the paragraph. This file holds the method, the slots, two examples and the fixed Business Quality Contract.
+**Load at:** the prompt-authoring stage for preview, client and prompt-only routes. Read `research.md` first. This file holds creative synthesis, bounded critique, builder handoff and the fixed Business Quality Contract.
 
-Every page in the benchmark gallery came from one dense paragraph, followed by a quality block that was identical for all 100 pages (`gallery.md`). The paragraph carries all the variation; the fixed block carries the floor. This skill works the same way: get one paragraph about this business, attach the fixed contract, and build once.
+The gallery is a benchmark for decisions, not a word-count target. A strong prompt gives the builder a coherent idea with visible implementation consequences. Use `prompt-evidence.md` for the receipt field names. A completed record is evidence of a process, not proof of originality or beauty.
 
-## How the gallery prompts work (read the ones you picked, then write in the same shape)
+## Study the mechanism, not the surface
 
-Described in our own words; the prompts themselves are linked from `gallery.md` and are never copied into this skill or a client site.
+Read the complete selected gallery prompts (`gallery.md`). Ask how their subject determines the composition, materials, information order and useful interactions. A sketchbook's binding can explain navigation; a coffee selection can explain product controls. These are observations, not mandated metaphors. An ordinary, exceptionally composed photograph-led site is equally valid.
 
-- **One paragraph of 130 to 180 words, no fields, no bullets.** It opens with an imperative verb ("Design", "Build", "Create"), a quoted name, what kind of thing the page is, and one style anchor. The page is an artefact (a feature article, a specimen cabinet, a product film, a console), never "a website for X".
-- **The look is pinned with numbers.** A ground colour with its hex and what it is made of; two to five more colours, each a named thing with a hex and a job; type given as real font stacks that end in a generic family. Nothing is left for the model to average.
-- **The hero is a picture with parts.** It lists what is in the frame, how it is made (canvas, SVG, CSS, photographs) and what moves, in that order. It is never "a hero section".
-- **Sections are named by their device and what they show,** separated by semicolons: "a 24-hour line chart with a gradient fill and a hover tooltip". The word "features" never appears.
-- **Interactions are verbs with visible results,** usually two to four, written as what the visitor does and what changes ("click the orb to start a one-minute session with a progress ring"). One extra touch is named as the delight.
-- **The last sentence is the phone** (what stacks, what stays central) and often a restraint ("quiet, nothing gaudy").
-- **Voice:** imperative, concrete nouns, numbers and units, and every adjective attached to an object ("1px inner highlight", "soft drop shadow") instead of a mood ("beautiful, premium"). Mood words live in the shared block, not the paragraph.
-- **Real parameters make a page faithful.** The prompts for factual subjects carry the actual figures and conventions. For a business, that means its real name, services, place and offer, and nothing else.
-- **The shared block is the floor, not the idea.** The gallery's ten rules cover valid markup, system fonts, no horizontal scroll from 360px, no console errors, motion manners and reduced motion, pointer and keyboard input, honest sound, original copy and a high bar. Because it never changes, every word of the paragraph can go to what is unique. Our Business Quality Contract below does the same job for real businesses.
+For each reference, record a short **principle / business fit / transformation / rejection** in the synthesis receipt. Explain what changes for this audience and content. Reject an attractive device if its information model, assets or interaction would not work here. Do not splice a hero from one reference onto another reference's palette and a third's animation. The result must have a reason to belong together. Source text stays in research evidence, never copied into the skill or builder prompt.
 
-What does not transfer: the gallery's subjects are fictional and its scope is free. A business paragraph must carry the content a customer needs: what the business does, proof that is verified, where and when, how to contact or book. Take the craft of the prompts, not their subject or their art-piece rules.
+## Choose one direction
 
-## Write the business paragraph (150 to 250 words)
+Use the researched brief to make the decisions the builder would otherwise average:
 
-Inputs: the verified facts, the two or three gallery prompts you fetched, the primary action (`primary-action.md`) and the palette and type signals (`craft.md` §8–9). One paragraph, in this order:
+- **Governing idea:** what organizes this site's content and visual language, and why it helps this visitor make the primary decision. A clear information hierarchy can be the idea; no novelty object, metaphor or signature animation is compulsory.
+- **First frame:** describe the actual composition, focal subject, scale and spatial relationships. Specify the business identification and primary action, including the first phone screen. “Premium hero” is not a composition.
+- **Image strategy:** actual available assets or an honest feasible stand-in; subject, crop, role and fallback. Do not quietly turn missing photographs into procedural illustrations. Avoid claiming an image, font or license was verified when it was not.
+- **Type and palette:** identify roles and intentional relationships appropriate to the business. Specify values and deployable stacks where they remove ambiguity. Monochrome, restrained or vivid designs are all eligible; there is no color count or mandatory font pairing.
+- **Page progression:** what the visitor learns or does, and how the governing idea persists below the hero. Repetition can clarify a collection, price comparison or process; variation must serve content rather than a device quota.
+- **Behavior and mobile:** concrete actions and visible results only where useful, with feasible data and controls. Static is valid. Explain mobile recomposition, reading order, and the treatment of any nonessential motion, not merely “responsive.”
 
-1. **Verb, quoted name and tagline,** the artefact (what the page *is*), and exactly one style anchor chosen for this audience.
-2. **Ground and palette:** the ground as a material with a hex; each colour a named thing with a hex and a stated job, each traced to a signal from the business (its sign, trade materials, place, audience). Say what the accent is *only* used for.
-3. **Type:** display and text stacks that will actually render (system stacks, or a face you embed; `build-standards.md` check 1) and the treatment: scale, case, tracking, numerals.
-4. **Hero:** one specific picture and how it is made, what the headline says, and the **primary action** sitting fully inside the first 390×844 screen. Name its hero type from `hero.md` only if that helps.
-5. **Sections, each named by a different device (a work-order card, a menu board, a before/after slider, a map strip) and carrying real content:** what they do (services), verified proof (or none), where and when, how to book or contact. Write the form each content type takes; a plain list or table is a valid form.
-6. **Interactions as verbs with visible results,** two to four that make the page feel alive and serve the visitor. A selection changes what is shown, not just a highlight.
-7. **One delight,** optional and finished.
-8. **Phone sentence:** how the composition recomposes for a phone, keeping the hero idea intact.
+Keep alternatives as brief private reasoning only if a real ambiguity calls for them. Deliver one direction and build one preview. Missing facts do not license invented proof, prices, response times, booking systems or interactive data.
 
-For a multi-page site write a short site paragraph (name, artefact, anchor, palette, type, navigation) and one paragraph per page.
+## Write the final prompt
 
-Checklist before you build:
+Write original, direct prose: concrete nouns, relationships and behaviors rather than a list of mood adjectives. A dense paragraph often works; use a few short paragraphs when complexity needs them. There is no mandatory opening, quoted brand name, word range, section count, palette count, interaction count or delight. Include enough detail to make the important decisions non-optional, then remove repeated or low-value instructions. The schema retains the name `paragraph` for compatibility with existing artifact names, not to enforce one literal paragraph.
 
-- [ ] One paragraph, about 150 to 250 words, imperative voice, no field labels.
-- [ ] Quoted name and tagline; an artefact, not "a website"; one style anchor.
-- [ ] Every colour is a named thing with a hex and a job, traced to a business signal.
-- [ ] A hero that is a picture, with the primary action inside the first phone screen.
-- [ ] Each section named by a device plus the real content it holds. Nothing that needs a fact you do not have.
-- [ ] Two to four interactions as verbs with visible results; one delight; a phone sentence; every section a different device.
-- [ ] No claim the verified facts do not support (phone, hours, prices, reviews, years, awards, booking or payment methods).
+The final direction must be usable without its research notes. It carries the selected idea, decisive composition, type/image strategy, content progression, primary action, mobile behavior and limitations. Verified factual content is supplied separately in the builder bundle. Distinguish a creative choice from a claim about the business. Facts and user constraints always win over a reference.
+
+## One bounded prompt critique, before spending on a build
+
+Read the draft as a skeptical builder. Record specific evidence for these questions, not just ticks:
+
+- **Specificity:** after swapping the name, could this describe a different business without meaningful changes? Identify the decisions actually grounded in this brief; a name and hex codes alone are not specificity.
+- **Coherence:** do the first frame, later sections, imagery, type and behavior express one direction, rather than a collection of fashionable components?
+- **Reference transformation:** what did the references teach, and how was that lesson changed rather than copied?
+- **Feasibility:** can the selected assets, fonts, controls and data be delivered within the actual mode and budget? Are unknowns and fallbacks explicit? Does the handoff distinguish the current prompt author from the eventual builder, without contradictory build/render instructions?
+- **Fact fidelity:** do all business claims trace to supplied or checked sources, with inferences separated?
+- **Mobile:** is the important composition and primary decision specified for a phone, not merely stacked or shrunk?
+
+One critique pass may produce one targeted prompt revision. Preserve the original prompt and describe what changed. If a blocking issue remains, mark it unresolved rather than claim ready; do not run a tournament or iterate indefinitely. A new user requirement is a new decision, not a reason to conceal a failed critique. The final critique receipt is bound to the final prompt's SHA-256; editing the prompt invalidates it. A machine can verify evidence shape and freshness, not the truth of the critic's judgment. Independent sample evaluations must inspect the actual prompts and renders.
 
 ## The builder bundle
 
-The gallery was made by giving a fresh model exactly a paragraph plus the shared block. Do the same: hand a **fresh builder context** (a subagent, or a new session) only:
+Hand a fresh builder context only:
 
-1. the paragraph;
+1. the final creative direction;
 2. the Business Quality Contract below, unchanged;
-3. the verified facts, labelled as the only facts available;
-4. one build line: "Deliver one self-contained index.html" (or the project's stack, `build-standards.md`), and the asset and disclosure notes you decided.
+3. verified facts labelled as the only business facts available;
+4. one build line for the real stack and delivery mode, plus selected asset/disclosure notes and necessary unknowns/fallbacks.
 
-Do not load the skill's other references into the builder; they dilute the paragraph. Without a way to start a fresh context, build from the same bundle yourself and keep to it. Then run the one objective check (`review.md` "Preview mode").
+Keep raw searches, reference text, discarded concepts and critique deliberation outside this bundle. Save the exact bundle to `.webdesign-start/bundle.md` and record whether a fresh context actually received it. If the environment cannot isolate the builder, use the same bundle but report `self`; do not claim fresh-context equivalence. Respect the receiving tool's size limit by removing repetition, never silently truncating the contract or necessary facts.
 
-## Worked examples (original, fictional)
-
-**A roofing contractor (trades, quote-by-photo):**
-
-> Design "Northline Roofing — Straight Lines, Dry Houses", a fictional two-crew roofing company's site, made as a job-site estimate sheet in a plain, blueprint-adjacent graphic language. Ground: drafting-paper white #f4f1ea; palette: slate shingle #2f3a42 for type and the hero band, galvanized grey #9aa3a8 for rules, safety orange #e8590c used only for the quote button and focus rings, and ridge-cap copper #a65b34 for small marks. Type: a heavy grotesque (Helvetica Neue, Arial Nova, Arial, sans-serif) at 800 with tight tracking for the headline, 17px system sans for text, tabular numerals. Hero: the roof of a gabled house drawn in SVG as a clean elevation with dimension lines; the headline "Roofs that stay put." sits left, and a three-field quote strip (address, photo upload, send) sits under it, fully inside the first phone screen; the phone number is a plain tappable link in the header. Sections: what we do as four labelled drawings of a roof section (repair, re-roof, flashing, gutters) each with one honest line; service area as a simple list of towns on a ruled sheet; how a quote works as three numbered lines on the sheet; a contact block with the address and hours as supplied. Interactions: "Pick the roof" (tapping a drawing swaps the description and a typical-job note beside it); "Send photos" (the upload field previews thumbnails). Delight: the dimension lines draw in once on load. Mobile: the elevation fills the width above the quote strip, sections become a single ruled column. Plain and exact; no stock photos, no invented reviews.
-
-**A florist (online orders, fictional):**
-
-> Design "Larkspur & Lane — Flowers Cut This Morning", the site of a fictional two-person flower shop that takes most orders online for next-day and same-day delivery, as a contemporary editorial market stall in a warm tactile language. Ground: unbleached linen #f2ece0 with a faint weave; palette: bucket zinc #8d979a, stem green #3f5a3a, ink plum #2c1f2e and one accent, poppy #e04a2f, used only for the order control and the selected stem. Hero (a working tool): a photograph of that morning's buckets, shot overhead in soft window light, fills 70% of the frame; each stem variety is an arch-shaped cut-out you tap to add to a bouquet laid across the lower third, and the bouquet's price and the delivery cutoff ("Order by noon for today") update beside it; one line, "Cut at six.", sits in the quiet upper left of the photograph and the number lives in the footer. Sections: today's bouquets as four different-sized prints, each with a photograph, a price and an Add control; delivery as the day's map of streets the van reaches before noon; weddings and sympathy as two photograph doors that open a short form; the shop as one full-bleed photograph of the cooler with the hours set into it. Interactions: "Fill the bucket" (a tapped stem swaps the bouquet photograph for the closest arrangement); "Choose the vase" (changes the preview and the price). Type: a sharp high-contrast serif at 8vw for the one line, a plain grotesque at 17px elsewhere, tabular prices. Mobile: the photograph fills the screen with the stems as a swipe row and a sticky order bar. Warm, quick and unfussy.
+For multi-page work, keep one shared direction and concise page-specific instructions. Client approval checkpoints remain. Preview final review remains the objective pass in `review.md`; this prebuild critique does not authorize extra customer builds or change live craft-acceptance policy.
 
 ## The Business Quality Contract
 
@@ -90,9 +79,9 @@ BUSINESS QUALITY CONTRACT (applies to every page of this site)
 9. Self-contained. One index.html with inline CSS and JS and no external request that can fail, unless
    the project says otherwise. No console errors; storage access inside try/catch.
 10. Showcase grade. Premium finish: a deliberate palette and spacing, polished micro-interactions, a
-    beautiful first frame before any interaction, and delightful details throughout. Every section
-    is its own device; never repeat a small label over a big heading over cards down the page.
-    Visually impressive and bookmark-worthy: the best-looking site of any business in its town.
+    finished first frame before any interaction, and coherent details throughout. Composition,
+    imagery and typography serve this business and its visitors. Repeat useful patterns where they
+    aid understanding; do not substitute a generic section template or decorative effects for the idea.
     Copy written the way the owner talks (no lorem ipsum, no em dashes, no stock AI phrases); every
     control does what it says.
 ```
@@ -101,4 +90,8 @@ The build mode (`build-standards.md`) may add constraints. Full client sites add
 
 ## Prompt-only delivery
 
-When the user wants a prompt to take elsewhere, deliver the paragraph (or site and page paragraphs), the contract, the build line, and this review line: "Before finishing, render at 1440×900 and 390×844 and check every contract item against the page. Fix named defects; after two attempts at one defect, report it as unresolved." Put it in one fenced block so it copies cleanly, and save the same block to `.webdesign-start/prompt.md` for the run record.
+When the user wants a prompt to take elsewhere, the **current author stops after prompt preparation**: no implementation, screenshots or claimed render verification. This is an execution boundary for the author, not an instruction to put in the eventual builder's prompt. Keep process notes (including “do not build now,” updater limitations and research receipts) outside the copyable bundle.
+
+Deliver one build-ready bundle containing the creative direction (or site and page directions), contract, verified facts and necessary asset/fallback notes, and one build line addressed to the **eventual builder**. Include this conditional review line: "When implementing this prompt, before completing the build, render at 1440×900 and 390×844 and check every contract item against the page. Fix named defects; after two attempts at one defect, report it as unresolved. If rendering is unavailable, report that verification as unverified; do not claim it passed."
+
+Put the bundle in one fenced block so it copies cleanly, and save the same block to `.webdesign-start/prompt.md` for the run record. After saving delivery, run `run_check.py check` (no `--through contract`: prompt-only has no contract step). Outside that block, state that only a prompt was produced and no site was built or rendered. Report the actual final status: checker `clean` can describe an honestly recorded `unverified` run, not build permission or a verified render. A future builder must still respect the user's authorization and applicable prebuild/approval gates; delivery of a prompt is not permission for this author to start a build.

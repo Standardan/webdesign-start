@@ -2,3 +2,6 @@ webdesign-start-workspace/
 .claude/
 slop.md
 webdesign-start/references/exemplar-waivd.md
+
+__pycache__/
+*.pyc

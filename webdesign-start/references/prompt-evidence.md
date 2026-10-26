@@ -1,0 +1,41 @@
+# Prompt preparation receipts
+
+**Load when:** completing the `research`, `synthesis` and `critique` steps printed by `scripts/run_check.py init` for preview, client or prompt-only routes. These are compact artifacts in the user's project, not another creative recipe. Follow `research.md` and `creative-direction.md` for the judgment they record.
+
+The run record retains schema 1 and marks design routes with `prompt_contract_version: 2`. The new checker rejects stale design-route records. Existing small-change/audit routes do not acquire these steps. Do not fabricate or backfill evidence for an old run. A pinned consumer must upgrade its checker, contract and artifact permissions together after testing; an old v3.1 checker cannot establish this new contract. Version 4 source publication does not establish installation or adoption by pinned integrations.
+
+## Research
+
+Set the step's `path` to `.webdesign-start/research.json`. The JSON object has:
+
+- `request`: exact snapshot of the nonempty top-level `run.json` `request` (the user’s actual request); fill it when initializing.
+- `primary_action`: exact snapshot of `steps.primary_action.value`.
+- `facts`: exact snapshot of the run record's top-level sourced facts.
+- `audience`, `primary_decision`, `differentiation`, `asset_strategy`: each an object with `statement`, `basis` (`verified`, `inferred` or `unknown`) and `evidence` (concrete source or reasoning). An inference must not be sold as a verified claim. An unknown needs a handling strategy, not a guessed fact.
+- `unknowns`: a list of `{ "question": "...", "handling": "..." }` covering every run-record unknown. Empty is valid only if there are none.
+
+An evidence string is not a fact checker. Keep enough source detail to inspect the conclusion; do not put “researched” or “appropriate” in place of evidence. Use sources actually read, including a supplied brief when relevant. Category-level hypotheses are allowed and labelled; private user data must not leak into public examples.
+
+## Synthesis
+
+Set `path` to `.webdesign-start/synthesis.json`:
+
+- `research_sha256`: SHA-256 of the raw UTF-8 research file bytes.
+- `gallery_evidence`: one exact evidence snapshot per current pick. For raw/mirror sources: `{page, source, path, sha256}` using the full raw file bytes. For summary fallback: `{page, source: "summary", reason, summary}` matching the recorded pick and exact summary used. Content or provenance changes invalidate synthesis even if the page ID is unchanged.
+- `transformations`: one object for each selected gallery page, with matching `page` ID plus `principle`, `business_fit`, `adaptation`, `rejected`. Explain actual decisions, not copied prompt text.
+- `direction`: `idea`, `first_frame`, `typography`, `imagery`, `sequence`, `interaction`, `mobile`. All are decisions, not mandatory effects. “Static; the only control is the verified inquiry link because ...” is a valid interaction decision. “No image; the provided data itself supplies the focal hierarchy ...” can be a valid imagery decision.
+
+These keys make evidence reviewable; they are not headings or a fixed sentence order for the final prompt.
+
+## Critique
+
+Set `path` to `.webdesign-start/critique.json`:
+
+- `paragraph_sha256`: raw-byte SHA-256 of the final `.webdesign-start/paragraph.md`.
+- `synthesis_sha256`: raw-byte SHA-256 of the synthesis file.
+- `checks`: `specificity`, `coherence`, `reference_transformation`, `asset_feasibility`, `mobile`, `factual_fidelity`; each `{ "result": "pass|fail|unverified", "passage": "exact passage in the final prompt", "evidence": "specific observation and reason" }`.
+- `revisions`: 0 or 1. If 1, add `prior_paragraph_path` to the saved original prompt and `revision_note` explaining the targeted change. Original and final must differ. Preserve unresolved findings; do not relabel fail/unverified as pass to clear the gate.
+
+Use one critique pass and at most one targeted revision; inspect the revised part before recording its final judgment. Any change to the final prompt or upstream evidence invalidates dependent hashes. Do not claim a new independent review if the same author performed it.
+
+Set a step `done` only once its evidence exists. Every required prebuild step must be `done`; failed or unverified evidence, including updater/reference prerequisites, cannot authorize a build. Prompt-only evaluation may still deliver the researched direction while honestly reporting the overall run unverified. The prompt file has a 40 non-whitespace-character sanity floor and 32 KiB transport ceiling, neither a creative word quota nor proof of quality. `clean` verifies completeness, freshness and recorded outcomes, not creative excellence or actual rendered results. The prompt-quality evaluation rubric belongs to repository tests, not to an automatic beauty certificate.

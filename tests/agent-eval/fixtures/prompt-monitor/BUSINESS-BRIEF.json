@@ -1,0 +1,20 @@
+{
+  "id": "monitor",
+  "request": "Write a build prompt for the fictional Relay Watch dashboard that helps a small team understand job failures; do not build it.",
+  "category": "application",
+  "facts": [
+    "Relay Watch is fictional.",
+    "Users inspect queued, running, completed and failed jobs.",
+    "A supplied fixture contains synthetic job IDs, timestamps and statuses only."
+  ],
+  "assets": [
+    "Structured synthetic data, no brand photography."
+  ],
+  "unknowns": [
+    "Retry permissions and backend actions are unspecified."
+  ],
+  "constraints": [
+    "Do not imply a control executes real retries.",
+    "Status must not rely on color alone; preserve dense information when useful."
+  ]
+}
