@@ -49,7 +49,8 @@ Hand a fresh builder context only:
 1. the final creative direction;
 2. the Business Quality Contract below, unchanged;
 3. verified facts labelled as the only business facts available;
-4. one build line for the real stack and delivery mode, plus selected asset/disclosure notes and necessary unknowns/fallbacks.
+4. one build line for the real stack and delivery mode, plus selected asset/disclosure notes and necessary unknowns/fallbacks;
+5. for preview/client builds, the exact short implementation appendix from `component-sourcing.md`: selected BoardUI source/usage/license paths or native rationale, dependency/theme wiring, compile command and output directory. Multi-file source with compiled static output is permitted. The build line explicitly selects project mode under clause 9 below; the fixed contract stays unchanged.
 
 Keep raw searches, reference text, discarded concepts and critique deliberation outside this bundle. Save the exact bundle to `.webdesign-start/bundle.md` and record whether a fresh context actually received it. If the environment cannot isolate the builder, use the same bundle but report `self`; do not claim fresh-context equivalence. Respect the receiving tool's size limit by removing repetition, never silently truncating the contract or necessary facts.
 

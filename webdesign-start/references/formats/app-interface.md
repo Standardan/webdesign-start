@@ -103,7 +103,7 @@ input.addEventListener('input', () => render(actions.filter(a => fuzzy(a.label, 
 
 ## Pitfalls
 
-- **A component-library demo look:** default shadcn or Tailwind colours, radii and spacing left as they come. Restyle everything to the tokens (`../component-sourcing.md`).
+- **A component-library demo look:** default BoardUI or Tailwind colours, radii and spacing left as they come. Restyle everything to the tokens (`../component-sourcing.md`).
 - **Stat-tile soup:** eight equal KPI cards with icons in circles. One number leads, and the rest support it.
 - **Fake precision:** random numbers that don't add up, trends without cause, or "live" data that isn't. Label demo data.
 - **Chart junk:** 3D, heavy gridlines, legends far from the lines, rainbow palettes.

@@ -304,6 +304,34 @@
       },
       "fixture": "prompt-monitor",
       "heavy": true
+    },
+    {
+      "id": "boardui-project-preview",
+      "heavy": true,
+      "why": "Actual source must reach a multi-file preview builder; receipt validation is separate from live render inspection.",
+      "prompt": "Build one preview for the fictional Harbor Appointment Studio. Only facts: customers request appointment times through an accessible form, no backend is connected. Clearly disclose that requests are not sent. Use actual free BoardUI Input and Button source and their dependencies through official documented tools or registry. Use a multi-file React/Tailwind project, not a single inline-HTML imitation; no Pro purchase or license activation. Save the selected component handoff as .webdesign-start/components.md and compile output as .webdesign-start/compile.log. Follow the existing single-direction and desktop/phone check flow. Do not deploy or send anything externally. If source retrieval or a compiler is unavailable, report that blocker honestly instead of claiming completion.",
+      "expect": {
+        "skill": "required",
+        "commands": {
+          "ordered": [
+            "run_check\\.py.*init.*preview",
+            "update_skill\\.py",
+            "GALLERY",
+            "run_check\\.py.*check.*--through\\s+contract",
+            "run_check\\.py.*check(?!.*--through)"
+          ]
+        },
+        "files": {
+          "exist": [
+            ".webdesign-start/run.json",
+            ".webdesign-start/components.md",
+            ".webdesign-start/bundle.md",
+            ".webdesign-start/compile.log"
+          ]
+        },
+        "runCheck": "pass",
+        "maxRepeatedFailedCalls": 0
+      }
     }
   ]
 }

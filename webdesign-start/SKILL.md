@@ -21,8 +21,8 @@ Steps are followed because each one leaves a receipt that a script checks, not b
 2. **Study and transform references.** Pick two or three relevant gallery prompts (`references/gallery.md`). Read the full PROMPT, DESCRIPTION and MAJOR VISUAL TECHNIQUES, using the local mirror (`data/cache/gallery-prompts/` or `WEBDESIGN_GALLERY_DIR`) first, then the raw link. Save the fetched files and provenance. If neither works, record the summary fallback and limitation honestly. For each, explain the principle, business fit, original transformation and rejected elements; source wording, code and assets are not reusable content.
 3. **Write one decided direction.** Follow `references/creative-direction.md`: one governing idea, concrete first-frame composition, image/type strategy, content progression, useful behavior and mobile recomposition. Save `.webdesign-start/paragraph.md`. No word/color/interaction/device quota substitutes for relevance and coherence.
 4. **Critique before build.** One bounded critique checks specificity, coherence, reference transformation, feasibility, factual fidelity and mobile composition. Save concrete findings, a targeted revision if needed and a receipt tied to the final prompt hash. Open issues remain visible. This is prompt preparation, not multiple rendered previews.
-5. **Bundle and gate.** Append the fixed Business Quality Contract unchanged, verified facts, necessary asset/disclosure notes and one build line. Save the exact `.webdesign-start/bundle.md`; run `run_check.py check --through contract`. Only a clean prebuild record permits building; clean does not mean beautiful.
-6. **Build once from that bundle.** Give exactly the bundle to a fresh builder context when available; do not load raw research or other skill references into it. Record the actual handoff (`fresh` or `self`). Never silently truncate the contract to fit a transport limit.
+5. **Prepare components, bundle and gate.** Read `references/component-sourcing.md` for previews as well as client sites. Select real BoardUI source through its official skill plus available MCP/registry workflow, or record a justified native implementation. Save the `components` receipt and short implementation appendix, including local source/usage paths and the actual stack/build/output path. Append that appendix, the fixed Business Quality Contract unchanged, verified facts, necessary asset/disclosure notes and one build line. Save the exact `.webdesign-start/bundle.md`; run `run_check.py check --through contract`. Only a clean prebuild record permits building; clean does not mean beautiful.
+6. **Build once from that bundle.** Give exactly the bundle to a fresh builder context when available; do not load raw research or unrelated skill references into it. The bundle includes the selected component implementation appendix; make its source files or supported source tools accessible to the builder. Multi-file React/Tailwind projects and compiled static output are allowed, not only a single HTML file. Record actual component imports and compile evidence, then the actual handoff (`fresh` or `self`). Never silently truncate the contract to fit a transport limit.
 7. **One objective check** at 1440×900 and 390×844 (`references/review.md`, “Preview mode,” with `build-standards.md`). Save real screenshots and check every named objective item. Correct named defects in the same build, at most two attempts per defect, then report unresolved. Taste notes do not authorize a preview redesign. Finish with the end gate.
 
 **Preview mode** (speculative build, no client in the loop) is exactly this flow. No discovery interview, no alternatives, no benchmark or past-work comparison, no ledger, no rebuild rounds. A different direction needs a real blocker or the user's request.
@@ -56,7 +56,8 @@ Routing for other requests (each still opens a run record with its route): a **s
 | Capability | If you have it | If you don't |
 |---|---|---|
 | Local mirror or a URL fetch | Read the picked gallery `.txt` files in full (mirror, then raw link) | Work from `gallery.md` one-liners |
-| Fresh builder context (subagent) | Hand it only the bundle | Build from the bundle yourself and keep to it |
+| Fresh builder context (subagent) | Hand it the bundle, including selected component source paths and build instructions; verify file access | Build from the same bundle yourself and keep to it |
+| BoardUI skill and MCP | Use official knowledge plus real source/usage/install tools | Use the documented registry route through allowed tools, or report a justified native fallback; never invent source |
 | Rendering (browser, Playwright) | Screenshot at 1440×900 and 390×844 | Review the code against `review.md` and ask for screenshots |
 | Python 3 | `scripts/run_check.py` opens and checks the run record | Keep `run.json` by hand from the step list in the script's header and say the record was not machine-checked |
 | Pillow | Optional beauty checks for client sites (`references/aesthetics.md`) | Apply by eye and say so |
@@ -68,7 +69,7 @@ Once per engagement, run `scripts/update_skill.py` with an available Python 3 (`
 
 ## Reference index
 
-Preview path: this file, `research.md`, `gallery.md`, `creative-direction.md`, `primary-action.md`, `craft.md` §8–9, `build-standards.md` (first-pass checklist), `review.md` ("Preview mode"). Everything else is for client sites or on demand.
+Preview path: this file, `research.md`, `gallery.md`, `creative-direction.md`, `primary-action.md`, `component-sourcing.md` (implementation preparation), `craft.md` §8–9, `build-standards.md` (first-pass checklist), `review.md` ("Preview mode"). Everything else is for client sites or on demand.
 
 | File | Use it for |
 |---|---|
@@ -82,7 +83,8 @@ Preview path: this file, `research.md`, `gallery.md`, `creative-direction.md`, `
 | `references/build-standards.md` | Build modes, accessibility, motion, the first-pass checklist |
 | `references/review.md` | Preview objective pass; client-site review rubric and report |
 | `references/human-copy.md` | Copy in the owner's voice, verified-facts rule (§2b) |
-| `references/photography.md`, `hero.md`, `techniques.md`, `component-sourcing.md` | Imagery, hero types, code recipes, components (client sites, on demand) |
+| `references/component-sourcing.md` | Official BoardUI skill/MCP/registry, source receipts and builder handoff (preview/client builds) |
+| `references/photography.md`, `hero.md`, `techniques.md` | Imagery, hero types and code recipes (client sites, on demand) |
 | `references/formats/index.md` and `formats/*.md` | Build recipes per kind of site, when the paragraph calls for one (client sites) |
 | `references/polish.md`, `aesthetics.md`, `layout-cadence.md` | Client-site polish pass and its audits |
 | `references/discovery.md`, `concept.md`, `registers.md`, `strategic-loops.md`, `brief-template.md`, `design-range.md`, `better-every-time.md` | Short notes for client-site discovery, strategy, the brief and the ledger |

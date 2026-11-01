@@ -24,6 +24,7 @@ import json
 import re
 import struct
 import sys
+from urllib.parse import unquote, urlsplit
 from pathlib import Path
 
 SKILL_DIR = Path(__file__).resolve().parent.parent
@@ -31,9 +32,9 @@ RECORD_DIR = ".webdesign-start"
 RECORD_NAME = "run.json"
 
 ROUTES: dict[str, list[str]] = {
-    "preview": ["update", "facts", "primary_action", "research", "gallery", "synthesis", "paragraph", "critique", "contract",
+    "preview": ["update", "facts", "primary_action", "research", "gallery", "synthesis", "paragraph", "critique", "components", "contract",
                 "build", "first_pass", "objective_check"],
-    "client": ["update", "discovery", "facts", "primary_action", "research", "gallery", "synthesis", "paragraph", "critique", "contract",
+    "client": ["update", "discovery", "facts", "primary_action", "research", "gallery", "synthesis", "paragraph", "critique", "components", "contract",
                "approval", "first_frame", "build", "polish", "review", "ledger"],
     "small-change": ["update", "read_context", "change", "review_slice"],
     "audit": ["update", "audit_findings"],
@@ -50,6 +51,7 @@ STEP_HELP = {
     "critique": "save critique.json: final prompt/synthesis hashes and one bounded evidence-backed critique; non-pass stays open",
     "gallery": "2-3 'picks'; save each fetched prompt text to a file and give its 'path'",
     "paragraph": "write the paragraph to 'path' (default .webdesign-start/paragraph.md)",
+    "components": "record BoardUI source receipts or a reasoned native choice; hash the implementation appendix included in the bundle",
     "contract": "write the builder bundle (paragraph + unchanged contract + facts + build line) to 'path'",
     "approval": "the user's approval in their own words, in 'quote'",
     "first_frame": "'screenshots' of the first frame, and the user's 'quote' or 'waived': true",
@@ -81,6 +83,21 @@ STATUSES = {"pending", "done", "skipped", "unverified", "failed"}
 CHECK_RESULTS = {"pass", "fail", "unverified"}
 VAGUE_SOURCES = {"", "assumed", "assumption", "guess", "guessed", "unknown", "typical", "likely", "inferred"}
 SCALES = (1.0, 1.25, 1.5, 1.75, 2.0, 2.5, 3.0)
+
+
+COMPONENT_SOURCE_FIELDS = ("name", "source_url", "revision", "source_path", "source_sha256", "license_path", "usage_path")
+
+
+def implementation_payload(entry: dict) -> dict:
+    """Exact machine-readable descriptor handed to the builder, not just a receipt."""
+    payload = {"mode": entry.get("mode"), "stack": entry.get("stack")}
+    if entry.get("mode") == "native":
+        payload["reason"] = entry.get("reason")
+    else:
+        sources = entry.get("sources")
+        payload["sources"] = [{key: item.get(key) for key in COMPONENT_SOURCE_FIELDS}
+                              for item in sources if isinstance(item, dict)] if isinstance(sources, list) else []
+    return payload
 
 
 def canonical_contract() -> str:
@@ -409,6 +426,122 @@ class Checker:
                 self.find("CRITIQUE", step, "claimed correction has identical before/after bytes")
         return "bounded critique receipt checked; not proof of aesthetic quality"
 
+    def component_file(self, step, value, expected=None):
+        """Hash receipt files inside the project; never follow a receipt outside it."""
+        if not isinstance(value, str) or not value.strip():
+            self.find("COMPONENTS", step, "receipt path is missing")
+            return None
+        p = self.path(value)
+        if not p.resolve().is_relative_to(self.project.resolve()) or not p.is_file():
+            self.find("COMPONENTS", step, f"receipt file is missing or outside project: {value}")
+            return None
+        if not p.stat().st_size:
+            self.find("COMPONENTS", step, f"receipt file is empty: {value}")
+        if expected is not None and (not isinstance(expected, str)
+                or not re.fullmatch(r"[0-9a-f]{64}", expected)
+                or hashlib.sha256(p.read_bytes()).hexdigest() != expected):
+            self.find("COMPONENTS", step, f"stale or missing SHA-256: {value}")
+        return p
+
+    @staticmethod
+    def official_component_url(value):
+        if not isinstance(value, str):
+            return False
+        try:
+            u = urlsplit(value)
+            if u.scheme != "https" or u.username or u.password or u.port not in (None, 443):
+                return False
+            if any(part in {".", ".."} for part in unquote(u.path).split("/")) or "\\" in unquote(u.path):
+                return False
+            if u.hostname in {"boardui.com", "www.boardui.com"}:
+                return bool(u.path and u.path != "/")
+            return (u.hostname in {"github.com", "raw.githubusercontent.com"}
+                    and u.path.startswith("/BoardUI/boardui/"))
+        except ValueError:
+            return False
+
+    def v_components(self, step, e):
+        appendix = self.component_file(step, e.get("path"), e.get("sha256") or "")
+        if appendix is not None:
+            blocks = re.findall(r"^```implementation\n(.*?)^```[ \t]*$",
+                                appendix.read_text(encoding="utf-8", errors="replace"), re.M | re.S)
+            try:
+                if len(blocks) != 1 or json.loads(blocks[0]) != implementation_payload(e):
+                    raise ValueError("descriptor differs from receipt")
+            except (ValueError, TypeError):
+                self.find("COMPONENTS", step, "appendix needs one implementation JSON block matching mode, stack and source descriptors or native reason")
+        if not self.text(e.get("stack")):
+            self.find("COMPONENTS", step, "record the actual stack and output mode")
+        mode = e.get("mode")
+        if mode == "native":
+            if not self.text(e.get("reason")):
+                self.find("COMPONENTS", step, "native mode requires a concrete reason, not a BoardUI claim")
+            if e.get("sources"):
+                self.find("COMPONENTS", step, "native mode cannot claim BoardUI source integration")
+            return "native choice recorded; no BoardUI integration claimed"
+        if mode != "boardui":
+            self.find("COMPONENTS", step, "mode must be boardui or native")
+            return "invalid mode"
+        sources = e.get("sources")
+        if not isinstance(sources, list) or not sources:
+            self.find("COMPONENTS", step, "BoardUI mode needs nonempty source receipts")
+            return "missing source receipts"
+        names = set()
+        for source in sources:
+            if not isinstance(source, dict):
+                self.find("COMPONENTS", step, "each source receipt must be an object")
+                continue
+            name = source.get("name")
+            if not self.text(name) or name in names:
+                self.find("COMPONENTS", step, "source names must be nonempty and unique")
+            if isinstance(name, str):
+                names.add(name)
+            if not self.official_component_url(source.get("source_url")):
+                self.find("COMPONENTS", step, "source_url must identify an official BoardUI source")
+            revision = source.get("revision")
+            if not isinstance(revision, str) or not (re.fullmatch(r"[0-9a-f]{40}", revision)
+                    or revision == "sha256:" + str(source.get("source_sha256") or "")
+                    and re.fullmatch(r"sha256:[0-9a-f]{64}", revision)):
+                self.find("COMPONENTS", step, "revision must be an immutable commit SHA or the source SHA-256 digest")
+            self.component_file(step, source.get("source_path"), source.get("source_sha256") or "")
+            self.component_file(step, source.get("license_path"))
+            self.component_file(step, source.get("usage_path"))
+        return "source receipts checked; not proof of runtime integration"
+
+    def component_build(self, step, e):
+        components = self.record.get("steps", {}).get("components", {})
+        if not isinstance(components, dict) or components.get("mode") != "boardui":
+            return
+        sources = components.get("sources")
+        sources = sources if isinstance(sources, list) else []
+        by_name = {s["name"]: s for s in sources if isinstance(s, dict) and isinstance(s.get("name"), str)}
+        used = e.get("used_components")
+        if not isinstance(used, list) or not used:
+            self.find("COMPONENTS", step, "BoardUI build needs used_components evidence")
+            used = []
+        seen = set()
+        for item in used:
+            if not isinstance(item, dict) or not isinstance(item.get("name"), str):
+                self.find("COMPONENTS", step, "used_components entries need a source name")
+                continue
+            name = item["name"]
+            if name not in by_name or name in seen:
+                self.find("COMPONENTS", step, "used component must match one unique source receipt")
+            seen.add(name)
+            p = self.component_file(step, item.get("path"), item.get("sha256") or "")
+            source_path = by_name.get(name, {}).get("source_path")
+            if p is not None and isinstance(source_path, str) and p.resolve() == self.path(source_path).resolve():
+                self.find("COMPONENTS", step, "keep upstream source snapshot separate from integrated file")
+        if seen != set(by_name):
+            self.find("COMPONENTS", step, "every selected source needs integrated-file evidence")
+        compile_result = e.get("compile")
+        if not isinstance(compile_result, dict):
+            self.find("COMPONENTS", step, "BoardUI build needs a compile receipt")
+            return
+        if compile_result.get("status") != "pass" or not self.text(compile_result.get("command")):
+            self.find("COMPONENTS", step, "compile receipt needs the command and pass status")
+        self.component_file(step, compile_result.get("output_path"))
+
     def v_contract(self, step, e):
         p = self.existing(step, e.get("path", f"{RECORD_DIR}/bundle.md"), "builder bundle")
         if p is None:
@@ -422,6 +555,13 @@ class Checker:
             first = normalize(pp.read_text(encoding="utf-8"))
             if first and first not in bundle:
                 self.find("CONTRACT", step, "the bundle does not contain the approved paragraph")
+        components = self.record.get("steps", {}).get("components")
+        if isinstance(components, dict):
+            appendix = self.component_file(step, components.get("path"), components.get("sha256") or "")
+            if appendix is not None:
+                text = normalize(appendix.read_text(encoding="utf-8", errors="replace"))
+                if not text or text not in bundle:
+                    self.find("COMPONENTS", step, "builder bundle omits or changes the implementation appendix")
         return "contract intact" if not any(f.startswith("CONTRACT") for f in self.findings) else "changed"
 
     def v_files(self, step, e):
@@ -432,6 +572,8 @@ class Checker:
             self.existing(step, f, "built file")
         if step == "build" and e.get("builder") not in {"fresh", "self"}:
             self.find("BUILD", step, "'builder' must be fresh (a new context got only the bundle) or self")
+        if step == "build":
+            self.component_build(step, e)
         return f"{len(files)} file(s), builder={e.get('builder', '-')}" if step == "build" else f"{len(files)} file(s)"
 
     def v_first_pass(self, step, e):
@@ -521,6 +663,9 @@ class Checker:
                 type(self.record.get("prompt_contract_version")) is not int
                 or self.record.get("prompt_contract_version") != 2):
             self.find("CONTRACT_VERSION", "-", "design routes require prompt_contract_version 2; review and refresh evidence with the pinned checker, never auto-migrate old receipts")
+        if route in {"preview", "client"} and (type(self.record.get("component_handoff_version")) is not int
+                or self.record.get("component_handoff_version") != 1):
+            self.find("COMPONENTS", "-", "build routes require component_handoff_version 1; refresh real evidence, never auto-migrate receipts")
         order = ROUTES[route]
         if through is not None:
             if through not in order:
@@ -609,6 +754,7 @@ def template(route: str, project: Path) -> dict:
             "synthesis": {"path": f"{RECORD_DIR}/synthesis.json"},
             "critique": {"path": f"{RECORD_DIR}/critique.json"},
             "paragraph": {"path": f"{RECORD_DIR}/paragraph.md"}, "contract": {"path": f"{RECORD_DIR}/bundle.md"},
+            "components": {"mode": "", "stack": "", "path": f"{RECORD_DIR}/components.md", "sha256": "", "sources": []},
             "build": {"files": ["index.html"], "builder": ""}, "change": {"files": []},
             "first_pass": {"checks": {k: {"result": "", "evidence": ""} for k in FIRST_PASS}},
             "objective_check": {"screenshots": [{"path": "", "viewport": "1440x900"}, {"path": "", "viewport": "390x844"}],
@@ -624,6 +770,7 @@ def template(route: str, project: Path) -> dict:
     return {
         "schema": 1, "route": route, "skill_version": version,
         **({"prompt_contract_version": 2} if route in {"preview", "client", "prompt-only"} else {}),
+        **({"component_handoff_version": 1} if route in {"preview", "client"} else {}),
         "created": _dt.datetime.now().isoformat(timespec="seconds"),
         "request": "", "pages": 1, "facts": [], "unknowns": [],
         "steps": steps, "defects": [], "final": {"status": "pending", "note": ""},

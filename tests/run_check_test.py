@@ -108,6 +108,13 @@ def good_run(project: Path) -> dict:
     for key in ("research", "synthesis", "critique"):
         s[key]["status"] = "done"
     s["paragraph"].update(status="done")
+    s["components"].update(status="done", mode="native", stack="HTML/CSS static",
+                           reason="This fixture contains only text and a native link; React adds no benefit.")
+    appendix = "IMPLEMENTATION\n```implementation\n" + json.dumps(run_check.implementation_payload(s["components"])) + "\n```"
+    (d / "components.md").write_text(appendix, encoding="utf-8")
+    with (d / "bundle.md").open("a", encoding="utf-8") as stream:
+        stream.write("\n" + appendix + "\n")
+    s["components"]["sha256"] = hashlib.sha256(appendix.encode()).hexdigest()
     s["contract"].update(status="done")
     s["build"].update(status="done", builder="fresh")
     for k in run_check.FIRST_PASS:

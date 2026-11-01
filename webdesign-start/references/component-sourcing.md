@@ -1,45 +1,46 @@
-# Components: reference-led craft
+# Components: real BoardUI source, not lookalikes
 
-**Load at:** Phase 3 when selecting components, Phases 4–5 when implementing one, or a focused control/interaction improvement. Read only the documentation/source needed for the selected component, never ingest whole repositories or every catalog. Do not install dependencies for a prompt-only or audit-only task.
+**Load at:** preview/client implementation preparation, before the contract gate; or when a focused change needs a component. Prompt-only and audit-only requests do not install software or copy component source. This replaces the former multi-library component shortlist. The gallery remains the art-direction reference, not component code.
 
-The reference supplies the art direction; selected components supply dependable, elegant execution. Choose **one business-appropriate direction and build one preview**. A beautiful button, well-designed loading bar or accessible dialog can support any suitable reference. No library, effect, animation, glass surface, bento layout or component count is mandatory. Simple native HTML/CSS may be the best choice.
+## Connect through the official workflow
 
-## Research shortlist, not a prescribed stack
+Verified against official documentation on **2026-11-01**. Follow the current [agent skill](https://www.boardui.com/skill), [MCP guide](https://www.boardui.com/mcp), [installation guide](https://www.boardui.com/installation) and [agent entry point](https://www.boardui.com/llms.txt), not a third-party clone.
 
-Observed on official GitHub pages **2026-10-10**; stars are approximate snapshots and change. They are discovery signals, not proof of quality, security, accessibility or a suitable license. Verify the selected version and exact component before adoption.
+- **Knowledge:** install BoardUI's official skill with `npx boardui@latest skill` in an authorized project, or the MCP `install_skill` tool. The official skill covers discovery, tokens and composition; it does not itself fetch components. For Codex, select the documented client/path option deliberately: a global installation is not permission to modify the user's home directory.
+- **Execution:** the preferred official server is local stdio, `npx -y boardui@latest mcp`. Register it using the current client's setup instructions. Reopen the agent session after installation; a connected label is not evidence that its tools bound. Confirm tools actually exist before planning around them. Do not change MCP settings or permission policies without authority.
+- Use `get_started`, `list_components`, `get_component`, `get_usage_examples` and `get_theme` to inspect the selected free items. Initialize the destination with `init_boardui`, then use `install_components`; pass the same exact destination `projectDir` throughout. Preserve existing project instructions when installing BoardUI rules.
+- **Constrained agents:** the official agent entry point also documents read-only HTTP MCP and plain registry HTTP: `https://www.boardui.com/r/registry.json` and `https://www.boardui.com/r/{name}.json`. A broker may expose these through a narrowly scoped byte-preserving fetch/import tool. Preserve returned source exactly before adapting it; do not transcribe source from a search snippet, rendered HTML or screenshot. Resolve `registryDependencies` and declared npm dependencies, not only the top-level file.
+- If neither official route is available, record the blocker. An authorized native implementation is valid, but is not BoardUI. Never invent a component API, silently reproduce a premium component, or claim an installation happened because documentation was read.
 
-| Repository | Stars at review | Useful role and stack | License boundary to verify |
-|---|---:|---|---|
-| [shadcn/ui](https://github.com/shadcn-ui/ui) | ~125.3k | React/Tailwind component source: buttons, forms, dialogs, progress, spinner/skeleton. Current variants may use different accessible foundations; inspect the chosen implementation. | MIT core; preserve notices and inspect dependencies. |
-| [daisyUI](https://github.com/saadeghi/daisyui) | ~42.6k | Framework-agnostic Tailwind/CSS; static-friendly buttons, loading, progress and controls. | MIT core; check separately purchased assets. |
-| [Magic UI](https://github.com/magicuidesign/magicui) | ~22.6k | React/Tailwind/Motion; selective polished CTAs, progress and microinteractions. | MIT core; Pro blocks/templates have separate terms. |
-| [Motion](https://github.com/motiondivision/motion) | ~33.9k | JS/React/Vue animation engine for purposeful transitions and feedback; not a component library. | MIT core; Motion+ examples/APIs have separate terms. |
-| [Radix Primitives](https://github.com/radix-ui/primitives) | ~19.4k | Unstyled React behavior foundations for freely art-directed dialogs, menus and progress. | MIT core; do not discard keyboard/focus behavior when styling. |
-| [Headless UI](https://github.com/tailwindlabs/headlessui) | ~28.8k | Unstyled React/Vue menus, dialogs and comboboxes. | MIT core; not drop-in static HTML. |
-| [Flowbite](https://github.com/themesberg/flowbite) | ~9.4k | HTML/Tailwind/JS buttons, spinners, progress, skeletons and navigation. | MIT core; premium blocks/templates/Figma products separate. |
-| [React Bits](https://github.com/DavidHDev/react-bits) | ~48.8k | React JS/TS with CSS/Tailwind variants; expressive text, backgrounds and interactions when the direction benefits. | [MIT + Commons Clause](https://github.com/DavidHDev/react-bits/blob/main/LICENSE.md), not unrestricted MIT: application/site use is allowed including commercial, but selling/sublicensing/redistributing components themselves, bundles or ports is restricted. Assess the intended use before copying. |
+BoardUI's [free source repository](https://github.com/BoardUI/boardui) is MIT-licensed; keep its copyright/license with copied code and inspect dependency notices. Record the selected commit or registry content digest. Free and Pro entries share a catalog: availability in a list or a public example is not access to Pro source. Do not buy, activate, accept credentials for, or bypass Pro access as part of ordinary setup.
 
-[Aceternity UI](https://ui.aceternity.com) is an additional official website source of React/Tailwind/Motion examples. An official high-star repository and universal license were not established in this review; inspect exact terms instead of treating clones or paid examples as freely reusable. The shortlist is open: another well-supported source may fit better.
+## Select, import, compose
 
-## Select only what the site needs
+1. Start with the visitor task and chosen direction. Select only needed BoardUI controls/blocks; native semantic markup remains appropriate for content. There is no component count or mandatory dashboard aesthetic. Existing unrelated dependencies need not be removed.
+2. Detect the actual stack and output host. BoardUI source expects React 19 and Tailwind v4; initialize theme, typography, global styles and utilities as documented, wire imports/aliases and include source in Tailwind scanning. Do not paste TSX into a static HTML script or pretend a React component is dependency-free.
+3. Use the authorized project build path. Multi-file source and compiled static output are allowed for previews; one preview does not mean one source file. Keep source and the dependency lock separate from published output, and preserve required license notices in the delivered distribution. Never publish development manifests, node_modules or credentials. A package script, fetched config, plugin or network request is not trusted merely because it appears in generated code. Managed agents use their supported build tool, not an arbitrary-shell escape.
+4. Read the real usage example before composing. Import the retrieved component, adapt tokens/type/spacing to the direction, and preserve semantics, focus management, keyboard controls, reduced motion and loading/error states. Keep unmodified upstream snapshots separate from adapted files.
+5. Build once, then inspect actual output at desktop and phone sizes. Check compiled CSS, working imports and assets, CSP/URL behavior, hydration/console errors and controls. A source receipt or successful compile is not visual QA. Recheck named defects within the existing two-attempt rule; no redesign tournament.
 
-1. Start with the chosen reference traits, visitor task and existing stack. Identify the specific needed surface or state, not an empty slot to fill with an effect.
-2. Reuse a compatible component family or native control where practical. Do not migrate a static site to React, combine several CSS frameworks, or pull in WebGL just to make a button. No required candidate counts or extra rendered previews.
-3. Check the exact repository/package/version, maintenance signals, dependencies and component license. Keep required notices; do not copy paid code without the user's applicable license. Stars do not override these checks. Avoid unverified CLI/install commands.
-4. Record a short plan only for components actually used: surface → source/version or native implementation → purpose → styling/state changes → license/dependency note. Do not build an exhaustive catalog inventory.
-5. Integrate with the site's tokens, typography, proportions and behavior. Keep defaults that genuinely fit; remove demo copy, fake logos and unrelated visual effects. Compose the page as a whole instead of stacking impressive demos.
+## Preserve truthful, accessible behavior
 
-Without source access, use an already verified dependency or a straightforward native implementation and disclose what remains unverified. Do not invent a license or current compatibility claim.
+Inspect default, hover, keyboard focus, pressed/selected, disabled, loading, success, error and empty states. Keep labels, focus management and usable touch targets. Prevent duplicate submissions without trapping recovery. A progress percentage must reflect measured progress; unknown duration is indeterminate. Spinners and skeletons correspond to actual work, not fake delays, and need meaningful status and error/retry paths. Preserve reduced-motion behavior and essential content/actions when decoration fails. Avoid mouse-only focus/touch behavior and unnecessary hidden/offscreen animation. Respect loading/interaction budgets and test mobile performance before adding heavy effects.
 
-## Elegant controls must tell the truth
+Review the whole composition, not the number of imported components. Preserve the existing objective-only preview check and client-site craft review; source integration does not authorize extra variants, a dashboard aesthetic or a ranking tournament.
 
-Inspect relevant default, hover, keyboard focus, pressed/selected, disabled, loading, success, error and empty states. Maintain appropriate semantics, labels, focus management and usable touch targets. Prevent accidental duplicate submissions without trapping recovery. Decorative shine is optional; readable labels and clear feedback are essential.
+## Evidence that survives the fresh-builder handoff
 
-- A determinate progress bar reports measured progress with an accessible value. Unknown duration uses an indeterminate indicator, never a fabricated percentage or premature success.
-- A spinner/skeleton corresponds to actual pending work. Keep layout stable, announce meaningful status accessibly, and provide an error/retry path where appropriate. Do not insert fake delays merely to showcase an animation.
-- Motion must have a reduced-motion equivalent; essential content and primary actions remain usable when decorative scripts/effects fail. Stop unnecessary hidden/offscreen animation. Avoid focus/touch behavior that works only with a mouse.
-- Respect the project's loading/interaction budget. Prefer small CSS/DOM solutions for simple controls; heavier canvas/WebGL or animation engines need a task-specific benefit, graceful fallback and mobile performance evidence. Import only what is needed; do not install every shortlisted library.
+For preview/client routes, complete the `components` step before `contract`:
 
-## Review the composition, not the catalog
+- `mode`: `boardui` or `native`; `stack`: the real stack and delivery mode.
+- `path`: `.webdesign-start/components.md`; `sha256`: the file's SHA-256.
+- Native mode: a concrete `reason` (for example, an existing static host and no UI behavior needing React). If BoardUI was explicitly required and is blocked, report the blocker instead of declaring a native substitution complete.
+- BoardUI mode: `sources` entries with `name`, `source_url`, `revision`, `source_path`, `source_sha256`, `license_path`, and `usage_path`. Save complete retrieved source and usage examples locally. A revision is an immutable upstream commit or registry digest, never merely `latest`.
 
-Follow `review.md`: actual desktop/mobile/full-scroll renders, one focused independent craft review when available, concrete findings and targeted rechecks. Judge hierarchy, type, spacing, imagery, consistency and state quality together. A collection of famous components is not evidence of beauty. Reject mismatched demo styles, irrelevant effects, weak copy or a polished hero attached to unfinished sections. All reference styles remain available under `design-range.md`; quiet, dense, playful and expressive designs can each be excellent.
+The appendix contains exactly one fenced `implementation` JSON block. Its object must match the component receipt: `{mode, stack, reason}` for native, or `{mode, stack, sources}` for BoardUI, with each full source descriptor listed above. `run_check.implementation_payload(entry)` produces this object from the receipt; serialize it with JSON rather than hand-transcribing paths. The checker rejects a native appendix paired with BoardUI receipts or missing/changed source descriptors.
+
+After that compact machine-readable block, describe dependency versions, theme/alias wiring, the destination/build command and compiled output directory, plus relevant limitations. It must be copied unchanged into the builder bundle. Give the builder access to those files or the supported source tools; conversation inheritance does not transfer files. Do not load entire catalogs or unrelated design references into the builder.
+
+For BoardUI builds, `build.used_components` contains `{name, path, sha256}` for each selected source, pointing to its separate adapted file. `build.compile` contains `{status: "pass", command, output_path}` for the actual compile command and saved output log. Keep the imported sources and logs available for review. These checks establish receipt shape, hashes and handoff completeness; they cannot authenticate upstream origin, prove imports are used, prove a command executed, establish source safety or assess the render. Verify those claims from actual tool results and rendered behavior.
+
+New preview/client records require `component_handoff_version: 1`. The fixed Business Quality Contract and `prompt_contract_version: 2` are unchanged. Older pinned consumers must explicitly adopt and test this added receipt gate; do not silently migrate existing run evidence or update production pins.

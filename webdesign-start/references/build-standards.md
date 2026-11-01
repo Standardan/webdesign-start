@@ -6,7 +6,7 @@ These standards set the engineering floor under the Business Quality Contract. T
 
 ## Build modes
 
-**Ask the user each time** (discovery practicals), unless an existing codebase already decides it. Offer it in plain words, with a recommendation:
+**Use the existing codebase or authorized project workflow first.** A preview is not restricted to one HTML file. For new work, recommend the mode that fits real component needs; ask only when the choice remains material and unresolved:
 - "One file you can open or upload anywhere" → **Single-file mode**. Best for one-page sites, launches, portfolios and quick sharing.
 - "A full project a developer can grow" → **Project mode**. Best for multi-page sites, stores, CMS content, or when the component plan leans on React libraries.
 
@@ -14,7 +14,7 @@ Record the answer in the brief.
 
 **Single-file mode:**
 - One `index.html` with CSS in `<style>` and JavaScript in `<script>`.
-- Web fonts may load from Google Fonts, and small libraries (GSAP, three.js, Motion) from a CDN (jsDelivr or cdnjs), only when the page will be served with network access and no blocking CSP; otherwise embed (first-pass check 1). Components are ported to plain HTML, CSS and JavaScript (`component-sourcing.md`).
+- Web fonts may load from Google Fonts, and small libraries (GSAP, three.js, Motion) from a CDN (jsDelivr or cdnjs), only when the page will be served with network access and no blocking CSP; otherwise embed (first-pass check 1). Use native controls in this mode. Real BoardUI React source belongs in project mode; do not replace it with an unverified plain-JS lookalike (`component-sourcing.md`).
 - **Offline variant**, when the user needs it to work with no network: no external requests. Use system stacks or appropriately licensed fonts/images embedded in the file; a bundled offline project may use local files. Record embedding/redistribution rights, preserve notices, budget payload size and test from disk. Do not force SVG lettering or system fonts merely because network requests are unavailable.
 - Works when opened directly from disk (`file://`), with fonts falling back gracefully when offline.
 
@@ -23,7 +23,7 @@ Record the answer in the brief.
 - For a new project, propose a modern stack that suits the component plan (for example Next.js or Vite with React, Tailwind and Motion) and confirm it with the user.
 - Web fonts: self-host where permitted by the font license, use `font-display: swap`, subset only when permitted, and preload only needed faces. Verify local/embedded font bytes load under the actual CSP and delivery mode, preserve license notices and inspect fallback metrics. A blocked hosted request calls for a supported licensed asset path or deliberate fallback, not an automatic aesthetic downgrade. Never relax security or acquire assets without authorization.
 - Real photography is allowed and encouraged when it exists. Treat it by the concept: duotone, cut-out, framed as plates, graded to the palette, cropped with intent. Serve modern formats with sizes and `srcset`. Stock photographs are stand-ins: chosen as a matched set and art-directed into the layout like the client's own (`photography.md`), labelled as stand-ins in the report, and never presented as the client's work. Photography is placed with real `<img>` elements, sized, lazy-loaded below the fold, preloaded where a selection will swap it in (`photography.md` §6).
-- Component libraries are first-class (`component-sourcing.md`). Other libraries are allowed for real needs (routing, forms, data, a 3D engine).
+- BoardUI is the component source (`component-sourcing.md`), not a runtime package. Preserve source/dependency/license receipts and compile before wrapping or publishing the output. Existing static previews keep working; do not rebuild or migrate them merely to adopt BoardUI. Other dependencies remain allowed for genuine project needs.
 - Keep the tokens (colours, type, easing, spacing) in one place: CSS custom properties, or the project's theme file, and wire every component to them.
 
 ## Structure

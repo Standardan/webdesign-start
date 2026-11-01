@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+- Replace the component shortlist with the official BoardUI skill/MCP/registry workflow. Preview/client bundles carry a checked implementation appendix and source/usage/license receipts; actual component use and compile logs are required for BoardUI builds. Prompt-only, audit and small-change routing remains unchanged.
+- Add `component_handoff_version: 1` for newly authored preview/client run records. This added gate is incompatible with older receipts; consumers must adopt it explicitly. Keep the fixed Business Quality Contract and prompt-contract version 2 unchanged. No automatic production-pin update.
+- Permit multi-file React/Tailwind source and compiled static delivery without discarding the existing native/static path. No Pro activation, dependency-policy relaxation, merge or deployment is implied.
+
 ## 4.0.0 — 2026-10-26
 
 - Separate prompt-only author execution limits from eventual builder instructions; render QA applies when implementing, never to a prompt artifact. Route-aware initialization directs prompt-only delivery to the final check, not the preview/client contract gate.

@@ -14,7 +14,8 @@ Research   verified facts plus audience, decision, differentiation and assets; l
 Study      read two or three complete gallery prompts; record principle, fit, transformation and rejection
 Direction  one coherent original builder prompt, no word/color/interaction/device quota
 Critique   one bounded evidence-backed prompt critique, at most one targeted revision, hash-bound receipts
-Bundle     final direction + fixed Business Quality Contract + verified facts + build line
+Components real BoardUI source + usage + theme/build instructions, or a justified native path
+Bundle     final direction + fixed Business Quality Contract + verified facts + implementation appendix
    -- gate: run_check.py check --through contract is clean --
 Build      once, from paragraph + contract + facts, ideally in a fresh builder context
 Check      one objective pass at 1440x900 and 390x844; fix named defects only
@@ -74,8 +75,8 @@ webdesign-start/
     ├── techniques.md            # code recipes: grain, glass, glow, drawn scenes, lit headlines,
     │                            #   springs, foil, reveal rituals, canvas performance
     ├── build-standards.md       # Showcase vs Project mode, performance, accessibility, honesty
-    ├── component-sourcing.md    # modern component sources (shadcn, Aceternity, Magic UI, React Bits…),
-    │                            #   choosing per surface, restyling, overused effects
+    ├── component-sourcing.md    # official BoardUI skill/MCP/registry source workflow,
+    │                            #   provenance, build evidence and fresh-builder handoff
     ├── review.md                # completeness gate, cold critique, screenshot loop, first-frame
     │                            #   and sameness checks, report
     ├── polish.md                # the last layer: chrome, pause-anywhere frames, type finishing,
@@ -162,6 +163,7 @@ Checks that a copied install is self-consistent: every file the skill names exis
 
 ```bash
 python tests/run_check_test.py
+python tests/component_handoff_test.py
 ```
 
 Proves the run-record checker: a complete run passes, and each skipped or faked step (no updater output, a fact without a source, a gallery summary passed off as a fetched prompt, a changed contract, a wrong-size screenshot, a third fix attempt, "ready" with an open item) fails with its own code.
@@ -206,7 +208,7 @@ For real-business sites, choose the visual medium after an asset and rights chec
 
 ### Reference-led components and rendered craft review
 
-Choose one business-fit direction from the full reference range, then use compatible elegant components where they help. The source shortlist in `webdesign-start/references/component-sourcing.md` is inspiration, not a required stack. Review actual desktop/mobile/full-page renders for composition, typography, spacing, imagery, coherence, finish and interaction states. One focused independent reviewer when available; disclose self-review otherwise. Fix concrete defects, rerun affected checks and escalate unresolved defects after two correction attempts. No extra concept previews or ranking tournament.
+Choose one business-fit direction from the full reference range, then use compatible elegant components where they help. `webdesign-start/references/component-sourcing.md` replaces the old library shortlist with BoardUI's official skill plus MCP/registry source workflow. Its selected source paths, dependencies and build instructions now reach preview builders in the bundle, with checked receipts. No catalog-sized context dump or component quota. Review actual desktop/mobile/full-page renders for composition, typography, spacing, imagery, coherence, finish and interaction states. One focused independent reviewer when available; disclose self-review otherwise. Fix concrete defects, rerun affected checks and escalate unresolved defects after two correction attempts. No extra concept previews or ranking tournament.
 
 For full client sites, impressive, business-specific visual craft is a primary acceptance gate. Speculative previews retain the objective-only final policy described above; the new prompt critique happens before building and does not quietly change that policy. Weak rendered craft remains an honest reported limitation, not proof that receipt checks establish beauty.
 
@@ -217,3 +219,9 @@ Version 4.0.0 introduces `prompt_contract_version: 2` for new design routes. The
 Do not replace a pinned production skill with these files piecemeal. Consumers must test the new checker, contract bytes, receipt fields and authorized artifact operations together. A consumer pinned to a reviewed v3.1 semantic contract remains on that contract until separately integrated. Publishing version 4 does not itself update production pins, verify deployed adoption, activate a new preview craft gate or release any hold. Installed copies using the updater may fetch main; pinned integrations require their own compatible update.
 
 Prompt quality validation: see `tests/prompt-quality/README.md`. It separates deterministic procedure checks from blind judgments of specificity, coherence, relevance, feasibility, differentiation and factual fidelity. Rendered fidelity remains unverified until actual screenshots are reviewed.
+
+### BoardUI implementation handoff
+
+BoardUI source is fetched from its official tools/registry rather than recreated from screenshots or memory. A fresh builder receives the selected component source and usage paths, theme/dependency wiring and build/output instructions in the exact bundle. Preview source may be a multi-file React/Tailwind project compiled to static HTML/CSS/JS; existing native/static previews are not automatically migrated. Installing or reading a skill alone does not prove actual component integration.
+
+New preview/client records add `component_handoff_version: 1`; older receipts cannot satisfy the new gate without real evidence. The fixed contract remains byte-identical and prompt-contract version 2 is unchanged. This is unreleased work: do not update a production consumer pin automatically. Source/compile receipts are completeness checks, not evidence that a command executed or a page looks good; real build and render verification remain separate.

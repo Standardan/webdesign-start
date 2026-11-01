@@ -78,6 +78,7 @@ Run these on every change (no network, no packages, seconds):
 
 - `python tests/bundle_check.py`: every file the skill names exists inside the bundle, `REQUIRED_PATHS` are present, `VERSION` matches the newest changelog entry, the contract appears once, nothing tracked names an ignored file.
 - `python tests/run_check_test.py`: the run-record checker passes a complete run and fails each skipped or faked step with its own code.
+- `python tests/component_handoff_test.py`: BoardUI/native receipt shape, hashes, appendix transfer and malformed/missing evidence regressions. Synthetic fixtures do not establish actual compiler execution or visual quality.
 - `node --test tests/agent-eval/grade.test.mjs`: the evaluation grader passes a compliant transcript and fails each procedure violation.
 
 For behavioral changes, run the agent evaluation: `node tests/agent-eval/run.mjs` (cheap scenarios) or `--all` (adds a full preview build). It needs a signed-in `claude` CLI, spends real tokens (capped by `--budget`) and grades from evidence the runner observes itself, never from the agent's report. Report which scenarios ran, their cost and every failed check. If the CLI is unavailable, say the evaluation did not run, then walk the same scenarios by hand and label that review as unexecuted reasoning.
@@ -156,6 +157,8 @@ The default for real-business sites/previews is one direction and one build afte
 
 ## Component and rendered-craft maintenance
 
+BoardUI is the component source, with its official skill and actual MCP/registry source tools. The preview reading path must include implementation preparation; the fresh builder gets a concise, hash-bound appendix rather than an absent reference or a whole catalog. Preserve upstream snapshots separately from adapted imports. Preview/client receipts use `component_handoff_version: 1`; test missing/stale sources, omitted appendix and absent build evidence. Do not silently migrate older receipts, change fixed contract bytes or update consumer pins. Multiple source files and compiled static output are valid; existing native previews remain valid under their pinned workflow.
+
 Keep component sourcing and review evidence aligned with the one-preview/full-range policy. Verify repository popularity claims with a date; licenses and selected code versions matter more than stars. Preserve functional loading states, reduced motion, progressive enhancement and budget checks. Review rules must assess rendered composition and coherence without reintroducing a house aesthetic, effect quota or ranker loop. Two failed correction attempts trigger unresolved escalation, never acceptance.
 
 ## Business-fit range maintenance
@@ -168,7 +171,7 @@ Repeated preview failures came from objective first-build defects, not from miss
 
 ## Prompt-first (3.0.0)
 
-The gallery's 100 pages came from one specific paragraph plus a fixed block, with no skill. v3 copies that shape: the preview path is facts, two or three picked gallery prompts, one paragraph, the fixed Business Quality Contract, one build from that bundle (a fresh builder context when possible) and one objective check. Do not load other references into the builder; they dilute the paragraph. Gallery prompts are read at build time (local mirror `data/cache/gallery-prompts/` or `WEBDESIGN_GALLERY_DIR`, then the raw GitHub link) and never copied into this repository; the gallery has no licence. `gallery.md` summaries are our own words. Keep the preview reading path small: when adding guidance, put it in the paragraph method or the contract, or in a client-site-only file.
+The gallery's 100 pages came from one specific paragraph plus a fixed block, with no skill. v3 copies that shape: the preview path is facts, two or three picked gallery prompts, one paragraph, the fixed Business Quality Contract, one build from that bundle (a fresh builder context when possible) and one objective check. Do not load unrelated design references into the builder; selected BoardUI source/usage paths and build instructions belong in its concise implementation appendix. Gallery prompts are read at build time (local mirror `data/cache/gallery-prompts/` or `WEBDESIGN_GALLERY_DIR`, then the raw GitHub link) and never copied into this repository; the gallery has no licence. `gallery.md` summaries are our own words. Keep the preview reading path small: when adding guidance, put implementation requirements in the component appendix and keep unrelated guidance in the paragraph method or a client-site-only file.
 
 ## Version 4 prompt-contract 2
 
