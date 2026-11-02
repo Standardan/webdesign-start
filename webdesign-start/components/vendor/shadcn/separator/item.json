@@ -1,0 +1,20 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "separator",
+ "dependencies": [
+  "cn",
+  "radix-ui"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/new-york-v4/ui/separator.tsx",
+   "type": "registry:ui",
+   "local": "separator.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://ui.shadcn.com/r/styles/new-york-v4/separator.json",
+  "sha256": "4242a9fe839cae9083acff1280b7cccfda10e97bbc83283aed12d2d12bebdc6a"
+ }
+}

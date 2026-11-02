@@ -1,0 +1,28 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "motion"
+ ],
+ "description": "A CoverflowCarousel component for SmoothUI.",
+ "devDependencies": [],
+ "name": "coverflow-carousel",
+ "registryDependencies": [
+  "https://smoothui.dev/r/smooth-button.json"
+ ],
+ "title": "Coverflow Carousel",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/coverflow-carousel/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/coverflow-carousel.json",
+  "sha256": "856d55c626326e827f7f934b055e85ccd0d4759788c98e4265071fbab7e17185"
+ }
+}

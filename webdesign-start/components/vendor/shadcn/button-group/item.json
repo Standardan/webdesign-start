@@ -1,0 +1,23 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "button-group",
+ "dependencies": [
+  "cn"
+ ],
+ "registryDependencies": [
+  "button",
+  "separator"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/new-york-v4/ui/button-group.tsx",
+   "type": "registry:ui",
+   "local": "button-group.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://ui.shadcn.com/r/styles/new-york-v4/button-group.json",
+  "sha256": "750f0d0a247e36446efcb257b289657a6f98a492b4b7c5a2b7aabe291d23f1ec"
+ }
+}

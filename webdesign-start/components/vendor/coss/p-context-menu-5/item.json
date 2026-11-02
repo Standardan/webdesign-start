@@ -1,0 +1,27 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-context-menu-5",
+ "description": "Context menu with group labels",
+ "registryDependencies": [
+  "@coss/context-menu"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-sm"
+ },
+ "categories": [
+  "context menu",
+  "menu"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-context-menu-5.tsx",
+   "type": "registry:block",
+   "local": "p-context-menu-5.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-context-menu-5.json",
+  "sha256": "b7d1661771d8d6c181a5ff9409041225aafc5c84ddbd001002b1739a61fd8cca"
+ }
+}

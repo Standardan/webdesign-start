@@ -1,0 +1,22 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "gallery-modal-accordion",
+ "dependencies": [
+  "motion",
+  "lucide-react"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/modal/gallery-modal/accordion-modal.tsx",
+   "type": "registry:component",
+   "local": "accordion-modal.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/gallery-modal-accordion.json",
+  "sha256": "c885f3735863e9b5bf79918fad24e6419eb8cd1ef9a4bd5c3d6690df268df4e7"
+ }
+}

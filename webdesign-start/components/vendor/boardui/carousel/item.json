@@ -1,0 +1,42 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "carousel",
+ "type": "registry:ui",
+ "title": "Carousel",
+ "description": "Gallery carousel built on CSS scroll-snap: swipe, arrows and a position indicator.",
+ "dependencies": [
+  "@remixicon/react@^4.9.0"
+ ],
+ "registryDependencies": [
+  "cx",
+  "direction",
+  "icon-button",
+  "scroll-direction"
+ ],
+ "meta": {
+  "docsUrl": "https://www.boardui.com/components/carousel",
+  "example": "import { Carousel, CarouselItem } from \"@/components/base/carousel/carousel\";\n\nexport function Example() {\n  return (\n    <Carousel aria-label=\"Recent work\">\n      {items.map((item) => (\n        <CarouselItem key={item.id}>\n          <div className=\"rounded-2lg border border-border-button-default p-4\">\n            {item.title}\n          </div>\n        </CarouselItem>\n      ))}\n    </Carousel>\n  );\n}",
+  "snippets": [
+   {
+    "label": "sizing",
+    "code": "{/* One card per slide is the default: items fill the track */}\n<CarouselItem>…</CarouselItem>\n\n{/* Override to show a peek of the next card, or to mix widths */}\n<CarouselItem className=\"w-[85%]\">…</CarouselItem>\n<CarouselItem className=\"w-[220px]\">…</CarouselItem>"
+   },
+   {
+    "label": "options",
+    "code": "{/* Snap each card to the middle of the track */}\n<Carousel aria-label=\"Gallery\" align=\"center\" gap={24}>…</Carousel>\n\n{/* Bare track: no arrows, no dots, swipe only */}\n<Carousel aria-label=\"Logos\" showArrows={false} showDots={false}>…</Carousel>"
+   }
+  ]
+ },
+ "files": [
+  {
+   "path": "components/base/carousel/carousel.tsx",
+   "type": "registry:component",
+   "target": "components/base/carousel/carousel.tsx",
+   "local": "carousel.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.boardui.com/r/carousel.json",
+  "sha256": "5a8506c353b8ace96bf51171168cf1617ca775c45e22362de07dba990e79a1a9"
+ }
+}

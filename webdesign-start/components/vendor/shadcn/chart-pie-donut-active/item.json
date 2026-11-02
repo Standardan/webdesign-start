@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "chart-pie-donut-active",
+ "registryDependencies": [
+  "card",
+  "chart"
+ ],
+ "categories": [
+  "charts",
+  "charts-pie"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/new-york-v4/charts/chart-pie-donut-active.tsx",
+   "type": "registry:block",
+   "local": "chart-pie-donut-active.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://ui.shadcn.com/r/styles/new-york-v4/chart-pie-donut-active.json",
+  "sha256": "1591273cd9bd170adbce3864ab00efc687603166631551fff6484db3003debe1"
+ }
+}

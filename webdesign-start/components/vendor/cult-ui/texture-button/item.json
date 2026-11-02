@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "texture-button",
+ "type": "registry:ui",
+ "description": "Button component with texture overlay effects and customizable variants",
+ "dependencies": [
+  "@radix-ui/react-slot",
+  "class-variance-authority"
+ ],
+ "files": [
+  {
+   "path": "registry/default/ui/texture-button.tsx",
+   "type": "registry:ui",
+   "local": "texture-button.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/texture-button.json",
+  "sha256": "61993227784e54e70b5a5ec41b7ab6ab951da3d85fe84a0da415dec8da1bbaa2"
+ }
+}

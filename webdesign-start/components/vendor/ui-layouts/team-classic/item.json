@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "team-classic",
+ "dependencies": [
+  "motion"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "../../packages/blocks/src/team-section/team-classic.tsx",
+   "type": "registry:block",
+   "local": "team-classic.tsx"
+  },
+  {
+   "path": "./components/ui/timeline-animation.tsx",
+   "type": "registry:component",
+   "local": "timeline-animation.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/team-classic.json",
+  "sha256": "5e0b20213f7a8b00580be5aebc0f7159fd3e9c5e9cfdd2efaa03adede7ca9220"
+ }
+}

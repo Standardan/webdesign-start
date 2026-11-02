@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "logos-marquee",
+ "dependencies": [],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/marquee/logos-marquee.tsx",
+   "type": "registry:component",
+   "local": "logos-marquee.tsx"
+  },
+  {
+   "path": "./components/ui/marquee.tsx",
+   "type": "registry:component",
+   "local": "marquee.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/logos-marquee.json",
+  "sha256": "f6d8bf4886478a511ff3323c222f72d05bf1ae6627cfde54a0431e079c2ee2da"
+ }
+}

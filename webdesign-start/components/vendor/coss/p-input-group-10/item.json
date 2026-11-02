@@ -1,0 +1,28 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-input-group-10",
+ "description": "Input group with badge",
+ "registryDependencies": [
+  "@coss/badge",
+  "@coss/input-group"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-64"
+ },
+ "categories": [
+  "badge",
+  "input group"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-input-group-10.tsx",
+   "type": "registry:block",
+   "local": "p-input-group-10.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-input-group-10.json",
+  "sha256": "fbad1e6a7f7a4d18e0ec2039ca560dcf3af2f5adedf67146f7352f6e478d3812"
+ }
+}

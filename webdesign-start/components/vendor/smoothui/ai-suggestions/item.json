@@ -1,0 +1,29 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "lucide-react",
+  "motion"
+ ],
+ "description": "Prompt suggestion chips that radiate in from the centre of the row rather than sweeping left to right.",
+ "devDependencies": [],
+ "name": "ai-suggestions",
+ "registryDependencies": [
+  "https://smoothui.dev/r/smooth-button.json"
+ ],
+ "title": "Ai Suggestions",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/ai-suggestions/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/ai-suggestions.json",
+  "sha256": "6e4ca9fa80255422b3a1372db41afec821c7bdeac40257ba6a0261d75f54478b"
+ }
+}

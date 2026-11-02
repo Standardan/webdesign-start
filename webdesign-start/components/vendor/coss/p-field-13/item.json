@@ -1,0 +1,30 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-field-13",
+ "description": "Field with checkbox group",
+ "registryDependencies": [
+  "@coss/checkbox",
+  "@coss/checkbox-group",
+  "@coss/field",
+  "@coss/fieldset"
+ ],
+ "categories": [
+  "checkbox",
+  "checkbox group",
+  "field",
+  "fieldset",
+  "label"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-field-13.tsx",
+   "type": "registry:block",
+   "local": "p-field-13.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-field-13.json",
+  "sha256": "b2e4920f5b1a02ef32bf5ab8580612f0539677d5d1e94708045cdefeac8678ec"
+ }
+}

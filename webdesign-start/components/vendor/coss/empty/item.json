@@ -1,0 +1,16 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "empty",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/default/ui/empty.tsx",
+   "type": "registry:ui",
+   "local": "empty.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/empty.json",
+  "sha256": "9bf5aca8e72517b1ee4c26702e0643d30a291b3da158c84f92aee9a3bc64a21a"
+ }
+}

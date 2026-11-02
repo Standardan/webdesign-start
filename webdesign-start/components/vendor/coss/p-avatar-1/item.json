@@ -1,0 +1,23 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-avatar-1",
+ "description": "Avatar with image and fallback",
+ "registryDependencies": [
+  "@coss/avatar"
+ ],
+ "categories": [
+  "avatar"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-avatar-1.tsx",
+   "type": "registry:block",
+   "local": "p-avatar-1.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-avatar-1.json",
+  "sha256": "9ade5f748bf1bee8b7e077bb4e22c85be704821741ef380230b667309bf1ea08"
+ }
+}

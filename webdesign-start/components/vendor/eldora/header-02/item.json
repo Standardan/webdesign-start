@@ -1,0 +1,35 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "header-02",
+ "description": "A simple header.",
+ "dependencies": [
+  "motion/react",
+  "lucide-react",
+  "next-themes"
+ ],
+ "registryDependencies": [
+  "button",
+  "utils"
+ ],
+ "categories": [
+  "header"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/blocks/header-02/page.tsx",
+   "type": "registry:page",
+   "target": "app/header-02/page.tsx",
+   "local": "page.tsx"
+  },
+  {
+   "path": "registry/blocks/header-02/components/navbar.tsx",
+   "type": "registry:component",
+   "local": "navbar.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.eldoraui.site/r/header-02.json",
+  "sha256": "b8dc60e68bb18a6d91efef9c6337a08190c19df9f8e364764064a6673a7f3d17"
+ }
+}

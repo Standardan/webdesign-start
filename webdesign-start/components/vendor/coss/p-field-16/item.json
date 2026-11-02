@@ -1,0 +1,29 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-field-16",
+ "description": "Field with slider",
+ "registryDependencies": [
+  "@coss/field",
+  "@coss/slider"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-64"
+ },
+ "categories": [
+  "field",
+  "label",
+  "slider"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-field-16.tsx",
+   "type": "registry:block",
+   "local": "p-field-16.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-field-16.json",
+  "sha256": "7128121cc349e4e7e87721546ad260a4a33ee94b0bb525ac6ac63b4821ad6b34"
+ }
+}

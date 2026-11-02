@@ -1,0 +1,28 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-slider-12",
+ "description": "Slider with input",
+ "registryDependencies": [
+  "@coss/number-field",
+  "@coss/slider"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-64"
+ },
+ "categories": [
+  "slider",
+  "number field"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-slider-12.tsx",
+   "type": "registry:block",
+   "local": "p-slider-12.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-slider-12.json",
+  "sha256": "ca9ab7b9f6b881ebd061fc8e0b5c3151c42139e8804ff61e33a3cf9d83653d12"
+ }
+}

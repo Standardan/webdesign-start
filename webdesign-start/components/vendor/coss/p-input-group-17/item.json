@@ -1,0 +1,30 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-input-group-17",
+ "description": "Input group with textarea",
+ "registryDependencies": [
+  "@coss/button",
+  "@coss/input-group",
+  "@coss/menu",
+  "@coss/tooltip"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-80"
+ },
+ "categories": [
+  "input group",
+  "textarea"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-input-group-17.tsx",
+   "type": "registry:block",
+   "local": "p-input-group-17.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-input-group-17.json",
+  "sha256": "413d66d70e1c059e2c4420024ca844d95f01cd4039d5a54979a51224557c7491"
+ }
+}

@@ -1,0 +1,11 @@
+{
+ "id": "magicui",
+ "repo": "https://github.com/magicuidesign/magicui",
+ "license": "MIT",
+ "license_path": "LICENSE.md",
+ "commit": "cb679056c9a8dd92598fee0299ba1af14ec1482f",
+ "fetched": "2026-11-01",
+ "registry_sha256": "dc83912da2258d601892464dd8591b2e26e8dda97fb356ab681525657f0dfefa",
+ "items": 79,
+ "skipped": []
+}

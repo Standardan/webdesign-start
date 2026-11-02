@@ -1,0 +1,28 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "motion"
+ ],
+ "description": "Compact banner CTA block",
+ "devDependencies": [],
+ "name": "cta-3",
+ "registryDependencies": [
+  "https://smoothui.dev/r/smooth-button.json"
+ ],
+ "title": "Cta 3",
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/cta-3/index.tsx",
+   "type": "registry:block",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/cta-3.json",
+  "sha256": "9f4e5360470e442f87a8898559b5024b4133cd46c512dd8bf86be6d7e619c19b"
+ }
+}

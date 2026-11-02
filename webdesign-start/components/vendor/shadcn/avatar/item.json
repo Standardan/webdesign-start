@@ -1,0 +1,20 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "avatar",
+ "dependencies": [
+  "cn",
+  "radix-ui"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/new-york-v4/ui/avatar.tsx",
+   "type": "registry:ui",
+   "local": "avatar.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://ui.shadcn.com/r/styles/new-york-v4/avatar.json",
+  "sha256": "f843fc6e2d2fea1337bdcdc8b70c5189f84562d87f8e852e994f4bbdd7cd229d"
+ }
+}

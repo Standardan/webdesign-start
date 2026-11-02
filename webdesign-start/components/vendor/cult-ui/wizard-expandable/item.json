@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "wizard-expandable",
+ "type": "registry:ui",
+ "description": "Expandable multi-step wizard with optional forward validation, scrollable step rail, and Motion height transitions",
+ "dependencies": [
+  "@base-ui/react",
+  "@radix-ui/react-use-controllable-state",
+  "motion"
+ ],
+ "registryDependencies": [
+  "badge",
+  "button"
+ ],
+ "files": [
+  {
+   "path": "registry/default/ui/wizard-expandable.tsx",
+   "type": "registry:ui",
+   "local": "wizard-expandable.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/wizard-expandable.json",
+  "sha256": "3931cb2e8c59cf5831281033ea1bfad37006ebbb165efe2283330f7eaf0ea2e3"
+ }
+}

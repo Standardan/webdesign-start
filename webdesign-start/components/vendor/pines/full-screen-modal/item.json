@@ -1,0 +1,25 @@
+{
+ "name": "full-screen-modal",
+ "type": "html",
+ "files": [
+  {
+   "path": "elements/full-screen-modal-examples/example-01.html",
+   "local": "full-screen-modal-examples__example-01.html",
+   "sha256": "6649e994a40f5333f12ff6b7bd5bfefd8df10f39257359f5032ec5bbea1e47fa"
+  },
+  {
+   "path": "elements/full-screen-modal.html",
+   "local": "full-screen-modal.html",
+   "sha256": "3e0b01cd0490f4a255c9b6f318487d167a9ece50125c542f46511cc07c38f38e"
+  },
+  {
+   "path": "elements/full-screen-modal.json",
+   "local": "full-screen-modal.json",
+   "sha256": "1b9a1573e73fc054f37d32a6fd467ab2140cc337079bbb8074ee2545f87ec51d"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/thedevdojo/pines/tree/58ef28be4c4e5793b809625887dc2d0b30d7310e/elements/full-screen-modal-examples",
+  "sha256": "8d561da893122541cb92979996278e0186fed40019d32fcccf3592abf2dcb0e6"
+ }
+}

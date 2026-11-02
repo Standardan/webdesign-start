@@ -1,0 +1,25 @@
+{
+ "name": "switch",
+ "type": "html",
+ "files": [
+  {
+   "path": "elements/switch-examples/example-01.html",
+   "local": "switch-examples__example-01.html",
+   "sha256": "9eca10c75bc5e7f5f664195eb9675e8f59a8c1a107dfc67ad9bfd03ae18e94f8"
+  },
+  {
+   "path": "elements/switch.html",
+   "local": "switch.html",
+   "sha256": "595bf250cdc3e371674ff98641d9e3b7db8222af349b5ecaf8d4aae46aa23626"
+  },
+  {
+   "path": "elements/switch.json",
+   "local": "switch.json",
+   "sha256": "4b13a46fd192293bf0397fdeb07ce564315c0984c450a229f37be2eb83ea9380"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/thedevdojo/pines/tree/58ef28be4c4e5793b809625887dc2d0b30d7310e/elements/switch-examples",
+  "sha256": "566f118c652577a0662c1286ae9829a2c3f186202916fff6198723b7ce30af63"
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "github-inline-comments",
+ "title": "github-inline-comments",
+ "description": "A github inline comments component.",
+ "dependencies": [
+  "react",
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "button",
+  "utils",
+  "tooltip",
+  "badge",
+  "textarea",
+  "separator",
+  "avatar"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/eldoraui/github-inline-comments.tsx",
+   "type": "registry:ui",
+   "local": "github-inline-comments.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.eldoraui.site/r/github-inline-comments.json",
+  "sha256": "f6b457f52751ec31e7094ad9049daff7c5b2842da36bee7dfecb0c3db065895f"
+ }
+}

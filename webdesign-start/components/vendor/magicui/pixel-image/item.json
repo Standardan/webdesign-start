@@ -1,0 +1,18 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "pixel-image",
+ "title": "Pixel Image",
+ "description": "A component that displays an image with a pixelated effect, creating a retro aesthetic.",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/magicui/pixel-image.tsx",
+   "type": "registry:ui",
+   "local": "pixel-image.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://magicui.design/r/pixel-image.json",
+  "sha256": "223482e2f2b0991b4a614510d11e98d2c467d6d5c2c796d41448ef26cf95d756"
+ }
+}

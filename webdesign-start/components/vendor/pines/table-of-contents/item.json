@@ -1,0 +1,15 @@
+{
+ "name": "table-of-contents",
+ "type": "html",
+ "files": [
+  {
+   "path": "elements/table-of-contents.html",
+   "local": "table-of-contents.html",
+   "sha256": "eea214547dd2a830a1434425eac0484fb527e7e2be82b60ff0cf66718d2f4dc8"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/thedevdojo/pines/tree/58ef28be4c4e5793b809625887dc2d0b30d7310e/elements",
+  "sha256": "0e611193d316dc65a74d014abf1957216e3392259410027bde9a4413f0e6f820"
+ }
+}

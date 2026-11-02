@@ -1,0 +1,20 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "dropdown-menu",
+ "dependencies": [
+  "cn",
+  "radix-ui"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/new-york-v4/ui/dropdown-menu.tsx",
+   "type": "registry:ui",
+   "local": "dropdown-menu.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://ui.shadcn.com/r/styles/new-york-v4/dropdown-menu.json",
+  "sha256": "235b1231cf71d94225eccd6c19117e7fa7b09cf256d23a199d63aee53265fd52"
+ }
+}

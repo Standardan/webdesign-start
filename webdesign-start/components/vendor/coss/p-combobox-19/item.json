@@ -1,0 +1,33 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-combobox-19",
+ "description": "Combobox multiple with stacked chips",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "@coss/avatar",
+  "@coss/badge",
+  "@coss/button",
+  "@coss/combobox"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-80"
+ },
+ "categories": [
+  "combobox",
+  "input"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-combobox-19.tsx",
+   "type": "registry:block",
+   "local": "p-combobox-19.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-combobox-19.json",
+  "sha256": "7b340991347e20c78940f877115e8c9e8ac2100d80f8f89980cc6be58c463953"
+ }
+}

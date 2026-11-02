@@ -1,0 +1,25 @@
+{
+ "name": "progress",
+ "type": "html",
+ "files": [
+  {
+   "path": "elements/progress-examples/example-01.html",
+   "local": "progress-examples__example-01.html",
+   "sha256": "5f38868a1c1261e33b8d16e8bfc12b0172ef70b7d3b7a2f5aefa00f7cf089dc6"
+  },
+  {
+   "path": "elements/progress.html",
+   "local": "progress.html",
+   "sha256": "87bac81f61b3b1b09968f4404872e5d3191c0e76167d4daf9c021c8a1143577b"
+  },
+  {
+   "path": "elements/progress.json",
+   "local": "progress.json",
+   "sha256": "b9eead74a2621bd45a75e38edff0ab0671a3ca645584d947c34721e5191c8261"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/thedevdojo/pines/tree/58ef28be4c4e5793b809625887dc2d0b30d7310e/elements/progress-examples",
+  "sha256": "d070d2cc734a6627cdb53b998272cf45e2ca293c8e90d1f52d1502db6371b998"
+ }
+}

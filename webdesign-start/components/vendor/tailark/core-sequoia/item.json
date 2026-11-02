@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "core-sequoia",
+ "type": "registry:ui",
+ "title": "Sequoia logo",
+ "description": "Tailark core sequoia svg logo",
+ "files": [
+  {
+   "path": "core/ui/svgs/sequoia.tsx",
+   "type": "registry:ui",
+   "target": "@ui/svgs/sequoia.tsx",
+   "local": "sequoia.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://tailark.com/r/core-sequoia.json",
+  "sha256": "987592658003ecde25106ce7cea67bdf4015da7b32145229db5d5c5adc8d355b"
+ }
+}

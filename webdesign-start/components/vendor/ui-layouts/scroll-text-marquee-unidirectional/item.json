@@ -1,0 +1,27 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "scroll-text-marquee-unidirectional",
+ "dependencies": [
+  "motion",
+  "@motionone/utils"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/text-animation/text-marque/animationone.tsx",
+   "type": "registry:component",
+   "local": "animationone.tsx"
+  },
+  {
+   "path": "./components/ui/scroll-text-marque.tsx",
+   "type": "registry:component",
+   "local": "scroll-text-marque.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/scroll-text-marquee-unidirectional.json",
+  "sha256": "6de8dff8fa0aa629f2b58737367d1174c45a9ea1b05844f9ac6dc1cec0c20bdb"
+ }
+}

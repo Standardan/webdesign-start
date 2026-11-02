@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "sparkles-title4",
+ "dependencies": [],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/external/sparkles-title4.txt",
+   "type": "registry:component",
+   "local": "sparkles-title4.txt"
+  },
+  {
+   "path": "./registry/components/external/sparkles.txt",
+   "type": "registry:component",
+   "local": "sparkles.txt"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/sparkles-title4.json",
+  "sha256": "7e34f67b1d128ec2eaf98d1d7c705f73f34574e8c1c2cd22f43a3f09df22bb01"
+ }
+}

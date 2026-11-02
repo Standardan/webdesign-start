@@ -1,0 +1,25 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-alert-dialog-2",
+ "description": "Alert dialog with bare footer",
+ "registryDependencies": [
+  "@coss/alert-dialog",
+  "@coss/button"
+ ],
+ "categories": [
+  "alert dialog",
+  "dialog"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-alert-dialog-2.tsx",
+   "type": "registry:block",
+   "local": "p-alert-dialog-2.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-alert-dialog-2.json",
+  "sha256": "a85fb264c153f24a2ba778fb3b274b84503ac405b0e061a24b1851fc48247729"
+ }
+}

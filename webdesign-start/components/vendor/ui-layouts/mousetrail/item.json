@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "mousetrail",
+ "dependencies": [],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./components/ui/mousetrail.tsx",
+   "type": "registry:component",
+   "local": "mousetrail.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/mousetrail.json",
+  "sha256": "db8433c0f713c270b4af6fc2c100b1927bb940b29a61d6715ea6981ef78eb133"
+ }
+}

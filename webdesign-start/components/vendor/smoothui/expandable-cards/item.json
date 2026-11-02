@@ -1,0 +1,27 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "motion",
+  "lucide-react"
+ ],
+ "description": "A ExpandableCards component for SmoothUI.",
+ "devDependencies": [],
+ "name": "expandable-cards",
+ "registryDependencies": [],
+ "title": "Expandable Cards",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/expandable-cards/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/expandable-cards.json",
+  "sha256": "4650179572c0bd17fe0ed2acd2d97f5c94d71c7ea65ec992efe1dc77327665c7"
+ }
+}

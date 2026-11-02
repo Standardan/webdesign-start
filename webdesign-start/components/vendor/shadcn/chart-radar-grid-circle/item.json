@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "chart-radar-grid-circle",
+ "registryDependencies": [
+  "card",
+  "chart"
+ ],
+ "categories": [
+  "charts",
+  "charts-radar"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/new-york-v4/charts/chart-radar-grid-circle.tsx",
+   "type": "registry:block",
+   "local": "chart-radar-grid-circle.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://ui.shadcn.com/r/styles/new-york-v4/chart-radar-grid-circle.json",
+  "sha256": "d8ba71cf9fafc77ce8e8998fd7836e616fa16f6f961a7965489486dadd44c425"
+ }
+}

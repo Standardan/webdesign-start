@@ -1,0 +1,31 @@
+{
+ "name": "toolbar-expandable",
+ "type": "registry:ui",
+ "registryDependencies": [],
+ "dependencies": [
+  "motion",
+  "react-use-measure"
+ ],
+ "devDependencies": [],
+ "tailwind": {},
+ "cssVars": {
+  "light": {},
+  "dark": {}
+ },
+ "files": [
+  {
+   "path": "toolbar-expandable.tsx",
+   "type": "registry:ui",
+   "local": "toolbar-expandable.tsx"
+  },
+  {
+   "path": "hooks/useClickOutside.tsx",
+   "type": "registry:hook",
+   "local": "useClickOutside.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://motion-primitives.com/c/toolbar-expandable.json",
+  "sha256": "5d5c944726768010372a288e31de2513bde001a70025579dd4911816f907ca2d"
+ }
+}

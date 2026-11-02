@@ -1,0 +1,17 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "illustration-graph",
+ "type": "registry:ui",
+ "description": "Graph illustration component",
+ "files": [
+  {
+   "path": "registry/default/ui/illustration-graph.tsx",
+   "type": "registry:ui",
+   "local": "illustration-graph.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/illustration-graph.json",
+  "sha256": "f4b6d80914f79ebef07104608e670c32ebf13f60a465e925610be8fe4d69e59a"
+ }
+}

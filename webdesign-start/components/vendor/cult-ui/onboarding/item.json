@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "onboarding",
+ "type": "registry:ui",
+ "description": "Composable multi-step onboarding primitives: Onboarding root with step navigation, FeatureCarousel, ChoiceGroup radio selector, TipsList, and StepIndicator with dots and pills variants",
+ "dependencies": [
+  "@radix-ui/react-use-controllable-state",
+  "class-variance-authority"
+ ],
+ "registryDependencies": [
+  "button"
+ ],
+ "files": [
+  {
+   "path": "registry/default/ui/onboarding.tsx",
+   "type": "registry:ui",
+   "local": "onboarding.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/onboarding.json",
+  "sha256": "0fe48862d6d33568c19b6e4fcdaa78d83657fb5f65fea24714092ef097459b10"
+ }
+}

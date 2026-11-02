@@ -1,0 +1,19 @@
+{
+ "name": "ai-text-loading",
+ "type": "registry:component",
+ "dependencies": [
+  "motion"
+ ],
+ "files": [
+  {
+   "type": "registry:component",
+   "path": "/components/kokonutui/ai-text-loading.tsx",
+   "target": "components/kokonutui/ai-text-loading.tsx",
+   "local": "ai-text-loading.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://kokonutui.com/r/ai-text-loading.json",
+  "sha256": "d66f92c9f4262b5c6666a2c758c19f175786ca2b53b46ca2ac8726db44611cf7"
+ }
+}

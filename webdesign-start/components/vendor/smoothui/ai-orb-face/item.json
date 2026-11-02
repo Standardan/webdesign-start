@@ -1,0 +1,29 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "motion"
+ ],
+ "description": "Cartoon character orb whose expression carries the AI state — cursor-following gaze, natural blinks, thinking saccades, happy arcs and spiral eyes.",
+ "devDependencies": [],
+ "name": "ai-orb-face",
+ "registryDependencies": [
+  "https://smoothui.dev/r/ai-core.json",
+  "https://smoothui.dev/r/orb.json"
+ ],
+ "title": "Ai Orb Face",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/ai-orb-face/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/ai-orb-face.json",
+  "sha256": "7943c08a93d92da004fb0eb8097303b40c1501ab333ab2f3201883aeeb6f178f"
+ }
+}

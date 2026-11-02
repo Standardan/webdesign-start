@@ -1,0 +1,17 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "speech-bubble",
+ "type": "registry:ui",
+ "description": "Speech bubble component",
+ "files": [
+  {
+   "path": "registry/default/ui/speech-bubble.tsx",
+   "type": "registry:ui",
+   "local": "speech-bubble.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/speech-bubble.json",
+  "sha256": "7b55fda656f46493d4527e0356b982e3587b1ba80dd353cf68b9dcf74ac391b5"
+ }
+}

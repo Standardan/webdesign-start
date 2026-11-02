@@ -1,0 +1,15 @@
+{
+ "name": "application-radio-groups-3",
+ "type": "html",
+ "files": [
+  {
+   "path": "public/examples/application/radio-groups/3.html",
+   "local": "3.html",
+   "sha256": "951ae136eac123abfbcbaa14942fd9eaa3858a728adbaeeef1d81ec437569c97"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/markmead/hyperui/tree/637323c8d3046645ac5f28edc2074d18f22a2b94/public/examples/application/radio-groups",
+  "sha256": "be840d1642293f00f7696276e52a28949eaf3b20b7c65c2990d844f91f931313"
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "footer-hero",
+ "dependencies": [
+  "motion"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "../../packages/blocks/src/footer-section/hero-footer.tsx",
+   "type": "registry:block",
+   "local": "hero-footer.tsx"
+  },
+  {
+   "path": "./components/ui/timeline-animation.tsx",
+   "type": "registry:component",
+   "local": "timeline-animation.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/footer-hero.json",
+  "sha256": "af7f6bcbea6ef0605c1aefbe944a2fb8b1808dad948407f377ef08a091634e63"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "striped-pattern",
+ "title": "Striped Pattern",
+ "description": "A background striped pattern made with SVGs, fully customizable using Tailwind CSS.",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/magicui/striped-pattern.tsx",
+   "type": "registry:ui",
+   "target": "components/magicui/striped-pattern.tsx",
+   "local": "striped-pattern.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://magicui.design/r/striped-pattern.json",
+  "sha256": "4ffeab5f075b417a42a9f0265d83dee6e0cee1eb5cc0a13ddd26d40338bb62c5"
+ }
+}

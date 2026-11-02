@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "center-imagemasking",
+ "dependencies": [
+  "motion"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/clip-path/center-image-masking.tsx",
+   "type": "registry:component",
+   "local": "center-image-masking.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/center-imagemasking.json",
+  "sha256": "e3fceffaae53c57e8869be436790f293835e57c0d16048129b7b0005faa667df"
+ }
+}

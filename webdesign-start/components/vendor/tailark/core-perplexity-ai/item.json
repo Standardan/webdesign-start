@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "core-perplexity-ai",
+ "type": "registry:ui",
+ "title": "Perplexity AI logo",
+ "description": "Tailark core perplexity-ai svg logo",
+ "files": [
+  {
+   "path": "core/ui/svgs/perplexity-ai.tsx",
+   "type": "registry:ui",
+   "target": "@ui/svgs/perplexity-ai.tsx",
+   "local": "perplexity-ai.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://tailark.com/r/core-perplexity-ai.json",
+  "sha256": "b61a5ff58a31b9b0bac8b486acfd3fc285db9849ba538dc3647a5beea7c762bf"
+ }
+}

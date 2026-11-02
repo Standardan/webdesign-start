@@ -1,0 +1,23 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "animated-grid-pattern",
+ "title": "animated-grid-pattern",
+ "description": "An animated grid pattern component.",
+ "dependencies": [
+  "react",
+  "three",
+  "react-three-fiber"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/eldoraui/animated-grid-pattern.tsx",
+   "type": "registry:ui",
+   "local": "animated-grid-pattern.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.eldoraui.site/r/animated-grid-pattern.json",
+  "sha256": "d80dc441a0bdcfff493edb0c17a2ee29bcbe81f2eac55cc2ecaabfabf50ddb3a"
+ }
+}

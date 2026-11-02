@@ -1,0 +1,37 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "close-button",
+ "type": "registry:ui",
+ "title": "Close Button",
+ "description": "Compact dismiss button for banners, modals, and chips.",
+ "dependencies": [],
+ "registryDependencies": [
+  "cx"
+ ],
+ "meta": {
+  "docsUrl": "https://www.boardui.com/components/close-button",
+  "example": "import { CloseButton } from \"@/components/base/buttons/close-button\";\n\nexport function Example() {\n  return (\n    <div className=\"flex items-center gap-6\">\n      <CloseButton size=\"2xs\" aria-label=\"Close\" />\n      <CloseButton size=\"xs\" aria-label=\"Close\" />\n      <CloseButton size=\"sm\" aria-label=\"Close\" />\n      <CloseButton size=\"md\" aria-label=\"Close\" />\n    </div>\n  );\n}",
+  "snippets": [
+   {
+    "label": "sizes",
+    "code": "<CloseButton size=\"2xs\" aria-label=\"Close\" /> {/* 16px, 1.6px stroke */}\n<CloseButton size=\"xs\" aria-label=\"Close\" /> {/* 20px, 2px stroke */}\n<CloseButton size=\"sm\" aria-label=\"Close\" /> {/* 24px, 2px stroke */}\n<CloseButton size=\"md\" aria-label=\"Close\" /> {/* 32px, 2.5px stroke */}"
+   },
+   {
+    "label": "modal",
+    "code": "<header className=\"flex items-center justify-between p-4\">\n  <p className=\"text-body-medium text-text-primary\">Modal title</p>\n  <CloseButton size=\"md\" aria-label=\"Close modal\" onClick={onClose} />\n</header>"
+   }
+  ]
+ },
+ "files": [
+  {
+   "path": "components/base/buttons/close-button.tsx",
+   "type": "registry:component",
+   "target": "components/base/buttons/close-button.tsx",
+   "local": "close-button.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.boardui.com/r/close-button.json",
+  "sha256": "fe3ce18482e68a7a821a02e97a2d2bdfe848f5cb87af7de68f8b48dbc4fbda09"
+ }
+}

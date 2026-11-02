@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-otp-field-9",
+ "description": "OTP field with placeholder hints",
+ "registryDependencies": [
+  "@coss/otp-field",
+  "@coss/field"
+ ],
+ "categories": [
+  "otp field",
+  "input",
+  "field"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-otp-field-9.tsx",
+   "type": "registry:block",
+   "local": "p-otp-field-9.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-otp-field-9.json",
+  "sha256": "2ea0c9054ceb5c983c01b29d2fa474bf9a78a1b52a3849f57ad2ff2899083abf"
+ }
+}

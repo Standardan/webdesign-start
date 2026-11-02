@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "motion"
+ ],
+ "description": "A persistent WebGL SDF blob transition wrapper for route and state changes.",
+ "devDependencies": [],
+ "name": "sdf-blob-transition",
+ "registryDependencies": [],
+ "title": "Sdf Blob Transition",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/sdf-blob-transition/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/sdf-blob-transition.json",
+  "sha256": "880de5a5f888654384117e423a31a8881350212298ae17128586d246f71e9102"
+ }
+}

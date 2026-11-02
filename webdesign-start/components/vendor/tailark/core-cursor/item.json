@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "core-cursor",
+ "type": "registry:ui",
+ "title": "Cursor logo",
+ "description": "Tailark core cursor svg logo",
+ "files": [
+  {
+   "path": "core/ui/svgs/cursor.tsx",
+   "type": "registry:ui",
+   "target": "@ui/svgs/cursor.tsx",
+   "local": "cursor.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://tailark.com/r/core-cursor.json",
+  "sha256": "7a70c20071ee943c7ccec9d2a12466fcf94a4941d9373cd79c146ee400f333cd"
+ }
+}

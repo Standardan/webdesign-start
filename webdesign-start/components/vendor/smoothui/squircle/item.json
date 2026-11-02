@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [],
+ "description": "A Squircle component for SmoothUI.",
+ "devDependencies": [],
+ "name": "squircle",
+ "registryDependencies": [],
+ "title": "Squircle",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/squircle/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/squircle.json",
+  "sha256": "5d71a8f312c9d6a3c1439407d92e76f05ed5469fd758892cc12040dc0a6edf3f"
+ }
+}

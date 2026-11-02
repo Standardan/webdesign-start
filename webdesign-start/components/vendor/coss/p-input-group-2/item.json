@@ -1,0 +1,29 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-input-group-2",
+ "description": "Input group with end icon",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "@coss/input-group"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-64"
+ },
+ "categories": [
+  "input group"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-input-group-2.tsx",
+   "type": "registry:block",
+   "local": "p-input-group-2.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-input-group-2.json",
+  "sha256": "faa9af1bd78e0dcfce2aa5fb2f879e1a6768866f3df72f8532ff15a0f8b45563"
+ }
+}

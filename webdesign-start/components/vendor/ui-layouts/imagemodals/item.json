@@ -1,0 +1,27 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "imagemodals",
+ "dependencies": [
+  "motion",
+  "lucide-react"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/modal/image-modals.tsx",
+   "type": "registry:component",
+   "local": "image-modals.tsx"
+  },
+  {
+   "path": "./components/ui/media-modal.tsx",
+   "type": "registry:component",
+   "local": "media-modal.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/imagemodals.json",
+  "sha256": "e1b83db84f9c31ffd196bab7f07de2a52f9c0603efdeb424dc6d9d99b73afddc"
+ }
+}

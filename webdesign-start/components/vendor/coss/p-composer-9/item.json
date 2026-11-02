@@ -1,0 +1,31 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-composer-9",
+ "description": "Rounded adaptive composer with circular actions",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "@coss/button",
+  "@coss/composer"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-xl"
+ },
+ "categories": [
+  "composer",
+  "text editor"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-composer-9.tsx",
+   "type": "registry:block",
+   "local": "p-composer-9.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-composer-9.json",
+  "sha256": "c7be0452783f07eff9b1f4fac3ff0d10399e5f8d6a8d7c6a45c0cf528cf1a693"
+ }
+}

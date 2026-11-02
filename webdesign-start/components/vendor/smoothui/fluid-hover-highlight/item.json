@@ -1,0 +1,27 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "motion"
+ ],
+ "devDependencies": [],
+ "name": "fluid-hover-highlight",
+ "registryDependencies": [
+  "https://smoothui.dev/r/lib.json"
+ ],
+ "title": "Fluid Hover Highlight",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/fluid-hover-highlight/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/fluid-hover-highlight.json",
+  "sha256": "7e6fa4beead3ffb3dc8574982d09818f7ea197271c8438cf3fcd9ee0ab35aaab"
+ }
+}

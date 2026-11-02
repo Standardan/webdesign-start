@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "hero-liquid-metal",
+ "type": "registry:ui",
+ "description": "Split-layout hero section with responsive LiquidMetal shader visuals, CTA, and tech stack badges",
+ "dependencies": [
+  "@paper-design/shaders-react"
+ ],
+ "registryDependencies": [
+  "badge",
+  "button"
+ ],
+ "files": [
+  {
+   "path": "registry/default/ui/hero-liquid-metal.tsx",
+   "type": "registry:ui",
+   "local": "hero-liquid-metal.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/hero-liquid-metal.json",
+  "sha256": "ec95afcb1a953f5628c0e47d0a6f5c73ef931fdf64720cae1f424fa958cbe995"
+ }
+}

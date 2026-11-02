@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "creative-videomasking",
+ "dependencies": [
+  "motion"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/clip-path/creative-video-masking.tsx",
+   "type": "registry:component",
+   "local": "creative-video-masking.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/creative-videomasking.json",
+  "sha256": "ca7d004cccedd28f4046a5d78571c37f8c9ffe1566ada001beba85fb437d892f"
+ }
+}

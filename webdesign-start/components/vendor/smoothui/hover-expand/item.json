@@ -1,0 +1,28 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "motion"
+ ],
+ "description": "A HoverExpand component for SmoothUI.",
+ "devDependencies": [],
+ "name": "hover-expand",
+ "registryDependencies": [
+  "https://smoothui.dev/r/tokens.json"
+ ],
+ "title": "Hover Expand",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/hover-expand/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/hover-expand.json",
+  "sha256": "38c089ec8acd0c90c3c0efc88cfa09fb57820f3389c61b8a5ff5e81810c6ea6e"
+ }
+}

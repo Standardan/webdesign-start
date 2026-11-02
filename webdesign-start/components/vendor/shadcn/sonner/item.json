@@ -1,0 +1,20 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "sonner",
+ "dependencies": [
+  "sonner",
+  "next-themes"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/new-york-v4/ui/sonner.tsx",
+   "type": "registry:ui",
+   "local": "sonner.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://ui.shadcn.com/r/styles/new-york-v4/sonner.json",
+  "sha256": "439c5d5256091829350d3136309f55f8ba788f1cc0f0dbad016ce6b5b2765488"
+ }
+}

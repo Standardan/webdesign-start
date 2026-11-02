@@ -1,0 +1,33 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-slider-22",
+ "description": "Price slider with histogram",
+ "registryDependencies": [
+  "@coss/button",
+  "@coss/input-group",
+  "@coss/number-field",
+  "@coss/slider"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-64"
+ },
+ "categories": [
+  "slider",
+  "number field",
+  "input group",
+  "button",
+  "filter"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-slider-22.tsx",
+   "type": "registry:block",
+   "local": "p-slider-22.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-slider-22.json",
+  "sha256": "d761d970fca8b75a680483027e8d33c6f042b56da479b26512f228a793814b7e"
+ }
+}

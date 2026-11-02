@@ -1,0 +1,22 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "holographic-card",
+ "title": "holographic-card",
+ "description": "An interactive card with a holographic gradient and mouse‑reactive tilt effect.",
+ "dependencies": [
+  "react",
+  "motion"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/eldoraui/holographic-card.tsx",
+   "type": "registry:ui",
+   "local": "holographic-card.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.eldoraui.site/r/holographic-card.json",
+  "sha256": "a999ded16d5e6b7ca8d05fbd445912dc09a169620e15de0d2e7103479f1a573f"
+ }
+}

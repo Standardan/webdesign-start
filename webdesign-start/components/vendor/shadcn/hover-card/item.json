@@ -1,0 +1,20 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "hover-card",
+ "dependencies": [
+  "cn",
+  "radix-ui"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/new-york-v4/ui/hover-card.tsx",
+   "type": "registry:ui",
+   "local": "hover-card.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://ui.shadcn.com/r/styles/new-york-v4/hover-card.json",
+  "sha256": "205af771916016bd2d483032060ca4c10eb3f72887230d1acc258c2229e4e63a"
+ }
+}

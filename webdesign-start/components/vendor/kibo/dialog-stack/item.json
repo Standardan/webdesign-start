@@ -1,0 +1,27 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "dialog-stack",
+ "type": "registry:ui",
+ "title": "dialog-stack",
+ "description": "Composable stacked dialogs, useful for creating a wizard, nested form or multi-step process. It provides a consistent layout and styling for each dialog, and includes navigation component.",
+ "author": "Hayden Bleasel <hello@haydenbleasel.com>",
+ "dependencies": [
+  "@radix-ui/react-use-controllable-state",
+  "radix-ui"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "css": {},
+ "files": [
+  {
+   "type": "registry:ui",
+   "path": "index.tsx",
+   "target": "components/kibo-ui/dialog-stack/index.tsx",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.kibo-ui.com/r/dialog-stack.json",
+  "sha256": "feb3a4fa23d2aeb24cc0c26c122b39856415238cf2a1c012f471fe5616ca5aa9"
+ }
+}

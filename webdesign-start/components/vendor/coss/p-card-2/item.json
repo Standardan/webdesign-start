@@ -1,0 +1,31 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-card-2",
+ "description": "Authentication card with actions",
+ "registryDependencies": [
+  "@coss/button",
+  "@coss/card",
+  "@coss/field",
+  "@coss/form",
+  "@coss/input"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:flex **:data-[slot=preview]:justify-center"
+ },
+ "categories": [
+  "card",
+  "form"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-card-2.tsx",
+   "type": "registry:block",
+   "local": "p-card-2.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-card-2.json",
+  "sha256": "c0db5d7887940cb265b4504935154d08de4ef70f176fd7e6df073f24f92cbff5"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "name": "clip-trimmer",
+ "type": "registry:component",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "files": [
+  {
+   "type": "registry:component",
+   "path": "/components/kokonutui/clip-trimmer.tsx",
+   "target": "components/kokonutui/clip-trimmer.tsx",
+   "local": "clip-trimmer.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://kokonutui.com/r/clip-trimmer.json",
+  "sha256": "a88326363ae43477788f6d5781717b9795a9a2450a9028d9dccf9d11c822bf4e"
+ }
+}

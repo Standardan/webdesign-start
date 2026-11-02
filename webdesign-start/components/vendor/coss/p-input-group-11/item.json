@@ -1,0 +1,28 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-input-group-11",
+ "description": "Input group with keyboard shortcut",
+ "registryDependencies": [
+  "@coss/input-group",
+  "@coss/kbd"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-64"
+ },
+ "categories": [
+  "input group",
+  "kbd"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-input-group-11.tsx",
+   "type": "registry:block",
+   "local": "p-input-group-11.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-input-group-11.json",
+  "sha256": "49b507362335cc4c332ab89f726e3ca6e4173fabe8e1960fcf0332d2d2283cfb"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-button-8",
+ "description": "Extra-small button",
+ "registryDependencies": [
+  "@coss/button"
+ ],
+ "categories": [
+  "button"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-button-8.tsx",
+   "type": "registry:block",
+   "local": "p-button-8.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-button-8.json",
+  "sha256": "b6a8d9b9af936d85165f81b50efb9cfbfae1fef08a85f8629533a5b5be920f3d"
+ }
+}

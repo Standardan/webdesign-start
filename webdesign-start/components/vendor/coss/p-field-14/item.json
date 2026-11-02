@@ -1,0 +1,31 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-field-14",
+ "description": "Field with radio group",
+ "registryDependencies": [
+  "@coss/field",
+  "@coss/fieldset",
+  "@coss/radio-group"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-64"
+ },
+ "categories": [
+  "field",
+  "fieldset",
+  "label",
+  "radio group"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-field-14.tsx",
+   "type": "registry:block",
+   "local": "p-field-14.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-field-14.json",
+  "sha256": "97c67ce25a631d29e5291c33be973782c8c644617456baaf51fd595397c4997f"
+ }
+}

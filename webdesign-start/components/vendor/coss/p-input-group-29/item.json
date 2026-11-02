@@ -1,0 +1,34 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-input-group-29",
+ "description": "Chat input with voice and send buttons",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "@coss/button",
+  "@coss/input-group",
+  "@coss/tooltip"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-80"
+ },
+ "categories": [
+  "button",
+  "input group",
+  "textarea",
+  "tooltip"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-input-group-29.tsx",
+   "type": "registry:block",
+   "local": "p-input-group-29.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-input-group-29.json",
+  "sha256": "ffc80ecd8262899825a20f164c05412d9a721fd7ea44fd3ab47f4e10ae39ef53"
+ }
+}

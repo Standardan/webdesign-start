@@ -1,0 +1,23 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-separator-1",
+ "description": "Separator with horizontal and vertical orientations",
+ "registryDependencies": [
+  "@coss/separator"
+ ],
+ "categories": [
+  "separator"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-separator-1.tsx",
+   "type": "registry:block",
+   "local": "p-separator-1.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-separator-1.json",
+  "sha256": "951f662e93b1f06e77def1ac0057995a52f73dbc3bdde347646bea6d9d87990b"
+ }
+}

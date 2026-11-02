@@ -1,0 +1,36 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "login-02",
+ "description": "A two column login page with a cover image.",
+ "dependencies": [
+  "cn"
+ ],
+ "registryDependencies": [
+  "button",
+  "input",
+  "label",
+  "field"
+ ],
+ "categories": [
+  "authentication",
+  "login"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/new-york-v4/blocks/login-02/page.tsx",
+   "type": "registry:page",
+   "target": "app/login/page.tsx",
+   "local": "page.tsx"
+  },
+  {
+   "path": "registry/new-york-v4/blocks/login-02/components/login-form.tsx",
+   "type": "registry:component",
+   "local": "login-form.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://ui.shadcn.com/r/styles/new-york-v4/login-02.json",
+  "sha256": "a3448a5bf2398316428befc01c4aee03cacaf5e221ac3acf8c3e792a6d5e7402"
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "@base-ui/react"
+ ],
+ "description": "Base UI Field compound primitives for SmoothUI — label, description, control, and error.",
+ "devDependencies": [],
+ "name": "field",
+ "registryDependencies": [
+  "https://smoothui.dev/r/tokens.json"
+ ],
+ "title": "Field",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/field/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/field.json",
+  "sha256": "20eb9e26f2dfe55aa22a6c64ad1d722adf49f4b54724170c8cf85f34bbdb6107"
+ }
+}

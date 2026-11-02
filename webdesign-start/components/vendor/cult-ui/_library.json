@@ -1,0 +1,80 @@
+{
+ "id": "cult-ui",
+ "repo": "https://github.com/nolly-studio/cult-ui",
+ "license": "MIT",
+ "license_path": "LICENSE.md",
+ "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+ "fetched": "2026-11-01",
+ "registry_sha256": "74def7d16128bc4bd2af9bed80766fc9b17e9c46d6b07ae1de4353b7b4b6e809",
+ "items": 137,
+ "skipped": [
+  {
+   "name": "animated-badge",
+   "error": "no inline source (likely paid or unpublished)"
+  },
+  {
+   "name": "animated-button",
+   "error": "no inline source (likely paid or unpublished)"
+  },
+  {
+   "name": "animated-card",
+   "error": "no inline source (likely paid or unpublished)"
+  },
+  {
+   "name": "animated-composer",
+   "error": "no inline source (likely paid or unpublished)"
+  },
+  {
+   "name": "animated-dropzone",
+   "error": "no inline source (likely paid or unpublished)"
+  },
+  {
+   "name": "animated-field",
+   "error": "no inline source (likely paid or unpublished)"
+  },
+  {
+   "name": "animated-input",
+   "error": "no inline source (likely paid or unpublished)"
+  },
+  {
+   "name": "animated-notification",
+   "error": "no inline source (likely paid or unpublished)"
+  },
+  {
+   "name": "animated-number",
+   "error": "no inline source (likely paid or unpublished)"
+  },
+  {
+   "name": "animated-progress",
+   "error": "no inline source (likely paid or unpublished)"
+  },
+  {
+   "name": "animated-search",
+   "error": "no inline source (likely paid or unpublished)"
+  },
+  {
+   "name": "animated-segmented",
+   "error": "no inline source (likely paid or unpublished)"
+  },
+  {
+   "name": "animated-select",
+   "error": "no inline source (likely paid or unpublished)"
+  },
+  {
+   "name": "animated-switch",
+   "error": "no inline source (likely paid or unpublished)"
+  },
+  {
+   "name": "animated-tabs",
+   "error": "no inline source (likely paid or unpublished)"
+  },
+  {
+   "name": "animated-toast",
+   "error": "no inline source (likely paid or unpublished)"
+  },
+  {
+   "name": "animated-toggle-group",
+   "error": "no inline source (likely paid or unpublished)"
+  }
+ ]
+}

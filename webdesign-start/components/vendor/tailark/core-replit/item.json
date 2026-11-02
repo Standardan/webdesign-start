@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "core-replit",
+ "type": "registry:ui",
+ "title": "Replit logo",
+ "description": "Tailark core replit svg logo",
+ "files": [
+  {
+   "path": "core/ui/svgs/replit.tsx",
+   "type": "registry:ui",
+   "target": "@ui/svgs/replit.tsx",
+   "local": "replit.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://tailark.com/r/core-replit.json",
+  "sha256": "6a322728544674cd6a7e065db588402ab34213d51f62c9855f61fcdfcd4a1dfe"
+ }
+}

@@ -1,0 +1,79 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "data-table",
+ "type": "registry:block",
+ "title": "Data Table",
+ "description": "TanStack-powered data table with sorting, selection, and pagination.",
+ "dependencies": [
+  "@remixicon/react@^4.9.0",
+  "@tanstack/react-table@^8.21.3",
+  "react-aria-components@^1.17.0"
+ ],
+ "registryDependencies": [
+  "avatar",
+  "checkbox",
+  "chevrons",
+  "chip",
+  "cx",
+  "dropdown",
+  "icon-button",
+  "input",
+  "pagination",
+  "segmented-control",
+  "select",
+  "status-dot",
+  "table",
+  "template-copy",
+  "tooltip"
+ ],
+ "assets": [
+  {
+   "url": "/avatars/ann-press.webp",
+   "target": "public/avatars/ann-press.webp"
+  },
+  {
+   "url": "/avatars/aspen-lubin.webp",
+   "target": "public/avatars/aspen-lubin.webp"
+  },
+  {
+   "url": "/avatars/jaydon-aminoff.webp",
+   "target": "public/avatars/jaydon-aminoff.webp"
+  },
+  {
+   "url": "/avatars/john-clarkson.webp",
+   "target": "public/avatars/john-clarkson.webp"
+  },
+  {
+   "url": "/avatars/kianna-vaccaro.webp",
+   "target": "public/avatars/kianna-vaccaro.webp"
+  },
+  {
+   "url": "/avatars/livia-saris.webp",
+   "target": "public/avatars/livia-saris.webp"
+  },
+  {
+   "url": "/avatars/maria-lubin.webp",
+   "target": "public/avatars/maria-lubin.webp"
+  },
+  {
+   "url": "/avatars/michael-ekstrom.webp",
+   "target": "public/avatars/michael-ekstrom.webp"
+  }
+ ],
+ "meta": {
+  "docsUrl": "https://www.boardui.com/components/data-table",
+  "example": "import { DataTableExample } from \"@/components/application/data-table/data-table\";\n\nexport function Example() {\n  // Sorting, selection, and pagination state live inside - powered by\n  // TanStack Table with our Table, Checkbox, Chip, Select, and Pagination\n  // primitives for rendering.\n  return <DataTableExample />;\n}"
+ },
+ "files": [
+  {
+   "path": "components/application/docs/examples/data-table-example.tsx",
+   "type": "registry:component",
+   "target": "components/application/data-table/data-table.tsx",
+   "local": "data-table-example.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.boardui.com/r/data-table.json",
+  "sha256": "52647650957b35bdf9939792aad3a8aa1c742c2f43fc5c24fdc7cb1a8bd2e35c"
+ }
+}

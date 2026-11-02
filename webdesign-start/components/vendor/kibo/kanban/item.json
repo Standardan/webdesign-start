@@ -1,0 +1,32 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "kanban",
+ "type": "registry:ui",
+ "title": "kanban",
+ "description": "A kanban board is a visual tool that helps you manage and visualize your work. It is a board with columns, and each column represents a status, e.g. \"Backlog\", \"In Progress\", \"Done\".",
+ "author": "Hayden Bleasel <hello@haydenbleasel.com>",
+ "dependencies": [
+  "@dnd-kit/core",
+  "@dnd-kit/sortable",
+  "@dnd-kit/utilities",
+  "tunnel-rat"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [
+  "card",
+  "scroll-area"
+ ],
+ "css": {},
+ "files": [
+  {
+   "type": "registry:ui",
+   "path": "index.tsx",
+   "target": "components/kibo-ui/kanban/index.tsx",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.kibo-ui.com/r/kanban.json",
+  "sha256": "346d0ba69230146ac42a8eb6440ebc28db268c29b88a21894314620512420bd9"
+ }
+}

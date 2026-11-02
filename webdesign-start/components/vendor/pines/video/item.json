@@ -1,0 +1,30 @@
+{
+ "name": "video",
+ "type": "html",
+ "files": [
+  {
+   "path": "elements/video-examples/example-01.html",
+   "local": "video-examples__example-01.html",
+   "sha256": "12a20c1384d81f21922f6c0f335c4c7c68f7694b1301fa7212d779b3146a8d6d"
+  },
+  {
+   "path": "elements/video-examples/example-02.html",
+   "local": "video-examples__example-02.html",
+   "sha256": "75dd1827da0cdb5a5be7a7e91ed07bf27f6f9a538d8b1cf2154547145207596e"
+  },
+  {
+   "path": "elements/video.html",
+   "local": "video.html",
+   "sha256": "a3c8e069777a3d26e8b85832eafae23535c32a28fd2ceb5026a0f088421cf4fe"
+  },
+  {
+   "path": "elements/video.json",
+   "local": "video.json",
+   "sha256": "80f61ac1af234f35119f8b6717292fe658b1a482ed391f89010bdc1be296465e"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/thedevdojo/pines/tree/58ef28be4c4e5793b809625887dc2d0b30d7310e/elements/video-examples",
+  "sha256": "c2b090457422fe1d7f186a1dd84510ba34b75806b6d77ef56f80352d9fa4d044"
+ }
+}

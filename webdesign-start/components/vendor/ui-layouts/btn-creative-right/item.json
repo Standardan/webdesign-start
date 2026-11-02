@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "btn-creative-right",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/button/btn-creative-right.tsx",
+   "type": "registry:component",
+   "local": "btn-creative-right.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/btn-creative-right.json",
+  "sha256": "b664605ce7d2b9c88ca57aa11c187032d22525c9297774504f5784d081957a84"
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-otp-field-2",
+ "description": "Large OTP field",
+ "registryDependencies": [
+  "@coss/otp-field",
+  "@coss/field"
+ ],
+ "categories": [
+  "otp field",
+  "input"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-otp-field-2.tsx",
+   "type": "registry:block",
+   "local": "p-otp-field-2.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-otp-field-2.json",
+  "sha256": "f3020d55f78b0bc1c6ad5454e08a18285722adff9ed3138287e479ea8ac390aa"
+ }
+}

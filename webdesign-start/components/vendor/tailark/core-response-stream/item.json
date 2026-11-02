@@ -1,0 +1,22 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "core-response-stream",
+ "type": "registry:ui",
+ "title": "Response Stream",
+ "description": "Tailark core response stream component",
+ "registryDependencies": [
+  "@tailark/core-utils"
+ ],
+ "files": [
+  {
+   "path": "core/ui/response-stream.tsx",
+   "type": "registry:ui",
+   "target": "@ui/response-stream.tsx",
+   "local": "response-stream.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://tailark.com/r/core-response-stream.json",
+  "sha256": "6e26cba213e6e547c53373477bd05d1afc65aa8b78727cc23ab5617622cc0eec"
+ }
+}

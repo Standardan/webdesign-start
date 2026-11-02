@@ -1,0 +1,27 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-number-field-6",
+ "description": "Number field with scrub",
+ "registryDependencies": [
+  "@coss/number-field"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-64"
+ },
+ "categories": [
+  "number field",
+  "input"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-number-field-6.tsx",
+   "type": "registry:block",
+   "local": "p-number-field-6.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-number-field-6.json",
+  "sha256": "bf8d14ed8912914e3edc8a6f6fdfe6d31656f84b675825ab46f2684aa7a7bacd"
+ }
+}

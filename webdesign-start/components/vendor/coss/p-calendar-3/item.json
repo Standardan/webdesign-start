@@ -1,0 +1,23 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-calendar-3",
+ "description": "Calendar with date range selection",
+ "registryDependencies": [
+  "@coss/calendar"
+ ],
+ "categories": [
+  "calendar"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-calendar-3.tsx",
+   "type": "registry:block",
+   "local": "p-calendar-3.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-calendar-3.json",
+  "sha256": "d5165408d8945d0707b82b5cad5589375efd0935b90205523f65ce76086e04ad"
+ }
+}

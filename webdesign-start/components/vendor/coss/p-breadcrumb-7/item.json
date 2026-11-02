@@ -1,0 +1,28 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-breadcrumb-7",
+ "description": "Breadcrumb with select dropdown",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "@coss/breadcrumb",
+  "@coss/select"
+ ],
+ "categories": [
+  "breadcrumb",
+  "select"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-breadcrumb-7.tsx",
+   "type": "registry:block",
+   "local": "p-breadcrumb-7.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-breadcrumb-7.json",
+  "sha256": "15f5b146d5507948f0b03f75d56e64bce27b90f240a46bcc012b012e03e6bab4"
+ }
+}

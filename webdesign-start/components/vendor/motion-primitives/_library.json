@@ -1,0 +1,11 @@
+{
+ "id": "motion-primitives",
+ "repo": "https://github.com/ibelick/motion-primitives",
+ "license": "MIT",
+ "license_path": "LICENCE.md",
+ "commit": "120f64f6ca60348e251f929e9c81f11ccbe45eda",
+ "fetched": "2026-11-01",
+ "registry_sha256": "8c49ab463c44f4bc54e634d41ecc73808f3dff5e88433a24db98b13294c84735",
+ "items": 33,
+ "skipped": []
+}

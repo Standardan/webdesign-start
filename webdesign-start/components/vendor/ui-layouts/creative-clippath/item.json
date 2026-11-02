@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "creative-clippath",
+ "dependencies": [
+  "motion"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/clip-path/clip-path-creative.tsx",
+   "type": "registry:component",
+   "local": "clip-path-creative.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/creative-clippath.json",
+  "sha256": "9fcd025a418edb427dcd6b03c0c3cbbc2dd738fa8da85d09df2d563f215de823"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "sticky-hero-scroll",
+ "dependencies": [],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/scroll-animation/sticky-hero-scroll.tsx",
+   "type": "registry:component",
+   "local": "sticky-hero-scroll.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/sticky-hero-scroll.json",
+  "sha256": "19d91470c938a491d79e7c87417d59641774fb6d6617813df2325aa0f06b006d"
+ }
+}

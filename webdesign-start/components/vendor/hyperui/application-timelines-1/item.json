@@ -1,0 +1,20 @@
+{
+ "name": "application-timelines-1",
+ "type": "html",
+ "files": [
+  {
+   "path": "public/examples/application/timelines/1-dark.html",
+   "local": "1-dark.html",
+   "sha256": "da12c0713f996490ba66d07d0fcaa637aafd9f0988d839dd9c4e3ce0a5ceadf3"
+  },
+  {
+   "path": "public/examples/application/timelines/1.html",
+   "local": "1.html",
+   "sha256": "2973b8c5f3b6e997410f476150e775c5b885c8a6d2a004a98b0229aaf29a1900"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/markmead/hyperui/tree/637323c8d3046645ac5f28edc2074d18f22a2b94/public/examples/application/timelines",
+  "sha256": "7c163bbb020aaee23239be3eb2f1d69feb852f66029de9dd6dc883adf5e2e176"
+ }
+}

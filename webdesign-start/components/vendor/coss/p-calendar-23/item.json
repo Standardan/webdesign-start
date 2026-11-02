@@ -1,0 +1,29 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-calendar-23",
+ "description": "Three months calendar",
+ "dependencies": [
+  "date-fns"
+ ],
+ "registryDependencies": [
+  "@coss/calendar"
+ ],
+ "meta": {
+  "colSpan": 2
+ },
+ "categories": [
+  "calendar"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-calendar-23.tsx",
+   "type": "registry:block",
+   "local": "p-calendar-23.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-calendar-23.json",
+  "sha256": "265b833a4c8b82b4c7a7ceb0736b11d3069998107df86d8c0af2ff0fc627aeec"
+ }
+}

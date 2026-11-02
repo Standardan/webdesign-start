@@ -1,0 +1,30 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-drawer-13",
+ "description": "Responsive actions menu: menu on desktop, drawer on mobile",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "@coss/button",
+  "@coss/drawer",
+  "@coss/menu",
+  "@coss/use-media-query"
+ ],
+ "categories": [
+  "drawer",
+  "menu"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-drawer-13.tsx",
+   "type": "registry:block",
+   "local": "p-drawer-13.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-drawer-13.json",
+  "sha256": "d96461f0661fbcd7a28aa46da4b97987599757699a960f849504ad732b5a65d4"
+ }
+}

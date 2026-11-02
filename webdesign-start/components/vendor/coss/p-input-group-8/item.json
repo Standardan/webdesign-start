@@ -1,0 +1,33 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-input-group-8",
+ "description": "Input group with icon button",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "@coss/button",
+  "@coss/input-group",
+  "@coss/tooltip",
+  "@coss/use-copy-to-clipboard"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-64"
+ },
+ "categories": [
+  "button",
+  "input group"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-input-group-8.tsx",
+   "type": "registry:block",
+   "local": "p-input-group-8.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-input-group-8.json",
+  "sha256": "b069e72958002476a8812d36f8e7482f327dff20cb36473de6688c16e7c47ac2"
+ }
+}

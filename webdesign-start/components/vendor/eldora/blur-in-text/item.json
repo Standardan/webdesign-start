@@ -1,0 +1,23 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "blur-in-text",
+ "title": "blur-in-text",
+ "description": "A blur in text component.",
+ "dependencies": [
+  "motion",
+  "react",
+  "clsx"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/eldoraui/blur-in-text.tsx",
+   "type": "registry:ui",
+   "local": "blur-in-text.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.eldoraui.site/r/blur-in-text.json",
+  "sha256": "57b8f218088f40c61110c09f0fa2e736b2ee0a55518259d39d2a642c6fa00d29"
+ }
+}

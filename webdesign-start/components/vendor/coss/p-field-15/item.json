@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-field-15",
+ "description": "Field with toggle switch",
+ "registryDependencies": [
+  "@coss/field",
+  "@coss/switch"
+ ],
+ "categories": [
+  "field",
+  "label",
+  "switch"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-field-15.tsx",
+   "type": "registry:block",
+   "local": "p-field-15.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-field-15.json",
+  "sha256": "50e79adf6f7756b2bb7a1a60ec798baa1816207d7d79c9ccd53672d46eaf70cd"
+ }
+}

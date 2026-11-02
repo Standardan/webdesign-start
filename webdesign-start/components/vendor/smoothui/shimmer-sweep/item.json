@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "motion"
+ ],
+ "description": "A ShimmerSweep text animation component for SmoothUI.",
+ "devDependencies": [],
+ "name": "shimmer-sweep",
+ "registryDependencies": [],
+ "title": "Shimmer Sweep",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/shimmer-sweep/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/shimmer-sweep.json",
+  "sha256": "a4b0c759ef5d85a480f2fcb0f297ab08fdd291157b83b5ef7328b09c18f248d6"
+ }
+}

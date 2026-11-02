@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "customer-experience",
+ "dependencies": [
+  "motion"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "../../packages/blocks/src/experience-section/customer-experience.tsx",
+   "type": "registry:block",
+   "local": "customer-experience.tsx"
+  },
+  {
+   "path": "./components/ui/timeline-animation.tsx",
+   "type": "registry:component",
+   "local": "timeline-animation.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/customer-experience.json",
+  "sha256": "d32cb7e6a077d87dffbade56c4854c258c21862cac1e6884c4d7137bfe407d18"
+ }
+}

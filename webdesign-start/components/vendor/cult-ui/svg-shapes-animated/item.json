@@ -1,0 +1,20 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "svg-shapes-animated",
+ "type": "registry:ui",
+ "description": "Scroll-triggered stroke-draw animations for wide SVG shapes and panels using Motion",
+ "dependencies": [
+  "motion"
+ ],
+ "files": [
+  {
+   "path": "registry/default/ui/svg-shapes-animated.tsx",
+   "type": "registry:ui",
+   "local": "svg-shapes-animated.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/svg-shapes-animated.json",
+  "sha256": "f7bb40009814b9da173573269ae5ff1952f9e4e59cd3e2f6d2e0893f9dd89f00"
+ }
+}

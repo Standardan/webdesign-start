@@ -1,0 +1,17 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "svg-bands",
+ "type": "registry:ui",
+ "description": "Wide SVG section bands, battlement and zigzag trims, steep hero edges, and ornamental frames",
+ "files": [
+  {
+   "path": "registry/default/ui/svg-bands.tsx",
+   "type": "registry:ui",
+   "local": "svg-bands.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/svg-bands.json",
+  "sha256": "d1d57857538dc7a6c12e77274d224cf84c514526e66407419cf46cb87bbe28b1"
+ }
+}

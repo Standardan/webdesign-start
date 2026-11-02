@@ -1,0 +1,27 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "cobe-globe",
+ "title": "cobe-globe",
+ "description": "A cobe globe component.",
+ "dependencies": [
+  "react-spring",
+  "cobe",
+  "react"
+ ],
+ "registryDependencies": [
+  "button",
+  "utils"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/eldoraui/cobe-globe.tsx",
+   "type": "registry:ui",
+   "local": "cobe-globe.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.eldoraui.site/r/cobe-globe.json",
+  "sha256": "50c555f879bb3b173a3d7508b2b87f5ac73ed2227c7fab8bcc934105c0c8019f"
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "name": "text-animation",
+ "type": "html",
+ "files": [
+  {
+   "path": "elements/text-animation-examples/example-01.html",
+   "local": "text-animation-examples__example-01.html",
+   "sha256": "7d93c3c87bfe9d6aeb835a3904fbbc482414f257149e71d73286c793c8ebcfb6"
+  },
+  {
+   "path": "elements/text-animation-examples/example-02.html",
+   "local": "text-animation-examples__example-02.html",
+   "sha256": "f339e85eb4432ad4fd3e8f9a0c9b79340691dfc3dcd2300606f7696356ca1fe1"
+  },
+  {
+   "path": "elements/text-animation.html",
+   "local": "text-animation.html",
+   "sha256": "cc09ac1edf575ba64a9ec443f96ca9b94207166b8157ce675c786e6e4819746b"
+  },
+  {
+   "path": "elements/text-animation.json",
+   "local": "text-animation.json",
+   "sha256": "42dd626788dbb2f8ad5eefed6eb20bcb4447d61dd2897ea473aed86598902ed4"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/thedevdojo/pines/tree/58ef28be4c4e5793b809625887dc2d0b30d7310e/elements/text-animation-examples",
+  "sha256": "db305227b7690cb9aa7380f565e5cdbebbc6d03d9e79310d1187a9b411029f81"
+ }
+}

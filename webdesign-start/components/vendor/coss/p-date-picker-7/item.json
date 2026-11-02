@@ -1,0 +1,37 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-date-picker-7",
+ "description": "Multiple dates picker",
+ "dependencies": [
+  "date-fns",
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "@coss/badge",
+  "@coss/button",
+  "@coss/calendar",
+  "@coss/popover"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-64"
+ },
+ "categories": [
+  "date picker",
+  "calendar",
+  "popover",
+  "button",
+  "badge"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-date-picker-7.tsx",
+   "type": "registry:block",
+   "local": "p-date-picker-7.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-date-picker-7.json",
+  "sha256": "f4fb87a9bc1b003dd49e619eb94d2e63325a2cd34af4d07d73cc8c5e6e6ce139"
+ }
+}

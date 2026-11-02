@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "radio-group",
+ "dependencies": [
+  "@base-ui/react"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/default/ui/radio-group.tsx",
+   "type": "registry:ui",
+   "local": "radio-group.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/radio-group.json",
+  "sha256": "b48e73a14bd326a673b46acffa0f4f9d41ab2382a96505c6dbb3bbdd1d527a76"
+ }
+}

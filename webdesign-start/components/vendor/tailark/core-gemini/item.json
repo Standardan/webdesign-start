@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "core-gemini",
+ "type": "registry:ui",
+ "title": "Gemini logo",
+ "description": "Tailark core gemini svg logo",
+ "files": [
+  {
+   "path": "core/ui/svgs/gemini.tsx",
+   "type": "registry:ui",
+   "target": "@ui/svgs/gemini.tsx",
+   "local": "gemini.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://tailark.com/r/core-gemini.json",
+  "sha256": "e8cc03fd6cd4a4555f686d65fcb5d54b6c64e21257051a4a193d5ce8e2b614ed"
+ }
+}

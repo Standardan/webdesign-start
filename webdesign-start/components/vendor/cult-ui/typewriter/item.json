@@ -1,0 +1,20 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "typewriter",
+ "type": "registry:ui",
+ "description": "Typewriter effect component with customizable typing speed and cursor animation",
+ "dependencies": [
+  "motion"
+ ],
+ "files": [
+  {
+   "path": "registry/default/ui/typewriter.tsx",
+   "type": "registry:ui",
+   "local": "typewriter.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/typewriter.json",
+  "sha256": "5b51eab9d3b64cf01679aa17a933df5ba72102a95f2edeee4e7d83c2209b5be7"
+ }
+}

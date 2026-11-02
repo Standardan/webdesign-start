@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-toggle-group-8",
+ "description": "Multiple selection toggle group",
+ "registryDependencies": [
+  "@coss/toggle-group"
+ ],
+ "categories": [
+  "toggle",
+  "toggle group"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-toggle-group-8.tsx",
+   "type": "registry:block",
+   "local": "p-toggle-group-8.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-toggle-group-8.json",
+  "sha256": "0788f7a1cd3e774092ebf44c772325ac1c7951c4b7509f86a1767d4cfd26edf4"
+ }
+}

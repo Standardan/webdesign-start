@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "about-me",
+ "dependencies": [
+  "motion"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "../../packages/blocks/src/about-section/about-me.tsx",
+   "type": "registry:block",
+   "local": "about-me.tsx"
+  },
+  {
+   "path": "./components/ui/timeline-animation.tsx",
+   "type": "registry:component",
+   "local": "timeline-animation.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/about-me.json",
+  "sha256": "0c0e1cecbc35bb1502150e5a2f180d5a4662938a3d845c0126fa57e1d05e5bfa"
+ }
+}

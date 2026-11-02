@@ -1,0 +1,25 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "clerk-otp",
+ "title": "clerk-otp",
+ "description": "A clerk OTP component.",
+ "dependencies": [
+  "react",
+  "motion"
+ ],
+ "registryDependencies": [
+  "utils"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/eldoraui/clerk-otp.tsx",
+   "type": "registry:ui",
+   "local": "clerk-otp.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.eldoraui.site/r/clerk-otp.json",
+  "sha256": "10bc3bf74597694baa685e5961540d98f0e6bb47512cae4869d017fda4a8609a"
+ }
+}

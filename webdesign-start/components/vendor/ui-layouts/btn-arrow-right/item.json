@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "btn-arrow-right",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/button/btn-arrow-right.tsx",
+   "type": "registry:component",
+   "local": "btn-arrow-right.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/btn-arrow-right.json",
+  "sha256": "a998bfa741b2dc2ce9df26584beda8496d1a115d809cd328e16c85f938d79d59"
+ }
+}

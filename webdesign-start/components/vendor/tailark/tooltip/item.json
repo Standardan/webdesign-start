@@ -1,0 +1,25 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "tooltip",
+ "type": "registry:ui",
+ "title": "Tooltip",
+ "description": "Tailark Base UI Tooltip component",
+ "dependencies": [
+  "@base-ui/react"
+ ],
+ "registryDependencies": [
+  "@tailark/core-utils"
+ ],
+ "files": [
+  {
+   "path": "ui/tooltip.tsx",
+   "type": "registry:ui",
+   "target": "@ui/tooltip.tsx",
+   "local": "tooltip.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://tailark.com/r/tooltip.json",
+  "sha256": "57de6575138660fb86fc53114f98d9b57c24d7b4f7d73d2cb10253e62baffb24"
+ }
+}

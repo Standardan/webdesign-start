@@ -1,0 +1,28 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-combobox-18",
+ "description": "Combobox with select trigger",
+ "registryDependencies": [
+  "@coss/combobox",
+  "@coss/select"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-64"
+ },
+ "categories": [
+  "combobox",
+  "select"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-combobox-18.tsx",
+   "type": "registry:block",
+   "local": "p-combobox-18.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-combobox-18.json",
+  "sha256": "9dbce243a1b4ecdbba73583154b8d0b2657752aab54894ad0b1791d71d28c3e9"
+ }
+}

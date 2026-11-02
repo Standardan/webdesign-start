@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "liquid-glass",
+ "dependencies": [
+  "motion"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./components/ui/liquid-glass.tsx",
+   "type": "registry:component",
+   "local": "liquid-glass.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/liquid-glass.json",
+  "sha256": "4d9accef00963806c5ec44344964d5f48fc300dfc9adcb68992626fefca3541b"
+ }
+}

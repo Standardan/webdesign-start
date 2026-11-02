@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "image-tab1",
+ "dependencies": [],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./components/ui/image-tabs.tsx",
+   "type": "registry:component",
+   "local": "image-tabs.tsx"
+  },
+  {
+   "path": "./registry/components/tabs/img-tabs1.tsx",
+   "type": "registry:component",
+   "local": "img-tabs1.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/image-tab1.json",
+  "sha256": "cbb79a2d1e306f0905bbe59941ba85bf94d68b46f2b50b4397909b003d38e6dc"
+ }
+}

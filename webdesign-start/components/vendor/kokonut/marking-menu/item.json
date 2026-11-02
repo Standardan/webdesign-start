@@ -1,0 +1,20 @@
+{
+ "name": "marking-menu",
+ "type": "registry:component",
+ "dependencies": [
+  "lucide-react",
+  "motion"
+ ],
+ "files": [
+  {
+   "type": "registry:component",
+   "path": "/components/kokonutui/marking-menu.tsx",
+   "target": "components/kokonutui/marking-menu.tsx",
+   "local": "marking-menu.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://kokonutui.com/r/marking-menu.json",
+  "sha256": "6dcf0b921d39d1f17308bc58b485d94f0f5fd6f4f09fedb819223a07b7c47d0a"
+ }
+}

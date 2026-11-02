@@ -1,0 +1,28 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-button-31",
+ "description": "Button with keyboard shortcut indicator",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "@coss/button",
+  "@coss/kbd"
+ ],
+ "categories": [
+  "button",
+  "kbd"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-button-31.tsx",
+   "type": "registry:block",
+   "local": "p-button-31.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-button-31.json",
+  "sha256": "088b2aa97e24e23b42a74cd0ba9a993895ee6c82d8ae70cd2423922068d9f1d0"
+ }
+}

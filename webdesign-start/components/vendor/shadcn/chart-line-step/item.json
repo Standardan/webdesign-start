@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "chart-line-step",
+ "registryDependencies": [
+  "card",
+  "chart"
+ ],
+ "categories": [
+  "charts",
+  "charts-line"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/new-york-v4/charts/chart-line-step.tsx",
+   "type": "registry:block",
+   "local": "chart-line-step.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://ui.shadcn.com/r/styles/new-york-v4/chart-line-step.json",
+  "sha256": "58ebba0b6a484d2cf0c6dca12ec9ae0cd54e5d30e07156efccebbb13785e7f08"
+ }
+}

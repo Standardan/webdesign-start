@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "swapy-without-components",
+ "dependencies": [
+  "swapy"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/swapy/swapy-without-components.tsx",
+   "type": "registry:component",
+   "local": "swapy-without-components.tsx"
+  },
+  {
+   "path": "./components/ui/swapy.tsx",
+   "type": "registry:component",
+   "local": "swapy.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/swapy-without-components.json",
+  "sha256": "103caa194349d7f73149bca39fdc36ce2c35eff3f01f6dc08d6d8bc7ea361d5c"
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-combobox-17",
+ "description": "Timezone combobox with search input",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "@coss/combobox",
+  "@coss/select"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-64"
+ },
+ "categories": [
+  "combobox",
+  "input",
+  "timezone"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-combobox-17.tsx",
+   "type": "registry:block",
+   "local": "p-combobox-17.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-combobox-17.json",
+  "sha256": "1ebee67420c405ff914558537eacb78c3e34405d2bce2c814cf878774cb2f4c6"
+ }
+}

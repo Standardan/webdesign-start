@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "motion"
+ ],
+ "description": "A MagneticField component for SmoothUI.",
+ "devDependencies": [],
+ "name": "magnetic-field",
+ "registryDependencies": [],
+ "title": "Magnetic Field",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/magnetic-field/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/magnetic-field.json",
+  "sha256": "287500a10587cbf44537c5bfb5fe4308f61bdfc57fcef0de55a309d769a23f58"
+ }
+}

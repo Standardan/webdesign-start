@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "btn-hover-down",
+ "dependencies": [],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/button/btn-hover-down.tsx",
+   "type": "registry:component",
+   "local": "btn-hover-down.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/btn-hover-down.json",
+  "sha256": "764666420c86050fcee0c0e13541d35fc269b798ed7f916a15c4a0be80d290af"
+ }
+}

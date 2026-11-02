@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "pass-strength-dotted-indicator",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/form/password/pass-strength-dotted-indicator.tsx",
+   "type": "registry:component",
+   "local": "pass-strength-dotted-indicator.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/pass-strength-dotted-indicator.json",
+  "sha256": "78ad5a10421c74bbab166c8c6d4cb5af33cbdadbc19a8a4817c069f02170836f"
+ }
+}

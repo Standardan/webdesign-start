@@ -1,0 +1,25 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "hover-card",
+ "type": "registry:ui",
+ "title": "Hover Card",
+ "description": "Tailark Base UI Hover Card component",
+ "dependencies": [
+  "@base-ui/react"
+ ],
+ "registryDependencies": [
+  "@tailark/core-utils"
+ ],
+ "files": [
+  {
+   "path": "ui/hover-card.tsx",
+   "type": "registry:ui",
+   "target": "@ui/hover-card.tsx",
+   "local": "hover-card.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://tailark.com/r/hover-card.json",
+  "sha256": "e2f183c333443f53e60045e5cc862531a9c42a5f20dddad96eaca113861763e3"
+ }
+}

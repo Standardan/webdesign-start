@@ -1,0 +1,27 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-button-36",
+ "description": "Copy button with feedback",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "@coss/use-copy-to-clipboard",
+  "@coss/button"
+ ],
+ "categories": [
+  "button"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-button-36.tsx",
+   "type": "registry:block",
+   "local": "p-button-36.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-button-36.json",
+  "sha256": "ed22af2a269cc7b57fd2e0c401ce6c138c8b2e78b9e5adbc1270f2742a1dcb3b"
+ }
+}

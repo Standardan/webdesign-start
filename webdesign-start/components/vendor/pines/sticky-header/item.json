@@ -1,0 +1,15 @@
+{
+ "name": "sticky-header",
+ "type": "html",
+ "files": [
+  {
+   "path": "elements/sticky-header.html",
+   "local": "sticky-header.html",
+   "sha256": "08af02b0446d61e043b5de168a5b752d91b88dcb9a19fc92b9f4d5c1f8315aac"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/thedevdojo/pines/tree/58ef28be4c4e5793b809625887dc2d0b30d7310e/elements",
+  "sha256": "c7d62f53cd668b188305b2880f115e79f7da7afee8c3a785cf8796354f066e5b"
+ }
+}

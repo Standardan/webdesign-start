@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "message",
+ "dependencies": [
+  "cn"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/new-york-v4/ui/message.tsx",
+   "type": "registry:ui",
+   "local": "message.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://ui.shadcn.com/r/styles/new-york-v4/message.json",
+  "sha256": "0004ca776ddc0a5eddcb2e10dd9253856db96037962238b36ed6a71493edffd0"
+ }
+}

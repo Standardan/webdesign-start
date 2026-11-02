@@ -1,0 +1,45 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "divider",
+ "type": "registry:ui",
+ "title": "Divider",
+ "description": "Horizontal content divider with single-line, double-line, filled, and aligned variants.",
+ "dependencies": [],
+ "registryDependencies": [
+  "cx"
+ ],
+ "meta": {
+  "docsUrl": "https://www.boardui.com/components/divider",
+  "example": "import { Divider } from \"@/components/base/divider/divider\";\n\nexport function Example() {\n  return (\n    <div className=\"flex w-full flex-col gap-8\">\n      <Divider>Notifications</Divider>\n      <Divider variant=\"double\">Today</Divider>\n      <Divider variant=\"fill\">Latest activity</Divider>\n    </div>\n  );\n}",
+  "snippets": [
+   {
+    "label": "variants",
+    "code": "<Divider>Single line</Divider>\n<Divider variant=\"double\">Double line</Divider>\n<Divider variant=\"fill\">Background fill</Divider>"
+   },
+   {
+    "label": "alignment",
+    "code": "<Divider align=\"start\">Start</Divider>\n<Divider align=\"center\">Center</Divider>\n<Divider align=\"end\">End</Divider>"
+   },
+   {
+    "label": "content",
+    "code": "import { RiAddLine, RiArrowDownLine, RiArrowUpLine } from \"@remixicon/react\";\nimport { Avatar } from \"@/components/base/avatar/avatar\";\nimport { Chip } from \"@/components/base/badges/chip\";\nimport { Button } from \"@/components/base/buttons/button\";\nimport { ButtonGroup, ButtonGroupItem } from \"@/components/base/buttons/button-group\";\n\n{/* Icon */}\n<Divider>\n  <RiAddLine className=\"size-5 text-foreground-icon-secondary\" aria-hidden />\n</Divider>\n\n{/* Chip */}\n<Divider>\n  <Chip color=\"neutral\">NEW</Chip>\n</Divider>\n\n{/* Button */}\n<Divider>\n  <Button variant=\"secondary\" size=\"small\">Button</Button>\n</Divider>\n\n{/* Button group */}\n<Divider>\n  <ButtonGroup size=\"small\" aria-label=\"Move item\">\n    <ButtonGroupItem size=\"small\" aria-label=\"Move down\">\n      <RiArrowDownLine className=\"size-5\" aria-hidden />\n    </ButtonGroupItem>\n    <ButtonGroupItem size=\"small\" aria-label=\"Add between\">\n      <RiAddLine className=\"size-5\" aria-hidden />\n    </ButtonGroupItem>\n    <ButtonGroupItem size=\"small\" aria-label=\"Move up\">\n      <RiArrowUpLine className=\"size-5\" aria-hidden />\n    </ButtonGroupItem>\n  </ButtonGroup>\n</Divider>\n\n{/* Avatar group */}\n<Divider>\n  <div className=\"flex items-center\">\n    <Avatar size=\"md\" src=\"/avatars/aspen-lubin.webp\" alt=\"Aspen Lubin\"\n      className=\"ring-2 ring-background-primary-default\" />\n    <Avatar size=\"md\" src=\"/avatars/john-clarkson.webp\" alt=\"John Clarkson\"\n      className=\"-ml-2 ring-2 ring-background-primary-default\" />\n    <span className=\"-ml-2 inline-flex size-8 items-center justify-center rounded-full bg-neutral-900 text-caption-1-semibold text-white ring-2 ring-background-primary-default dark:bg-neutral-700\">\n      +7\n    </span>\n  </div>\n</Divider>\n\n{/* Any of the above also works on the filled surface */}\n<Divider variant=\"fill\">\n  <ButtonGroup size=\"small\" aria-label=\"Activity filter\">\n    <ButtonGroupItem size=\"small\" selected>All</ButtonGroupItem>\n    <ButtonGroupItem size=\"small\">Unread</ButtonGroupItem>\n    <ButtonGroupItem size=\"small\">Archived</ButtonGroupItem>\n  </ButtonGroup>\n</Divider>"
+   },
+   {
+    "label": "empty",
+    "code": "<Divider aria-label=\"Section break\" />\n<Divider variant=\"double\" aria-label=\"Section break\" />\n<Divider variant=\"fill\" aria-label=\"Section break\" />"
+   }
+  ]
+ },
+ "files": [
+  {
+   "path": "components/base/divider/divider.tsx",
+   "type": "registry:component",
+   "target": "components/base/divider/divider.tsx",
+   "local": "divider.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.boardui.com/r/divider.json",
+  "sha256": "1bd907a33033ca566e4000aa323a8cb954bfe07f04ca9dfaba51f95615a4eab9"
+ }
+}

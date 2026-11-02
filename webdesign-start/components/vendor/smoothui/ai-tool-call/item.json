@@ -1,0 +1,27 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "lucide-react",
+  "motion"
+ ],
+ "description": "Collapsible tool invocation whose status badge is one ring that evolves — breathing, spinning, then drawing a check or a cross.",
+ "devDependencies": [],
+ "name": "ai-tool-call",
+ "registryDependencies": [],
+ "title": "Ai Tool Call",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/ai-tool-call/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/ai-tool-call.json",
+  "sha256": "04d54a27a952b59dee870c5f6ac66daaefa330e89b20df2200ed1ed9ec6b6138"
+ }
+}

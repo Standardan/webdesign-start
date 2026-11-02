@@ -1,0 +1,17 @@
+{
+ "name": "scroll-index",
+ "type": "registry:component",
+ "dependencies": [],
+ "files": [
+  {
+   "type": "registry:component",
+   "path": "/components/kokonutui/scroll-index.tsx",
+   "target": "components/kokonutui/scroll-index.tsx",
+   "local": "scroll-index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://kokonutui.com/r/scroll-index.json",
+  "sha256": "d21e71ba979bdd19f1192fda61680c10d9f52fa727efd4af3996dbacb2e416d8"
+ }
+}

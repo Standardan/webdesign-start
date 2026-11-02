@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "chart-radial-text",
+ "registryDependencies": [
+  "card",
+  "chart"
+ ],
+ "categories": [
+  "charts",
+  "charts-radial"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/new-york-v4/charts/chart-radial-text.tsx",
+   "type": "registry:block",
+   "local": "chart-radial-text.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://ui.shadcn.com/r/styles/new-york-v4/chart-radial-text.json",
+  "sha256": "09e21f86cad150529d79625e5a2344dd2f4dfd2b4a1d3bc06c968efdfc83c5e1"
+ }
+}

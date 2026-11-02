@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "grid",
+ "title": "grid",
+ "description": "A grid component.",
+ "dependencies": [
+  "react"
+ ],
+ "registryDependencies": [
+  "utils"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/eldoraui/grid.tsx",
+   "type": "registry:ui",
+   "local": "grid.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.eldoraui.site/r/grid.json",
+  "sha256": "6e2c7812f637c03677812a240130a2be0c38278032f8b3c7ea6b9f7d38c63fca"
+ }
+}

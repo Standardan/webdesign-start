@@ -1,0 +1,37 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "segmented-control",
+ "type": "registry:ui",
+ "title": "Segmented Control",
+ "description": "Pill-style segmented control (Weekly / Monthly / Yearly switchers).",
+ "dependencies": [
+  "react-aria-components@^1.17.0"
+ ],
+ "registryDependencies": [
+  "cx",
+  "direction",
+  "globals"
+ ],
+ "meta": {
+  "docsUrl": "https://www.boardui.com/components/segmented-control",
+  "example": "import {\n  SegmentedControl,\n  SegmentedControlItem,\n} from \"@/components/base/segmented-control/segmented-control\";\n\nexport function Example() {\n  return (\n    <SegmentedControl defaultSelectedKeys={[\"weekly\"]} aria-label=\"Period\">\n      <SegmentedControlItem id=\"weekly\">Weekly</SegmentedControlItem>\n      <SegmentedControlItem id=\"monthly\">Monthly</SegmentedControlItem>\n      <SegmentedControlItem id=\"yearly\">Yearly</SegmentedControlItem>\n    </SegmentedControl>\n  );\n}",
+  "snippets": [
+   {
+    "label": "controlled",
+    "code": "const [period, setPeriod] = useState(new Set([\"weekly\"]));\n\n<SegmentedControl\n  selectedKeys={period}\n  onSelectionChange={(keys) => keys.size > 0 && setPeriod(new Set(keys))}\n  aria-label=\"Period\"\n>\n  <SegmentedControlItem id=\"weekly\">Weekly</SegmentedControlItem>\n  <SegmentedControlItem id=\"monthly\">Monthly</SegmentedControlItem>\n</SegmentedControl>"
+   }
+  ]
+ },
+ "files": [
+  {
+   "path": "components/base/segmented-control/segmented-control.tsx",
+   "type": "registry:component",
+   "target": "components/base/segmented-control/segmented-control.tsx",
+   "local": "segmented-control.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.boardui.com/r/segmented-control.json",
+  "sha256": "6b783664a645c84aa92bdcb3b73abfe4d1ee57f39f97a6dedb5da1318a6e78c1"
+ }
+}

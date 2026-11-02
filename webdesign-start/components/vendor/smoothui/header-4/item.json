@@ -1,0 +1,37 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "lucide-react",
+  "motion"
+ ],
+ "description": "Interactive 3D grid hero header inspired by rauno.me 2024",
+ "devDependencies": [],
+ "name": "header-4",
+ "registryDependencies": [
+  "https://smoothui.dev/r/smooth-button.json",
+  "https://smoothui.dev/r/shared.json",
+  "https://smoothui.dev/r/tokens.json"
+ ],
+ "title": "Header 4",
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/header-4/index.tsx",
+   "type": "registry:block",
+   "local": "index.tsx"
+  },
+  {
+   "path": "hero-grid.module.css",
+   "target": "components/smoothui/header-4/hero-grid.module.css",
+   "type": "registry:block",
+   "local": "hero-grid.module.css"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/header-4.json",
+  "sha256": "4961cd251bb5f2c4938a5450e94714a85c7b9124a15e97bd443adf43346ea594"
+ }
+}

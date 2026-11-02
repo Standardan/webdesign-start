@@ -1,0 +1,43 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "radio",
+ "type": "registry:ui",
+ "title": "Radio",
+ "description": "React Aria radio group with the gradient selected dot, two sizes, and the bare RadioDot glyph for menu rows.",
+ "dependencies": [
+  "react-aria-components@^1.17.0"
+ ],
+ "registryDependencies": [
+  "cx"
+ ],
+ "meta": {
+  "docsUrl": "https://www.boardui.com/components/radio",
+  "example": "import { Radio, RadioGroup } from \"@/components/base/radio/radio\";\n\nexport function Example() {\n  return (\n    <RadioGroup aria-label=\"Billing period\" defaultValue=\"monthly\">\n      <Radio value=\"monthly\">Monthly billing</Radio>\n      <Radio value=\"yearly\">Yearly billing</Radio>\n      <Radio value=\"usage\" isDisabled>Usage based</Radio>\n    </RadioGroup>\n  );\n}",
+  "snippets": [
+   {
+    "label": "size",
+    "code": "<Radio size=\"md\" value=\"a\">Medium</Radio> {/* 16px (default) */}\n<Radio size=\"sm\" value=\"b\">Small</Radio>  {/* 14px */}"
+   },
+   {
+    "label": "card",
+    "code": "import { RadioCard } from \"@/components/base/radio/radio-card\";\nimport { RadioGroup } from \"@/components/base/radio/radio\";\n\n<RadioGroup aria-label=\"Plan\" defaultValue=\"pro\">\n  <RadioCard value=\"starter\" title=\"Starter\" description=\"For side projects and experiments.\" />\n  <RadioCard value=\"pro\" title=\"Pro\" description=\"For growing teams that need more.\" />\n  <RadioCard value=\"enterprise\" title=\"Enterprise\" description=\"Custom limits and support.\" isDisabled />\n</RadioGroup>"
+   },
+   {
+    "label": "dot",
+    "code": "import { RadioDot } from \"@/components/base/radio/radio\";\n\n{/* Menu rows manage selection themselves - a nested focusable radio would\n    be invalid, so they render the bare glyph instead (see the Dropdown\n    component's model picker variation). */}\n<DropdownItem selected={name === model} onSelect={() => setModel(name)}>\n  <span className=\"truncate text-body-medium text-text-primary\">{name}</span>\n  <RadioDot selected={name === model} />\n</DropdownItem>"
+   }
+  ]
+ },
+ "files": [
+  {
+   "path": "components/base/radio/radio.tsx",
+   "type": "registry:component",
+   "target": "components/base/radio/radio.tsx",
+   "local": "radio.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.boardui.com/r/radio.json",
+  "sha256": "e2b75fb0560c2dcceb66ca323680af83ff36f8b2238515712d22af176f48ddbb"
+ }
+}

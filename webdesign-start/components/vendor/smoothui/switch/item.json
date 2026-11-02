@@ -1,0 +1,30 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "@base-ui/react",
+  "motion"
+ ],
+ "description": "An animated Switch component for SmoothUI with a spring thumb toggle.",
+ "devDependencies": [],
+ "name": "switch",
+ "registryDependencies": [
+  "https://smoothui.dev/r/lib.json",
+  "https://smoothui.dev/r/tokens.json"
+ ],
+ "title": "Switch",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/switch/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/switch.json",
+  "sha256": "6accac1eddb93ef056371c58f5050d547dcc9954d37352b80731cc349a67562e"
+ }
+}

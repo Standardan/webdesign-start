@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "core-sva",
+ "type": "registry:ui",
+ "title": "Sva logo",
+ "description": "Tailark core sva svg logo",
+ "files": [
+  {
+   "path": "core/ui/svgs/sva.tsx",
+   "type": "registry:ui",
+   "target": "@ui/svgs/sva.tsx",
+   "local": "sva.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://tailark.com/r/core-sva.json",
+  "sha256": "31b55330630f9fff4893caf00d428703febb4e8c3834207969418eaec2380f7a"
+ }
+}

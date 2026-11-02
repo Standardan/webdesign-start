@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "composer-document",
+ "registryDependencies": [
+  "@coss/composer-query"
+ ],
+ "type": "registry:lib",
+ "files": [
+  {
+   "path": "registry/default/lib/composer-document.ts",
+   "type": "registry:lib",
+   "local": "composer-document.ts"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/composer-document.json",
+  "sha256": "08b1875efc70f0ebca6a1d9a76c9dea9ba2634b250d2bfb33fddc9dd0fd49e68"
+ }
+}

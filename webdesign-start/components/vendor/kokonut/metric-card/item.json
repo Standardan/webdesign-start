@@ -1,0 +1,16 @@
+{
+ "name": "metric-card",
+ "type": "registry:component",
+ "files": [
+  {
+   "type": "registry:component",
+   "path": "/components/kokonutui/metric-card.tsx",
+   "target": "components/kokonutui/metric-card.tsx",
+   "local": "metric-card.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://kokonutui.com/r/metric-card.json",
+  "sha256": "dbfdf8a4d3d26ec8f26a9a97b2ad8b50a01da637a8926d72aaf56b74b11889b5"
+ }
+}

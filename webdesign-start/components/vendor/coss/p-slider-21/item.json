@@ -1,0 +1,35 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-slider-21",
+ "description": "Object position sliders with reset",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "@coss/button",
+  "@coss/fieldset",
+  "@coss/label",
+  "@coss/number-field",
+  "@coss/slider"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-64"
+ },
+ "categories": [
+  "slider",
+  "number field",
+  "button"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-slider-21.tsx",
+   "type": "registry:block",
+   "local": "p-slider-21.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-slider-21.json",
+  "sha256": "00c38e9675064be767bc1bbc7fd61c1320ea27cc49d1741602e37966f24b3952"
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-menu-6",
+ "description": "Menu with group labels",
+ "registryDependencies": [
+  "@coss/button",
+  "@coss/menu"
+ ],
+ "categories": [
+  "dropdown",
+  "menu"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-menu-6.tsx",
+   "type": "registry:block",
+   "local": "p-menu-6.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-menu-6.json",
+  "sha256": "9f293e0a0c0801841b3460a933ff1721e975ba20264d4118900ca5d6e51ab552"
+ }
+}

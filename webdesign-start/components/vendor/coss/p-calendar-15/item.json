@@ -1,0 +1,28 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-calendar-15",
+ "description": "Calendar with current month button",
+ "dependencies": [
+  "date-fns"
+ ],
+ "registryDependencies": [
+  "@coss/calendar",
+  "@coss/button"
+ ],
+ "categories": [
+  "calendar",
+  "button"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-calendar-15.tsx",
+   "type": "registry:block",
+   "local": "p-calendar-15.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-calendar-15.json",
+  "sha256": "bbbe409f12a432f6347bdd8454853b35d8164c489161d29745de354c8c685a78"
+ }
+}

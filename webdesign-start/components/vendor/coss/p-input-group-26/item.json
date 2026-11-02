@@ -1,0 +1,34 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-input-group-26",
+ "description": "Password input with strength indicator",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "@coss/button",
+  "@coss/input-group",
+  "@coss/label"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-64"
+ },
+ "categories": [
+  "button",
+  "input",
+  "input group",
+  "label"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-input-group-26.tsx",
+   "type": "registry:block",
+   "local": "p-input-group-26.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-input-group-26.json",
+  "sha256": "f2cb80852ac3df6de536b1b1fca5616030001d2f14220af7a361e7381b8fc37a"
+ }
+}

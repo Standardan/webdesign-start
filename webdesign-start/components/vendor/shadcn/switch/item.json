@@ -1,0 +1,20 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "switch",
+ "dependencies": [
+  "cn",
+  "radix-ui"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/new-york-v4/ui/switch.tsx",
+   "type": "registry:ui",
+   "local": "switch.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://ui.shadcn.com/r/styles/new-york-v4/switch.json",
+  "sha256": "cc526c3a4827be315be746355a988e22dacc99d663ed31924fd30c2507cdc005"
+ }
+}

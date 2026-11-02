@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "motion"
+ ],
+ "description": "A FolderReveal component for SmoothUI.",
+ "devDependencies": [],
+ "name": "folder-reveal",
+ "registryDependencies": [],
+ "title": "Folder Reveal",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/folder-reveal/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/folder-reveal.json",
+  "sha256": "57898ba4d3493dce548dd94c23d247840179728ea6f55b5a7723f113b575ec0e"
+ }
+}

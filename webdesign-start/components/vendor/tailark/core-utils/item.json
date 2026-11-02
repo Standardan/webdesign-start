@@ -1,0 +1,23 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "core-utils",
+ "type": "registry:lib",
+ "title": "Utils",
+ "description": "Tailark core utility helpers",
+ "dependencies": [
+  "clsx",
+  "tailwind-merge"
+ ],
+ "files": [
+  {
+   "path": "core/lib/utils.ts",
+   "type": "registry:lib",
+   "target": "@lib/utils.ts",
+   "local": "utils.ts"
+  }
+ ],
+ "_vendor": {
+  "url": "https://tailark.com/r/core-utils.json",
+  "sha256": "e5ebe86498e97ca2683c6896ed26cb9cf9652f92360bf1d1929243b00b2322a8"
+ }
+}

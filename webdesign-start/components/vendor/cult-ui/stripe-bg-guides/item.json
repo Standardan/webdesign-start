@@ -1,0 +1,20 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "stripe-bg-guides",
+ "type": "registry:ui",
+ "description": "Stripe-style background guides component with animated patterns and effects",
+ "dependencies": [
+  "motion"
+ ],
+ "files": [
+  {
+   "path": "registry/default/ui/stripe-bg-guides.tsx",
+   "type": "registry:ui",
+   "local": "stripe-bg-guides.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/stripe-bg-guides.json",
+  "sha256": "3625631dde7920954a71ad88ee10429be9224cda391469a6dc4ecaf43dd04e93"
+ }
+}

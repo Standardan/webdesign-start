@@ -1,0 +1,30 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "tooltip",
+ "type": "registry:ui",
+ "title": "Tooltip",
+ "description": "Light-surface tooltip built on React Aria.",
+ "dependencies": [
+  "react-aria-components@^1.17.0"
+ ],
+ "registryDependencies": [
+  "cx",
+  "direction"
+ ],
+ "meta": {
+  "docsUrl": "https://www.boardui.com/components/tooltip",
+  "example": "import { Focusable } from \"react-aria-components\";\nimport { Button } from \"@/components/base/buttons/button\";\nimport { Tooltip, TooltipTrigger } from \"@/components/base/tooltip/tooltip\";\n\nexport function Example() {\n  return (\n    <TooltipTrigger delay={0}>\n      {/* Focusable adapts our plain-<button> Button into a valid trigger */}\n      <Focusable>\n        <Button variant=\"secondary\">Hover me</Button>\n      </Focusable>\n      <Tooltip>12 contributions on April 26</Tooltip>\n    </TooltipTrigger>\n  );\n}"
+ },
+ "files": [
+  {
+   "path": "components/base/tooltip/tooltip.tsx",
+   "type": "registry:component",
+   "target": "components/base/tooltip/tooltip.tsx",
+   "local": "tooltip.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.boardui.com/r/tooltip.json",
+  "sha256": "adff9928cf92bddbbb9a7becd05234abf861e035130eb0d20f87820406fca385"
+ }
+}

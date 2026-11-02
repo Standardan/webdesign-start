@@ -1,0 +1,32 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "lucide-react",
+  "motion"
+ ],
+ "description": "Premium header block with gradient logo and smooth animations",
+ "devDependencies": [],
+ "name": "header-3",
+ "registryDependencies": [
+  "https://smoothui.dev/r/avatar.json",
+  "https://smoothui.dev/r/smooth-button.json",
+  "https://smoothui.dev/r/shared.json",
+  "https://smoothui.dev/r/data.json"
+ ],
+ "title": "Header 3",
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/header-3/index.tsx",
+   "type": "registry:block",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/header-3.json",
+  "sha256": "a5b2bb2d25bd36005fb40d453a31701a4491f947841307661447257ecec9940d"
+ }
+}

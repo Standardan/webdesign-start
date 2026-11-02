@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "swapy",
+ "dependencies": [
+  "swapy"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./components/ui/swapy.tsx",
+   "type": "registry:component",
+   "local": "swapy.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/swapy.json",
+  "sha256": "dc0c6cd4c2358177d3d4cf9c336bb5fdd0ae096d74000f24cd8167ce4a12cdce"
+ }
+}

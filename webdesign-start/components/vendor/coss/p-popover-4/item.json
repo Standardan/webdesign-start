@@ -1,0 +1,35 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-popover-4",
+ "description": "Split button with popover to confirm multiple occurrences",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "@coss/button",
+  "@coss/checkbox",
+  "@coss/checkbox-group",
+  "@coss/group",
+  "@coss/label",
+  "@coss/popover"
+ ],
+ "categories": [
+  "button",
+  "checkbox",
+  "checkbox group",
+  "group",
+  "popover"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-popover-4.tsx",
+   "type": "registry:block",
+   "local": "p-popover-4.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-popover-4.json",
+  "sha256": "374aa84fb41d4238ac2eb5cbd6346a9d91882ebc5974f7fe26d382526b802871"
+ }
+}

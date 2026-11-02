@@ -1,0 +1,27 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-number-field-4",
+ "description": "Disabled number field",
+ "registryDependencies": [
+  "@coss/number-field"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-64"
+ },
+ "categories": [
+  "number field",
+  "input"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-number-field-4.tsx",
+   "type": "registry:block",
+   "local": "p-number-field-4.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-number-field-4.json",
+  "sha256": "9b6a3343d9ff5bc38d722501dff5b04d07333a0e26a3bbf35267dfda57462743"
+ }
+}

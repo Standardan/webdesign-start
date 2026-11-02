@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "animated-logo-footer",
+ "dependencies": [
+  "motion"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/footers/animated-logo-footer.tsx",
+   "type": "registry:component",
+   "local": "animated-logo-footer.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/animated-logo-footer.json",
+  "sha256": "942176d08630bf955455e6636ff798c14c5f6876cdebf4de8ca48d4094222fff"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "table",
+ "dependencies": [
+  "@base-ui/react"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/default/ui/table.tsx",
+   "type": "registry:ui",
+   "local": "table.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/table.json",
+  "sha256": "5597158df48fdab3e125f28b343a09acc9f2f8c737a8954ce6de7e681d842858"
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "lucide-react",
+  "motion"
+ ],
+ "description": "A presentation-only sign-in / sign-up form that reveals fields progressively and stays fully accessible.",
+ "devDependencies": [],
+ "name": "auth-form",
+ "registryDependencies": [
+  "https://smoothui.dev/r/smooth-button.json",
+  "https://smoothui.dev/r/lib.json",
+  "https://smoothui.dev/r/tokens.json"
+ ],
+ "title": "Auth Form",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/auth-form/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/auth-form.json",
+  "sha256": "be80cc6d8c0be7f473c0fe28210ceb0f8580cf7d7e13b88db0a64088e06c42ab"
+ }
+}

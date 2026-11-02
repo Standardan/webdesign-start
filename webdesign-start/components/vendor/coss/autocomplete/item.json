@@ -1,0 +1,23 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "autocomplete",
+ "dependencies": [
+  "@base-ui/react"
+ ],
+ "registryDependencies": [
+  "@coss/input",
+  "@coss/scroll-area"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/default/ui/autocomplete.tsx",
+   "type": "registry:ui",
+   "local": "autocomplete.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/autocomplete.json",
+  "sha256": "cb12993e367e4895813549b43422431ab6aaa89f4f9bde746852d11d1ab0de63"
+ }
+}

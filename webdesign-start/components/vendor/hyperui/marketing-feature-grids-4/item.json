@@ -1,0 +1,20 @@
+{
+ "name": "marketing-feature-grids-4",
+ "type": "html",
+ "files": [
+  {
+   "path": "public/examples/marketing/feature-grids/4-dark.html",
+   "local": "4-dark.html",
+   "sha256": "7e0ebf53cae396bd2159a965aa6973328cc89e6d3fce3928587d68a0ae69c000"
+  },
+  {
+   "path": "public/examples/marketing/feature-grids/4.html",
+   "local": "4.html",
+   "sha256": "0eb945d13373249d21f1401cb9e2ec16862d7e169b2b18e8fc49c9c1a37672eb"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/markmead/hyperui/tree/637323c8d3046645ac5f28edc2074d18f22a2b94/public/examples/marketing/feature-grids",
+  "sha256": "23e0ba87958eb88700dcb0714d8c44ee75475d850b52b89b287cbcb545ac027d"
+ }
+}

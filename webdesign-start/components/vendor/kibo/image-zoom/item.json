@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "image-zoom",
+ "type": "registry:ui",
+ "title": "image-zoom",
+ "description": "Image zoom is a component that allows you to zoom in on an image.",
+ "author": "Hayden Bleasel <hello@haydenbleasel.com>",
+ "dependencies": [
+  "react-medium-image-zoom"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "css": {},
+ "files": [
+  {
+   "type": "registry:ui",
+   "path": "index.tsx",
+   "target": "components/kibo-ui/image-zoom/index.tsx",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.kibo-ui.com/r/image-zoom.json",
+  "sha256": "52da3cf4638cb8f97120130d0c69fd611d9ceb8ca54e3efb1070fd5233274d15"
+ }
+}

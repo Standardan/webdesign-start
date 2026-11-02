@@ -1,0 +1,15 @@
+{
+ "name": "templates-portfolio-2",
+ "type": "html",
+ "files": [
+  {
+   "path": "public/examples/templates/portfolio/2.html",
+   "local": "2.html",
+   "sha256": "4da6b8c20d900a46a6b066aca6ed7cd5bc66de64f1f3a1dc5836a01df1ff33cb"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/markmead/hyperui/tree/637323c8d3046645ac5f28edc2074d18f22a2b94/public/examples/templates/portfolio",
+  "sha256": "c175f271410f712d47d4fff45d583fb2dc9751d9671070a577423612c706b9c1"
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "name": "marketing-polls-3",
+ "type": "html",
+ "files": [
+  {
+   "path": "public/examples/marketing/polls/3-dark.html",
+   "local": "3-dark.html",
+   "sha256": "a7f0e28f862363f8f71dafea04cc5ba5c4b7f927116b278e89b57849cc44bbc0"
+  },
+  {
+   "path": "public/examples/marketing/polls/3.html",
+   "local": "3.html",
+   "sha256": "6218e78696c71cf72d551fe423a44e44b60235270bf8caa7d4973cc836edfa5b"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/markmead/hyperui/tree/637323c8d3046645ac5f28edc2074d18f22a2b94/public/examples/marketing/polls",
+  "sha256": "94f688ebb4985859243e7aae21b42dce30562c393101b70d17652c3f9ea1c463"
+ }
+}

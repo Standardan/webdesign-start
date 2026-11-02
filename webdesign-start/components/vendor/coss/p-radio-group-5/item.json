@@ -1,0 +1,28 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-radio-group-5",
+ "description": "Radio group in form",
+ "registryDependencies": [
+  "@coss/button",
+  "@coss/field",
+  "@coss/fieldset",
+  "@coss/form",
+  "@coss/radio-group"
+ ],
+ "categories": [
+  "radio group",
+  "form"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-radio-group-5.tsx",
+   "type": "registry:block",
+   "local": "p-radio-group-5.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-radio-group-5.json",
+  "sha256": "421460a8ba215c23174fca8124582ba954718bc2446889d4f6f67d5c81669c81"
+ }
+}

@@ -8,7 +8,7 @@ New design routes complete the researched brief, transformed-reference synthesis
 
 ## Preview mode: one objective pass
 
-A preview is a speculative build with no client in the loop. It is built right (`build-standards.md` first-pass checklist, `craft.md` §8–9), then checked once, on objective defects only. No comparison with other sites or earlier builds, no ranking, no second opinion on taste.
+A preview is a speculative build with no client in the loop. It is built right (`build-standards.md` first-pass checklist, `craft.md` §8–9), then checked once: the six objective checks below, then one look beside the gallery pages this run studied. No comparison with the owner's other sites or earlier builds, no ranking, no second direction.
 
 Capture 1440×900 and 390×844 first frames and the full scroll, then check:
 
@@ -19,7 +19,22 @@ Capture 1440×900 and 390×844 first frames and the full scroll, then check:
 5. **Function:** every link resolves, every promised control changes what it promises, forms are inert or labelled as previews.
 6. **Access:** text contrast, visible focus, keyboard reach, reduced motion.
 
-Record each result with its evidence in `run.json` `objective_check.checks` under `facts`, `rights`, `assets`, `layout`, `function` and `access`, with the two screenshots in `objective_check.screenshots`. Fix each named failure in the same build with a targeted change, recheck only what changed, and stop after two attempts at one defect (escalate it as unresolved). Craft observations that are not one of the six checks (an object that is "a bit generic", resemblance to something else, a preference) go into the report as notes and never trigger a redesign, a new direction or another review. Report evidence per check.
+Record each result with its evidence in `run.json` `objective_check.checks` under `facts`, `rights`, `assets`, `layout`, `function` and `access`, with the two screenshots in `objective_check.screenshots`. Fix each named failure in the same build with a targeted change, recheck only what changed, and stop after two attempts at one defect (escalate it as unresolved). Report evidence per check.
+
+### Reference parity: as finished as the pages it learned from
+
+The benchmark is the gallery, so the preview is held to the gallery pages it studied, once. Six objective checks passing does not make a page as good as those pages: three 2026-11 previews passed every check and still showed a font the owner called ugly, half-empty sections, a hero diagram blank at load and whole sections of bracketed placeholders.
+
+Open each page from this run's gallery picks (`https://miaai-lab.github.io/Claude-Opus-5.5-100-HTML-Files/<NNN-slug>.html`) at 1440×900, save its first frame, and look at it beside the preview's first frame and full scroll. For each axis, write what the two screenshots show and a verdict, `level` or `gap`:
+
+- `finished_at_load`: a capture taken at load shows the hero's subject, not an empty stage that draws itself in later.
+- `crafted_detail`: the first frame holds as many made, specific things as the reference (a room with its fire, lamp and window, not one window on a bare wall).
+- `type`: the display face has the reference's confidence of scale and weight, and it is a real embedded face, not a system fallback.
+- `below_fold`: later sections are composed as carefully as the first screen; no lone card beside an empty half, no repeated flat background standing in for a section's design.
+- `depth`: light, shadow, layering and material where the reference has them.
+- `content`: sections carry substance; unknown facts are designed as labelled samples or one compact line (`creative-direction.md`), never a wall of brackets.
+
+A gap gets a targeted fix in this same build, within the paragraph's direction, and is rechecked from a new screenshot. The two-attempt rule applies: what is still a gap after two attempts is `unresolved`, and the run ends unresolved, not ready. This is finish, not taste: it does not license a new idea, a second direction, a different reference or another round. Record it in `objective_check.parity`: `references` (page, screenshot path, viewport) and `axes` (`verdict`, `evidence`, and for a gap `fix` and `result`). If the gallery cannot be reached, mark `objective_check` unverified with that reason.
 
 Preview mode stops here. The rest of this file is for full client sites.
 

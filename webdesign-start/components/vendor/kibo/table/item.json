@@ -1,0 +1,32 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "table",
+ "type": "registry:ui",
+ "title": "table",
+ "description": "Table views are used to display data in a tabular format. They are useful for displaying large amounts of data in a structured way.",
+ "author": "Hayden Bleasel <hello@haydenbleasel.com>",
+ "dependencies": [
+  "@tanstack/react-table",
+  "jotai",
+  "lucide-react"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [
+  "button",
+  "dropdown-menu",
+  "table"
+ ],
+ "css": {},
+ "files": [
+  {
+   "type": "registry:ui",
+   "path": "index.tsx",
+   "target": "components/kibo-ui/table/index.tsx",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.kibo-ui.com/r/table.json",
+  "sha256": "9c95bba33bd81e87b0cfe0c6c963f1522e0ee796ef479757b02c1d9f53abc763"
+ }
+}

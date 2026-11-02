@@ -1,0 +1,30 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "motion",
+  "lucide-react"
+ ],
+ "description": "A CodeBlock component for SmoothUI.",
+ "devDependencies": [],
+ "name": "code-block",
+ "registryDependencies": [
+  "https://smoothui.dev/r/smooth-button.json",
+  "https://smoothui.dev/r/tokens.json"
+ ],
+ "title": "Code Block",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/code-block/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/code-block.json",
+  "sha256": "b084c17d3a266e1baabbcd11145837028f82e5ddcfe7e91d078a5be8daec6a35"
+ }
+}

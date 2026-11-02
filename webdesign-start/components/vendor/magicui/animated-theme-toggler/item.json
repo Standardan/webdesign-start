@@ -1,0 +1,27 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "animated-theme-toggler",
+ "title": "Theme Toggler",
+ "description": "Theme toggle with View Transitions and animated clip-path masks (circle, polygons, star), optional viewport-centered origin.",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "css": {
+  "::view-transition-old(root), ::view-transition-new(root)": {
+   "animation": "none",
+   "mix-blend-mode": "normal"
+  }
+ },
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/magicui/animated-theme-toggler.tsx",
+   "type": "registry:ui",
+   "local": "animated-theme-toggler.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://magicui.design/r/animated-theme-toggler.json",
+  "sha256": "d65b6b1384cf9d279ce9ee12157985e3f751fa01b087ceb25dc6262263e0e197"
+ }
+}

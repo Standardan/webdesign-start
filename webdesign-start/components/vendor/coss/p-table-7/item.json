@@ -1,0 +1,30 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-table-7",
+ "description": "CardFrame with card-style table",
+ "registryDependencies": [
+  "@coss/badge",
+  "@coss/card",
+  "@coss/table"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full sm:**:data-[slot=preview]:max-w-4xl",
+  "colSpan": 2
+ },
+ "categories": [
+  "card",
+  "table"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-table-7.tsx",
+   "type": "registry:block",
+   "local": "p-table-7.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-table-7.json",
+  "sha256": "8e9ac695e4a96a96aed7ef5a7b7adfbd247f3eb6e922988d851dfdf705c6bbbe"
+ }
+}

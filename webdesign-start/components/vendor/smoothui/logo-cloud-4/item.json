@@ -1,0 +1,28 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "motion"
+ ],
+ "description": "Interactive logo grid with hover effects",
+ "devDependencies": [],
+ "name": "logo-cloud-4",
+ "registryDependencies": [
+  "https://smoothui.dev/r/shared.json"
+ ],
+ "title": "Logo Cloud 4",
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/logo-cloud-4/index.tsx",
+   "type": "registry:block",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/logo-cloud-4.json",
+  "sha256": "5f34ee50176032454bfa6ba5d67e90e0bba15f71557c9d6a15a2303319399781"
+ }
+}

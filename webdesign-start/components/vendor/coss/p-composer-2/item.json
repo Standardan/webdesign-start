@@ -1,0 +1,33 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-composer-2",
+ "description": "Composer with asynchronous mention suggestions",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "@coss/button",
+  "@coss/composer",
+  "@coss/spinner"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-xl"
+ },
+ "categories": [
+  "composer",
+  "async",
+  "loading"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-composer-2.tsx",
+   "type": "registry:block",
+   "local": "p-composer-2.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-composer-2.json",
+  "sha256": "314faf4bbd214c9cace07fc5bc6b14a188e1df2ad2b57a9229ab02f84b59bb73"
+ }
+}

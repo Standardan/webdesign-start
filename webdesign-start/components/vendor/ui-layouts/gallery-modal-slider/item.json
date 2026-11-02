@@ -1,0 +1,22 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "gallery-modal-slider",
+ "dependencies": [
+  "motion",
+  "lucide-react"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/modal/gallery-modal/modal-slider.tsx",
+   "type": "registry:component",
+   "local": "modal-slider.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/gallery-modal-slider.json",
+  "sha256": "0b7cdcf7a724d8d4f788ca33db57ec38f201160c0f01ac1046389ecfbad5dcff"
+ }
+}

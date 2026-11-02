@@ -1,0 +1,28 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "deck",
+ "type": "registry:ui",
+ "title": "deck",
+ "description": "A Tinder-like swipeable card stack component with smooth animations.",
+ "author": "Hayden Bleasel <hello@haydenbleasel.com>",
+ "dependencies": [
+  "@radix-ui/react-use-controllable-state",
+  "lucide-react",
+  "motion"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "css": {},
+ "files": [
+  {
+   "type": "registry:ui",
+   "path": "index.tsx",
+   "target": "components/kibo-ui/deck/index.tsx",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.kibo-ui.com/r/deck.json",
+  "sha256": "c1201feccc16d778c6c140f3b634928d07a43cdd3d80fd14b9bdf5608a39e082"
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-calendar-7",
+ "description": "Calendar with disabled dates",
+ "dependencies": [
+  "date-fns"
+ ],
+ "registryDependencies": [
+  "@coss/calendar"
+ ],
+ "categories": [
+  "calendar"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-calendar-7.tsx",
+   "type": "registry:block",
+   "local": "p-calendar-7.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-calendar-7.json",
+  "sha256": "33ca7e00117e8791fc3eb30f1ce9c28be7dd00b35ea765fc46813580f4cc3aa7"
+ }
+}

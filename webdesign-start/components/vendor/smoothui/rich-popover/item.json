@@ -1,0 +1,30 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "motion",
+  "lucide-react",
+  "@radix-ui/react-popover"
+ ],
+ "description": "A RichPopover component for SmoothUI.",
+ "devDependencies": [],
+ "name": "rich-popover",
+ "registryDependencies": [
+  "https://smoothui.dev/r/smooth-button.json"
+ ],
+ "title": "Rich Popover",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/rich-popover/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/rich-popover.json",
+  "sha256": "dbdea5b4620fd3fe0d08f03524f5e14f8ad77c93374e6b81b1f33df9bedcb4ed"
+ }
+}

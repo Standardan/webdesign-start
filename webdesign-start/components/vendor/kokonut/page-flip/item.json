@@ -1,0 +1,19 @@
+{
+ "name": "page-flip",
+ "type": "registry:component",
+ "dependencies": [
+  "motion"
+ ],
+ "files": [
+  {
+   "type": "registry:component",
+   "path": "/components/kokonutui/page-flip.tsx",
+   "target": "components/kokonutui/page-flip.tsx",
+   "local": "page-flip.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://kokonutui.com/r/page-flip.json",
+  "sha256": "b2f0e3279add80cba7050caa2f0c24b6d369fadacb5a6b5f793079aa16f09255"
+ }
+}

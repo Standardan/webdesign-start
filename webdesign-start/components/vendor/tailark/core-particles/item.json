@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "core-particles",
+ "type": "registry:ui",
+ "title": "Particles",
+ "description": "Tailark core particles component",
+ "dependencies": [
+  "@tsparticles/engine",
+  "@tsparticles/react",
+  "@tsparticles/slim"
+ ],
+ "files": [
+  {
+   "path": "core/ui/particles.tsx",
+   "type": "registry:ui",
+   "target": "@ui/particles.tsx",
+   "local": "particles.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://tailark.com/r/core-particles.json",
+  "sha256": "430b1e1f3f857d6e0254e7383cc3fe83e6bca31533162acacdbfd1fbbf678509"
+ }
+}

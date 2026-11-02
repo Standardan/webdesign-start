@@ -1,0 +1,29 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "lucide-react",
+  "motion"
+ ],
+ "description": "Proposed code or data edit where added lines wipe in from the left and rejected lines collapse to nothing.",
+ "devDependencies": [],
+ "name": "ai-diff",
+ "registryDependencies": [
+  "https://smoothui.dev/r/smooth-button.json"
+ ],
+ "title": "Ai Diff",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/ai-diff/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/ai-diff.json",
+  "sha256": "4a3e4c1de8036a1f4dc317b5a1be63b0e42f9a52d31f51b7035d6dc847c608e0"
+ }
+}

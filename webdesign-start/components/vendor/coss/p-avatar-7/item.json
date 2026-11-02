@@ -1,0 +1,23 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-avatar-7",
+ "description": "Avatar with emerald status dot",
+ "registryDependencies": [
+  "@coss/avatar"
+ ],
+ "categories": [
+  "avatar"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-avatar-7.tsx",
+   "type": "registry:block",
+   "local": "p-avatar-7.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-avatar-7.json",
+  "sha256": "0f8554afac7d8e092541b076f80202a623a7bca9219aaa411ce8d128f25c252b"
+ }
+}

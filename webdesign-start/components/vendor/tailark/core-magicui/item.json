@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "core-magicui",
+ "type": "registry:ui",
+ "title": "Magic UI logo",
+ "description": "Tailark core magicui svg logo",
+ "files": [
+  {
+   "path": "core/ui/svgs/magicui.tsx",
+   "type": "registry:ui",
+   "target": "@ui/svgs/magicui.tsx",
+   "local": "magicui.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://tailark.com/r/core-magicui.json",
+  "sha256": "8a3fe77ece1bffc80683e1d2dc394e2ca0f5665061ae60b672c7876ac43becf8"
+ }
+}

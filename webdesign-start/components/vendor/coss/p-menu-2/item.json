@@ -1,0 +1,25 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-menu-2",
+ "description": "Menu with hover",
+ "registryDependencies": [
+  "@coss/button",
+  "@coss/menu"
+ ],
+ "categories": [
+  "dropdown",
+  "menu"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-menu-2.tsx",
+   "type": "registry:block",
+   "local": "p-menu-2.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-menu-2.json",
+  "sha256": "a5676a4ad54d9a33b655031caa132b5ac40813ea05fd54d34d7e9b0b28cdfffa"
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-dialog-6",
+ "description": "Dialog with bare footer",
+ "registryDependencies": [
+  "@coss/button",
+  "@coss/dialog",
+  "@coss/field",
+  "@coss/form",
+  "@coss/input"
+ ],
+ "categories": [
+  "dialog"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-dialog-6.tsx",
+   "type": "registry:block",
+   "local": "p-dialog-6.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-dialog-6.json",
+  "sha256": "27e7285dbf2dabc852ddc16b2e255411198c2f794ef4ee3e9a77a4ee8b14672c"
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "navigation-menu",
+ "dependencies": [
+  "cn",
+  "radix-ui"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/new-york-v4/ui/navigation-menu.tsx",
+   "type": "registry:ui",
+   "local": "navigation-menu.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://ui.shadcn.com/r/styles/new-york-v4/navigation-menu.json",
+  "sha256": "43549da4f61ef6040c62c7ed9eede9bf0c304c7a6378a3e515c5a47d6421e50d"
+ }
+}

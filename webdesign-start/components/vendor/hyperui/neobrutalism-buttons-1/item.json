@@ -1,0 +1,20 @@
+{
+ "name": "neobrutalism-buttons-1",
+ "type": "html",
+ "files": [
+  {
+   "path": "public/examples/neobrutalism/buttons/1-dark.html",
+   "local": "1-dark.html",
+   "sha256": "650746f020429d8069435f887296065908abe28422cf42a5a87d51b0b69614bd"
+  },
+  {
+   "path": "public/examples/neobrutalism/buttons/1.html",
+   "local": "1.html",
+   "sha256": "1a78f777a03ca84b805d8ac1304f28e9227ba827e496bd3df74fc91b26181759"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/markmead/hyperui/tree/637323c8d3046645ac5f28edc2074d18f22a2b94/public/examples/neobrutalism/buttons",
+  "sha256": "081736d6f5c1ab2a6bc7f7ac659da592977726c2690f5b85c5a2c01905672cec"
+ }
+}

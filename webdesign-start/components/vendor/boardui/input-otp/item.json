@@ -1,0 +1,38 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "input-otp",
+ "type": "registry:ui",
+ "title": "Input OTP",
+ "description": "One-time-code field with a monospace box per digit, paste distribution and autofill support.",
+ "dependencies": [],
+ "registryDependencies": [
+  "cx",
+  "globals"
+ ],
+ "meta": {
+  "docsUrl": "https://www.boardui.com/components/input-otp",
+  "example": "import { InputOtp } from \"@/components/base/input-otp/input-otp\";\n\nexport function Example() {\n  return (\n    <InputOtp\n      aria-label=\"Verification code\"\n      onComplete={(code) => verify(code)}\n    />\n  );\n}",
+  "snippets": [
+   {
+    "label": "controlled",
+    "code": "const [code, setCode] = useState(\"\");\n\n<InputOtp\n  value={code}\n  onChange={setCode}\n  onComplete={(value) => verify(value)}\n  aria-label=\"Verification code\"\n/>"
+   },
+   {
+    "label": "options",
+    "code": "{/* Four boxes instead of six */}\n<InputOtp length={4} aria-label=\"PIN\" />\n\n{/* Split into groups: 000 000 */}\n<InputOtp groupEvery={3} aria-label=\"Verification code\" />\n\n{/* States */}\n<InputOtp isInvalid aria-label=\"Verification code\" />\n<InputOtp isDisabled defaultValue=\"1234\" aria-label=\"Verification code\" />"
+   }
+  ]
+ },
+ "files": [
+  {
+   "path": "components/base/input-otp/input-otp.tsx",
+   "type": "registry:component",
+   "target": "components/base/input-otp/input-otp.tsx",
+   "local": "input-otp.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.boardui.com/r/input-otp.json",
+  "sha256": "603e7f45ab48ad678e24b5dd39d4aa9d2971cc4e5dada137dbd914a98151f5dd"
+ }
+}

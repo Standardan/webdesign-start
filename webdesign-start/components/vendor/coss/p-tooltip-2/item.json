@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-tooltip-2",
+ "description": "Grouped tooltips",
+ "registryDependencies": [
+  "@coss/toggle-group",
+  "@coss/tooltip"
+ ],
+ "categories": [
+  "tooltip"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-tooltip-2.tsx",
+   "type": "registry:block",
+   "local": "p-tooltip-2.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-tooltip-2.json",
+  "sha256": "cf054e0bf0f9afbd3d4e19ae7fdaba5dd60a4f8a43ad9d7eaf2637dd0acfcefd"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "name": "marker-text",
+ "type": "registry:component",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "files": [
+  {
+   "type": "registry:component",
+   "path": "/components/kokonutui/marker-text.tsx",
+   "target": "components/kokonutui/marker-text.tsx",
+   "local": "marker-text.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://kokonutui.com/r/marker-text.json",
+  "sha256": "363c5fe4df5465079dde9a65e7395686676b14b77a8777802c0a03d9d2d18306"
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "sidebar-08",
+ "description": "An inset sidebar with secondary navigation.",
+ "registryDependencies": [
+  "sidebar",
+  "breadcrumb",
+  "separator",
+  "collapsible",
+  "dropdown-menu",
+  "avatar"
+ ],
+ "categories": [
+  "sidebar",
+  "dashboard"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/new-york-v4/blocks/sidebar-08/page.tsx",
+   "type": "registry:page",
+   "target": "app/dashboard/page.tsx",
+   "local": "page.tsx"
+  },
+  {
+   "path": "registry/new-york-v4/blocks/sidebar-08/components/app-sidebar.tsx",
+   "type": "registry:component",
+   "local": "app-sidebar.tsx"
+  },
+  {
+   "path": "registry/new-york-v4/blocks/sidebar-08/components/nav-main.tsx",
+   "type": "registry:component",
+   "local": "nav-main.tsx"
+  },
+  {
+   "path": "registry/new-york-v4/blocks/sidebar-08/components/nav-projects.tsx",
+   "type": "registry:component",
+   "local": "nav-projects.tsx"
+  },
+  {
+   "path": "registry/new-york-v4/blocks/sidebar-08/components/nav-secondary.tsx",
+   "type": "registry:component",
+   "local": "nav-secondary.tsx"
+  },
+  {
+   "path": "registry/new-york-v4/blocks/sidebar-08/components/nav-user.tsx",
+   "type": "registry:component",
+   "local": "nav-user.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://ui.shadcn.com/r/styles/new-york-v4/sidebar-08.json",
+  "sha256": "fa5782772cf6f24b3d98407dbec3e97c45473dd471bbfbd0928f66baf0c33b92"
+ }
+}

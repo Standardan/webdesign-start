@@ -1,0 +1,34 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "footer-01",
+ "description": "A footer.",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "categories": [
+  "footer"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/blocks/footer-01/page.tsx",
+   "type": "registry:page",
+   "target": "app/footer/page.tsx",
+   "local": "page.tsx"
+  },
+  {
+   "path": "registry/blocks/footer-01/components/footer.tsx",
+   "type": "registry:component",
+   "local": "footer.tsx"
+  },
+  {
+   "path": "registry/blocks/footer-01/components/theme-toggler.tsx",
+   "type": "registry:component",
+   "local": "theme-toggler.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.eldoraui.site/r/footer-01.json",
+  "sha256": "5f4d3128c0c6efa3e748c1ef2a6880eb119013e12cd8b9d553a17171697ab847"
+ }
+}

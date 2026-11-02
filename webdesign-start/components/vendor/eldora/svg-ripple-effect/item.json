@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "svg-ripple-effect",
+ "title": "svg-ripple-effect",
+ "description": "An SVG ripple effect component.",
+ "dependencies": [
+  "motion"
+ ],
+ "registryDependencies": [
+  "utils"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/eldoraui/svg-ripple-effect.tsx",
+   "type": "registry:ui",
+   "local": "svg-ripple-effect.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.eldoraui.site/r/svg-ripple-effect.json",
+  "sha256": "d4825b2da0a4ba5657132d92b7dbe19b4db0ac37a66ac2aa5575270ca44c2df2"
+ }
+}

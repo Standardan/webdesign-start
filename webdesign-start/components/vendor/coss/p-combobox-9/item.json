@@ -1,0 +1,27 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-combobox-9",
+ "description": "Combobox with multiple selection",
+ "registryDependencies": [
+  "@coss/combobox"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-64"
+ },
+ "categories": [
+  "combobox",
+  "input"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-combobox-9.tsx",
+   "type": "registry:block",
+   "local": "p-combobox-9.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-combobox-9.json",
+  "sha256": "53ee7e09bb014991b8976f91775b9debf9deedae5bce7a5fb12d5d82a86ded67"
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "motion"
+ ],
+ "description": "Alternating features block with side-by-side layout",
+ "devDependencies": [],
+ "name": "features-3",
+ "registryDependencies": [
+  "https://smoothui.dev/r/data.json"
+ ],
+ "title": "Features 3",
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/features-3/index.tsx",
+   "type": "registry:block",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/features-3.json",
+  "sha256": "86ff615711c37d6ad647747058453efec97df56ebaa91126b6fe8f6c8ce7dd39"
+ }
+}

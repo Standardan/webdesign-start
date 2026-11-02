@@ -1,0 +1,20 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "marketing-feature-code",
+ "type": "registry:ui",
+ "description": "Marketing section for code or network policy features",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "files": [
+  {
+   "path": "registry/default/ui/marketing-feature-code.tsx",
+   "type": "registry:ui",
+   "local": "marketing-feature-code.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/marketing-feature-code.json",
+  "sha256": "34bfb3ce949f6de006068d6faba0c526267c7e660f69c78c361bf7d28dbd0ace"
+ }
+}

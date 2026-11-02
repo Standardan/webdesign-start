@@ -1,0 +1,28 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "motion"
+ ],
+ "description": "Animated drag-and-drop file upload component",
+ "devDependencies": [],
+ "name": "animated-file-upload",
+ "registryDependencies": [
+  "https://smoothui.dev/r/smooth-button.json"
+ ],
+ "title": "Animated File Upload",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/animated-file-upload/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/animated-file-upload.json",
+  "sha256": "ce1edd338e7069a9c82613d2e2ca7c1d26c8d02ca5959e81fd18453bf667900d"
+ }
+}

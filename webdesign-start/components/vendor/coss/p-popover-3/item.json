@@ -1,0 +1,30 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-popover-3",
+ "description": "Animated popovers",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "@coss/avatar",
+  "@coss/button",
+  "@coss/popover"
+ ],
+ "categories": [
+  "avatar",
+  "button",
+  "popover"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-popover-3.tsx",
+   "type": "registry:block",
+   "local": "p-popover-3.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-popover-3.json",
+  "sha256": "0bfa36162b1dcf893d6ccff9267b0083906dd3a90f408fa31bdbfe10263baa83"
+ }
+}

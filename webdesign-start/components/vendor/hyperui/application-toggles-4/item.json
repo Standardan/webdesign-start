@@ -1,0 +1,20 @@
+{
+ "name": "application-toggles-4",
+ "type": "html",
+ "files": [
+  {
+   "path": "public/examples/application/toggles/4-dark.html",
+   "local": "4-dark.html",
+   "sha256": "c1a889a7d18acd0e60482667b0cc205995e47b24fb819b8414b4b0fae1c797a0"
+  },
+  {
+   "path": "public/examples/application/toggles/4.html",
+   "local": "4.html",
+   "sha256": "a83b2fd50063db200024c4a32e8200e22d6be21df6666fbf7593fb2e352bc10e"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/markmead/hyperui/tree/637323c8d3046645ac5f28edc2074d18f22a2b94/public/examples/application/toggles",
+  "sha256": "df62c94cc266288e84776622c0d69e28d6fd35ff29801417491b809ed978f305"
+ }
+}

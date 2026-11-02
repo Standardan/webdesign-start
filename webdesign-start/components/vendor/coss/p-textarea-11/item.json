@@ -1,0 +1,28 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-textarea-11",
+ "description": "Textarea with characters remaining counter",
+ "registryDependencies": [
+  "@coss/field",
+  "@coss/textarea"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-64"
+ },
+ "categories": [
+  "field",
+  "textarea"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-textarea-11.tsx",
+   "type": "registry:block",
+   "local": "p-textarea-11.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-textarea-11.json",
+  "sha256": "db2a65d398ea3db89776e6fda7c214888926ff2541285a9518470d82b82ed37f"
+ }
+}

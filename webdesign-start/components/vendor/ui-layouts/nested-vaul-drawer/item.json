@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "nested-vaul-drawer",
+ "dependencies": [],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/drawer/nested-vaul-drawer.tsx",
+   "type": "registry:component",
+   "local": "nested-vaul-drawer.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/nested-vaul-drawer.json",
+  "sha256": "2d7082c62af99676cee35eaeb392bc06650214bde6ca2e027203e5cb4d561829"
+ }
+}

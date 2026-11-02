@@ -1,0 +1,19 @@
+{
+ "name": "morphic-navbar",
+ "type": "registry:component",
+ "dependencies": [
+  "motion"
+ ],
+ "files": [
+  {
+   "type": "registry:component",
+   "path": "/components/kokonutui/morphic-navbar.tsx",
+   "target": "components/kokonutui/morphic-navbar.tsx",
+   "local": "morphic-navbar.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://kokonutui.com/r/morphic-navbar.json",
+  "sha256": "eee672b67b7966b287777fe6bb91565d9bdae8ec5aba2955607f2a2dded9482b"
+ }
+}

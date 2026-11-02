@@ -1,0 +1,20 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "canvas-fractal-grid",
+ "type": "registry:ui",
+ "description": "Interactive canvas-based fractal dot grid with mouse tracking and wave effects",
+ "dependencies": [
+  "motion"
+ ],
+ "files": [
+  {
+   "path": "registry/default/ui/canvas-fractal-grid.tsx",
+   "type": "registry:ui",
+   "local": "canvas-fractal-grid.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/canvas-fractal-grid.json",
+  "sha256": "99a214ceeb88103ad668b2feae9e91bcd2406b7a27a5b2fbf2b28737b384d1c4"
+ }
+}

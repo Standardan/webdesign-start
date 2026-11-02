@@ -1,0 +1,25 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "chart-area-interactive",
+ "registryDependencies": [
+  "card",
+  "chart",
+  "select"
+ ],
+ "categories": [
+  "charts",
+  "charts-area"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/new-york-v4/charts/chart-area-interactive.tsx",
+   "type": "registry:component",
+   "local": "chart-area-interactive.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://ui.shadcn.com/r/styles/new-york-v4/chart-area-interactive.json",
+  "sha256": "4c1e0e9333a16f121155bab86df38f1bdf2f528207ea4ae51f3c227544ee0135"
+ }
+}

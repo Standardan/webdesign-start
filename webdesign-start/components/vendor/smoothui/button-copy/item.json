@@ -1,0 +1,29 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "motion",
+  "lucide-react"
+ ],
+ "description": "A ButtonCopy component for SmoothUI.",
+ "devDependencies": [],
+ "name": "button-copy",
+ "registryDependencies": [
+  "https://smoothui.dev/r/smooth-button.json"
+ ],
+ "title": "Button Copy",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/button-copy/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/button-copy.json",
+  "sha256": "c46eb433e283d952cdf467e7aeed980967564576b6fab7581e4fda957212125c"
+ }
+}

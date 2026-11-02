@@ -1,0 +1,30 @@
+{
+ "name": "copy-to-clipboard",
+ "type": "html",
+ "files": [
+  {
+   "path": "elements/copy-to-clipboard-examples/example-01.html",
+   "local": "copy-to-clipboard-examples__example-01.html",
+   "sha256": "e9afd470224926b681903b9a62e20f0032cb35eb1f2a1e761d7943ce7f471d40"
+  },
+  {
+   "path": "elements/copy-to-clipboard-examples/example-02.html",
+   "local": "copy-to-clipboard-examples__example-02.html",
+   "sha256": "7147d031ba23c50a4b2e4a46a8cc754f9d8333c3e19650a9deada9837bcca609"
+  },
+  {
+   "path": "elements/copy-to-clipboard.html",
+   "local": "copy-to-clipboard.html",
+   "sha256": "39f94d3432c52f2fdaec7ec0c1d4f060c7750148ad5ae2a71f46ab7bedbdbe36"
+  },
+  {
+   "path": "elements/copy-to-clipboard.json",
+   "local": "copy-to-clipboard.json",
+   "sha256": "59ca4d7e6ffe0acf01257c683dbb009716ec181feb9938a044110c08354ec404"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/thedevdojo/pines/tree/58ef28be4c4e5793b809625887dc2d0b30d7310e/elements/copy-to-clipboard-examples",
+  "sha256": "3410707635e250f3975a7e47eee6fde0670c5f573da64630bfdf97cc5b91c758"
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "gateway-endpoint-illustration",
+ "type": "registry:ui",
+ "description": "Illustration for gateway endpoint concepts",
+ "files": [
+  {
+   "path": "registry/default/ui/gateway-endpoint-illustration.tsx",
+   "type": "registry:ui",
+   "local": "gateway-endpoint-illustration.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/gateway-endpoint-illustration.json",
+  "sha256": "68495f8475944e0f92844599c5a204614758df390b13b84f5c07c7aa5cdf18fb"
+ }
+}

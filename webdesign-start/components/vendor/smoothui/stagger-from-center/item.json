@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "motion"
+ ],
+ "description": "A StaggerFromCenter text animation component for SmoothUI.",
+ "devDependencies": [],
+ "name": "stagger-from-center",
+ "registryDependencies": [],
+ "title": "Stagger From Center",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/stagger-from-center/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/stagger-from-center.json",
+  "sha256": "febf38a9b1d65cddfe99f505895ac528a0581981efea789ad995a5347e832010"
+ }
+}

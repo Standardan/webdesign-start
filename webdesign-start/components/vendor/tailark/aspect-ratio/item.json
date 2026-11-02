@@ -1,0 +1,25 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "aspect-ratio",
+ "type": "registry:ui",
+ "title": "Aspect Ratio",
+ "description": "Tailark Base UI Aspect Ratio component",
+ "dependencies": [
+  "@radix-ui/react-aspect-ratio"
+ ],
+ "registryDependencies": [
+  "@tailark/core-utils"
+ ],
+ "files": [
+  {
+   "path": "ui/aspect-ratio.tsx",
+   "type": "registry:ui",
+   "target": "@ui/aspect-ratio.tsx",
+   "local": "aspect-ratio.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://tailark.com/r/aspect-ratio.json",
+  "sha256": "7cecd60feedc10e19c50f80f469aa0cce0bb45675f11fce22dda5397d2853d33"
+ }
+}

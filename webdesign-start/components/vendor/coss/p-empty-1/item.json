@@ -1,0 +1,27 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-empty-1",
+ "description": "Empty state with icon and actions",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "@coss/button",
+  "@coss/empty"
+ ],
+ "categories": [
+  "empty state"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-empty-1.tsx",
+   "type": "registry:block",
+   "local": "p-empty-1.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-empty-1.json",
+  "sha256": "08695e65ec6da8b68f2028a343d4c38c06cf43b6766b91957dde7ea69688518d"
+ }
+}

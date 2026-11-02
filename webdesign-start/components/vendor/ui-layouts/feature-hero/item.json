@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "feature-hero",
+ "dependencies": [
+  "motion"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "../../packages/blocks/src/feature-section/feature-hero.tsx",
+   "type": "registry:block",
+   "local": "feature-hero.tsx"
+  },
+  {
+   "path": "./components/ui/timeline-animation.tsx",
+   "type": "registry:component",
+   "local": "timeline-animation.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/feature-hero.json",
+  "sha256": "0c1d817d01893c51777b4e086a8a977a57b96a513d4f696b3c043c86655bcd3a"
+ }
+}

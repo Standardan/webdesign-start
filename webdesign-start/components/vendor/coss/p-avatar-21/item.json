@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-avatar-21",
+ "description": "Avatar group with a tooltip per member",
+ "registryDependencies": [
+  "@coss/avatar",
+  "@coss/tooltip"
+ ],
+ "categories": [
+  "avatar"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-avatar-21.tsx",
+   "type": "registry:block",
+   "local": "p-avatar-21.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-avatar-21.json",
+  "sha256": "9fb1b7006600adacee3d32aae9451d1cc528485944b6ac020cf10293aa8a11c3"
+ }
+}

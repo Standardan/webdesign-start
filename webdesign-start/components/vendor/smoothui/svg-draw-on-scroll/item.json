@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "motion"
+ ],
+ "description": "An SVG path that draws itself as you scroll, optionally with a marker riding the tip.",
+ "devDependencies": [],
+ "name": "svg-draw-on-scroll",
+ "registryDependencies": [],
+ "title": "Svg Draw On Scroll",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/svg-draw-on-scroll/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/svg-draw-on-scroll.json",
+  "sha256": "f54d7a04fb702337e264e3e429e9a00d1833296b8cf870b75bd9d6b8569b8a79"
+ }
+}

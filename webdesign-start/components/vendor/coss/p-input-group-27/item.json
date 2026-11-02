@@ -1,0 +1,37 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-input-group-27",
+ "description": "Code snippet input with language selector",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "@coss/use-copy-to-clipboard",
+  "@coss/button",
+  "@coss/input-group",
+  "@coss/select",
+  "@coss/tooltip"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-80"
+ },
+ "categories": [
+  "button",
+  "input group",
+  "select",
+  "textarea",
+  "tooltip"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-input-group-27.tsx",
+   "type": "registry:block",
+   "local": "p-input-group-27.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-input-group-27.json",
+  "sha256": "03bacb2963f9a77d1327d4758bc1998b3b9dba6bfacb813eb5d569a831b17718"
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "name": "infinite-slider",
+ "type": "registry:ui",
+ "registryDependencies": [],
+ "dependencies": [
+  "motion",
+  "react-use-measure"
+ ],
+ "devDependencies": [],
+ "tailwind": {},
+ "cssVars": {
+  "light": {},
+  "dark": {}
+ },
+ "files": [
+  {
+   "path": "infinite-slider.tsx",
+   "type": "registry:ui",
+   "local": "infinite-slider.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://motion-primitives.com/c/infinite-slider.json",
+  "sha256": "ad98c669ad106050310a41debdb6f5a29c1b81847f9eb83f9ea55115791045a4"
+ }
+}

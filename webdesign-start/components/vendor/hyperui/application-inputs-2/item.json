@@ -1,0 +1,20 @@
+{
+ "name": "application-inputs-2",
+ "type": "html",
+ "files": [
+  {
+   "path": "public/examples/application/inputs/2-dark.html",
+   "local": "2-dark.html",
+   "sha256": "dc32d2dd992ba5de1094c3060cb97a1b34812d7352e36b4837f7a24fc36cc658"
+  },
+  {
+   "path": "public/examples/application/inputs/2.html",
+   "local": "2.html",
+   "sha256": "51f31732cb1ebcfd708392bae6e8f1c0e59369800d247396b7c44aab3120a542"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/markmead/hyperui/tree/637323c8d3046645ac5f28edc2074d18f22a2b94/public/examples/application/inputs",
+  "sha256": "74c50009af339a48f3ea7e4196df189dde5b7674c919352ee7cfbe9f2eaa2be6"
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-frame-1",
+ "description": "Basic frame",
+ "registryDependencies": [
+  "@coss/frame"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full"
+ },
+ "categories": [
+  "frame"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-frame-1.tsx",
+   "type": "registry:block",
+   "local": "p-frame-1.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-frame-1.json",
+  "sha256": "b6f05ba4e2c3aea60a215f21bce472ffb5f843968440d5ef140f02b00f320d22"
+ }
+}

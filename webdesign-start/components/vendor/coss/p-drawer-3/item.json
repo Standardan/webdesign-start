@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-drawer-3",
+ "description": "Drawer with close button",
+ "registryDependencies": [
+  "@coss/button",
+  "@coss/drawer"
+ ],
+ "categories": [
+  "drawer"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-drawer-3.tsx",
+   "type": "registry:block",
+   "local": "p-drawer-3.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-drawer-3.json",
+  "sha256": "f7c11993a93229f2055332960dacf6b3f817adcb6231fbcffb286ab16dad64fa"
+ }
+}

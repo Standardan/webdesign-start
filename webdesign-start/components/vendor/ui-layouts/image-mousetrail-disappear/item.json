@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "image-mousetrail-disappear",
+ "dependencies": [],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./components/ui/mousetrail.tsx",
+   "type": "registry:component",
+   "local": "mousetrail.tsx"
+  },
+  {
+   "path": "./registry/components/mousetrail/disappear-images.tsx",
+   "type": "registry:component",
+   "local": "disappear-images.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/image-mousetrail-disappear.json",
+  "sha256": "357941cca2f3aa3147c6ddf26c84a3a902e8b7ed02f5d8c90e84852400535bd5"
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "halo-toggle-group",
+ "type": "registry:ui",
+ "description": "Segmented single-select control with frosted track, gradient rim, and spring-driven sliding thumb (aligned with Halo Button)",
+ "dependencies": [
+  "@base-ui/react",
+  "motion"
+ ],
+ "files": [
+  {
+   "path": "registry/default/ui/halo-toggle-group.tsx",
+   "type": "registry:ui",
+   "local": "halo-toggle-group.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/halo-toggle-group.json",
+  "sha256": "85fc97999de1a0a917bb8d21e886732452b030a5ca220d53824a224c9306aa96"
+ }
+}

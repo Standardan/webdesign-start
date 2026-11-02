@@ -1,0 +1,18 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "cool-mode",
+ "title": "Cool Mode",
+ "description": "Cool mode effect for buttons, links, and other DOMs",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/magicui/cool-mode.tsx",
+   "type": "registry:ui",
+   "local": "cool-mode.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://magicui.design/r/cool-mode.json",
+  "sha256": "fb82855e2729a969a40f4577d3cffc50e40aa23dbe9b3691086d108be3204146"
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "about-sass",
+ "dependencies": [
+  "motion"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "../../packages/blocks/src/about-section/about-sass.tsx",
+   "type": "registry:block",
+   "local": "about-sass.tsx"
+  },
+  {
+   "path": "./components/ui/timeline-animation.tsx",
+   "type": "registry:component",
+   "local": "timeline-animation.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/about-sass.json",
+  "sha256": "3d4c1526001dc9e58ff42e1d7239f803a8b89ca3dd6aa4d1a28e2b143595b85c"
+ }
+}

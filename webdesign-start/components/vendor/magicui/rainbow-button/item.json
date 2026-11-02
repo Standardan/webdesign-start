@@ -1,0 +1,47 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "rainbow-button",
+ "title": "Rainbow Button",
+ "description": "An animated button with a rainbow effect.",
+ "cssVars": {
+  "theme": {
+   "animate-rainbow": "rainbow var(--speed, 2s) infinite linear"
+  },
+  "light": {
+   "color-1": "oklch(66.2% 0.225 25.9)",
+   "color-2": "oklch(60.4% 0.26 302)",
+   "color-3": "oklch(69.6% 0.165 251)",
+   "color-4": "oklch(80.2% 0.134 225)",
+   "color-5": "oklch(90.7% 0.231 133)"
+  },
+  "dark": {
+   "color-1": "oklch(66.2% 0.225 25.9)",
+   "color-2": "oklch(60.4% 0.26 302)",
+   "color-3": "oklch(69.6% 0.165 251)",
+   "color-4": "oklch(80.2% 0.134 225)",
+   "color-5": "oklch(90.7% 0.231 133)"
+  }
+ },
+ "css": {
+  "@keyframes rainbow": {
+   "0%": {
+    "background-position": "0%"
+   },
+   "100%": {
+    "background-position": "200%"
+   }
+  }
+ },
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/magicui/rainbow-button.tsx",
+   "type": "registry:ui",
+   "local": "rainbow-button.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://magicui.design/r/rainbow-button.json",
+  "sha256": "8c608424b7c0b82d534f344616ff952f816ca10f03beaa0206d58fdb09cf5b35"
+ }
+}

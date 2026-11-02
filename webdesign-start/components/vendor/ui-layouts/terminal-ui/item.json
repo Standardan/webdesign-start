@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "terminal-ui",
+ "dependencies": [],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/terminal-ui.tsx",
+   "type": "registry:component",
+   "local": "terminal-ui.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/terminal-ui.json",
+  "sha256": "ea802c65187a2c966bfd18fea9ce58cc2ec97b209a5a1d8adf83a64a4b423025"
+ }
+}

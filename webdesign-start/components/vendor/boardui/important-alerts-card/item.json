@@ -1,0 +1,43 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "important-alerts-card",
+ "type": "registry:block",
+ "title": "Important Alerts Card",
+ "description": "Scrollable alert feed with tinted icon circles and date pills.",
+ "dependencies": [
+  "@internationalized/date@^3.12.1",
+  "@remixicon/react@^4.9.0",
+  "react-aria-components@^1.17.0"
+ ],
+ "registryDependencies": [
+  "cx",
+  "template-copy"
+ ],
+ "meta": {
+  "docsUrl": "https://www.boardui.com/components/medical-profile"
+ },
+ "files": [
+  {
+   "path": "components/application/medical/important-alerts-card.tsx",
+   "type": "registry:component",
+   "target": "components/application/medical/important-alerts-card.tsx",
+   "local": "important-alerts-card.tsx"
+  },
+  {
+   "path": "components/application/medical/week-range-pill.tsx",
+   "type": "registry:component",
+   "target": "components/application/medical/week-range-pill.tsx",
+   "local": "week-range-pill.tsx"
+  },
+  {
+   "path": "components/base/date-picker/shared.tsx",
+   "type": "registry:component",
+   "target": "components/base/date-picker/shared.tsx",
+   "local": "shared.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.boardui.com/r/important-alerts-card.json",
+  "sha256": "9de2924d69637d9dd682dd384758d3d3e9fa6001e036439798fecf70877a34a4"
+ }
+}

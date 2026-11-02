@@ -1,0 +1,19 @@
+{
+ "name": "status-island",
+ "type": "registry:component",
+ "dependencies": [
+  "motion"
+ ],
+ "files": [
+  {
+   "type": "registry:component",
+   "path": "/components/kokonutui/status-island.tsx",
+   "target": "components/kokonutui/status-island.tsx",
+   "local": "status-island.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://kokonutui.com/r/status-island.json",
+  "sha256": "ebdd6d9ac047e9ddb2fa5137972284b97b14391ebf70dc974b336fc914effb44"
+ }
+}

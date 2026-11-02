@@ -1,0 +1,29 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "motion",
+  "lucide-react"
+ ],
+ "description": "Testimonial quotes woven into a paragraph that expand inline on hover or focus.",
+ "devDependencies": [],
+ "name": "inline-testimonials",
+ "registryDependencies": [
+  "https://smoothui.dev/r/tokens.json"
+ ],
+ "title": "Inline Testimonials",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/inline-testimonials/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/inline-testimonials.json",
+  "sha256": "6444e0859ac2e4f264470a64d34af693afae22cf662a4d62130e11526b4f01b6"
+ }
+}

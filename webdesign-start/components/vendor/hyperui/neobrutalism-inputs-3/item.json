@@ -1,0 +1,20 @@
+{
+ "name": "neobrutalism-inputs-3",
+ "type": "html",
+ "files": [
+  {
+   "path": "public/examples/neobrutalism/inputs/3-dark.html",
+   "local": "3-dark.html",
+   "sha256": "66dbb1497b8ec312b3db06c741e16c74e1ed565baa6aed8a0d6baced8fd05ad7"
+  },
+  {
+   "path": "public/examples/neobrutalism/inputs/3.html",
+   "local": "3.html",
+   "sha256": "031ca04143614087d0704be0cda4da0d9e42fe91bbebab69f9e070cfcbd75a8b"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/markmead/hyperui/tree/637323c8d3046645ac5f28edc2074d18f22a2b94/public/examples/neobrutalism/inputs",
+  "sha256": "a6ad41fe9cdb0ae1b03c41c17fef4311b790c1f2ade98c2c0890ffb7e402d00c"
+ }
+}

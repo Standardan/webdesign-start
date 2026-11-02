@@ -1,0 +1,23 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-badge-13",
+ "description": "Badge with count",
+ "registryDependencies": [
+  "@coss/badge"
+ ],
+ "categories": [
+  "badge"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-badge-13.tsx",
+   "type": "registry:block",
+   "local": "p-badge-13.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-badge-13.json",
+  "sha256": "ff9b168e5f54852e0638b22f99ed84f03dd7e9daecc59d983b5199a165df369f"
+ }
+}

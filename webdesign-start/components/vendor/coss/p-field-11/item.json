@@ -1,0 +1,29 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-field-11",
+ "description": "Field with select",
+ "registryDependencies": [
+  "@coss/field",
+  "@coss/select"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-64"
+ },
+ "categories": [
+  "field",
+  "label",
+  "select"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-field-11.tsx",
+   "type": "registry:block",
+   "local": "p-field-11.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-field-11.json",
+  "sha256": "b92d78bc82b32f5ecafcde9286537bef960c59d3ca0d810d0622ae412c067e1b"
+ }
+}

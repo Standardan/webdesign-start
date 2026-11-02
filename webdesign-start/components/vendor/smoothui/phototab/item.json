@@ -1,0 +1,27 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "motion",
+  "@radix-ui/react-tabs"
+ ],
+ "description": "A Phototab component for SmoothUI.",
+ "devDependencies": [],
+ "name": "phototab",
+ "registryDependencies": [],
+ "title": "Phototab",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/phototab/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/phototab.json",
+  "sha256": "f8291dfffac1ec958246ae3b5fb71a79de494c6119eb54ed2b14b3c8df64bb16"
+ }
+}

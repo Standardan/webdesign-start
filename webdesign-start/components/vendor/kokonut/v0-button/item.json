@@ -1,0 +1,19 @@
+{
+ "name": "v0-button",
+ "type": "registry:component",
+ "registryDependencies": [
+  "button"
+ ],
+ "files": [
+  {
+   "type": "registry:component",
+   "path": "/components/kokonutui/v0-button.tsx",
+   "target": "components/kokonutui/v0-button.tsx",
+   "local": "v0-button.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://kokonutui.com/r/v0-button.json",
+  "sha256": "4a14aa673c2047cee994b92448e0acfe433b71a246f94a097d8e3eefb6d93902"
+ }
+}

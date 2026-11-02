@@ -1,0 +1,28 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "motion",
+  "lucide-react",
+  "popmotion"
+ ],
+ "description": "A AppleInvites component for SmoothUI.",
+ "devDependencies": [],
+ "name": "apple-invites",
+ "registryDependencies": [],
+ "title": "Apple Invites",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/apple-invites/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/apple-invites.json",
+  "sha256": "994c6888671e699393caa5e5d2be8993a813c805e468c2ddcdbde770b071cd7a"
+ }
+}

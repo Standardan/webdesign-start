@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "text-reveal",
+ "title": "Text Reveal",
+ "description": "Fade in text as you scroll down the page.",
+ "dependencies": [
+  "motion"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/magicui/text-reveal.tsx",
+   "type": "registry:ui",
+   "local": "text-reveal.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://magicui.design/r/text-reveal.json",
+  "sha256": "adc951af0dcc2956a48e0777291f5eac4b2a7036cf1548271fdaf3fe37cdddef"
+ }
+}

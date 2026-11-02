@@ -1,0 +1,23 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-badge-18",
+ "description": "Status badge - Failed",
+ "registryDependencies": [
+  "@coss/badge"
+ ],
+ "categories": [
+  "badge"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-badge-18.tsx",
+   "type": "registry:block",
+   "local": "p-badge-18.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-badge-18.json",
+  "sha256": "f7912d42879f5c494e4bba8229a4f8eb073325e9c7589a22aec6f4fdffea2e65"
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "motion"
+ ],
+ "description": "Multi-layer depth parallax for hero sections, with optional pointer-driven parallax.",
+ "devDependencies": [],
+ "name": "parallax-layers",
+ "registryDependencies": [],
+ "title": "Parallax Layers",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/parallax-layers/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/parallax-layers.json",
+  "sha256": "00f5f1b356188a87907cd2155d9c16779abea5a684fb8c0fc850a9d69646e9d3"
+ }
+}

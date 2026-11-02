@@ -1,0 +1,16 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "frame",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/default/ui/frame.tsx",
+   "type": "registry:ui",
+   "local": "frame.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/frame.json",
+  "sha256": "1c9ea2f31975fc504cbc7939be6636b70f044b3b576b6d4f9e0c56f3154e810a"
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "name": "pull-cord",
+ "type": "registry:component",
+ "dependencies": [],
+ "files": [
+  {
+   "type": "registry:component",
+   "path": "/components/kokonutui/pull-cord.tsx",
+   "target": "components/kokonutui/pull-cord.tsx",
+   "local": "pull-cord.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://kokonutui.com/r/pull-cord.json",
+  "sha256": "78951dbc4d6198727a481b6315639da2f072d3d040c57a0208f66d5a62c21918"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "core-paypal",
+ "type": "registry:ui",
+ "title": "Paypal logo",
+ "description": "Tailark core paypal svg logo",
+ "files": [
+  {
+   "path": "core/ui/svgs/paypal.tsx",
+   "type": "registry:ui",
+   "target": "@ui/svgs/paypal.tsx",
+   "local": "paypal.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://tailark.com/r/core-paypal.json",
+  "sha256": "f263ab521895ceca883e4292629a078cfc88a6ca05f408d5f6e59c4e49eed36d"
+ }
+}

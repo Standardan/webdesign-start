@@ -1,0 +1,27 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "lucide-react",
+  "motion"
+ ],
+ "description": "Human-in-the-loop approval card where the chosen option expands to fill the card while the alternatives collapse away.",
+ "devDependencies": [],
+ "name": "ai-approval",
+ "registryDependencies": [],
+ "title": "Ai Approval",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/ai-approval/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/ai-approval.json",
+  "sha256": "528337fe1227cf1d33f15f76d08ed0c1c8a76a4c9b71233e454a48660b6ffe72"
+ }
+}

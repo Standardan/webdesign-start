@@ -1,0 +1,30 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "browser",
+ "title": "browser",
+ "description": "A browser SVG component.",
+ "dependencies": [
+  "react",
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "utils",
+  "button",
+  "badge",
+  "card",
+  "separator",
+  "input"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/eldoraui/browser.tsx",
+   "type": "registry:ui",
+   "local": "browser.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.eldoraui.site/r/browser.json",
+  "sha256": "ec0a67a38289824d0bc4af886ff7e49a61fa229952ff4f8b99a73eded6fc8328"
+ }
+}

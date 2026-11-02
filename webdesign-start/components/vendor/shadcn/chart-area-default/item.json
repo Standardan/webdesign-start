@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "chart-area-default",
+ "registryDependencies": [
+  "card",
+  "chart"
+ ],
+ "categories": [
+  "charts",
+  "charts-area"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/new-york-v4/charts/chart-area-default.tsx",
+   "type": "registry:block",
+   "local": "chart-area-default.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://ui.shadcn.com/r/styles/new-york-v4/chart-area-default.json",
+  "sha256": "fa0d5bfbfb772a68abb1d1609985c6391a98e746107ffd82e1a75ce53057348f"
+ }
+}

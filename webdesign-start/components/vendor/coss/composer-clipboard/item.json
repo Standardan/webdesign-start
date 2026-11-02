@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "composer-clipboard",
+ "registryDependencies": [
+  "@coss/composer-document"
+ ],
+ "type": "registry:lib",
+ "files": [
+  {
+   "path": "registry/default/lib/composer-clipboard.ts",
+   "type": "registry:lib",
+   "local": "composer-clipboard.ts"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/composer-clipboard.json",
+  "sha256": "f5e84e1c958c9711977faa9b336112983e721d3812648d6c0ded417f67d620d3"
+ }
+}

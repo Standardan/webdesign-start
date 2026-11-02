@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "showhide-pass",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/form/password/showhide-pass.tsx",
+   "type": "registry:component",
+   "local": "showhide-pass.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/showhide-pass.json",
+  "sha256": "86526d83d2879865296f171cb3f376f5bd584c1acde517d80f4e56ef474424bc"
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "three-d-carousel",
+ "type": "registry:ui",
+ "description": "3D carousel component with perspective effects and smooth item transitions",
+ "dependencies": [
+  "motion"
+ ],
+ "files": [
+  {
+   "path": "registry/default/ui/three-d-carousel.tsx",
+   "type": "registry:ui",
+   "local": "three-d-carousel.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/three-d-carousel.json",
+  "sha256": "e6fc7eb5738fb569237b21e11efd03cc9675b8d5f765df48b306e61ef12f7bc2"
+ }
+}

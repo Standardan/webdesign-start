@@ -1,0 +1,19 @@
+{
+ "name": "notification-stack",
+ "type": "registry:component",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "files": [
+  {
+   "type": "registry:component",
+   "path": "/components/kokonutui/notification-stack.tsx",
+   "target": "components/kokonutui/notification-stack.tsx",
+   "local": "notification-stack.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://kokonutui.com/r/notification-stack.json",
+  "sha256": "bc9421b485f62d6391263081e22759102e655b273313917e648622d764bb743a"
+ }
+}

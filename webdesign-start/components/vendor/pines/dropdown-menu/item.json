@@ -1,0 +1,25 @@
+{
+ "name": "dropdown-menu",
+ "type": "html",
+ "files": [
+  {
+   "path": "elements/dropdown-menu-examples/example-01.html",
+   "local": "dropdown-menu-examples__example-01.html",
+   "sha256": "cf6f279481394a4cd19d8c86ab46e68ad8ffa95c823ac08529df7f91c503d3e0"
+  },
+  {
+   "path": "elements/dropdown-menu.html",
+   "local": "dropdown-menu.html",
+   "sha256": "0be6bd23f47059f0bc84085b1fddf5e9c8c70f6fe8163ad591cfd14bd4a52f1a"
+  },
+  {
+   "path": "elements/dropdown-menu.json",
+   "local": "dropdown-menu.json",
+   "sha256": "969b692c4173dacc8071d708ab0396927e9f8f5322279efc9d269e6ddd9c8034"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/thedevdojo/pines/tree/58ef28be4c4e5793b809625887dc2d0b30d7310e/elements/dropdown-menu-examples",
+  "sha256": "552e620b954592e82e74d50ffd3016884c1aaf60f0c626ef3685b6e3c0cc80fa"
+ }
+}

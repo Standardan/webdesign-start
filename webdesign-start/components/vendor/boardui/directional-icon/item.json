@@ -1,0 +1,23 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "directional-icon",
+ "type": "registry:lib",
+ "title": "Directional icons",
+ "description": "Mirrors navigation arrows and sidebar glyphs in RTL while preserving non-directional icons.",
+ "dependencies": [
+  "@remixicon/react@^4.9.0"
+ ],
+ "registryDependencies": [],
+ "files": [
+  {
+   "path": "utils/directional-icon.ts",
+   "type": "registry:lib",
+   "target": "utils/directional-icon.ts",
+   "local": "directional-icon.ts"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.boardui.com/r/directional-icon.json",
+  "sha256": "5292aea28aeb44617d105769d84d3fc3047573c471cac2a10ee38ee940c7fd13"
+ }
+}

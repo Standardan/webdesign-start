@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "animated-beam-multiple-input",
+ "dependencies": [],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/animated-beam/multiple-input.tsx",
+   "type": "registry:component",
+   "local": "multiple-input.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/animated-beam-multiple-input.json",
+  "sha256": "81646579a58fad37ef3fe212f934b18f6f114a8b22ff1a16575f802fcad9ce6d"
+ }
+}

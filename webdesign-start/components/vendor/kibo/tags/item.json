@@ -1,0 +1,31 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "tags",
+ "type": "registry:ui",
+ "title": "tags",
+ "description": "Tags are a way to apply multiple labels to an item.",
+ "author": "Hayden Bleasel <hello@haydenbleasel.com>",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [
+  "badge",
+  "button",
+  "command",
+  "popover"
+ ],
+ "css": {},
+ "files": [
+  {
+   "type": "registry:ui",
+   "path": "index.tsx",
+   "target": "components/kibo-ui/tags/index.tsx",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.kibo-ui.com/r/tags.json",
+  "sha256": "01d839f763caae461a2a8f1cc384f3f8e2b8cb98ad747f2568a8738cdaeb0322"
+ }
+}

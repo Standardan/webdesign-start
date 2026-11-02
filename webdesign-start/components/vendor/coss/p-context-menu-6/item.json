@@ -1,0 +1,30 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-context-menu-6",
+ "description": "Context menu with icons",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "@coss/context-menu"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-sm"
+ },
+ "categories": [
+  "context menu",
+  "menu"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-context-menu-6.tsx",
+   "type": "registry:block",
+   "local": "p-context-menu-6.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-context-menu-6.json",
+  "sha256": "e1fdf0347f2aa0c865f5f0e01dd0bb389380ae664af62b3cef53830762e8430c"
+ }
+}

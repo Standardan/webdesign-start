@@ -1,0 +1,15 @@
+{
+ "name": "marketing-product-collections-2",
+ "type": "html",
+ "files": [
+  {
+   "path": "public/examples/marketing/product-collections/2.html",
+   "local": "2.html",
+   "sha256": "bfe99191918e95418679dbfb4492f0e8401f56e9db51696ec434628b19bef9f4"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/markmead/hyperui/tree/637323c8d3046645ac5f28edc2074d18f22a2b94/public/examples/marketing/product-collections",
+  "sha256": "248e3c4e175362f9907a6e830014100a256d21b716c6b130d051b4c8b14ffee2"
+ }
+}

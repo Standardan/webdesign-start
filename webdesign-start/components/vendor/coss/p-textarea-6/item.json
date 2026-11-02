@@ -1,0 +1,29 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-textarea-6",
+ "description": "Textarea in form",
+ "registryDependencies": [
+  "@coss/button",
+  "@coss/field",
+  "@coss/form",
+  "@coss/textarea"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-64"
+ },
+ "categories": [
+  "textarea"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-textarea-6.tsx",
+   "type": "registry:block",
+   "local": "p-textarea-6.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-textarea-6.json",
+  "sha256": "98807e4b0a419bcb9ac309328dc758c0ad8af8ad95c4d46949d1e131d88771c0"
+ }
+}

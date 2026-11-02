@@ -1,0 +1,27 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-input-group-24",
+ "description": "Input group with character counter",
+ "registryDependencies": [
+  "@coss/input-group"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-64"
+ },
+ "categories": [
+  "input",
+  "input group"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-input-group-24.tsx",
+   "type": "registry:block",
+   "local": "p-input-group-24.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-input-group-24.json",
+  "sha256": "61cde44450ac68f9976013d7f082eb792fd7bb15312c3a78eadc0b89b8069c1f"
+ }
+}

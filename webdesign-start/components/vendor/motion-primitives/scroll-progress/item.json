@@ -1,0 +1,25 @@
+{
+ "name": "scroll-progress",
+ "type": "registry:ui",
+ "registryDependencies": [],
+ "dependencies": [
+  "motion"
+ ],
+ "devDependencies": [],
+ "tailwind": {},
+ "cssVars": {
+  "light": {},
+  "dark": {}
+ },
+ "files": [
+  {
+   "path": "scroll-progress.tsx",
+   "type": "registry:ui",
+   "local": "scroll-progress.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://motion-primitives.com/c/scroll-progress.json",
+  "sha256": "68ed9aebddbb47373a7d4a77c3264ef6761d7edf6a7ca99dafcb1bdfd75e0bb3"
+ }
+}

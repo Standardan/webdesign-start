@@ -1,0 +1,105 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "dashboard-01",
+ "description": "A dashboard with sidebar, charts and data table.",
+ "dependencies": [
+  "@dnd-kit/core",
+  "@dnd-kit/modifiers",
+  "@dnd-kit/sortable",
+  "@dnd-kit/utilities",
+  "@tabler/icons-react",
+  "@tanstack/react-table",
+  "zod"
+ ],
+ "registryDependencies": [
+  "sidebar",
+  "breadcrumb",
+  "separator",
+  "label",
+  "chart",
+  "card",
+  "select",
+  "tabs",
+  "table",
+  "toggle-group",
+  "badge",
+  "button",
+  "checkbox",
+  "dropdown-menu",
+  "drawer",
+  "input",
+  "avatar",
+  "sheet",
+  "sonner"
+ ],
+ "meta": {
+  "iframeHeight": "1000px"
+ },
+ "categories": [
+  "dashboard"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/new-york-v4/blocks/dashboard-01/page.tsx",
+   "type": "registry:page",
+   "target": "app/dashboard/page.tsx",
+   "local": "page.tsx"
+  },
+  {
+   "path": "registry/new-york-v4/blocks/dashboard-01/data.json",
+   "type": "registry:file",
+   "target": "app/dashboard/data.json",
+   "local": "data.json"
+  },
+  {
+   "path": "registry/new-york-v4/blocks/dashboard-01/components/app-sidebar.tsx",
+   "type": "registry:component",
+   "local": "app-sidebar.tsx"
+  },
+  {
+   "path": "registry/new-york-v4/blocks/dashboard-01/components/chart-area-interactive.tsx",
+   "type": "registry:component",
+   "local": "chart-area-interactive.tsx"
+  },
+  {
+   "path": "registry/new-york-v4/blocks/dashboard-01/components/data-table.tsx",
+   "type": "registry:component",
+   "local": "data-table.tsx"
+  },
+  {
+   "path": "registry/new-york-v4/blocks/dashboard-01/components/nav-documents.tsx",
+   "type": "registry:component",
+   "local": "nav-documents.tsx"
+  },
+  {
+   "path": "registry/new-york-v4/blocks/dashboard-01/components/nav-main.tsx",
+   "type": "registry:component",
+   "local": "nav-main.tsx"
+  },
+  {
+   "path": "registry/new-york-v4/blocks/dashboard-01/components/nav-secondary.tsx",
+   "type": "registry:component",
+   "local": "nav-secondary.tsx"
+  },
+  {
+   "path": "registry/new-york-v4/blocks/dashboard-01/components/nav-user.tsx",
+   "type": "registry:component",
+   "local": "nav-user.tsx"
+  },
+  {
+   "path": "registry/new-york-v4/blocks/dashboard-01/components/section-cards.tsx",
+   "type": "registry:component",
+   "local": "section-cards.tsx"
+  },
+  {
+   "path": "registry/new-york-v4/blocks/dashboard-01/components/site-header.tsx",
+   "type": "registry:component",
+   "local": "site-header.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://ui.shadcn.com/r/styles/new-york-v4/dashboard-01.json",
+  "sha256": "ec8e10eb0dc64e8c2a3077ca6abb771efc03c8499aa8044811f7a8525141ec0d"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-button-4",
+ "description": "Destructive button",
+ "registryDependencies": [
+  "@coss/button"
+ ],
+ "categories": [
+  "button"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-button-4.tsx",
+   "type": "registry:block",
+   "local": "p-button-4.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-button-4.json",
+  "sha256": "ee7c51ff538e203bd1b76fbae1416479b7701fba2e57a51c6c1f8cb008d02766"
+ }
+}

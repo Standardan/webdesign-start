@@ -1,0 +1,31 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-group-23",
+ "description": "Group with filter label, combobox multi-select, and remove button",
+ "registryDependencies": [
+  "@coss/avatar",
+  "@coss/badge",
+  "@coss/button",
+  "@coss/combobox",
+  "@coss/group"
+ ],
+ "categories": [
+  "avatar",
+  "badge",
+  "button",
+  "combobox",
+  "group"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-group-23.tsx",
+   "type": "registry:block",
+   "local": "p-group-23.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-group-23.json",
+  "sha256": "928137625d7faf3fb4bbda17a56fa4691ec83c7b728daf7c678a89832ba5d570"
+ }
+}

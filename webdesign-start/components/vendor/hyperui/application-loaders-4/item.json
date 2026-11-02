@@ -1,0 +1,20 @@
+{
+ "name": "application-loaders-4",
+ "type": "html",
+ "files": [
+  {
+   "path": "public/examples/application/loaders/4-dark.html",
+   "local": "4-dark.html",
+   "sha256": "8a3315bcfd33487752b9aaa1d66219ea4f9ff5ba8ffc5c07cf640ca14aa725e8"
+  },
+  {
+   "path": "public/examples/application/loaders/4.html",
+   "local": "4.html",
+   "sha256": "47fc7ba4f24bd7c725708ff1ceb22490e43f9095c63951818ed62e2c79c1e149"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/markmead/hyperui/tree/637323c8d3046645ac5f28edc2074d18f22a2b94/public/examples/application/loaders",
+  "sha256": "6b662370e62c70b3ae2ef7f19a0b3282506bd44c1cdbca43e999cec80b27796e"
+ }
+}

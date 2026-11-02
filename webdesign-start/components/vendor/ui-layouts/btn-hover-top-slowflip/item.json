@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "btn-hover-top-slowflip",
+ "dependencies": [],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/button/btn-hover-top-slowflip.tsx",
+   "type": "registry:component",
+   "local": "btn-hover-top-slowflip.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/btn-hover-top-slowflip.json",
+  "sha256": "ab3cde3bf6cdbcfdff3f0be2d8c1744f2c76943a44234bf8b65c9e4c9f654897"
+ }
+}

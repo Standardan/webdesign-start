@@ -1,0 +1,20 @@
+{
+ "name": "ai-agent-lanes",
+ "type": "registry:component",
+ "dependencies": [
+  "lucide-react",
+  "motion"
+ ],
+ "files": [
+  {
+   "type": "registry:component",
+   "path": "/components/kokonutui/ai-agent-lanes.tsx",
+   "target": "components/kokonutui/ai-agent-lanes.tsx",
+   "local": "ai-agent-lanes.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://kokonutui.com/r/ai-agent-lanes.json",
+  "sha256": "f9598453c7900bb63027d38440374000d0b4aa0a27a7f9a93d3edf729933d09f"
+ }
+}

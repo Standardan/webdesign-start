@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "mesh-gradient-background3",
+ "dependencies": [
+  "three",
+  "@types/three",
+  "@react-three/fiber",
+  "@react-three/drei"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/external/mesh-gradient-background3.txt",
+   "type": "registry:component",
+   "local": "mesh-gradient-background3.txt"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/mesh-gradient-background3.json",
+  "sha256": "558fb83a6bfc9cd88a9c9d7d8f32d41f0d4a0ee91926eddde65ce811ad27a43b"
+ }
+}

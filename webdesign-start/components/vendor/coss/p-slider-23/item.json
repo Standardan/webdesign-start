@@ -1,0 +1,31 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-slider-23",
+ "description": "Slider in form",
+ "registryDependencies": [
+  "@coss/button",
+  "@coss/field",
+  "@coss/fieldset",
+  "@coss/form",
+  "@coss/slider"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-64"
+ },
+ "categories": [
+  "slider",
+  "form"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-slider-23.tsx",
+   "type": "registry:block",
+   "local": "p-slider-23.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-slider-23.json",
+  "sha256": "a24731588ae7d0700caf7f0d49179e1b6508f1d94d76fc6a70fe5ed91dbcfe6c"
+ }
+}

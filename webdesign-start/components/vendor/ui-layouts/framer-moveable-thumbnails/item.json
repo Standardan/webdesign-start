@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "framer-moveable-thumbnails",
+ "dependencies": [
+  "motion"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/carousel/framer/framer-moveable-thumnbails.tsx",
+   "type": "registry:component",
+   "local": "framer-moveable-thumnbails.tsx"
+  },
+  {
+   "path": "./components/ui/carousel.tsx",
+   "type": "registry:component",
+   "local": "carousel.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/framer-moveable-thumbnails.json",
+  "sha256": "cbc1018be1f2ba67dfcf2922b95aab8f62029a43c53b07bfe88f4033aa3dfc92"
+ }
+}

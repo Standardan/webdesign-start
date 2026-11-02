@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "switch",
+ "dependencies": [
+  "@base-ui/react"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/default/ui/switch.tsx",
+   "type": "registry:ui",
+   "local": "switch.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/switch.json",
+  "sha256": "48fbe3f89e45b786a7930c31a67979f87da1bc0948b830cf9165ba3339627f5b"
+ }
+}

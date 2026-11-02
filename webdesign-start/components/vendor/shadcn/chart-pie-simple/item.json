@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "chart-pie-simple",
+ "registryDependencies": [
+  "card",
+  "chart"
+ ],
+ "categories": [
+  "charts",
+  "charts-pie"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/new-york-v4/charts/chart-pie-simple.tsx",
+   "type": "registry:block",
+   "local": "chart-pie-simple.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://ui.shadcn.com/r/styles/new-york-v4/chart-pie-simple.json",
+  "sha256": "51f32de3863730c6b5e86f450e8f0c401a5d6e82f70b203bab917f04637492ba"
+ }
+}

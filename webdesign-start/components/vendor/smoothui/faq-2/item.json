@@ -1,0 +1,29 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "motion"
+ ],
+ "description": "FAQ accordion block with expandable questions",
+ "devDependencies": [],
+ "name": "faq-2",
+ "registryDependencies": [
+  "https://smoothui.dev/r/accordion.json",
+  "https://smoothui.dev/r/tokens.json"
+ ],
+ "title": "Faq 2",
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/faq-2/index.tsx",
+   "type": "registry:block",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/faq-2.json",
+  "sha256": "55772241b2b94ac38427c5d688d4fdf6d071202383599ae727ce64534aef44b8"
+ }
+}

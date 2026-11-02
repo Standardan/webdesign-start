@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-button-41",
+ "description": "Button using the built-in loading prop",
+ "registryDependencies": [
+  "@coss/button"
+ ],
+ "categories": [
+  "button",
+  "loading"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-button-41.tsx",
+   "type": "registry:block",
+   "local": "p-button-41.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-button-41.json",
+  "sha256": "8defe3b95b775ed8c17d939b668c07efab371362b9da05990dce84c1b458842e"
+ }
+}

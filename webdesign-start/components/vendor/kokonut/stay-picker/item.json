@@ -1,0 +1,20 @@
+{
+ "name": "stay-picker",
+ "type": "registry:component",
+ "dependencies": [
+  "lucide-react",
+  "motion"
+ ],
+ "files": [
+  {
+   "type": "registry:component",
+   "path": "/components/kokonutui/stay-picker.tsx",
+   "target": "components/kokonutui/stay-picker.tsx",
+   "local": "stay-picker.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://kokonutui.com/r/stay-picker.json",
+  "sha256": "7cb9d24f8536365cd3b698ed83ea19fe3422cdd86b7f8c15c4612dd8ec0f5633"
+ }
+}

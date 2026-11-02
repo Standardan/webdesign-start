@@ -1,0 +1,30 @@
+{
+ "name": "button",
+ "type": "html",
+ "files": [
+  {
+   "path": "elements/button-examples/example-01.html",
+   "local": "button-examples__example-01.html",
+   "sha256": "4a9f15b24c59073fd0e9a85265aad00ca36b2f953b1eb47fd144a81ef5b3f585"
+  },
+  {
+   "path": "elements/button-examples/example-02.html",
+   "local": "button-examples__example-02.html",
+   "sha256": "83a0f856614de2c50ca47d047cf3335caaf10209130dc295ef94e6218fe83a7b"
+  },
+  {
+   "path": "elements/button-examples/example-03.html",
+   "local": "button-examples__example-03.html",
+   "sha256": "f650b097d7d4541baf5ae418f6606240d9938ccdb5bd99f834513f169855e1cb"
+  },
+  {
+   "path": "elements/button.html",
+   "local": "button.html",
+   "sha256": "1d80e9854c369df0d8f653359d6fe6740c14ba319cc9fefe07ff9c2c1b3e7d54"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/thedevdojo/pines/tree/58ef28be4c4e5793b809625887dc2d0b30d7310e/elements/button-examples",
+  "sha256": "e67b9c27b4031e416eb771ad76b095a7355547bf87a354bc534b94e22322f743"
+ }
+}

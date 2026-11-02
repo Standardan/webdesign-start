@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "fieldset",
+ "dependencies": [
+  "@base-ui/react"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/default/ui/fieldset.tsx",
+   "type": "registry:ui",
+   "local": "fieldset.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/fieldset.json",
+  "sha256": "edd13a38784c7b7af534eacde5b0d8b4eb184b04995e52873a4ffb7d63f79183"
+ }
+}

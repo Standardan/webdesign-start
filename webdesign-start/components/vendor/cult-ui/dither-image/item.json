@@ -1,0 +1,20 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "dither-image",
+ "type": "registry:ui",
+ "description": "Compound Next.js image figure with CSS Bayer dither via dither-plugin, partial reveal overlays, and typed tuning props",
+ "dependencies": [
+  "dither-plugin"
+ ],
+ "files": [
+  {
+   "path": "registry/default/ui/dither-image.tsx",
+   "type": "registry:ui",
+   "local": "dither-image.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/dither-image.json",
+  "sha256": "3318172121553c78fde5f5edd429e29c818e9ca2f40d6f40a1494ab65438ac9e"
+ }
+}

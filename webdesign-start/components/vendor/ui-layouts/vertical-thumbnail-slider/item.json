@@ -1,0 +1,31 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "vertical-thumbnail-slider",
+ "dependencies": [
+  "embla-carousel",
+  "lucide-react",
+  "embla-carousel-class-names",
+  "embla-carousel-react",
+  "embla-carousel-autoplay",
+  "motion"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/carousel/verticalthumbs-slider.tsx",
+   "type": "registry:component",
+   "local": "verticalthumbs-slider.tsx"
+  },
+  {
+   "path": "./components/ui/carousel.tsx",
+   "type": "registry:component",
+   "local": "carousel.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/vertical-thumbnail-slider.json",
+  "sha256": "bd0f874f527fbcfaba919515ef6b0236c2aa527a8532471bef41fe886731b921"
+ }
+}

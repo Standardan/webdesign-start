@@ -1,0 +1,31 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-combobox-12",
+ "description": "Combobox multiple form",
+ "registryDependencies": [
+  "@coss/button",
+  "@coss/combobox",
+  "@coss/field",
+  "@coss/form"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-64"
+ },
+ "categories": [
+  "combobox",
+  "form",
+  "input"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-combobox-12.tsx",
+   "type": "registry:block",
+   "local": "p-combobox-12.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-combobox-12.json",
+  "sha256": "f9df35821fee4533964eb8367577a4d1132ab227d739afbc02de033d6b75e325"
+ }
+}

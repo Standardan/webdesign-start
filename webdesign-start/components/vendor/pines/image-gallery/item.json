@@ -1,0 +1,20 @@
+{
+ "name": "image-gallery",
+ "type": "html",
+ "files": [
+  {
+   "path": "elements/image-gallery.html",
+   "local": "image-gallery.html",
+   "sha256": "7d80c6dfca2d38c8b6d8a7a9fd80891e186b5f0a0f2bcd7d18c6568ed1c1d690"
+  },
+  {
+   "path": "elements/image-gallery.json",
+   "local": "image-gallery.json",
+   "sha256": "7f8cb518b94d7ce1b632eacc4c25273c1e7d5497a7f97cdb5601b21dcc4551e5"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/thedevdojo/pines/tree/58ef28be4c4e5793b809625887dc2d0b30d7310e/elements",
+  "sha256": "1a90149648aa44f9c4df921157e830f0ecf7e5054d06409dd037fc107b6a1300"
+ }
+}

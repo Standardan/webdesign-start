@@ -1,0 +1,25 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-group-8",
+ "description": "Group with end text",
+ "registryDependencies": [
+  "@coss/group",
+  "@coss/input",
+  "@coss/label"
+ ],
+ "categories": [
+  "group"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-group-8.tsx",
+   "type": "registry:block",
+   "local": "p-group-8.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-group-8.json",
+  "sha256": "8919d58ba12ad41efcddc91d6a242fb49d5a47a07ed97754ee4d4a08f4956310"
+ }
+}

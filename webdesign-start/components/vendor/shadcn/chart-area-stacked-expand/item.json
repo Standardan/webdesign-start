@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "chart-area-stacked-expand",
+ "registryDependencies": [
+  "card",
+  "chart"
+ ],
+ "categories": [
+  "charts",
+  "charts-area"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/new-york-v4/charts/chart-area-stacked-expand.tsx",
+   "type": "registry:block",
+   "local": "chart-area-stacked-expand.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://ui.shadcn.com/r/styles/new-york-v4/chart-area-stacked-expand.json",
+  "sha256": "1fdf4467c9846fe97862c122938c3216c34221506e295a55c3ffb58382660edd"
+ }
+}

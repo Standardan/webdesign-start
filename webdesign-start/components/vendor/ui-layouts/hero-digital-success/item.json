@@ -1,0 +1,36 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "hero-digital-success",
+ "dependencies": [
+  "motion"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "../../packages/blocks/src/hero-section/hero-digital-success.tsx",
+   "type": "registry:block",
+   "local": "hero-digital-success.tsx"
+  },
+  {
+   "path": "./components/ui/motion-drawer.tsx",
+   "type": "registry:component",
+   "local": "motion-drawer.tsx"
+  },
+  {
+   "path": "./components/ui/timeline-animation.tsx",
+   "type": "registry:component",
+   "local": "timeline-animation.tsx"
+  },
+  {
+   "path": "./hooks/use-media-query.tsx",
+   "type": "registry:component",
+   "local": "use-media-query.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/hero-digital-success.json",
+  "sha256": "82a41ade0259ec0a6c33eb2c0ef46483034ee8d024c413ae396a36d439c83840"
+ }
+}

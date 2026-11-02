@@ -1,0 +1,25 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "motion-primitives-text-effect",
+ "type": "registry:component",
+ "title": "Text Effect",
+ "description": "Tailark motion primitives text-effect component",
+ "dependencies": [
+  "motion"
+ ],
+ "registryDependencies": [
+  "@tailark/core-utils"
+ ],
+ "files": [
+  {
+   "path": "core/motion-primitives/text-effect.tsx",
+   "type": "registry:component",
+   "target": "@ui/motion-primitives/text-effect.tsx",
+   "local": "text-effect.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://tailark.com/r/motion-primitives-text-effect.json",
+  "sha256": "13ead7022e6db3e81a8ee2f7a0b49f0a988f9e6d350131905bc675bb28240575"
+ }
+}

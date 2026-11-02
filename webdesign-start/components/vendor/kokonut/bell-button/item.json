@@ -1,0 +1,17 @@
+{
+ "name": "bell-button",
+ "type": "registry:component",
+ "dependencies": [],
+ "files": [
+  {
+   "type": "registry:component",
+   "path": "/components/kokonutui/bell-button.tsx",
+   "target": "components/kokonutui/bell-button.tsx",
+   "local": "bell-button.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://kokonutui.com/r/bell-button.json",
+  "sha256": "9dd6e0281fa55c9daab4f55ca0c061fe2a878f4e68c5975f38d5bd002fda2586"
+ }
+}

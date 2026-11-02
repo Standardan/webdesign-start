@@ -1,0 +1,23 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-pagination-1",
+ "description": "Pagination example",
+ "registryDependencies": [
+  "@coss/pagination"
+ ],
+ "categories": [
+  "pagination"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-pagination-1.tsx",
+   "type": "registry:block",
+   "local": "p-pagination-1.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-pagination-1.json",
+  "sha256": "cbdeea1b6996f0696d2a9e9a23db673bc6e73a815a13b745363d68fb21dd4670"
+ }
+}

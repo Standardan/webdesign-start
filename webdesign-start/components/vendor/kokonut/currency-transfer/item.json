@@ -1,0 +1,19 @@
+{
+ "name": "currency-transfer",
+ "type": "registry:component",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "files": [
+  {
+   "type": "registry:component",
+   "path": "/components/kokonutui/currency-transfer.tsx",
+   "target": "components/kokonutui/currency-transfer.tsx",
+   "local": "currency-transfer.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://kokonutui.com/r/currency-transfer.json",
+  "sha256": "5063694af73475e2a8de348e976ebe6ae3a4d27a4737a6e59016b1e038b40b04"
+ }
+}

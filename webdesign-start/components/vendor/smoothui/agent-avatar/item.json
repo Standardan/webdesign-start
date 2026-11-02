@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [],
+ "description": "Canvas-based generative pixel avatar for AI agents, unique per seed.",
+ "devDependencies": [],
+ "name": "agent-avatar",
+ "registryDependencies": [],
+ "title": "Agent Avatar",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/agent-avatar/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/agent-avatar.json",
+  "sha256": "fcb1b5f5c64d2caecbd4b5af478aa3d99ea8a86bdd4ec6c9539733bfe2f0a021"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-badge-2",
+ "description": "Outline badge",
+ "registryDependencies": [
+  "@coss/badge"
+ ],
+ "categories": [
+  "badge"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-badge-2.tsx",
+   "type": "registry:block",
+   "local": "p-badge-2.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-badge-2.json",
+  "sha256": "1da1c709763ecb24b5b5dc08217dec05503bb51e935b190c3be16496c58a28d6"
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "name": "tooltip",
+ "type": "html",
+ "files": [
+  {
+   "path": "elements/tooltip-examples/example-01.html",
+   "local": "tooltip-examples__example-01.html",
+   "sha256": "90a0dc9c086e73b705a564136099fcfa9cc3585be63f93604f600ce8f0562cce"
+  },
+  {
+   "path": "elements/tooltip-examples/example-02.html",
+   "local": "tooltip-examples__example-02.html",
+   "sha256": "a17a52dec2302bc425112867aa53bcabf86d7f13df114178508e5f040fef4539"
+  },
+  {
+   "path": "elements/tooltip.html",
+   "local": "tooltip.html",
+   "sha256": "79d8a21d37eef297f07157f6577c77b472dde5d2b68598dba447a19f6c2e9b78"
+  },
+  {
+   "path": "elements/tooltip.json",
+   "local": "tooltip.json",
+   "sha256": "e19672c9bbebccc659e89bd7ceb64b63a649d801c04c913afed874f413513497"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/thedevdojo/pines/tree/58ef28be4c4e5793b809625887dc2d0b30d7310e/elements/tooltip-examples",
+  "sha256": "8119d258f6b2a888b26de516bc3bcbe24efab5200f91228df858e9ffeeb2671b"
+ }
+}

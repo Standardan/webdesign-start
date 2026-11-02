@@ -1,0 +1,27 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "sidebar",
+ "registryDependencies": [
+  "@coss/button",
+  "@coss/input",
+  "@coss/scroll-area",
+  "@coss/separator",
+  "@coss/sheet",
+  "@coss/skeleton",
+  "@coss/tooltip",
+  "@coss/use-media-query",
+  "@coss/utils"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/default/ui/sidebar.tsx",
+   "type": "registry:ui",
+   "local": "sidebar.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/sidebar.json",
+  "sha256": "ed331decb6b685f1a4ccfb7ed6e9506fe7222dc6bc352e9e228631a67a5d40b4"
+ }
+}

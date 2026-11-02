@@ -1,0 +1,59 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "sidebar",
+ "type": "registry:block",
+ "title": "Sidebar",
+ "description": "The floating dashboard sidebar with team menu, nav, announcement, and user menu.",
+ "dependencies": [
+  "@remixicon/react@^4.9.0",
+  "react-aria-components@^1.17.0"
+ ],
+ "registryDependencies": [
+  "avatar",
+  "badge",
+  "button",
+  "chevrons",
+  "close-button",
+  "cx",
+  "direction",
+  "globals",
+  "kbd",
+  "settings-modal",
+  "template-copy",
+  "theme-toggle"
+ ],
+ "assets": [
+  {
+   "url": "/brand/boardui_logo_circle.webp",
+   "target": "public/brand/boardui_logo_circle.webp"
+  }
+ ],
+ "meta": {
+  "docsUrl": "https://www.boardui.com/components/sidebar",
+  "example": "import { DashboardSidebar } from \"@/components/application/dashboard/dashboard-sidebar\";\n\nexport function Example() {\n  return (\n    <div className=\"flex min-h-screen bg-background-full\">\n      <DashboardSidebar />\n      <main className=\"flex-1\">{/* page content */}</main>\n    </div>\n  );\n}"
+ },
+ "files": [
+  {
+   "path": "components/application/dashboard/dashboard-sidebar.tsx",
+   "type": "registry:component",
+   "target": "components/application/dashboard/dashboard-sidebar.tsx",
+   "local": "dashboard-sidebar.tsx"
+  },
+  {
+   "path": "components/application/dashboard/dashboard-team-menu.tsx",
+   "type": "registry:component",
+   "target": "components/application/dashboard/dashboard-team-menu.tsx",
+   "local": "dashboard-team-menu.tsx"
+  },
+  {
+   "path": "components/application/dashboard/dashboard-user-menu.tsx",
+   "type": "registry:component",
+   "target": "components/application/dashboard/dashboard-user-menu.tsx",
+   "local": "dashboard-user-menu.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.boardui.com/r/sidebar.json",
+  "sha256": "a73bbd8b6c082c4e6b7f0e2c610b7c73e5d45fae5e3d9ecca790d8a08ad8187b"
+ }
+}

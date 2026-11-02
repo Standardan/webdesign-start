@@ -1,0 +1,23 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-button-1",
+ "description": "Default button",
+ "registryDependencies": [
+  "@coss/button"
+ ],
+ "categories": [
+  "button"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-button-1.tsx",
+   "type": "registry:block",
+   "local": "p-button-1.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-button-1.json",
+  "sha256": "d38ffec6e32520730275178ddc1acc4b4afcde863b7b2c8e76c54ed53df89ba5"
+ }
+}

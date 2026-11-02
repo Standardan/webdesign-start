@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "faq-journey",
+ "dependencies": [
+  "motion"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "../../packages/blocks/src/faq-section/faq-journey.tsx",
+   "type": "registry:block",
+   "local": "faq-journey.tsx"
+  },
+  {
+   "path": "./components/ui/timeline-animation.tsx",
+   "type": "registry:component",
+   "local": "timeline-animation.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/faq-journey.json",
+  "sha256": "ba1456a6793c6127be8eaf9eb0a68c6d7b9e19b732b5f79413172b1343a2ffb3"
+ }
+}

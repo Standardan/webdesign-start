@@ -1,0 +1,31 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "number-slider",
+ "dependencies": [
+  "embla-carousel",
+  "lucide-react",
+  "embla-carousel-class-names",
+  "embla-carousel-react",
+  "embla-carousel-autoplay",
+  "motion"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/carousel/number-slider.tsx",
+   "type": "registry:component",
+   "local": "number-slider.tsx"
+  },
+  {
+   "path": "./components/ui/carousel.tsx",
+   "type": "registry:component",
+   "local": "carousel.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/number-slider.json",
+  "sha256": "6312e1093c32ec23e393a3591eb4bb613751c4e2accdadeb5bda20fa02c4464c"
+ }
+}

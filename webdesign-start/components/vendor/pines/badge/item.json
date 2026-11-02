@@ -1,0 +1,35 @@
+{
+ "name": "badge",
+ "type": "html",
+ "files": [
+  {
+   "path": "elements/badge-examples/example-01.html",
+   "local": "badge-examples__example-01.html",
+   "sha256": "cf3361bb1dceebaf17404c93b022eeedac2ddec5ffa2da1abecf51219f6e5c7d"
+  },
+  {
+   "path": "elements/badge-examples/example-02.html",
+   "local": "badge-examples__example-02.html",
+   "sha256": "5abdc18fc0e731150c11c4b2af5b4b3b5a19e1e1f11769d837a9b17b2e11ca95"
+  },
+  {
+   "path": "elements/badge-examples/example-03.html",
+   "local": "badge-examples__example-03.html",
+   "sha256": "d66c092a8ce27728fde5d8f9c0a093663f4b621100c77e81fdfdd3d73a6b825e"
+  },
+  {
+   "path": "elements/badge-examples/example-04.html",
+   "local": "badge-examples__example-04.html",
+   "sha256": "6fec33b255fd9ddc6711a705b298d65d061629d901cc6feae591fa3338a6813d"
+  },
+  {
+   "path": "elements/badge.html",
+   "local": "badge.html",
+   "sha256": "3812654169eb15b366dd29a8e674247cf3f5e359248bc2009cdd3513da639391"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/thedevdojo/pines/tree/58ef28be4c4e5793b809625887dc2d0b30d7310e/elements/badge-examples",
+  "sha256": "7e480b2dad041b35a9a81d76edbc426745cff38a641df739e439bc8297f5e681"
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-dialog-4",
+ "description": "Dialog with close confirmation",
+ "registryDependencies": [
+  "@coss/alert-dialog",
+  "@coss/button",
+  "@coss/dialog",
+  "@coss/field",
+  "@coss/form",
+  "@coss/textarea"
+ ],
+ "categories": [
+  "alert dialog",
+  "dialog"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-dialog-4.tsx",
+   "type": "registry:block",
+   "local": "p-dialog-4.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-dialog-4.json",
+  "sha256": "24f5cc08e977b5cc72d8dedbb28220b4f9c7b92c35b34eddc8d9067dd872d413"
+ }
+}

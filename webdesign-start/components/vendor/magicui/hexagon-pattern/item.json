@@ -1,0 +1,18 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "hexagon-pattern",
+ "title": "Hexagon Pattern",
+ "description": "A background hexagon pattern made with SVGs, fully customizable using Tailwind CSS.",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/magicui/hexagon-pattern.tsx",
+   "type": "registry:ui",
+   "local": "hexagon-pattern.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://magicui.design/r/hexagon-pattern.json",
+  "sha256": "3d06cbb3fc786a74a0cf17168f58713c03d59a903959fc742932e5d70822872e"
+ }
+}

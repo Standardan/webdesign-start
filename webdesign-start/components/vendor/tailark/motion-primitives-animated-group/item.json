@@ -1,0 +1,22 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "motion-primitives-animated-group",
+ "type": "registry:component",
+ "title": "Animated Group",
+ "description": "Tailark motion primitives animated-group component",
+ "dependencies": [
+  "motion"
+ ],
+ "files": [
+  {
+   "path": "core/motion-primitives/animated-group.tsx",
+   "type": "registry:component",
+   "target": "@ui/motion-primitives/animated-group.tsx",
+   "local": "animated-group.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://tailark.com/r/motion-primitives-animated-group.json",
+  "sha256": "5f3457400ef65454cf7e76ed64020c6b4e222488d116820c176f3506112c4ee8"
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-combobox-15",
+ "description": "Pill-shaped combobox",
+ "registryDependencies": [
+  "@coss/combobox"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-64"
+ },
+ "categories": [
+  "combobox",
+  "input"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-combobox-15.tsx",
+   "type": "registry:block",
+   "local": "p-combobox-15.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-combobox-15.json",
+  "sha256": "910880ac344d0896999b60e3ddce499ee022ff0da54ce8970c2759f6a7412d7c"
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-checkbox-2",
+ "description": "Disabled checkbox",
+ "registryDependencies": [
+  "@coss/checkbox",
+  "@coss/label"
+ ],
+ "categories": [
+  "checkbox",
+  "disabled"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-checkbox-2.tsx",
+   "type": "registry:block",
+   "local": "p-checkbox-2.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-checkbox-2.json",
+  "sha256": "96adcaa17859b98d81e7c407a7d847d5d89f0765319d7321ec137571722f2cf7"
+ }
+}

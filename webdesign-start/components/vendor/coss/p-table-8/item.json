@@ -1,0 +1,42 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-table-8",
+ "description": "CardFrame with TanStack Table, sorting, and pagination",
+ "dependencies": [
+  "@tanstack/react-table",
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "@coss/badge",
+  "@coss/button",
+  "@coss/card",
+  "@coss/checkbox",
+  "@coss/pagination",
+  "@coss/select",
+  "@coss/table"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full sm:**:data-[slot=preview]:max-w-4xl",
+  "colSpan": 2
+ },
+ "categories": [
+  "card",
+  "checkbox",
+  "pagination",
+  "select",
+  "table",
+  "tanstack"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-table-8.tsx",
+   "type": "registry:block",
+   "local": "p-table-8.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-table-8.json",
+  "sha256": "107db4103cd40e606c2424d679073a46cee8fecdd195beb019535d5629be9914"
+ }
+}

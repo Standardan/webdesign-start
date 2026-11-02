@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "scroll-direction",
+ "type": "registry:lib",
+ "title": "Directional scrolling",
+ "description": "Logical horizontal scroll offsets and item alignment for RTL and LTR carousels and tab strips.",
+ "dependencies": [],
+ "registryDependencies": [],
+ "files": [
+  {
+   "path": "utils/scroll-direction.ts",
+   "type": "registry:lib",
+   "target": "utils/scroll-direction.ts",
+   "local": "scroll-direction.ts"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.boardui.com/r/scroll-direction.json",
+  "sha256": "067ffce10a81feb112daccf198b5f7f290dcf9ef981c680d04a68bf28cc96f15"
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-sheet-3",
+ "description": "Sheet position",
+ "registryDependencies": [
+  "@coss/button",
+  "@coss/sheet"
+ ],
+ "categories": [
+  "sheet"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-sheet-3.tsx",
+   "type": "registry:block",
+   "local": "p-sheet-3.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-sheet-3.json",
+  "sha256": "5503bf25a4409018c56b5d17f7e19337bb3260b076055f51df4f56f968c04066"
+ }
+}

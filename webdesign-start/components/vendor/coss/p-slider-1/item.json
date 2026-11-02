@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-slider-1",
+ "description": "Basic slider",
+ "registryDependencies": [
+  "@coss/slider"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-64"
+ },
+ "categories": [
+  "slider"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-slider-1.tsx",
+   "type": "registry:block",
+   "local": "p-slider-1.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-slider-1.json",
+  "sha256": "0a74bdcf25638be50bdba5aed9c617432a8d31e16b9cb5266d785e48c42ae825"
+ }
+}

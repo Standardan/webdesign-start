@@ -1,0 +1,33 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "cmdk",
+  "lucide-react",
+  "motion"
+ ],
+ "description": "Command palette for SmoothUI — cmdk list inside SmoothUI Dialog.",
+ "devDependencies": [],
+ "name": "command",
+ "registryDependencies": [
+  "https://smoothui.dev/r/dialog.json",
+  "https://smoothui.dev/r/kbd.json",
+  "https://smoothui.dev/r/fluid-hover-highlight.json",
+  "https://smoothui.dev/r/lib.json"
+ ],
+ "title": "Command",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/command/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/command.json",
+  "sha256": "3223d92c2727dff1cc9fbff5b16a5b81deba262f9292c643e7da71ed95c32bc6"
+ }
+}

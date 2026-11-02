@@ -1,0 +1,38 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "announcement",
+ "type": "registry:ui",
+ "title": "Announcement",
+ "description": "Dismissible announcement card used in the sidebar footer.",
+ "dependencies": [
+  "@remixicon/react@^4.9.0",
+  "motion@^12.42.2"
+ ],
+ "registryDependencies": [
+  "button",
+  "close-button",
+  "cx"
+ ],
+ "meta": {
+  "docsUrl": "https://www.boardui.com/components/announcement",
+  "example": "import { Announcement } from \"@/components/base/announcement/announcement\";\n\nexport function Example() {\n  return (\n    <Announcement\n      title=\"Setting up your account\"\n      description=\"Take the tour and learn how to use our product.\"\n      actionLabel=\"Take the tour\"\n      dismissible\n      onAction={() => startTour()}\n    />\n  );\n}",
+  "snippets": [
+   {
+    "label": "variations",
+    "code": "import { RiSparklingFill } from \"@remixicon/react\";\n\n{/* Custom icon */}\n<Announcement\n  icon={RiSparklingFill}\n  title=\"What's new in v2\"\n  description=\"Charts, command menu, and a brand-new data table.\"\n  actionLabel=\"See the changelog\"\n/>\n\n{/* No action */}\n<Announcement title=\"You're all set\" description=\"Your workspace is ready to go.\" dismissible />\n\n{/* Title + action only */}\n<Announcement title=\"2 seats left on your plan\" actionLabel=\"Upgrade\" />"
+   }
+  ]
+ },
+ "files": [
+  {
+   "path": "components/base/announcement/announcement.tsx",
+   "type": "registry:component",
+   "target": "components/base/announcement/announcement.tsx",
+   "local": "announcement.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.boardui.com/r/announcement.json",
+  "sha256": "36e0caa0f364da193f71e6084c61390b71ad06b6e7d22be3eb2f2cf367129c39"
+ }
+}

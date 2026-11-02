@@ -1,0 +1,28 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "@base-ui/react"
+ ],
+ "description": "Number Field for SmoothUI with steppers, Base UI twin and Radix-parity twin.",
+ "devDependencies": [],
+ "name": "number-field",
+ "registryDependencies": [
+  "https://smoothui.dev/r/tokens.json"
+ ],
+ "title": "Number Field",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/number-field/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/number-field.json",
+  "sha256": "9d757d98f9e058cfe43abfb1cf7dda9a5b0b03c87947dcf1dc0ae3ad1e28d3c9"
+ }
+}

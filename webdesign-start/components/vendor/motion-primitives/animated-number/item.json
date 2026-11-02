@@ -1,0 +1,25 @@
+{
+ "name": "animated-number",
+ "type": "registry:ui",
+ "registryDependencies": [],
+ "dependencies": [
+  "motion"
+ ],
+ "devDependencies": [],
+ "tailwind": {},
+ "cssVars": {
+  "light": {},
+  "dark": {}
+ },
+ "files": [
+  {
+   "path": "animated-number.tsx",
+   "type": "registry:ui",
+   "local": "animated-number.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://motion-primitives.com/c/animated-number.json",
+  "sha256": "a3476cfedab344923bd0cc63d5c04c14db7a8d7f42968fb6c4ffa529e319a8a7"
+ }
+}

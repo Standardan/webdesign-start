@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-drawer-1",
+ "description": "Simple bottom drawer with close button",
+ "registryDependencies": [
+  "@coss/button",
+  "@coss/drawer"
+ ],
+ "categories": [
+  "drawer"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-drawer-1.tsx",
+   "type": "registry:block",
+   "local": "p-drawer-1.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-drawer-1.json",
+  "sha256": "6491256a2b4d85d21aeeb16e3a8ff8da3fb568e4c40e388fa435cd04d97e23f6"
+ }
+}

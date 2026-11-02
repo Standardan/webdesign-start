@@ -1,0 +1,25 @@
+{
+ "name": "disclosure",
+ "type": "registry:ui",
+ "registryDependencies": [],
+ "dependencies": [
+  "motion"
+ ],
+ "devDependencies": [],
+ "tailwind": {},
+ "cssVars": {
+  "light": {},
+  "dark": {}
+ },
+ "files": [
+  {
+   "path": "disclosure.tsx",
+   "type": "registry:ui",
+   "local": "disclosure.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://motion-primitives.com/c/disclosure.json",
+  "sha256": "e2e34972db4c1a9de1091e69e8e3321d27370beaefeb45b5ea1b4869653a6a0e"
+ }
+}

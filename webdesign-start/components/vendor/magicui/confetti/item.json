@@ -1,0 +1,25 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "confetti",
+ "title": "Confetti",
+ "description": "Confetti animations are best used to delight your users when something special happens",
+ "dependencies": [
+  "canvas-confetti",
+  "@types/canvas-confetti"
+ ],
+ "registryDependencies": [
+  "button"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/magicui/confetti.tsx",
+   "type": "registry:ui",
+   "local": "confetti.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://magicui.design/r/confetti.json",
+  "sha256": "42b4dab9b4f074ee2cf820bbd914dd5b808fbe22dc5c08c905e1c17854552fb0"
+ }
+}

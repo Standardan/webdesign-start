@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "default-marquee",
+ "dependencies": [],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/marquee/default-marquee.tsx",
+   "type": "registry:component",
+   "local": "default-marquee.tsx"
+  },
+  {
+   "path": "./components/ui/marquee.tsx",
+   "type": "registry:component",
+   "local": "marquee.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/default-marquee.json",
+  "sha256": "7cecf187313cad7101504aef6ecada9dccc409518d85d18f73b196cde308cc95"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-calendar-2",
+ "description": "Calendar with custom cell size",
+ "registryDependencies": [
+  "@coss/calendar"
+ ],
+ "categories": [
+  "calendar"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-calendar-2.tsx",
+   "type": "registry:block",
+   "local": "p-calendar-2.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-calendar-2.json",
+  "sha256": "5131803894ca2b0a2c6d78bffe738dcd7f3109adb1dfe10987cfffd6347d78ab"
+ }
+}

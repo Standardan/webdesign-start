@@ -1,0 +1,28 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "motion"
+ ],
+ "description": "Simple footer block with links and social icons",
+ "devDependencies": [],
+ "name": "footer-1",
+ "registryDependencies": [
+  "https://smoothui.dev/r/tokens.json"
+ ],
+ "title": "Footer 1",
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/footer-1/index.tsx",
+   "type": "registry:block",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/footer-1.json",
+  "sha256": "b240bc4a32dc8a512b83b39ee83d457e35f272670de6735b7fe29ebef7fd201a"
+ }
+}

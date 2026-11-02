@@ -1,0 +1,29 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-select-11",
+ "description": "Select in form",
+ "registryDependencies": [
+  "@coss/button",
+  "@coss/field",
+  "@coss/form",
+  "@coss/select"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-64"
+ },
+ "categories": [
+  "select"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-select-11.tsx",
+   "type": "registry:block",
+   "local": "p-select-11.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-select-11.json",
+  "sha256": "fc6fd5171fe9c78f8102122417f4a06896793bef554bce82d8b57d8a8929f5c3"
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "lucide-react",
+  "motion"
+ ],
+ "description": "Categorized FAQ section with tab navigation",
+ "devDependencies": [],
+ "name": "faq-4",
+ "registryDependencies": [
+  "https://smoothui.dev/r/accordion.json",
+  "https://smoothui.dev/r/tabs.json",
+  "https://smoothui.dev/r/tokens.json"
+ ],
+ "title": "Faq 4",
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/faq-4/index.tsx",
+   "type": "registry:block",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/faq-4.json",
+  "sha256": "7951f2f325cfc833cba065ec77cfdc63d7432e125fb7bff4fb11954d95bb8a67"
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "name": "toolbar",
+ "type": "registry:component",
+ "dependencies": [
+  "lucide-react",
+  "motion"
+ ],
+ "files": [
+  {
+   "type": "registry:component",
+   "path": "/components/kokonutui/toolbar.tsx",
+   "target": "components/kokonutui/toolbar.tsx",
+   "local": "toolbar.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://kokonutui.com/r/toolbar.json",
+  "sha256": "068e48624338e901775459d6512f5e3d8948c995ceb4a0c562918a537ea5517d"
+ }
+}

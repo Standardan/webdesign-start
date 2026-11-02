@@ -1,0 +1,27 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "toggle-group",
+ "type": "registry:ui",
+ "title": "Toggle Group",
+ "description": "Tailark Base UI Toggle Group component",
+ "dependencies": [
+  "@base-ui/react",
+  "class-variance-authority"
+ ],
+ "registryDependencies": [
+  "@tailark/core-utils",
+  "@tailark/toggle"
+ ],
+ "files": [
+  {
+   "path": "ui/toggle-group.tsx",
+   "type": "registry:ui",
+   "target": "@ui/toggle-group.tsx",
+   "local": "toggle-group.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://tailark.com/r/toggle-group.json",
+  "sha256": "07d28c54fc9af0913f99120c3e425647bf261d967ed4fb1d6d55508e451da087"
+ }
+}

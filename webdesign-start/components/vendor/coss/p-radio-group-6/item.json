@@ -1,0 +1,32 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-radio-group-6",
+ "description": "Theme selector with image cards",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "@coss/field",
+  "@coss/fieldset",
+  "@coss/radio-group"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-[320px]"
+ },
+ "categories": [
+  "radio group",
+  "form"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-radio-group-6.tsx",
+   "type": "registry:block",
+   "local": "p-radio-group-6.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-radio-group-6.json",
+  "sha256": "612545ebd1a291483965157a8da2082a272977a263472f5544238e026e4fed56"
+ }
+}

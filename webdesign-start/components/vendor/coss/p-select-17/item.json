@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-select-17",
+ "description": "Select with country flags",
+ "registryDependencies": [
+  "@coss/select"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-64"
+ },
+ "categories": [
+  "select"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-select-17.tsx",
+   "type": "registry:block",
+   "local": "p-select-17.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-select-17.json",
+  "sha256": "763efcff255f08036c12dd7370b74a6983b67170183df30ec9687a0140ab1d2a"
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "lucide-react",
+  "motion"
+ ],
+ "description": "Searchable FAQ section with filter animations",
+ "devDependencies": [],
+ "name": "faq-3",
+ "registryDependencies": [
+  "https://smoothui.dev/r/accordion.json",
+  "https://smoothui.dev/r/field.json",
+  "https://smoothui.dev/r/input.json",
+  "https://smoothui.dev/r/tokens.json"
+ ],
+ "title": "Faq 3",
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/faq-3/index.tsx",
+   "type": "registry:block",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/faq-3.json",
+  "sha256": "ef2668a5eb62d02b8a0cf1cf43f2f29fb910fc390926a0b9b7f9f6e684749f1d"
+ }
+}

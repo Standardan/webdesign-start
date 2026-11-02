@@ -1,0 +1,25 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-calendar-13",
+ "description": "Calendar with year-only combobox dropdown",
+ "registryDependencies": [
+  "@coss/calendar",
+  "@coss/combobox"
+ ],
+ "categories": [
+  "calendar",
+  "combobox"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-calendar-13.tsx",
+   "type": "registry:block",
+   "local": "p-calendar-13.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-calendar-13.json",
+  "sha256": "790d6a65af5dc891b254aec9743340a1545ed8d61475bbdd0662f926f65397ae"
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-calendar-18",
+ "description": "Calendar with time input",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "@coss/calendar",
+  "@coss/field",
+  "@coss/input-group"
+ ],
+ "categories": [
+  "calendar",
+  "input",
+  "field"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-calendar-18.tsx",
+   "type": "registry:block",
+   "local": "p-calendar-18.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-calendar-18.json",
+  "sha256": "8d65a7588f0c388dcdbf899274aa21869897a0b28ec2c30f0b9e00ce7d13d70a"
+ }
+}

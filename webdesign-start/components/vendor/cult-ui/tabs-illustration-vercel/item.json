@@ -1,0 +1,17 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "tabs-illustration-vercel",
+ "type": "registry:ui",
+ "description": "Tabs with Vercel-style illustrations",
+ "files": [
+  {
+   "path": "registry/default/ui/tabs-illustration-vercel.tsx",
+   "type": "registry:ui",
+   "local": "tabs-illustration-vercel.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/tabs-illustration-vercel.json",
+  "sha256": "3cad14e96ae2ab448d006e58f74f81d30a08693fe14e1c52957b3e00d95c36fa"
+ }
+}

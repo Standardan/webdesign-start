@@ -1,0 +1,53 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "context-menu",
+ "type": "registry:ui",
+ "title": "Context Menu",
+ "description": "Right-click, long-press and Shift+F10 menu anchored to the pointer, with icons, shortcuts, submenus and checkable rows, on React Aria's Menu.",
+ "dependencies": [
+  "@remixicon/react@^4.9.0",
+  "react-aria-components@^1.17.0"
+ ],
+ "registryDependencies": [
+  "cx",
+  "direction",
+  "scroll-fade",
+  "template-copy"
+ ],
+ "meta": {
+  "docsUrl": "https://www.boardui.com/components/context-menu",
+  "example": "import { RiDeleteBinLine, RiEditLine, RiFileCopyLine, RiFolderTransferLine, RiInboxLine, RiArchiveLine } from \"@remixicon/react\";\nimport {\n  ContextMenu,\n  ContextMenuItem,\n  ContextMenuSeparator,\n  ContextMenuSubmenu,\n  ContextMenuTrigger,\n} from \"@/components/base/context-menu/context-menu\";\n\nexport function Example() {\n  return (\n    <ContextMenuTrigger>\n      <FileTile name=\"Q3 report.pdf\" />\n      <ContextMenu aria-label=\"File actions\" onAction={(key) => run(key)}>\n        <ContextMenuItem id=\"rename\" icon={RiEditLine}>Rename</ContextMenuItem>\n        <ContextMenuItem id=\"duplicate\" icon={RiFileCopyLine} shortcut=\"⌘D\">Duplicate</ContextMenuItem>\n        <ContextMenuSubmenu label=\"Move to\" icon={RiFolderTransferLine}>\n          <ContextMenuItem id=\"move-inbox\" icon={RiInboxLine}>Inbox</ContextMenuItem>\n          <ContextMenuItem id=\"move-archive\" icon={RiArchiveLine}>Archive</ContextMenuItem>\n        </ContextMenuSubmenu>\n        <ContextMenuSeparator />\n        <ContextMenuItem id=\"delete\" icon={RiDeleteBinLine} variant=\"danger\" shortcut=\"⌘⌫\">Delete</ContextMenuItem>\n      </ContextMenu>\n    </ContextMenuTrigger>\n  );\n}",
+  "snippets": [
+   {
+    "label": "highlight",
+    "code": "<ContextMenuTrigger>\n  {({ isOpen }) => (\n    <>\n      <FileTile name=\"Q3 report.pdf\" className={isOpen ? \"border-accent-500\" : undefined} />\n      <ContextMenu aria-label=\"File actions\">…</ContextMenu>\n    </>\n  )}\n</ContextMenuTrigger>"
+   },
+   {
+    "label": "selection",
+    "code": "const [view, setView] = useState<Selection>(new Set([\"grid\", \"snap\"]));\nconst [zoom, setZoom] = useState<Selection>(new Set([\"100\"]));\n\n<ContextMenuTrigger>\n  <Canvas tabIndex={0} />\n  <ContextMenu aria-label=\"Canvas options\">\n    <ContextMenuSection title=\"View\" selectionMode=\"multiple\" selectedKeys={view} onSelectionChange={setView}>\n      <ContextMenuItem id=\"grid\">Show grid</ContextMenuItem>\n      <ContextMenuItem id=\"snap\">Snap to grid</ContextMenuItem>\n      <ContextMenuItem id=\"rulers\">Show rulers</ContextMenuItem>\n    </ContextMenuSection>\n    <ContextMenuSeparator />\n    <ContextMenuSection title=\"Zoom\" selectionMode=\"single\" disallowEmptySelection selectedKeys={zoom} onSelectionChange={setZoom}>\n      <ContextMenuItem id=\"50\">50%</ContextMenuItem>\n      <ContextMenuItem id=\"100\">100%</ContextMenuItem>\n      <ContextMenuItem id=\"200\">200%</ContextMenuItem>\n    </ContextMenuSection>\n    <ContextMenuSeparator />\n    <ContextMenuItem id=\"paste\" icon={RiClipboardLine} shortcut=\"⌘V\" isDisabled>Paste</ContextMenuItem>\n  </ContextMenu>\n</ContextMenuTrigger>"
+   },
+   {
+    "label": "rtl",
+    "code": "import { DirectionProvider } from \"@/components/foundations/direction/direction\";\n\n<DirectionProvider locale=\"ar\">\n  <ContextMenuTrigger>\n    <FileTile name=\"تقرير الربع الثالث.pdf\" />\n    <ContextMenu aria-label=\"إجراءات الملف\">\n      <ContextMenuItem id=\"open\" icon={RiExternalLinkLine}>فتح</ContextMenuItem>\n      <ContextMenuSubmenu label=\"نقل إلى\" icon={RiFolderTransferLine}>\n        <ContextMenuItem id=\"inbox\" icon={RiInboxLine}>البريد الوارد</ContextMenuItem>\n      </ContextMenuSubmenu>\n      <ContextMenuSeparator />\n      <ContextMenuItem id=\"delete\" icon={RiDeleteBinLine} variant=\"danger\">حذف</ContextMenuItem>\n    </ContextMenu>\n  </ContextMenuTrigger>\n</DirectionProvider>"
+   }
+  ]
+ },
+ "files": [
+  {
+   "path": "components/base/context-menu/context-menu.tsx",
+   "type": "registry:component",
+   "target": "components/base/context-menu/context-menu.tsx",
+   "local": "context-menu.tsx"
+  },
+  {
+   "path": "components/base/dropdown/menu-styles.ts",
+   "type": "registry:component",
+   "target": "components/base/dropdown/menu-styles.ts",
+   "local": "menu-styles.ts"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.boardui.com/r/context-menu.json",
+  "sha256": "d292deab5b39e666b98ef5685947472a2a1852f59c6ec7f6f3ebe36a330e469e"
+ }
+}

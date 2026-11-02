@@ -1,0 +1,27 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-sheet-1",
+ "description": "Basic sheet",
+ "registryDependencies": [
+  "@coss/button",
+  "@coss/field",
+  "@coss/form",
+  "@coss/input",
+  "@coss/sheet"
+ ],
+ "categories": [
+  "sheet"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-sheet-1.tsx",
+   "type": "registry:block",
+   "local": "p-sheet-1.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-sheet-1.json",
+  "sha256": "d5fe5b85795cc2b2405cdaf324d0f95a8b1ca33d7eb8e2bf3f7c7067b909ae29"
+ }
+}

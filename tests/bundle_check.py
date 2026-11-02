@@ -27,7 +27,8 @@ BUNDLE = ROOT / "webdesign-start"
 # Names the skill tells the model to create or read in the *user's project*, not in the bundle.
 PROJECT_ARTIFACTS = {
     "DESIGN-BRIEF.md", "index.html", "tokens.json", "run.json", "paragraph.md", "bundle.md",
-    "facts.json", "package.json", "research.json", "synthesis.json", "critique.json",
+    "facts.json", "package.json", "research.json", "synthesis.json", "critique.json", "components.md",
+    "item.json",  # one per vendored component folder, not a single bundle file
 }
 PROJECT_PREFIXES = (".webdesign-start/", "data/cache/", "data/", "src/", "public/", "app/")
 # Library and framework names that look like file names.
@@ -56,6 +57,7 @@ def resolves(token: str, source: Path) -> bool:
         BUNDLE / "references" / token,
         BUNDLE / "references" / "formats" / token,
         BUNDLE / "scripts" / token,
+        BUNDLE / "components" / token,
     ]
     return any(c.is_file() for c in candidates)
 
@@ -118,9 +120,11 @@ def main() -> int:
             continue
         for match in PATH_TOKEN.finditer(path.read_text(encoding="utf-8", errors="replace")):
             names.setdefault(match.group(1), []).append(str(path.relative_to(ROOT)))
-    for candidate in [p for p in BUNDLE.rglob("*") if p.is_file()]:
-        rel = str(candidate.relative_to(ROOT)).replace("\\", "/")
-        if rel in ignored([rel]):
+    candidates = [p for p in BUNDLE.rglob("*") if p.is_file()]
+    rels = [str(c.relative_to(ROOT)).replace("\\", "/") for c in candidates]
+    ignored_rels = ignored(rels)  # one git call: the vendored library holds thousands of files
+    for candidate, rel in zip(candidates, rels):
+        if rel in ignored_rels:
             short = candidate.name
             for token, sources in names.items():
                 if token.endswith(short):

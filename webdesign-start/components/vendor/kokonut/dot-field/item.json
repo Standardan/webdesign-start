@@ -1,0 +1,17 @@
+{
+ "name": "dot-field",
+ "type": "registry:component",
+ "dependencies": [],
+ "files": [
+  {
+   "type": "registry:component",
+   "path": "/components/kokonutui/dot-field.tsx",
+   "target": "components/kokonutui/dot-field.tsx",
+   "local": "dot-field.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://kokonutui.com/r/dot-field.json",
+  "sha256": "bc6f829842670798c2f58b8e8b9cb964f46567f88c16c03c58708dbb2f174a65"
+ }
+}

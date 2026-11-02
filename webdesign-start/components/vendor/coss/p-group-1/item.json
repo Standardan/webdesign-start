@@ -1,0 +1,25 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-group-1",
+ "description": "Basic group",
+ "registryDependencies": [
+  "@coss/button",
+  "@coss/group",
+  "@coss/menu"
+ ],
+ "categories": [
+  "group"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-group-1.tsx",
+   "type": "registry:block",
+   "local": "p-group-1.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-group-1.json",
+  "sha256": "0a9a6db2ff5cb73e5591d19a8f3542fa735d64f0fb24c9078590d8d80e031ce4"
+ }
+}

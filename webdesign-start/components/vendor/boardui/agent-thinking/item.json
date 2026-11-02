@@ -1,0 +1,51 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "agent-thinking",
+ "type": "registry:block",
+ "title": "Agent Thinking",
+ "description": "Agent thinking indicator for chat composers — dot wave, dot spin, stars, and infinity variants with a shimmering label and elapsed timer.",
+ "dependencies": [],
+ "registryDependencies": [
+  "cx",
+  "globals",
+  "template-copy"
+ ],
+ "meta": {
+  "docsUrl": "https://www.boardui.com/components/agent-thinking",
+  "example": "\"use client\";\n\nimport { AgentThinking } from \"@/components/application/agent-thinking/agent-thinking\";\n\nexport function Example() {\n  return <AgentThinking variant=\"wave\" label=\"Thinking\" />;\n}",
+  "snippets": [
+   {
+    "label": "wave",
+    "code": "<AgentThinking variant=\"wave\" />"
+   },
+   {
+    "label": "spin",
+    "code": "<AgentThinking variant=\"spin\" />"
+   },
+   {
+    "label": "stars",
+    "code": "<AgentThinking variant=\"stars\" />"
+   },
+   {
+    "label": "infinity",
+    "code": "<AgentThinking variant=\"infinity\" />"
+   },
+   {
+    "label": "options",
+    "code": "{/* Status copy and elapsed timer */}\n<AgentThinking variant=\"spin\" label=\"Searching the docs\" />\n<AgentThinking variant=\"wave\" showTimer={false} />\n\n{/* Tone defaults per variant (stars is subtle); override with `tone` */}\n<AgentThinking variant=\"infinity\" tone=\"accent\" />\n\n{/* Static label instead of the traveling shimmer */}\n<AgentThinking variant=\"wave\" shimmer={false} />"
+   }
+  ]
+ },
+ "files": [
+  {
+   "path": "components/application/agent-thinking/agent-thinking.tsx",
+   "type": "registry:component",
+   "target": "components/application/agent-thinking/agent-thinking.tsx",
+   "local": "agent-thinking.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.boardui.com/r/agent-thinking.json",
+  "sha256": "b75cb4fc1830b64afdd0198ad8a47efb4cb715e5b59096cacc42029d016d4991"
+ }
+}

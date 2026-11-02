@@ -1,0 +1,29 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-button-38",
+ "description": "Social login buttons (Google, X, GitHub)",
+ "dependencies": [
+  "@remixicon/react"
+ ],
+ "registryDependencies": [
+  "@coss/button"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-64"
+ },
+ "categories": [
+  "button"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-button-38.tsx",
+   "type": "registry:block",
+   "local": "p-button-38.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-button-38.json",
+  "sha256": "5ec84b65e7d3a6f2f85e36c207d698ea1c1871e96f6053958f13fd14b297b22f"
+ }
+}

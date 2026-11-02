@@ -1,0 +1,15 @@
+{
+ "name": "templates-analytics-dashboard-3",
+ "type": "html",
+ "files": [
+  {
+   "path": "public/examples/templates/analytics-dashboard/3.html",
+   "local": "3.html",
+   "sha256": "3241bd7081c35fe89125e32ff785450d52de18e1fa534b1091ff961b762792fd"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/markmead/hyperui/tree/637323c8d3046645ac5f28edc2074d18f22a2b94/public/examples/templates/analytics-dashboard",
+  "sha256": "58273f9f1dc91818022185bc0976835bc24ec80526fb488840d6cc8652ea50b9"
+ }
+}

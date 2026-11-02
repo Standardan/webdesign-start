@@ -1,0 +1,53 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "cssVars": {
+  "dark": {
+   "background": "oklch(0.16 0 0)",
+   "border": "oklch(0.3 0 0)",
+   "card": "oklch(0.21 0 0)",
+   "card-foreground": "oklch(0.96 0 0)",
+   "foreground": "oklch(0.96 0 0)",
+   "input": "oklch(0.3 0 0)",
+   "muted": "oklch(0.25 0 0)",
+   "muted-foreground": "oklch(0.72 0 0)",
+   "popover": "oklch(0.21 0 0)",
+   "popover-foreground": "oklch(0.96 0 0)",
+   "primary": "oklch(0.96 0 0)",
+   "primary-foreground": "oklch(0.16 0 0)",
+   "ring": "oklch(0.72 0 0)",
+   "secondary": "oklch(0.25 0 0)",
+   "secondary-foreground": "oklch(0.96 0 0)"
+  },
+  "light": {
+   "background": "oklch(0.965 0 0)",
+   "border": "oklch(0.91 0 0)",
+   "card": "oklch(1 0 0)",
+   "card-foreground": "oklch(0.16 0 0)",
+   "foreground": "oklch(0.16 0 0)",
+   "input": "oklch(0.91 0 0)",
+   "muted": "oklch(0.955 0 0)",
+   "muted-foreground": "oklch(0.56 0 0)",
+   "popover": "oklch(1 0 0)",
+   "popover-foreground": "oklch(0.16 0 0)",
+   "primary": "oklch(0.16 0 0)",
+   "primary-foreground": "oklch(1 0 0)",
+   "ring": "oklch(0.56 0 0)",
+   "secondary": "oklch(0.955 0 0)",
+   "secondary-foreground": "oklch(0.16 0 0)",
+   "radius": "0.625rem"
+  },
+  "theme": {
+   "font-sans": "Inter, sans-serif"
+  }
+ },
+ "description": "SmoothUI theme: near-black ink, white cards on a gray canvas, hairline borders, light and dark mode included.",
+ "name": "theme",
+ "title": "SmoothUI",
+ "type": "registry:theme",
+ "files": [],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/theme.json",
+  "sha256": "9ba3dc86596aa768bc404f460b77f3d88ddb37c28df1bc1c3ea323a624b21cc9"
+ }
+}

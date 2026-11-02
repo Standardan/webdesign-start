@@ -1,0 +1,15 @@
+{
+ "name": "marketing-logo-clouds-4",
+ "type": "html",
+ "files": [
+  {
+   "path": "public/examples/marketing/logo-clouds/4.html",
+   "local": "4.html",
+   "sha256": "81146799c60d6d4355010ae31b24373ce686fefcc351de4ff2705ddef31a6ed1"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/markmead/hyperui/tree/637323c8d3046645ac5f28edc2074d18f22a2b94/public/examples/marketing/logo-clouds",
+  "sha256": "cfb992082146e053162101e6495281020ae66ecbc1153a0e589a0970dda10d4b"
+ }
+}

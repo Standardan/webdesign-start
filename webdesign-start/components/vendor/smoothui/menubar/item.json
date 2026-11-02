@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "@base-ui/react"
+ ],
+ "description": "Desktop Menubar for SmoothUI with Base UI / Radix twins.",
+ "devDependencies": [],
+ "name": "menubar",
+ "registryDependencies": [],
+ "title": "Menubar",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/menubar/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/menubar.json",
+  "sha256": "7f9f037373e33bc49e8a17740776df7aec006d89853056edbee70d0849fc295e"
+ }
+}

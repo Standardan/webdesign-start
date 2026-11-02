@@ -1,0 +1,17 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "edge-blur",
+ "type": "registry:ui",
+ "description": "Stacked backdrop-blur layers with a gradient mask for soft top or bottom screen edges",
+ "files": [
+  {
+   "path": "registry/default/ui/edge-blur.tsx",
+   "type": "registry:ui",
+   "local": "edge-blur.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/edge-blur.json",
+  "sha256": "929a344f8987f598230119c4ed3c6214f06358b421c71dce0f1038c4fa4051be"
+ }
+}

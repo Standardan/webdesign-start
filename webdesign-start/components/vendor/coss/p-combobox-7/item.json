@@ -1,0 +1,27 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-combobox-7",
+ "description": "Combobox with clear button",
+ "registryDependencies": [
+  "@coss/combobox"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-64"
+ },
+ "categories": [
+  "combobox",
+  "input"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-combobox-7.tsx",
+   "type": "registry:block",
+   "local": "p-combobox-7.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-combobox-7.json",
+  "sha256": "4aee16182044b85cd571bfcecb8133e518623d8944b33ddcfc6ebd6af1d0b803"
+ }
+}

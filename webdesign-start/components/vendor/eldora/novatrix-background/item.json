@@ -1,0 +1,22 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "novatrix-background",
+ "title": "novatrix-background",
+ "description": "A novatrix background component.",
+ "dependencies": [
+  "react",
+  "ogl"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/eldoraui/novatrix-background.tsx",
+   "type": "registry:ui",
+   "local": "novatrix-background.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.eldoraui.site/r/novatrix-background.json",
+  "sha256": "9e5312c3e7a83901f1f764443a5be50827260a211e01438ffa73fcb4a90fd1dd"
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "theme",
+ "type": "registry:lib",
+ "title": "Theme tokens",
+ "description": "Color primitives, semantic tokens (text/background/border/foreground/chart), radii, shadows, and button gradient utilities.",
+ "dependencies": [],
+ "registryDependencies": [],
+ "meta": {
+  "docsUrl": "https://www.boardui.com/components/color"
+ },
+ "files": [
+  {
+   "path": "styles/theme.css",
+   "type": "registry:style",
+   "target": "styles/theme.css",
+   "local": "theme.css"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.boardui.com/r/theme.json",
+  "sha256": "060b0fd6818f34dbc086007a4aae8477ac0780429ce0304ba020e6ce6ed9f75a"
+ }
+}

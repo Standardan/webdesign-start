@@ -1,0 +1,41 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-switch-7",
+ "description": "Weekly availability editor with time range combobox pickers",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "@coss/button",
+  "@coss/checkbox",
+  "@coss/checkbox-group",
+  "@coss/combobox",
+  "@coss/label",
+  "@coss/popover",
+  "@coss/select",
+  "@coss/switch",
+  "@coss/tooltip"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full sm:**:data-[slot=preview]:max-w-4xl",
+  "colSpan": 2
+ },
+ "categories": [
+  "switch",
+  "combobox",
+  "popover",
+  "time"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-switch-7.tsx",
+   "type": "registry:block",
+   "local": "p-switch-7.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-switch-7.json",
+  "sha256": "5e8ca2856e69cb58dc341d7b5d5a645966f26bedae9be897efa9afae23ba4ef4"
+ }
+}

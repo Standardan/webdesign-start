@@ -1,0 +1,20 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "dock",
+ "type": "registry:ui",
+ "description": "macOS-style dock component with hover effects and smooth animations",
+ "dependencies": [
+  "motion"
+ ],
+ "files": [
+  {
+   "path": "registry/default/ui/dock.tsx",
+   "type": "registry:ui",
+   "local": "dock.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/dock.json",
+  "sha256": "38ac5270c09e5fbcea81498eb192d71018ea7f20150a8e6f77818aeabd14e17d"
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "name": "receipt-printer",
+ "type": "registry:component",
+ "files": [
+  {
+   "type": "registry:component",
+   "path": "/components/kokonutui/receipt-printer.tsx",
+   "target": "components/kokonutui/receipt-printer.tsx",
+   "local": "receipt-printer.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://kokonutui.com/r/receipt-printer.json",
+  "sha256": "61749ef560ee4f1c8e58620c8f922e855cd3371ede40f1c27a2c53651a1af187"
+ }
+}

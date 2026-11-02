@@ -1,0 +1,20 @@
+{
+ "name": "radio-group",
+ "type": "html",
+ "files": [
+  {
+   "path": "elements/radio-group.html",
+   "local": "radio-group.html",
+   "sha256": "e8731b2527fa1963d505a858ffa0112309d66d009e6696fac23f4c9da7800f9f"
+  },
+  {
+   "path": "elements/radio-group.json",
+   "local": "radio-group.json",
+   "sha256": "6898e9517ca690ff61e41295ee74a65d15e35ffead4e0dab64cfb039dd14e597"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/thedevdojo/pines/tree/58ef28be4c4e5793b809625887dc2d0b30d7310e/elements",
+  "sha256": "da2c631272fe729a794b10b5481df1279d8ef3fbdbcf199dc7d9eba58ce5769a"
+ }
+}

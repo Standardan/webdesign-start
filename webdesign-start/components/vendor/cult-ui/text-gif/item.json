@@ -1,0 +1,20 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "text-gif",
+ "type": "registry:ui",
+ "description": "Text component with GIF-like animation effects and customizable styling",
+ "dependencies": [
+  "class-variance-authority"
+ ],
+ "files": [
+  {
+   "path": "registry/default/ui/text-gif.tsx",
+   "type": "registry:ui",
+   "local": "text-gif.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/text-gif.json",
+  "sha256": "2bb17c20792d86581c7d36404e2ccfb3edcfa9dc89a77e655ac5fa79c6954b9c"
+ }
+}

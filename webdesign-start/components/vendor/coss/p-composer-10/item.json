@@ -1,0 +1,31 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-composer-10",
+ "description": "Composer with leading buttons for mentions and slash actions",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "@coss/button",
+  "@coss/composer"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-xl"
+ },
+ "categories": [
+  "composer",
+  "text editor"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-composer-10.tsx",
+   "type": "registry:block",
+   "local": "p-composer-10.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-composer-10.json",
+  "sha256": "f325f4bd7b4dea64c280871fc9f9437061b558506f159fc4a99798c3770a3fcf"
+ }
+}

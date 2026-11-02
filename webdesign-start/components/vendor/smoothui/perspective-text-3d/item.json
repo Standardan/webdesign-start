@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "motion"
+ ],
+ "description": "A PerspectiveText3D text animation component for SmoothUI.",
+ "devDependencies": [],
+ "name": "perspective-text-3d",
+ "registryDependencies": [],
+ "title": "Perspective Text 3d",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/perspective-text-3d/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/perspective-text-3d.json",
+  "sha256": "b2a0ae1bdd2af76bd719928083f2bfd84abab983a7740cf8df055c7cf005dd13"
+ }
+}

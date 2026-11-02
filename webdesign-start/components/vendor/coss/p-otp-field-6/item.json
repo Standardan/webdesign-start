@@ -1,0 +1,27 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-otp-field-6",
+ "description": "OTP field with custom sanitization",
+ "registryDependencies": [
+  "@coss/otp-field",
+  "@coss/field"
+ ],
+ "categories": [
+  "otp field",
+  "input",
+  "field",
+  "validation"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-otp-field-6.tsx",
+   "type": "registry:block",
+   "local": "p-otp-field-6.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-otp-field-6.json",
+  "sha256": "ee2e80474428a86bcd378756dca48e0e0052da981c654faefa6176042a0c35ab"
+ }
+}

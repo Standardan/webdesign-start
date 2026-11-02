@@ -1,0 +1,20 @@
+{
+ "name": "marketing-ctas-4",
+ "type": "html",
+ "files": [
+  {
+   "path": "public/examples/marketing/ctas/4-dark.html",
+   "local": "4-dark.html",
+   "sha256": "4a7faa2b71f507e7ba9b3df1d34123679443ab15bf60b1343e9bbdc68df7104d"
+  },
+  {
+   "path": "public/examples/marketing/ctas/4.html",
+   "local": "4.html",
+   "sha256": "9e8828a9f45082a640f04ae2b8bf014d245ac96757f32ac14a414ae860edec71"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/markmead/hyperui/tree/637323c8d3046645ac5f28edc2074d18f22a2b94/public/examples/marketing/ctas",
+  "sha256": "db5fe05142f46e9a39345657f501b864cf6ed68920db9c10ddcac83959f25170"
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-checkbox-group-1",
+ "description": "Basic checkbox group",
+ "registryDependencies": [
+  "@coss/checkbox",
+  "@coss/checkbox-group",
+  "@coss/label"
+ ],
+ "categories": [
+  "checkbox",
+  "checkbox group"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-checkbox-group-1.tsx",
+   "type": "registry:block",
+   "local": "p-checkbox-group-1.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-checkbox-group-1.json",
+  "sha256": "1c74b496fe1e72bb1e54498e0e8b370e8b5ab014c5fd7abd947c9b840f97f711"
+ }
+}

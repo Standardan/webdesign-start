@@ -1,0 +1,23 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "toggle-group",
+ "dependencies": [
+  "cn",
+  "radix-ui"
+ ],
+ "registryDependencies": [
+  "toggle"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/new-york-v4/ui/toggle-group.tsx",
+   "type": "registry:ui",
+   "local": "toggle-group.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://ui.shadcn.com/r/styles/new-york-v4/toggle-group.json",
+  "sha256": "7b010cdf719088efdf887e392fbdc9fdd0b76d4f7b3b0e9db319616a90e8cf16"
+ }
+}

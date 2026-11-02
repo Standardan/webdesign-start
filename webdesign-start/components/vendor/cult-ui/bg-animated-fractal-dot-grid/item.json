@@ -1,0 +1,20 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "bg-animated-fractal-dot-grid",
+ "type": "registry:ui",
+ "description": "Background animated fractal dot grid with performance optimization and responsive design",
+ "dependencies": [
+  "motion"
+ ],
+ "files": [
+  {
+   "path": "registry/default/ui/bg-animated-fractal-dot-grid.tsx",
+   "type": "registry:ui",
+   "local": "bg-animated-fractal-dot-grid.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/bg-animated-fractal-dot-grid.json",
+  "sha256": "dc4bf1fd855a58672e2cc9034d9f3b1b6a095364a2ecb24f5254d8cbbe0f7156"
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [],
+ "description": "A clean SDF circle reveal based on the first Codrops shader step.",
+ "devDependencies": [],
+ "name": "sdf-circle-transition",
+ "registryDependencies": [
+  "https://smoothui.dev/r/sdf-blob-transition.json"
+ ],
+ "title": "Sdf Circle Transition",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/sdf-circle-transition/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/sdf-circle-transition.json",
+  "sha256": "05f4ed861f60a610987aa354f63c81fd2754cee102fbc78dc47955494ec46499"
+ }
+}

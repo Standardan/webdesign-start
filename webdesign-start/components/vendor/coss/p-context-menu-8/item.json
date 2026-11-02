@@ -1,0 +1,28 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-context-menu-8",
+ "description": "Context menu with switch checkbox items",
+ "registryDependencies": [
+  "@coss/context-menu"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-sm"
+ },
+ "categories": [
+  "context menu",
+  "menu",
+  "switch"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-context-menu-8.tsx",
+   "type": "registry:block",
+   "local": "p-context-menu-8.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-context-menu-8.json",
+  "sha256": "832382a52704f19f22a075fca849e7b04de6092cd0cf76fec6f1f534d406132e"
+ }
+}

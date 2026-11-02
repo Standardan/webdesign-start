@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "image-mousetrail-without-component",
+ "dependencies": [],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/mousetrail/without-component-mousetrail.tsx",
+   "type": "registry:component",
+   "local": "without-component-mousetrail.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/image-mousetrail-without-component.json",
+  "sha256": "85ccdad4715386a1e64e9271057260ca3b74395174144242c93300311294e444"
+ }
+}

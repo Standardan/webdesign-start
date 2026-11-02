@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "team-social",
+ "dependencies": [
+  "motion"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "../../packages/blocks/src/team-section/team-social.tsx",
+   "type": "registry:block",
+   "local": "team-social.tsx"
+  },
+  {
+   "path": "./components/ui/timeline-animation.tsx",
+   "type": "registry:component",
+   "local": "timeline-animation.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/team-social.json",
+  "sha256": "9e1d642d0eb1ce64aa1e5a4ea9b8be9f4cb8d6f9ed107e9827cc75bfee03994e"
+ }
+}

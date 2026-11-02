@@ -1,0 +1,37 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "badge",
+ "type": "registry:ui",
+ "title": "Badge",
+ "description": "Counter pills and the Kbd shortcut hint.",
+ "dependencies": [],
+ "registryDependencies": [
+  "cx"
+ ],
+ "meta": {
+  "docsUrl": "https://www.boardui.com/components/badge",
+  "example": "import { Badge } from \"@/components/base/badges/badge\";\n\nexport function Example() {\n  return (\n    <div className=\"flex items-center gap-4\">\n      <Badge color=\"neutral\">91</Badge>\n      <Badge color=\"primary\">152</Badge>\n    </div>\n  );\n}",
+  "snippets": [
+   {
+    "label": "colors",
+    "code": "<Badge color=\"neutral\">91</Badge>  {/* neutral pill (default) */}\n<Badge color=\"primary\">152</Badge> {/* for primary/gradient surfaces */}"
+   },
+   {
+    "label": "kbd",
+    "code": "import { Kbd } from \"@/components/base/kbd/kbd\";\n\n<Kbd>⌘L</Kbd>\n<Kbd>⌘K</Kbd>\n<Kbd>esc</Kbd>"
+   }
+  ]
+ },
+ "files": [
+  {
+   "path": "components/base/badges/badge.tsx",
+   "type": "registry:component",
+   "target": "components/base/badges/badge.tsx",
+   "local": "badge.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.boardui.com/r/badge.json",
+  "sha256": "264755bb4a2fb6209a239c156dde8ab9dfb904136c567e97c9954d639f9eaec6"
+ }
+}

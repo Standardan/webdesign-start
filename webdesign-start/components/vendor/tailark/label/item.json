@@ -1,0 +1,25 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "label",
+ "type": "registry:ui",
+ "title": "Label",
+ "description": "Tailark Base UI Label component",
+ "dependencies": [
+  "@radix-ui/react-label"
+ ],
+ "registryDependencies": [
+  "@tailark/core-utils"
+ ],
+ "files": [
+  {
+   "path": "ui/label.tsx",
+   "type": "registry:ui",
+   "target": "@ui/label.tsx",
+   "local": "label.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://tailark.com/r/label.json",
+  "sha256": "72b2a4a2d776978314d3f19610c3d8d7272136f731ddab798048a4150dc83992"
+ }
+}

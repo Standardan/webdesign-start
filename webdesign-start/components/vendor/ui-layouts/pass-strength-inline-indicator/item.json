@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "pass-strength-inline-indicator",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/form/password/pass-strength-inline-indicator.tsx",
+   "type": "registry:component",
+   "local": "pass-strength-inline-indicator.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/pass-strength-inline-indicator.json",
+  "sha256": "20d43c57a73a52fa8aeab6109941680203af75135d35d5719443d2bba6d60f8a"
+ }
+}

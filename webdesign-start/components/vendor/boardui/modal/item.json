@@ -1,0 +1,61 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "modal",
+ "type": "registry:ui",
+ "title": "Modal",
+ "description": "Dialog over a dimmed page with a header, scrolling body and actions, plus an alert dialog for destructive confirms.",
+ "dependencies": [
+  "@remixicon/react@^4.9.0",
+  "react-aria-components@^1.17.0"
+ ],
+ "registryDependencies": [
+  "button",
+  "close-button",
+  "cx",
+  "direction",
+  "scroll-fade",
+  "spinner"
+ ],
+ "meta": {
+  "docsUrl": "https://www.boardui.com/components/modal",
+  "example": "import { RiMailLine, RiUserAddLine } from \"@remixicon/react\";\nimport { Button } from \"@/components/base/buttons/button\";\nimport { Input } from \"@/components/base/input/input\";\nimport { Modal, ModalBody, ModalFooter, ModalHeader, ModalTrigger } from \"@/components/base/modal/modal\";\nimport { Select, SelectItem } from \"@/components/base/select/select\";\n\nexport function Example() {\n  return (\n    <ModalTrigger>\n      <Button leadingIcon={RiUserAddLine}>Invite teammates</Button>\n      <Modal>\n        {({ close }) => (\n          <>\n            <ModalHeader\n              title=\"Invite teammates\"\n              description=\"They get an email with a link to join the Acme workspace.\"\n            />\n            <ModalBody>\n              <form id=\"invite-form\" className=\"flex flex-col gap-4\" onSubmit={(event) => { event.preventDefault(); close(); }}>\n                <Input label=\"Email address\" type=\"email\" placeholder=\"name@company.com\" leadingIcon={RiMailLine} isRequired />\n                <Select label=\"Role\" defaultSelectedKey=\"member\" className=\"gap-1.5\" triggerClassName=\"w-full\" popoverClassName=\"w-(--trigger-width)\">\n                  <SelectItem id=\"admin\" textValue=\"Admin\">Admin</SelectItem>\n                  <SelectItem id=\"member\" textValue=\"Member\">Member</SelectItem>\n                  <SelectItem id=\"viewer\" textValue=\"Viewer\">Viewer</SelectItem>\n                </Select>\n              </form>\n            </ModalBody>\n            <ModalFooter>\n              <Button variant=\"secondary\" onClick={close}>Cancel</Button>\n              <Button type=\"submit\" form=\"invite-form\">Send invite</Button>\n            </ModalFooter>\n          </>\n        )}\n      </Modal>\n    </ModalTrigger>\n  );\n}",
+  "snippets": [
+   {
+    "label": "alert",
+    "code": "import { RiDeleteBinLine } from \"@remixicon/react\";\nimport { Button } from \"@/components/base/buttons/button\";\nimport { AlertDialog, ModalTrigger } from \"@/components/base/modal/modal\";\n\n<ModalTrigger>\n  <Button variant=\"danger\" leadingIcon={RiDeleteBinLine}>Delete project</Button>\n  <AlertDialog\n    title=\"Delete project?\"\n    description=\"Acme Dashboard and its 24 files will be deleted for everyone. You can't undo this.\"\n    confirmLabel=\"Delete project\"\n    pendingLabel=\"Deleting...\"\n    onConfirm={() => deleteProject(projectId)} // return the promise to keep it open until done\n  />\n</ModalTrigger>"
+   },
+   {
+    "label": "typed",
+    "code": "const [phrase, setPhrase] = useState(\"\");\n\n<ModalTrigger onOpenChange={(open) => !open && setPhrase(\"\")}>\n  <Button variant=\"secondary\">Transfer ownership</Button>\n  <AlertDialog\n    title=\"Transfer workspace ownership?\"\n    description=\"Maya Chen becomes the owner and you become an admin. Type acme below to confirm.\"\n    confirmLabel=\"Transfer ownership\"\n    isConfirmDisabled={phrase !== \"acme\"}\n  >\n    <Input aria-label=\"Workspace name\" placeholder=\"acme\" value={phrase} onChange={setPhrase} autoComplete=\"off\" />\n  </AlertDialog>\n</ModalTrigger>"
+   },
+   {
+    "label": "scrolling",
+    "code": "<ModalTrigger>\n  <Button variant=\"secondary\" leadingIcon={RiFileTextLine}>Review terms</Button>\n  <Modal size=\"lg\">\n    {({ close }) => (\n      <>\n        <ModalHeader title=\"Terms of service\" description=\"Last updated 1 October 2026\" />\n        <ModalBody>{/* any amount of content */}</ModalBody>\n        <ModalFooter>\n          <Button variant=\"secondary\" onClick={close}>Decline</Button>\n          <Button onClick={close}>Accept</Button>\n        </ModalFooter>\n      </>\n    )}\n  </Modal>\n</ModalTrigger>"
+   },
+   {
+    "label": "controlled",
+    "code": "const [isOpen, setIsOpen] = useState(false);\n\n<Button variant=\"secondary\" onClick={() => setIsOpen(true)}>Rename project</Button>\n\n<Modal isOpen={isOpen} onOpenChange={setIsOpen} size=\"sm\">\n  <ModalHeader title=\"Rename project\" />\n  <ModalBody>\n    <form id=\"rename-form\" onSubmit={(event) => { event.preventDefault(); save(); setIsOpen(false); }}>\n      <Input aria-label=\"Project name\" value={draft} onChange={setDraft} autoFocus />\n    </form>\n  </ModalBody>\n  <ModalFooter>\n    <Button variant=\"secondary\" onClick={() => setIsOpen(false)}>Cancel</Button>\n    <Button type=\"submit\" form=\"rename-form\">Save</Button>\n  </ModalFooter>\n</Modal>"
+   },
+   {
+    "label": "sizes",
+    "code": "<Modal size=\"sm\">…</Modal> // 400px, the AlertDialog default\n<Modal size=\"md\">…</Modal> // 480px, the default\n<Modal size=\"lg\">…</Modal> // 640px\n<Modal size=\"xl\">…</Modal> // 800px\n\n// Without a ModalHeader, name the dialog yourself\n<Modal aria-label=\"Keyboard shortcuts\">…</Modal>"
+   },
+   {
+    "label": "rtl",
+    "code": "import { DirectionProvider } from \"@/components/foundations/direction/direction\";\n\n<DirectionProvider locale=\"ar\">\n  <ModalTrigger>\n    <Button variant=\"secondary\">دعوة أعضاء الفريق</Button>\n    <Modal>\n      {({ close }) => (\n        <>\n          <ModalHeader title=\"دعوة أعضاء الفريق\" description=\"سيصلهم بريد إلكتروني برابط للانضمام إلى مساحة العمل.\" closeLabel=\"إغلاق\" />\n          <ModalBody>\n            <Input label=\"البريد الإلكتروني\" type=\"email\" placeholder=\"name@company.com\" />\n          </ModalBody>\n          <ModalFooter>\n            <Button variant=\"secondary\" onClick={close}>إلغاء</Button>\n            <Button onClick={close}>إرسال الدعوة</Button>\n          </ModalFooter>\n        </>\n      )}\n    </Modal>\n  </ModalTrigger>\n</DirectionProvider>"
+   }
+  ]
+ },
+ "files": [
+  {
+   "path": "components/base/modal/modal.tsx",
+   "type": "registry:component",
+   "target": "components/base/modal/modal.tsx",
+   "local": "modal.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.boardui.com/r/modal.json",
+  "sha256": "791fb45d89e4a639cb7ffdbfe797c9dbfd1d674c9d039b6c65a24c7f2ddd3261"
+ }
+}

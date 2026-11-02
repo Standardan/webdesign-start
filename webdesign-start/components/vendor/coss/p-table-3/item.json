@@ -1,0 +1,35 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-table-3",
+ "description": "Table with TanStack Table and checkboxes",
+ "dependencies": [
+  "@tanstack/react-table"
+ ],
+ "registryDependencies": [
+  "@coss/badge",
+  "@coss/checkbox",
+  "@coss/frame",
+  "@coss/table"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full sm:**:data-[slot=preview]:max-w-4xl",
+  "colSpan": 2
+ },
+ "categories": [
+  "checkbox",
+  "table",
+  "tanstack"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-table-3.tsx",
+   "type": "registry:block",
+   "local": "p-table-3.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-table-3.json",
+  "sha256": "3f0547896d15b128f835b64cf936729bfcd56e67c66dee501d3ef6bf444ffb25"
+ }
+}

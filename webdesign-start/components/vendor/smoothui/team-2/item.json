@@ -1,0 +1,29 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "motion"
+ ],
+ "description": "Carousel team section block with auto-play",
+ "devDependencies": [],
+ "name": "team-2",
+ "registryDependencies": [
+  "https://smoothui.dev/r/smooth-button.json",
+  "https://smoothui.dev/r/data.json"
+ ],
+ "title": "Team 2",
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/team-2/index.tsx",
+   "type": "registry:block",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/team-2.json",
+  "sha256": "81fc54073bad9cf2d0a0b31d3e66f7395bcb018b9012bad9fb4c8977ef094336"
+ }
+}

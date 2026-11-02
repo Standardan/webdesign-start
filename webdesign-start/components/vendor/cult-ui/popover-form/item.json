@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "popover-form",
+ "type": "registry:ui",
+ "description": "Form popover component with success states and animated transitions",
+ "dependencies": [
+  "motion",
+  "lucide-react"
+ ],
+ "files": [
+  {
+   "path": "registry/default/ui/popover-form.tsx",
+   "type": "registry:ui",
+   "local": "popover-form.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/popover-form.json",
+  "sha256": "46155c8f95cd5aea0e34e57df4b7370e0094db03387b743e27f369f99528ef78"
+ }
+}

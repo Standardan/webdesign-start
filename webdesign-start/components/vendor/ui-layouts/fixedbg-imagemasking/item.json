@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "fixedbg-imagemasking",
+ "dependencies": [
+  "motion"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/clip-path/fixed-bg-image-masking.tsx",
+   "type": "registry:component",
+   "local": "fixed-bg-image-masking.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/fixedbg-imagemasking.json",
+  "sha256": "f704e83168fcd67f8b3f44855a2dc6c430fa8d036ffa7d613f1790f7e366b61f"
+ }
+}

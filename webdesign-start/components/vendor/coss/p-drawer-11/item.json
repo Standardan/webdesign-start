@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-drawer-11",
+ "description": "Mobile menu drawer from the left",
+ "registryDependencies": [
+  "@coss/button",
+  "@coss/drawer"
+ ],
+ "categories": [
+  "drawer"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-drawer-11.tsx",
+   "type": "registry:block",
+   "local": "p-drawer-11.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-drawer-11.json",
+  "sha256": "fd23eabb08bf323d9b73b8684756b7cf181f5479eb7cfe931e966e82463c0115"
+ }
+}

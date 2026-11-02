@@ -1,0 +1,29 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "motion",
+  "lucide-react"
+ ],
+ "description": "A list where selected items pin to the top and animate out of the flow into a pinned section.",
+ "devDependencies": [],
+ "name": "pinned-list",
+ "registryDependencies": [
+  "https://smoothui.dev/r/tokens.json"
+ ],
+ "title": "Pinned List",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/pinned-list/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/pinned-list.json",
+  "sha256": "2b62464e5102f65659e23b50e7a9c25232522c34b4bf2bd965dff93b81f86113"
+ }
+}

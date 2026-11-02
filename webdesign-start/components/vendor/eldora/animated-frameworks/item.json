@@ -1,0 +1,25 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "animated-frameworks",
+ "title": "animated-frameworks",
+ "description": "An animated frameworks component.",
+ "dependencies": [
+  "motion",
+  "react"
+ ],
+ "registryDependencies": [
+  "utils"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/eldoraui/animated-frameworks.tsx",
+   "type": "registry:ui",
+   "local": "animated-frameworks.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.eldoraui.site/r/animated-frameworks.json",
+  "sha256": "77ba0e005e51b44dfa1b8945deacfa8d54a7d8d79064748337ca7838c9b9a55b"
+ }
+}

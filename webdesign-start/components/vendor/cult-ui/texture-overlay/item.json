@@ -1,0 +1,17 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "texture-overlay",
+ "type": "registry:ui",
+ "description": "Texture overlay component with various CSS gradient patterns for adding visual texture to backgrounds",
+ "files": [
+  {
+   "path": "registry/default/ui/texture-overlay.tsx",
+   "type": "registry:ui",
+   "local": "texture-overlay.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/texture-overlay.json",
+  "sha256": "6d9b7a5bb92371d726909d376bc0e452e5289269f6a5b753a697250af38587c1"
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [],
+ "description": "Keyboard key hint for SmoothUI — shortcuts and command affordances.",
+ "devDependencies": [],
+ "name": "kbd",
+ "registryDependencies": [],
+ "title": "Kbd",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/kbd/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/kbd.json",
+  "sha256": "70c17a3d1a20597f1f15747a93250750472d322e4b8f59acd30d8ad8dba77ab4"
+ }
+}

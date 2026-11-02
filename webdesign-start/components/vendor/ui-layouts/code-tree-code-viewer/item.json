@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "code-tree-code-viewer",
+ "dependencies": [],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/code/tree-code-viewer.tsx",
+   "type": "registry:component",
+   "local": "tree-code-viewer.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/code-tree-code-viewer.json",
+  "sha256": "8c71dd30759cdedb225474d2fbc3ef605f8adfaf3cf3ec4117a7b620c7c465e1"
+ }
+}

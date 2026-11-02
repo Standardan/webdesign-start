@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "comic-text",
+ "title": "Comic Text",
+ "description": "Comic text animation",
+ "dependencies": [
+  "motion"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/magicui/comic-text.tsx",
+   "type": "registry:ui",
+   "local": "comic-text.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://magicui.design/r/comic-text.json",
+  "sha256": "df6827dec6afe8416d58a4b4e95cc256f9faea301bbae4fe6f459201f5384ce9"
+ }
+}

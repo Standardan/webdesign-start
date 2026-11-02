@@ -1,0 +1,25 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-calendar-5",
+ "description": "Calendar with custom Select dropdown for month/year",
+ "registryDependencies": [
+  "@coss/calendar",
+  "@coss/select"
+ ],
+ "categories": [
+  "calendar",
+  "select"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-calendar-5.tsx",
+   "type": "registry:block",
+   "local": "p-calendar-5.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-calendar-5.json",
+  "sha256": "3af8e6df0a0087e6101a1df5d750dd75d610c76fef9c555bfa13ce8384d50bb6"
+ }
+}

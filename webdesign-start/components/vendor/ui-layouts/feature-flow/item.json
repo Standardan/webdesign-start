@@ -1,0 +1,31 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "feature-flow",
+ "dependencies": [
+  "motion"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "../../packages/blocks/src/feature-section/feature-flow.tsx",
+   "type": "registry:block",
+   "local": "feature-flow.tsx"
+  },
+  {
+   "path": "./components/ui/carousel.tsx",
+   "type": "registry:component",
+   "local": "carousel.tsx"
+  },
+  {
+   "path": "./components/ui/timeline-animation.tsx",
+   "type": "registry:component",
+   "local": "timeline-animation.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/feature-flow.json",
+  "sha256": "3152e0079c5780e5f95a1d08aca19217122175ed30dbdd412b423a49216b7f9f"
+ }
+}

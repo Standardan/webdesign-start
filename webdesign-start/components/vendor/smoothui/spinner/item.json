@@ -1,0 +1,28 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "motion"
+ ],
+ "description": "Accessible loading Spinner for SmoothUI with Motion and reduced-motion support.",
+ "devDependencies": [],
+ "name": "spinner",
+ "registryDependencies": [
+  "https://smoothui.dev/r/lib.json"
+ ],
+ "title": "Spinner",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/spinner/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/spinner.json",
+  "sha256": "3ba1fc911d43d3a748da44b709e55010c2a33f7b5b17ff05452e662f135cd586"
+ }
+}

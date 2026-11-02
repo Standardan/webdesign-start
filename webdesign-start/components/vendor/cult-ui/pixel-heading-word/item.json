@@ -1,0 +1,20 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "pixel-heading-word",
+ "type": "registry:ui",
+ "description": "Whole-word pixel-font heading that swaps or cycles fonts on hover using Geist pixel fonts",
+ "dependencies": [
+  "geist"
+ ],
+ "files": [
+  {
+   "path": "registry/default/ui/pixel-heading-word.tsx",
+   "type": "registry:ui",
+   "local": "pixel-heading-word.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/pixel-heading-word.json",
+  "sha256": "a6517253ac923d40dd0f0735c63c3da942de6d8c5a67404b3fd8e04f4b47fc5d"
+ }
+}

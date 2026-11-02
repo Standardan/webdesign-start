@@ -1,0 +1,53 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "drawer",
+ "type": "registry:ui",
+ "title": "Drawer",
+ "description": "Panel that slides in from any edge over a dimmed page, for filters, details and bottom sheets, sharing Modal's header, body and actions.",
+ "dependencies": [
+  "react-aria-components@^1.17.0"
+ ],
+ "registryDependencies": [
+  "cx",
+  "direction",
+  "modal"
+ ],
+ "meta": {
+  "docsUrl": "https://www.boardui.com/components/drawer",
+  "example": "import { RiFilter3Line } from \"@remixicon/react\";\nimport { Button } from \"@/components/base/buttons/button\";\nimport { Checkbox } from \"@/components/base/checkbox/checkbox\";\nimport { Drawer, DrawerBody, DrawerFooter, DrawerHeader, DrawerTrigger } from \"@/components/base/drawer/drawer\";\nimport { Radio, RadioGroup } from \"@/components/base/radio/radio\";\n\nexport function Example() {\n  return (\n    <DrawerTrigger>\n      <Button variant=\"secondary\" leadingIcon={RiFilter3Line}>Filters</Button>\n      <Drawer>\n        {({ close }) => (\n          <>\n            <DrawerHeader title=\"Filters\" description=\"Narrow the customer list.\" />\n            <DrawerBody>\n              <div className=\"flex flex-col gap-6\">\n                <fieldset className=\"flex flex-col gap-3\">\n                  <legend className=\"mb-3 text-body-medium text-text-primary\">Status</legend>\n                  <Checkbox defaultSelected>Active</Checkbox>\n                  <Checkbox defaultSelected>Trialing</Checkbox>\n                  <Checkbox>Past due</Checkbox>\n                  <Checkbox>Canceled</Checkbox>\n                </fieldset>\n                <RadioGroup aria-label=\"Plan\" defaultValue=\"all\" className=\"gap-3\">\n                  <span className=\"text-body-medium text-text-primary\">Plan</span>\n                  <Radio value=\"all\">All plans</Radio>\n                  <Radio value=\"starter\">Starter</Radio>\n                  <Radio value=\"growth\">Growth</Radio>\n                </RadioGroup>\n              </div>\n            </DrawerBody>\n            <DrawerFooter>\n              <Button variant=\"secondary\">Reset</Button>\n              <Button onClick={close}>Show 248 customers</Button>\n            </DrawerFooter>\n          </>\n        )}\n      </Drawer>\n    </DrawerTrigger>\n  );\n}",
+  "snippets": [
+   {
+    "label": "bottom",
+    "code": "<DrawerTrigger>\n  <Button variant=\"secondary\" leadingIcon={RiShareForwardLine}>Share report</Button>\n  <Drawer placement=\"bottom\">\n    {({ close }) => (\n      <>\n        <DrawerHeader title=\"Share Q3 report\" description=\"Anyone in the Acme workspace with the link can view it.\" />\n        <DrawerBody>\n          <div className=\"grid grid-cols-2 gap-2 sm:grid-cols-4\">\n            {targets.map((target) => (\n              <button key={target.label} type=\"button\" onClick={close}>…</button>\n            ))}\n          </div>\n        </DrawerBody>\n      </>\n    )}\n  </Drawer>\n</DrawerTrigger>"
+   },
+   {
+    "label": "placement",
+    "code": "const [placement, setPlacement] = useState<DrawerPlacement | null>(null);\n\n<Button variant=\"secondary\" onClick={() => setPlacement(\"start\")}>Start</Button>\n<Button variant=\"secondary\" onClick={() => setPlacement(\"end\")}>End</Button>\n<Button variant=\"secondary\" onClick={() => setPlacement(\"top\")}>Top</Button>\n<Button variant=\"secondary\" onClick={() => setPlacement(\"bottom\")}>Bottom</Button>\n\n<Drawer\n  placement={placement ?? \"end\"}\n  isOpen={placement !== null}\n  onOpenChange={(open) => !open && setPlacement(null)}\n>\n  <DrawerHeader title=\"Drawer\" description=\"Start and end follow the reading direction. Top and bottom span the screen.\" />\n</Drawer>"
+   },
+   {
+    "label": "activity",
+    "code": "<DrawerTrigger>\n  <Button variant=\"secondary\" leadingIcon={RiHistoryLine}>View activity</Button>\n  <Drawer size=\"sm\">\n    <DrawerHeader title=\"Activity\" description=\"Everything that happened in the Acme workspace.\" />\n    <DrawerBody>\n      <ol className=\"flex flex-col gap-4\">\n        {events.map((event) => (\n          <li key={event.id} className=\"flex items-start gap-3\">…</li>\n        ))}\n      </ol>\n    </DrawerBody>\n  </Drawer>\n</DrawerTrigger>"
+   },
+   {
+    "label": "sizes",
+    "code": "<Drawer size=\"sm\">…</Drawer> // 320px\n<Drawer size=\"md\">…</Drawer> // 400px, the default\n<Drawer size=\"lg\">…</Drawer> // 600px\n\n// Top and bottom drawers span the screen and grow to 85% of its height\n<Drawer placement=\"bottom\">…</Drawer>"
+   },
+   {
+    "label": "rtl",
+    "code": "import { DirectionProvider } from \"@/components/foundations/direction/direction\";\n\n<DirectionProvider locale=\"ar\">\n  <DrawerTrigger>\n    <Button variant=\"secondary\">عوامل التصفية</Button>\n    <Drawer>\n      <DrawerHeader title=\"عوامل التصفية\" description=\"تضييق قائمة العملاء.\" closeLabel=\"إغلاق\" />\n      <DrawerBody>…</DrawerBody>\n    </Drawer>\n  </DrawerTrigger>\n</DirectionProvider>"
+   }
+  ]
+ },
+ "files": [
+  {
+   "path": "components/base/drawer/drawer.tsx",
+   "type": "registry:component",
+   "target": "components/base/drawer/drawer.tsx",
+   "local": "drawer.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.boardui.com/r/drawer.json",
+  "sha256": "723bd8fe239d9cc653b6b353079b93be0d05b6b512423ac0d01a0636b769e480"
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "splashwater-videomasking",
+ "dependencies": [
+  "motion"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/clip-path/splash-water-video-masking.tsx",
+   "type": "registry:component",
+   "local": "splash-water-video-masking.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/splashwater-videomasking.json",
+  "sha256": "3e2e1f9e86702b91daf33dff1c10599f7c97f8b0b8b6e6af65ff42d44a02f789"
+ }
+}

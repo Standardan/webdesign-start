@@ -1,0 +1,20 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "spinner",
+ "dependencies": [
+  "cn",
+  "class-variance-authority"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/new-york-v4/ui/spinner.tsx",
+   "type": "registry:ui",
+   "local": "spinner.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://ui.shadcn.com/r/styles/new-york-v4/spinner.json",
+  "sha256": "9516791ff6443cb5dee344f4f61df812c6b1fa455b86eb2febd10acc66c0c178"
+ }
+}

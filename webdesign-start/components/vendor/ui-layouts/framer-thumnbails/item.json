@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "framer-thumnbails",
+ "dependencies": [
+  "motion"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/carousel/framer/framer-thumnbails.tsx",
+   "type": "registry:component",
+   "local": "framer-thumnbails.tsx"
+  },
+  {
+   "path": "./components/ui/carousel.tsx",
+   "type": "registry:component",
+   "local": "carousel.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/framer-thumnbails.json",
+  "sha256": "505515b0bc1eeb578194d6f99c5c336fd946c30e9bc475da2177b8880b759795"
+ }
+}

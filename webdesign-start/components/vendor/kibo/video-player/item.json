@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "video-player",
+ "type": "registry:ui",
+ "title": "video-player",
+ "description": "A composable, shadcn/ui styled video player component that uses the media-chrome library.",
+ "author": "Hayden Bleasel <hello@haydenbleasel.com>",
+ "dependencies": [
+  "media-chrome"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "css": {},
+ "files": [
+  {
+   "type": "registry:ui",
+   "path": "index.tsx",
+   "target": "components/kibo-ui/video-player/index.tsx",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.kibo-ui.com/r/video-player.json",
+  "sha256": "8dd7fec54837f8ede95ebcb47602837fed3daa862a068e2671a406c3eb702392"
+ }
+}

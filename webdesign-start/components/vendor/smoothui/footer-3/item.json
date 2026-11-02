@@ -1,0 +1,32 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "lucide-react",
+  "motion"
+ ],
+ "description": "Mega footer with newsletter and social links",
+ "devDependencies": [],
+ "name": "footer-3",
+ "registryDependencies": [
+  "https://smoothui.dev/r/smooth-button.json",
+  "https://smoothui.dev/r/field.json",
+  "https://smoothui.dev/r/input.json",
+  "https://smoothui.dev/r/tokens.json"
+ ],
+ "title": "Footer 3",
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/footer-3/index.tsx",
+   "type": "registry:block",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/footer-3.json",
+  "sha256": "ca41c10d6fa74e4fda104f322d3a2647135b4bc288df3d625ce6da475d549d31"
+ }
+}

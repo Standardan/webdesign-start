@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-button-15",
+ "description": "Large icon button",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "@coss/button"
+ ],
+ "categories": [
+  "button"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-button-15.tsx",
+   "type": "registry:block",
+   "local": "p-button-15.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-button-15.json",
+  "sha256": "f4d003829c0814576b7ef515ebcafec7a58d19ad37dd7fa5fab48ec3facbfbe9"
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "orbiting-circles",
+ "title": "Orbiting Circles",
+ "description": "A collection of circles which move in orbit along a circular path",
+ "cssVars": {
+  "theme": {
+   "animate-orbit": "orbit calc(var(--duration)*1s) linear infinite"
+  }
+ },
+ "css": {
+  "@keyframes orbit": {
+   "0%": {
+    "transform": "rotate(calc(var(--angle) * 1deg)) translateY(calc(var(--radius) * 1px)) rotate(calc(var(--angle) * -1deg))"
+   },
+   "100%": {
+    "transform": "rotate(calc(var(--angle) * 1deg + 360deg)) translateY(calc(var(--radius) * 1px)) rotate(calc((var(--angle) * -1deg) - 360deg))"
+   }
+  }
+ },
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/magicui/orbiting-circles.tsx",
+   "type": "registry:ui",
+   "local": "orbiting-circles.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://magicui.design/r/orbiting-circles.json",
+  "sha256": "abdc5ea99cb55d24d654f49f5c39591c4fa3d3918960eb23606e725f6aa73d84"
+ }
+}

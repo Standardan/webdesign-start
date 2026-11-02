@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "chart-radar-legend",
+ "registryDependencies": [
+  "card",
+  "chart"
+ ],
+ "categories": [
+  "charts",
+  "charts-radar"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/new-york-v4/charts/chart-radar-legend.tsx",
+   "type": "registry:block",
+   "local": "chart-radar-legend.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://ui.shadcn.com/r/styles/new-york-v4/chart-radar-legend.json",
+  "sha256": "194da07bf62275107d8d9da8b27ac10c9077a49b38f2430423f81ba58f69974d"
+ }
+}

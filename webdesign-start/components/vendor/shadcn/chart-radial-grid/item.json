@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "chart-radial-grid",
+ "registryDependencies": [
+  "card",
+  "chart"
+ ],
+ "categories": [
+  "charts",
+  "charts-radial"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/new-york-v4/charts/chart-radial-grid.tsx",
+   "type": "registry:block",
+   "local": "chart-radial-grid.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://ui.shadcn.com/r/styles/new-york-v4/chart-radial-grid.json",
+  "sha256": "3db811ad8fb8aa379c4e2b1edefc2bb14ed71d7acfcef713c11e8d1894fe584b"
+ }
+}

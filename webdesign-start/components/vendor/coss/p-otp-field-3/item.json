@@ -1,0 +1,25 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-otp-field-3",
+ "description": "OTP field with separator",
+ "registryDependencies": [
+  "@coss/otp-field",
+  "@coss/field"
+ ],
+ "categories": [
+  "otp field",
+  "input"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-otp-field-3.tsx",
+   "type": "registry:block",
+   "local": "p-otp-field-3.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-otp-field-3.json",
+  "sha256": "94286c82ad1012e750bc56bfc96b6f73c6eb20b1720f3ef507701a1ea88851ad"
+ }
+}

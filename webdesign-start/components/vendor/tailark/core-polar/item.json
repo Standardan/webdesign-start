@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "core-polar",
+ "type": "registry:ui",
+ "title": "Polar logo",
+ "description": "Tailark core polar svg logo",
+ "files": [
+  {
+   "path": "core/ui/svgs/polar.tsx",
+   "type": "registry:ui",
+   "target": "@ui/svgs/polar.tsx",
+   "local": "polar.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://tailark.com/r/core-polar.json",
+  "sha256": "f1a16c547236cd6fa6b41ed8002016f306dd0a2bebf0440ab65fb4f2d708c3d7"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "name": "apple-activity-card",
+ "type": "registry:component",
+ "dependencies": [
+  "motion"
+ ],
+ "files": [
+  {
+   "type": "registry:component",
+   "path": "/components/kokonutui/apple-activity-card.tsx",
+   "target": "components/kokonutui/apple-activity-card.tsx",
+   "local": "apple-activity-card.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://kokonutui.com/r/apple-activity-card.json",
+  "sha256": "f3a0486642cdb25fc71ebc3fc659426ca6444445eddfafbddad75cfad6629f06"
+ }
+}

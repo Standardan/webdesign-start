@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "motion"
+ ],
+ "description": "A TextMorph text animation component for SmoothUI.",
+ "devDependencies": [],
+ "name": "text-morph",
+ "registryDependencies": [],
+ "title": "Text Morph",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/text-morph/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/text-morph.json",
+  "sha256": "a12944586347b942e5961351e93456052c80a825dbbfb9dfd9995a05b0606ea0"
+ }
+}

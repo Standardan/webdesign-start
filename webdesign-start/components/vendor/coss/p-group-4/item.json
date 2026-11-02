@@ -1,0 +1,25 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-group-4",
+ "description": "Large group",
+ "registryDependencies": [
+  "@coss/button",
+  "@coss/group",
+  "@coss/menu"
+ ],
+ "categories": [
+  "group"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-group-4.tsx",
+   "type": "registry:block",
+   "local": "p-group-4.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-group-4.json",
+  "sha256": "5a768c3a6201a338d8b97da21afbb4a047f00be90cd269de17bdea20ecbe607b"
+ }
+}

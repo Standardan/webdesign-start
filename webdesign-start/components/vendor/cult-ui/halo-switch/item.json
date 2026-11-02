@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "halo-switch",
+ "type": "registry:ui",
+ "description": "Toggle switch with spring thumb, frosted track, and extended touch hit area",
+ "dependencies": [
+  "@base-ui/react",
+  "motion"
+ ],
+ "files": [
+  {
+   "path": "registry/default/ui/halo-switch.tsx",
+   "type": "registry:ui",
+   "local": "halo-switch.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/halo-switch.json",
+  "sha256": "232dc298f751b97e64c78c7c2cecb315494f7a1afc4a5ba77742bd0965f0e563"
+ }
+}

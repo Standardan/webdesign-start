@@ -1,0 +1,22 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "photon-beam",
+ "title": "photon-beam",
+ "description": "A photon beam background component with animated light trails.",
+ "dependencies": [
+  "react",
+  "three"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/eldoraui/photon-beam.tsx",
+   "type": "registry:ui",
+   "local": "photon-beam.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.eldoraui.site/r/photon-beam.json",
+  "sha256": "de6d2912f4ce7ba5183706b7b399e46ae1ab249feb6b6a022cfb940915b6564d"
+ }
+}

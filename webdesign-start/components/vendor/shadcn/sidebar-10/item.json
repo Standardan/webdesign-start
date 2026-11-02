@@ -1,0 +1,65 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "sidebar-10",
+ "description": "A sidebar in a popover.",
+ "registryDependencies": [
+  "sidebar",
+  "breadcrumb",
+  "separator",
+  "popover",
+  "collapsible",
+  "dropdown-menu"
+ ],
+ "categories": [
+  "sidebar",
+  "dashboard"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/new-york-v4/blocks/sidebar-10/page.tsx",
+   "type": "registry:page",
+   "target": "app/dashboard/page.tsx",
+   "local": "page.tsx"
+  },
+  {
+   "path": "registry/new-york-v4/blocks/sidebar-10/components/app-sidebar.tsx",
+   "type": "registry:component",
+   "local": "app-sidebar.tsx"
+  },
+  {
+   "path": "registry/new-york-v4/blocks/sidebar-10/components/nav-actions.tsx",
+   "type": "registry:component",
+   "local": "nav-actions.tsx"
+  },
+  {
+   "path": "registry/new-york-v4/blocks/sidebar-10/components/nav-favorites.tsx",
+   "type": "registry:component",
+   "local": "nav-favorites.tsx"
+  },
+  {
+   "path": "registry/new-york-v4/blocks/sidebar-10/components/nav-main.tsx",
+   "type": "registry:component",
+   "local": "nav-main.tsx"
+  },
+  {
+   "path": "registry/new-york-v4/blocks/sidebar-10/components/nav-secondary.tsx",
+   "type": "registry:component",
+   "local": "nav-secondary.tsx"
+  },
+  {
+   "path": "registry/new-york-v4/blocks/sidebar-10/components/nav-workspaces.tsx",
+   "type": "registry:component",
+   "local": "nav-workspaces.tsx"
+  },
+  {
+   "path": "registry/new-york-v4/blocks/sidebar-10/components/team-switcher.tsx",
+   "type": "registry:component",
+   "local": "team-switcher.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://ui.shadcn.com/r/styles/new-york-v4/sidebar-10.json",
+  "sha256": "2b7f0145d234399727edb2fc0933275b80a0c3a3056ac685344356e766af413d"
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-fieldset-1",
+ "description": "Fieldset with multiple fields",
+ "registryDependencies": [
+  "@coss/field",
+  "@coss/fieldset",
+  "@coss/input"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-64"
+ },
+ "categories": [
+  "fieldset",
+  "input"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-fieldset-1.tsx",
+   "type": "registry:block",
+   "local": "p-fieldset-1.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-fieldset-1.json",
+  "sha256": "b99c3f9f4c92ee868187d2e8b46eba209e269184d80a7dc0ac969d1bfbb92123"
+ }
+}

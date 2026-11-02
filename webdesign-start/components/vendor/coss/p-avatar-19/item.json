@@ -1,0 +1,23 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-avatar-19",
+ "description": "Avatars sized from a parent element",
+ "registryDependencies": [
+  "@coss/avatar"
+ ],
+ "categories": [
+  "avatar"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-avatar-19.tsx",
+   "type": "registry:block",
+   "local": "p-avatar-19.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-avatar-19.json",
+  "sha256": "f9bf5c7a5bcec20ff542f850e5fc4e6dcf01454796370d9e2fc9e058c63de2e7"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "img-tabs-standalone",
+ "dependencies": [],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/tabs/img-tabs-standalone.tsx",
+   "type": "registry:component",
+   "local": "img-tabs-standalone.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/img-tabs-standalone.json",
+  "sha256": "10c1d92b2b0b847053e55eb40b5a8a83c43aea22d5a13e482d0de006421376f3"
+ }
+}

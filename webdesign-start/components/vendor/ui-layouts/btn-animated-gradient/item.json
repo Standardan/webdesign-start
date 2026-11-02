@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "btn-animated-gradient",
+ "dependencies": [],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/button/btn-animated-gradient.tsx",
+   "type": "registry:component",
+   "local": "btn-animated-gradient.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/btn-animated-gradient.json",
+  "sha256": "53eb481876c753757b3054801106000affa69b0b6298ea289355655478d53cf8"
+ }
+}

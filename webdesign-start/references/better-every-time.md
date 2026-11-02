@@ -1,6 +1,6 @@
 # Portfolio ledger and retro (client sites only)
 
-**Load at:** full client sites and the owner's own sites, at the end of the review. A preview never loads this file: no ledger, no comparison. A preview avoids sameness by tracing its palette and type to the business's own signals (`craft.md` §8–9) and by writing a specific paragraph (`creative-direction.md`).
+**Load at:** full client sites and the owner's own sites, at the end of the review. A preview never loads this file: no ledger and no comparison with past work (its only comparison is reference parity with the gallery pages it studied, `review.md`). A preview avoids sameness by tracing its palette and type to the business's own signals (`craft.md` §8–9) and by writing a specific paragraph (`creative-direction.md`).
 
 ## The ledger
 

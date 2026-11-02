@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "dual-range-slider",
+ "dependencies": [],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/form/slider/dual-range-slider.tsx",
+   "type": "registry:component",
+   "local": "dual-range-slider.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/dual-range-slider.json",
+  "sha256": "5d7bf5887dcbfae1411f41a535fd47ba6af2cabc756485e89cc0a0f1b21a845d"
+ }
+}

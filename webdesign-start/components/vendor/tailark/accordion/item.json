@@ -1,0 +1,25 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "accordion",
+ "type": "registry:ui",
+ "title": "Accordion",
+ "description": "Tailark Base UI Accordion component",
+ "dependencies": [
+  "@base-ui/react"
+ ],
+ "registryDependencies": [
+  "@tailark/core-utils"
+ ],
+ "files": [
+  {
+   "path": "ui/accordion.tsx",
+   "type": "registry:ui",
+   "target": "@ui/accordion.tsx",
+   "local": "accordion.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://tailark.com/r/accordion.json",
+  "sha256": "65a71a41864a5e42f71253eb3939086fdf764f15299406f26f2200cb0238e1b0"
+ }
+}

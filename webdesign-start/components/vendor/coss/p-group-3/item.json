@@ -1,0 +1,25 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-group-3",
+ "description": "Small group",
+ "registryDependencies": [
+  "@coss/button",
+  "@coss/group",
+  "@coss/menu"
+ ],
+ "categories": [
+  "group"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-group-3.tsx",
+   "type": "registry:block",
+   "local": "p-group-3.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-group-3.json",
+  "sha256": "7ed5023529fb722ca03a900f72fdddd54b1ee2c2131211907678513451b83bbc"
+ }
+}

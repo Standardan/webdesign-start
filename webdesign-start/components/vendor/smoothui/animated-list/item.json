@@ -1,0 +1,28 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "motion"
+ ],
+ "description": "A list that animates additions, removals and reordering, with an optional auto-feed mode.",
+ "devDependencies": [],
+ "name": "animated-list",
+ "registryDependencies": [
+  "https://smoothui.dev/r/smooth-button.json"
+ ],
+ "title": "Animated List",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/animated-list/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/animated-list.json",
+  "sha256": "46c7a0a891ec024ab608faa31a040ae73c9f319809eabf128cf9a7e9b7224c0a"
+ }
+}

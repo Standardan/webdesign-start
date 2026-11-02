@@ -24,6 +24,13 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "webdesign-start" / "scripts"))
 import run_check  # noqa: E402
 
+# Fixtures hash the str they write; Windows text mode (CRLF, cp1252) would break every hash.
+_write_text, _read_text = Path.write_text, Path.read_text
+Path.write_text = lambda self, data, encoding="utf-8", errors=None, newline="": _write_text(
+    self, data, encoding, errors, newline)
+Path.read_text = lambda self, encoding="utf-8", errors=None, newline=None: _read_text(
+    self, encoding, errors, newline)
+
 PARAGRAPH = (
     'Design "Harbor Lane Tires — Fitted While You Wait", a fictional two-bay tire shop on a harbor road, '
     "made as a service counter ticket in a plain, workshop-clean language. Ground: concrete floor grey "
@@ -36,6 +43,8 @@ PARAGRAPH = (
     "fully inside the first phone screen. Sections: services as a ticket with four torn stubs "
     "(fitting, balancing, puncture repair, seasonal storage); hours and the address as a counter "
     "card exactly as supplied; a size guide as a sidewall diagram you read like a label. "
+    "Components: the preferred-time field is coss/p-date-picker-1 labelled 'we confirm by message', and "
+    "the hero band ground is magicui/retro-grid in tread black. "
     "Interactions: tapping a stub swaps the price note; typing a size highlights it on the diagram. "
     "Mobile: the tire sits above the booking strip and the stubs become one column. Plain, exact, calm."
 )
@@ -109,7 +118,10 @@ def good_run(project: Path) -> dict:
         s[key]["status"] = "done"
     s["paragraph"].update(status="done")
     s["components"].update(status="done", mode="native", stack="HTML/CSS static",
-                           reason="This fixture contains only text and a native link; React adds no benefit.")
+                           depth_waiver="User: 'keep it a plain text page, no effects at all'", surfaces=[{
+        "surface": "Call-to-book link", "category": "actions", "considered": ["hyperui/marketing-buttons-1", "shadcn/button"],
+        "choice": "native", "reason_code": "no-match",
+        "reason": "The page is one sentence of text with an inline tel link; both button items render a boxed control, and the user asked for plain text."}])
     appendix = "IMPLEMENTATION\n```implementation\n" + json.dumps(run_check.implementation_payload(s["components"])) + "\n```"
     (d / "components.md").write_text(appendix, encoding="utf-8")
     with (d / "bundle.md").open("a", encoding="utf-8") as stream:
@@ -125,6 +137,13 @@ def good_run(project: Path) -> dict:
         {"path": ".webdesign-start/shots/phone.png", "viewport": "390x844"}])
     for k in run_check.PREVIEW_CHECKS:
         s["objective_check"]["checks"][k] = {"result": "pass", "evidence": f"{k} verified"}
+    png(d / "shots/ref-012.png", 1440, 900)
+    s["objective_check"]["parity"] = {
+        "references": [{"page": "012-workshop-manual", "path": ".webdesign-start/shots/ref-012.png", "viewport": "1440x900"}],
+        "axes": {k: {"verdict": "level", "evidence": f"{k} matches the reference at the same size"} for k in run_check.PARITY_AXES}}
+    s["objective_check"]["parity"]["axes"]["crafted_detail"] = {
+        "verdict": "gap", "evidence": "one drawn object on a bare ground; the reference fills its frame",
+        "fix": "added the bench, tools and lamp named in the paragraph", "result": "fixed"}
     record["final"] = {"status": "ready", "note": ""}
     return record
 
@@ -420,6 +439,34 @@ class RunCheckTest(unittest.TestCase):
 
     def test_check_needs_evidence(self):
         self.assertCode(self.mutate(lambda r: r["steps"]["objective_check"]["checks"]["access"].update(evidence="")), "CHECKS")
+
+    def parity(self, fn) -> dict:
+        return self.mutate(lambda r: fn(r["steps"]["objective_check"]["parity"]))
+
+    def test_parity_record_required(self):
+        self.assertCode(self.mutate(lambda r: r["steps"]["objective_check"].pop("parity")), "PARITY")
+
+    def test_parity_reference_must_be_a_studied_pick(self):
+        self.assertCode(self.parity(lambda p: p["references"][0].update(page="099-something-else")), "PARITY")
+
+    def test_parity_reference_needs_a_real_screenshot(self):
+        png(self.project / ".webdesign-start/shots/ref-012.png", 390, 844)
+        self.assertCode(self.record, "SHOT")
+
+    def test_parity_every_axis_needs_a_verdict(self):
+        self.assertCode(self.parity(lambda p: p["axes"].pop("type")), "PARITY")
+        self.assertCode(self.parity(lambda p: p["axes"]["depth"].update(evidence="")), "PARITY")
+
+    def test_parity_gap_needs_a_fix(self):
+        self.assertCode(self.parity(lambda p: p["axes"]["crafted_detail"].update(fix="")), "PARITY")
+        self.assertCode(self.parity(lambda p: p["axes"]["crafted_detail"].pop("result")), "PARITY")
+
+    def test_unresolved_parity_gap_cannot_be_ready(self):
+        record = self.parity(lambda p: p["axes"]["crafted_detail"].update(result="unresolved"))
+        self.assertCode(record, "FINAL")
+        record["final"] = {"status": "unresolved", "note": "the hero still holds one object; two attempts made"}
+        status, out = check(self.project, record)
+        self.assertEqual(status, 0, out)
 
     def test_ready_with_unverified_step_is_refused(self):
         def f(r):

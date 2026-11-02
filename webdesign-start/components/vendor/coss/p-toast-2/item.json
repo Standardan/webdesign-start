@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-toast-2",
+ "description": "Stacked toasts by semantic type (success, error, info, warning)",
+ "registryDependencies": [
+  "@coss/button",
+  "@coss/toast"
+ ],
+ "categories": [
+  "toast"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-toast-2.tsx",
+   "type": "registry:block",
+   "local": "p-toast-2.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-toast-2.json",
+  "sha256": "1965611aff8841453a0a323ef8a9e7e9865c760cdc0a04b1dcb220ef89ea3ffe"
+ }
+}

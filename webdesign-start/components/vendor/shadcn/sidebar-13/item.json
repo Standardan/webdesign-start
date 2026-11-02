@@ -1,0 +1,33 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "sidebar-13",
+ "description": "A sidebar in a dialog.",
+ "registryDependencies": [
+  "sidebar",
+  "breadcrumb",
+  "button",
+  "dialog"
+ ],
+ "categories": [
+  "sidebar",
+  "dashboard"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/new-york-v4/blocks/sidebar-13/page.tsx",
+   "type": "registry:page",
+   "target": "app/dashboard/page.tsx",
+   "local": "page.tsx"
+  },
+  {
+   "path": "registry/new-york-v4/blocks/sidebar-13/components/settings-dialog.tsx",
+   "type": "registry:component",
+   "local": "settings-dialog.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://ui.shadcn.com/r/styles/new-york-v4/sidebar-13.json",
+  "sha256": "b527a36b135d65d3527bae0a7e47d0a2f48b7ba35d62c20eaf8e6613b110a6ee"
+ }
+}

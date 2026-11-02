@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "tailwind-image-accordion",
+ "dependencies": [],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/accordion/tailwind-image-accordion.tsx",
+   "type": "registry:component",
+   "local": "tailwind-image-accordion.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/tailwind-image-accordion.json",
+  "sha256": "566444be6e3301f7d93782be184d9bb768b0de07b8fefe0d733b6d55818f83a0"
+ }
+}

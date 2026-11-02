@@ -1,0 +1,19 @@
+{
+ "name": "detent-dial",
+ "type": "registry:component",
+ "dependencies": [
+  "motion"
+ ],
+ "files": [
+  {
+   "type": "registry:component",
+   "path": "/components/kokonutui/detent-dial.tsx",
+   "target": "components/kokonutui/detent-dial.tsx",
+   "local": "detent-dial.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://kokonutui.com/r/detent-dial.json",
+  "sha256": "e76411f03248320307f1b8e8a4dbe22ab06aebd0084a55310538f4c35eb88a8f"
+ }
+}

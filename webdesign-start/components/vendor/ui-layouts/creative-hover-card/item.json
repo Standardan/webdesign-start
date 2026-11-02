@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "creative-hover-card",
+ "dependencies": [
+  "motion"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/card/creative-hover-card.tsx",
+   "type": "registry:component",
+   "local": "creative-hover-card.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/creative-hover-card.json",
+  "sha256": "da7c3e4b3a162acd4d9af533681e5b34d49b91fa16b912ed78c4fbde68a0d22a"
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "lucide-react",
+  "motion"
+ ],
+ "description": "A keyboard-driven search field that shows each result's favicon, with a combobox listbox and highlighted matches.",
+ "devDependencies": [],
+ "name": "favicon-search",
+ "registryDependencies": [
+  "https://smoothui.dev/r/lib.json",
+  "https://smoothui.dev/r/tokens.json"
+ ],
+ "title": "Favicon Search",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/favicon-search/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/favicon-search.json",
+  "sha256": "6bd9419de4de57fd46c8307e0382326ccfbab92af935661db1e9a7b676dd7c56"
+ }
+}

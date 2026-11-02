@@ -1,0 +1,25 @@
+{
+ "name": "progressive-blur",
+ "type": "registry:ui",
+ "registryDependencies": [],
+ "dependencies": [
+  "motion"
+ ],
+ "devDependencies": [],
+ "tailwind": {},
+ "cssVars": {
+  "light": {},
+  "dark": {}
+ },
+ "files": [
+  {
+   "path": "progressive-blur.tsx",
+   "type": "registry:ui",
+   "local": "progressive-blur.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://motion-primitives.com/c/progressive-blur.json",
+  "sha256": "56de316e987c35a20ab51e0cf227447b3d6a52eeb17e99ff85d116323275afbb"
+ }
+}

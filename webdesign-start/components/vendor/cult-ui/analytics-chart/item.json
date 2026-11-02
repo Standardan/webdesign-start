@@ -1,0 +1,17 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "analytics-chart",
+ "type": "registry:ui",
+ "description": "Vercel-style gradient line chart with floating tooltip cards",
+ "files": [
+  {
+   "path": "registry/default/ui/analytics-chart.tsx",
+   "type": "registry:ui",
+   "local": "analytics-chart.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/analytics-chart.json",
+  "sha256": "0f762c999f90c7df17a26e71e7a4e930ce5c30e0615d448e4a57f2c232816539"
+ }
+}

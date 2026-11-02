@@ -1,0 +1,17 @@
+{
+ "name": "caustics-background",
+ "type": "registry:component",
+ "dependencies": [],
+ "files": [
+  {
+   "type": "registry:component",
+   "path": "/components/kokonutui/caustics-background.tsx",
+   "target": "components/kokonutui/caustics-background.tsx",
+   "local": "caustics-background.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://kokonutui.com/r/caustics-background.json",
+  "sha256": "2252e458b2188d987f78ff1792a7ed5d90ba11ef32f74f90aa586927455d41ce"
+ }
+}

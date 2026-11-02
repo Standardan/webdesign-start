@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-button-22",
+ "description": "Directional pad control buttons",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "@coss/button"
+ ],
+ "categories": [
+  "button"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-button-22.tsx",
+   "type": "registry:block",
+   "local": "p-button-22.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-button-22.json",
+  "sha256": "0ac14a1a70bae1b26f80085ff26c1c7e932712cdd0195a65091bb54d5c481c9b"
+ }
+}

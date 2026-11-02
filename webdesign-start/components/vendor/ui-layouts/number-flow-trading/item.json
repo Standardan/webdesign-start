@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "number-flow-trading",
+ "dependencies": [],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/motion-number/number-flow-trading.tsx",
+   "type": "registry:component",
+   "local": "number-flow-trading.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/number-flow-trading.json",
+  "sha256": "874c1a1e7fc90813cc15dc5d7fffb43698679ec9110efed046c959293b5ca5bd"
+ }
+}

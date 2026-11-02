@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "preview-card",
+ "dependencies": [
+  "@base-ui/react"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/default/ui/preview-card.tsx",
+   "type": "registry:ui",
+   "local": "preview-card.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/preview-card.json",
+  "sha256": "e790d348439ce9a1a615a8a4e3fce5d29e8f0546ee687520754389b50abe5323"
+ }
+}

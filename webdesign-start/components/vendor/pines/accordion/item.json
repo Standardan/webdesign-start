@@ -1,0 +1,30 @@
+{
+ "name": "accordion",
+ "type": "html",
+ "files": [
+  {
+   "path": "elements/accordion-examples/example-01.html",
+   "local": "accordion-examples__example-01.html",
+   "sha256": "5ab79ae06aa606a10652c2ac9bd3fe6a4a953fd16100a77d61476e37ce9abfe9"
+  },
+  {
+   "path": "elements/accordion-examples/example-02.html",
+   "local": "accordion-examples__example-02.html",
+   "sha256": "9542f8d58fb91b8b2dd5a457edc2c5e86aec1d4fe801c1d3faebb2a5edbb5188"
+  },
+  {
+   "path": "elements/accordion.html",
+   "local": "accordion.html",
+   "sha256": "a0ed895cf7ceb0d06630c73187b9bcdf33be217c4420a50b6a92295a564534d8"
+  },
+  {
+   "path": "elements/accordion.json",
+   "local": "accordion.json",
+   "sha256": "c8141fbe7b59f1b754b1d550cf189dde86ebb75eb358cfe9669544a6d08fc627"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/thedevdojo/pines/tree/58ef28be4c4e5793b809625887dc2d0b30d7310e/elements/accordion-examples",
+  "sha256": "e40e1a7071a8bf3277447dbe53d27d0e0f6b515f2b07f70095b7c3f01bfaff7d"
+ }
+}

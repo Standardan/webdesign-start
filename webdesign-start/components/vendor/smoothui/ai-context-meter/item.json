@@ -1,0 +1,27 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "lucide-react",
+  "motion"
+ ],
+ "description": "Context window meter whose ring fills and shifts hue at the warning threshold, never changing size.",
+ "devDependencies": [],
+ "name": "ai-context-meter",
+ "registryDependencies": [],
+ "title": "Ai Context Meter",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/ai-context-meter/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/ai-context-meter.json",
+  "sha256": "f3de6062fa3710fe6507fbaaf1ed032d84ed5f299e2bab3ab7e884b73dbf2222"
+ }
+}

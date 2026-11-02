@@ -1,0 +1,37 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-field-18",
+ "description": "Complete form built with field",
+ "registryDependencies": [
+  "@coss/button",
+  "@coss/checkbox",
+  "@coss/field",
+  "@coss/form",
+  "@coss/input",
+  "@coss/select"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-64"
+ },
+ "categories": [
+  "button",
+  "checkbox",
+  "field",
+  "form",
+  "input",
+  "label",
+  "select"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-field-18.tsx",
+   "type": "registry:block",
+   "local": "p-field-18.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-field-18.json",
+  "sha256": "5940587390290dd773b02dc0ec9886fbb6de173cfe59bce10885461930a295af"
+ }
+}

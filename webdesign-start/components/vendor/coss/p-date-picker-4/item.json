@@ -1,0 +1,35 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-date-picker-4",
+ "description": "Date picker with presets",
+ "dependencies": [
+  "date-fns",
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "@coss/button",
+  "@coss/calendar",
+  "@coss/popover"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-64"
+ },
+ "categories": [
+  "date picker",
+  "calendar",
+  "popover",
+  "button"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-date-picker-4.tsx",
+   "type": "registry:block",
+   "local": "p-date-picker-4.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-date-picker-4.json",
+  "sha256": "bebe34e98fbbd3a52976e9ae7192632ebf418d4c1691c5d57c288a0946ff7c9b"
+ }
+}

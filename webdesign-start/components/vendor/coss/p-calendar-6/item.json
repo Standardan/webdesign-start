@@ -1,0 +1,28 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-calendar-6",
+ "description": "Calendar with Combobox dropdown for month/year",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "@coss/calendar",
+  "@coss/combobox"
+ ],
+ "categories": [
+  "calendar",
+  "combobox"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-calendar-6.tsx",
+   "type": "registry:block",
+   "local": "p-calendar-6.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-calendar-6.json",
+  "sha256": "12c2435cd2d7da0c9e96997f287ec71176c48d4f52f3d4604d09e25990206a78"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-button-39",
+ "description": "Hamburger menu button with animated icon",
+ "registryDependencies": [
+  "@coss/button"
+ ],
+ "categories": [
+  "button"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-button-39.tsx",
+   "type": "registry:block",
+   "local": "p-button-39.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-button-39.json",
+  "sha256": "b54d311ea4a9e4f595d3882af60e4706fad33791681833a9e12c2a933cae5da3"
+ }
+}

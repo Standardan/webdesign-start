@@ -1,0 +1,11 @@
+{
+ "id": "ui-layouts",
+ "repo": "https://github.com/ui-layouts/uilayouts",
+ "license": "MIT",
+ "license_path": "LICENSE",
+ "commit": "88d827d7ec342917ca06f6894e5add65fabbe5d8",
+ "fetched": "2026-11-01",
+ "registry_sha256": "957ca0abc42ddcff6cf2f23fd21239cae47491138d8dc219349299adb0dfbdfc",
+ "items": 326,
+ "skipped": []
+}

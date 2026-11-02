@@ -1,0 +1,30 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "@base-ui/react",
+  "motion"
+ ],
+ "description": "Checkbox Group for SmoothUI with parent/indeterminate support, Base UI twin and Radix-parity twin.",
+ "devDependencies": [],
+ "name": "checkbox-group",
+ "registryDependencies": [
+  "https://smoothui.dev/r/lib.json",
+  "https://smoothui.dev/r/tokens.json"
+ ],
+ "title": "Checkbox Group",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/checkbox-group/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/checkbox-group.json",
+  "sha256": "e9b396a274a5e4334b503d2b198ce67cb015437b14adc9aac1de1d8067e0efa4"
+ }
+}

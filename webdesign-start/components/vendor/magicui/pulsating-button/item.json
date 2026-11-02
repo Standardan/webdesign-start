@@ -1,0 +1,42 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "pulsating-button",
+ "title": "Pulsating Button",
+ "description": "An animated pulsating button useful for capturing attention of users.",
+ "cssVars": {
+  "theme": {
+   "animate-pulse": "pulse var(--duration) ease-out infinite",
+   "animate-pulse-ripple": "pulse-ripple var(--duration) cubic-bezier(0.16, 1, 0.3, 1) infinite"
+  }
+ },
+ "css": {
+  "@keyframes pulse": {
+   "0%, 100%": {
+    "boxShadow": "0 0 0 0 var(--pulse-color, oklch(from var(--bg) l c h / 0.5))"
+   },
+   "50%": {
+    "boxShadow": "0 0 0 var(--distance) var(--pulse-color, oklch(from var(--bg) l c h / 0.5))"
+   }
+  },
+  "@keyframes pulse-ripple": {
+   "0%": {
+    "boxShadow": "0 0 0 0 oklch(from var(--pulse-color, var(--bg)) l c h / 1)"
+   },
+   "100%": {
+    "boxShadow": "0 0 0 var(--distance) oklch(from var(--pulse-color, var(--bg)) l c h / 0)"
+   }
+  }
+ },
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/magicui/pulsating-button.tsx",
+   "type": "registry:ui",
+   "local": "pulsating-button.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://magicui.design/r/pulsating-button.json",
+  "sha256": "38a7bb5da26cfe1c6101dc91da9853490d7fe94c0418aba544f3a7dc44b33838"
+ }
+}

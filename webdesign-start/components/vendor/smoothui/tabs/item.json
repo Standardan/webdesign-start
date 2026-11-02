@@ -1,0 +1,35 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "@base-ui/react",
+  "motion"
+ ],
+ "description": "Animated Tabs primitive for SmoothUI with Base Indicator and underline/pill/segment variants.",
+ "devDependencies": [],
+ "name": "tabs",
+ "registryDependencies": [
+  "https://smoothui.dev/r/tokens.json"
+ ],
+ "title": "Tabs",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/tabs/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  },
+  {
+   "path": "use-active-tab-indicator.ts",
+   "target": "components/smoothui/tabs/use-active-tab-indicator.ts",
+   "type": "registry:ui",
+   "local": "use-active-tab-indicator.ts"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/tabs.json",
+  "sha256": "406e9d8e577df152e30d31ca24d687e6f8eebb7f87331bcd2ef450d4964d71b9"
+ }
+}

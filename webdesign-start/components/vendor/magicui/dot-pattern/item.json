@@ -1,0 +1,18 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "dot-pattern",
+ "title": "Dot Pattern",
+ "description": "A background dot pattern made with SVGs, fully customizable using Tailwind CSS.",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/magicui/dot-pattern.tsx",
+   "type": "registry:ui",
+   "local": "dot-pattern.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://magicui.design/r/dot-pattern.json",
+  "sha256": "e0778b9c486792adc894e55eae6163711ffd37ae1c13060c773bdc232f3b1b7a"
+ }
+}

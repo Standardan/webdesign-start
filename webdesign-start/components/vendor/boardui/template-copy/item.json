@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "template-copy",
+ "type": "registry:lib",
+ "title": "Template copy",
+ "description": "Optional application translations for template labels, sample content, and accessible names, preserving identifiers and input values.",
+ "dependencies": [],
+ "registryDependencies": [],
+ "files": [
+  {
+   "path": "components/foundations/template-copy/template-copy.tsx",
+   "type": "registry:component",
+   "target": "components/foundations/template-copy/template-copy.tsx",
+   "local": "template-copy.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.boardui.com/r/template-copy.json",
+  "sha256": "f5cdaffde20871106c9db2066a3bcf993f785014248b94502256b498346a77bf"
+ }
+}

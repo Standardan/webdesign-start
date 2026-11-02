@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "core-microsoft-word",
+ "type": "registry:ui",
+ "title": "Microsoft Word logo",
+ "description": "Tailark core microsoft-word svg logo",
+ "files": [
+  {
+   "path": "core/ui/svgs/microsoft-word.tsx",
+   "type": "registry:ui",
+   "target": "@ui/svgs/microsoft-word.tsx",
+   "local": "microsoft-word.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://tailark.com/r/core-microsoft-word.json",
+  "sha256": "afc7908404b76d84fc1c30d60c28428c6942f599003dcfbdb9d38ac7e113e36d"
+ }
+}

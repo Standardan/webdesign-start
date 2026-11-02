@@ -1,0 +1,27 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-group-13",
+ "description": "Group with menu",
+ "registryDependencies": [
+  "@coss/button",
+  "@coss/group",
+  "@coss/menu"
+ ],
+ "categories": [
+  "dropdown",
+  "group",
+  "menu"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-group-13.tsx",
+   "type": "registry:block",
+   "local": "p-group-13.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-group-13.json",
+  "sha256": "83b4ec7a1e3b5b8f67df86313e9bd797766ee3ce6b4a4cae3b66fb8ba4f83a21"
+ }
+}

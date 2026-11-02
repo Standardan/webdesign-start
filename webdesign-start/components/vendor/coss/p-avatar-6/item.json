@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-avatar-6",
+ "description": "Avatar with user icon fallback",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "@coss/avatar"
+ ],
+ "categories": [
+  "avatar"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-avatar-6.tsx",
+   "type": "registry:block",
+   "local": "p-avatar-6.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-avatar-6.json",
+  "sha256": "ec1c6ac983288b8cf88de99b51ca52415f9c23a7778adf3e3ec3fccb3db33dfd"
+ }
+}

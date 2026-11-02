@@ -1,0 +1,27 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "lucide-react",
+  "motion"
+ ],
+ "description": "Live agent plan with nested steps, a drawn checkmark on completion and a travelling underline on whatever is running.",
+ "devDependencies": [],
+ "name": "ai-task-list",
+ "registryDependencies": [],
+ "title": "Ai Task List",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/ai-task-list/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/ai-task-list.json",
+  "sha256": "c6c52b5098b8c736acf5fc5cb917bd92cbdda68bf1141262f075be2242ba3cfd"
+ }
+}

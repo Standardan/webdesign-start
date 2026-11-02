@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [],
+ "description": "A ScrambleHover component for SmoothUI.",
+ "devDependencies": [],
+ "name": "scramble-hover",
+ "registryDependencies": [],
+ "title": "Scramble Hover",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/scramble-hover/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/scramble-hover.json",
+  "sha256": "8803822d91c97c7b1f20964f3e14105b0c93be0806d4ba4d67c6b8c6ccba6995"
+ }
+}

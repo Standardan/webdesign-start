@@ -1,0 +1,20 @@
+{
+ "name": "application-modals-2",
+ "type": "html",
+ "files": [
+  {
+   "path": "public/examples/application/modals/2-dark.html",
+   "local": "2-dark.html",
+   "sha256": "83ab17b6003e9457a96e68f96a16bffa0e2887e42aff3180abd1b43e6167ba8e"
+  },
+  {
+   "path": "public/examples/application/modals/2.html",
+   "local": "2.html",
+   "sha256": "7a5f9894399fe8aeeea2b4d7f77d17f7e7ffcf655648ff0fa8204825bc40c8d5"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/markmead/hyperui/tree/637323c8d3046645ac5f28edc2074d18f22a2b94/public/examples/application/modals",
+  "sha256": "1c1e5b1db1a6cc3e8990924dc646c52ef6e5c0af16bc833c9c06b5c2fd2e3f83"
+ }
+}

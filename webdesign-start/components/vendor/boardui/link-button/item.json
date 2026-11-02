@@ -1,0 +1,34 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "link-button",
+ "type": "registry:ui",
+ "title": "Link Button",
+ "description": "Inline text action styled like a link — primary/secondary variants, three sizes, icon support, renders <a> or <button>.",
+ "dependencies": [],
+ "registryDependencies": [
+  "cx",
+  "directional-icon"
+ ],
+ "meta": {
+  "docsUrl": "https://www.boardui.com/components/link-button",
+  "example": "import { RiArrowRightLine } from \"@remixicon/react\";\nimport { LinkButton } from \"@/components/base/buttons/link-button\";\n\nexport function Example() {\n  return (\n    <>\n      <LinkButton href=\"/pricing\" trailingIcon={RiArrowRightLine}>\n        Learn more\n      </LinkButton>\n      <LinkButton variant=\"secondary\" onClick={() => {}}>\n        Dismiss\n      </LinkButton>\n    </>\n  );\n}",
+  "snippets": [
+   {
+    "label": "icons",
+    "code": "{/* Icons render at the size's scale - pass the Remix Icon reference */}\n<LinkButton href=\"/changelog\" trailingIcon={RiExternalLinkLine}>\n  View changelog\n</LinkButton>\n<LinkButton size=\"small\" leadingIcon={RiDownloadLine} onClick={download}>\n  Download report\n</LinkButton>\n<LinkButton size=\"xs\" variant=\"secondary\" trailingIcon={RiArrowRightLine}>\n  See all\n</LinkButton>"
+   }
+  ]
+ },
+ "files": [
+  {
+   "path": "components/base/buttons/link-button.tsx",
+   "type": "registry:component",
+   "target": "components/base/buttons/link-button.tsx",
+   "local": "link-button.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.boardui.com/r/link-button.json",
+  "sha256": "69409321580759c4a621d2b252bce8c3233e0359dde02ba97d8a64b2d7ad1313"
+ }
+}

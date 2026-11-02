@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "motion"
+ ],
+ "description": "Feature grid block with animated cards",
+ "devDependencies": [],
+ "name": "features-1",
+ "registryDependencies": [],
+ "title": "Features 1",
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/features-1/index.tsx",
+   "type": "registry:block",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/features-1.json",
+  "sha256": "a55548b912d93cf1a138f84e7567f2039ba5a1ab5dc904c3f7f97f6a103329ea"
+ }
+}

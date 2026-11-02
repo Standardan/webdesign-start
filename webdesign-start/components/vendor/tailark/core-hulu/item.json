@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "core-hulu",
+ "type": "registry:ui",
+ "title": "Hulu logo",
+ "description": "Tailark core hulu svg logo",
+ "files": [
+  {
+   "path": "core/ui/svgs/hulu.tsx",
+   "type": "registry:ui",
+   "target": "@ui/svgs/hulu.tsx",
+   "local": "hulu.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://tailark.com/r/core-hulu.json",
+  "sha256": "96222a78bede055b2b60de31c2988baf46abc1cb0f787d7eee2048cfa59ff8e5"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "sheet",
+ "dependencies": [
+  "@base-ui/react"
+ ],
+ "registryDependencies": [
+  "@coss/button",
+  "@coss/scroll-area"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/default/ui/sheet.tsx",
+   "type": "registry:ui",
+   "local": "sheet.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/sheet.json",
+  "sha256": "6f97a777357168d543d91bca855372bb58823db068d54e27961014538bc0af74"
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "motion"
+ ],
+ "description": "Bento grid features block with asymmetric layout",
+ "devDependencies": [],
+ "name": "features-2",
+ "registryDependencies": [],
+ "title": "Features 2",
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/features-2/index.tsx",
+   "type": "registry:block",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/features-2.json",
+  "sha256": "00f9f455c56784d0c235aeb13ac4925312b39a7c142b77ff32bc45528db88870"
+ }
+}

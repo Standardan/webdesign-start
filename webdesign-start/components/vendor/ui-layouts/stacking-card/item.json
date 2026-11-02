@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "stacking-card",
+ "dependencies": [],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/external/stacking-card.txt",
+   "type": "registry:component",
+   "local": "stacking-card.txt"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/stacking-card.json",
+  "sha256": "5e61b53ada3e1f1f77af56f72ed697169735ef443c56c03e881f728b16407624"
+ }
+}

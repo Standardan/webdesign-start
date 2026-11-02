@@ -1,0 +1,30 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "motion",
+  "lucide-react"
+ ],
+ "description": "A CountryPicker component for SmoothUI.",
+ "devDependencies": [],
+ "name": "country-picker",
+ "registryDependencies": [
+  "https://smoothui.dev/r/smooth-button.json",
+  "https://smoothui.dev/r/tokens.json"
+ ],
+ "title": "Country Picker",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/country-picker/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/country-picker.json",
+  "sha256": "72d86408f3ab040b677cb3992efcf96a4946115e56390c226d9af67615ffdd77"
+ }
+}

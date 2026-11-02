@@ -1,0 +1,11 @@
+{
+ "id": "boardui",
+ "repo": "https://github.com/BoardUI/boardui",
+ "license": "MIT",
+ "license_path": "LICENSE",
+ "commit": "ec5c5eb3e29c2441be63b9422cd54f411ef23466",
+ "fetched": "2026-11-01",
+ "registry_sha256": "f246d3a433b5dd60e713a552cfaf64fa73ac58462b5d5646995a0c7424936332",
+ "items": 88,
+ "skipped": []
+}

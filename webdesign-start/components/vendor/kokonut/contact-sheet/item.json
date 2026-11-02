@@ -1,0 +1,20 @@
+{
+ "name": "contact-sheet",
+ "type": "registry:component",
+ "dependencies": [
+  "lucide-react",
+  "motion"
+ ],
+ "files": [
+  {
+   "type": "registry:component",
+   "path": "/components/kokonutui/contact-sheet.tsx",
+   "target": "components/kokonutui/contact-sheet.tsx",
+   "local": "contact-sheet.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://kokonutui.com/r/contact-sheet.json",
+  "sha256": "da1e7bf93a70fa76c775c2b9cf483b25a19d8c893ed319eb8cf6194adfac13d3"
+ }
+}

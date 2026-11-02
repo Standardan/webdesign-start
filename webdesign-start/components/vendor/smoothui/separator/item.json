@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "@base-ui/react"
+ ],
+ "description": "Thin Separator for SmoothUI with Base UI / Radix twins, horizontal and vertical.",
+ "devDependencies": [],
+ "name": "separator",
+ "registryDependencies": [],
+ "title": "Separator",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/separator/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/separator.json",
+  "sha256": "4ce96ed08c4acf66a4aecae4709a0c71ca0fc9abe2d322d80b48acf14f0e3d57"
+ }
+}

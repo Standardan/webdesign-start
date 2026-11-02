@@ -1,0 +1,15 @@
+{
+ "name": "marketing-blog-cards-7",
+ "type": "html",
+ "files": [
+  {
+   "path": "public/examples/marketing/blog-cards/7.html",
+   "local": "7.html",
+   "sha256": "9e298f511f5a4e5b9ea7ab1f176d731e9daa916a74f2c93ac6e4f4c58cfa8b54"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/markmead/hyperui/tree/637323c8d3046645ac5f28edc2074d18f22a2b94/public/examples/marketing/blog-cards",
+  "sha256": "4e6a84956f0ea8647490a66e1f509097a9194f4f393f6b54ef5ff88dfe5f5cc5"
+ }
+}

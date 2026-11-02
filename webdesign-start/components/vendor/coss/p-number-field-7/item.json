@@ -1,0 +1,27 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-number-field-7",
+ "description": "Number field with range",
+ "registryDependencies": [
+  "@coss/number-field"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-64"
+ },
+ "categories": [
+  "number field",
+  "input"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-number-field-7.tsx",
+   "type": "registry:block",
+   "local": "p-number-field-7.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-number-field-7.json",
+  "sha256": "0865585bc61f555c1978f9c41ec4851b5afa5b9adbb8b3cce99d342441bf7007"
+ }
+}

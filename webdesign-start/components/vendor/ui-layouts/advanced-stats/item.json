@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "advanced-stats",
+ "dependencies": [
+  "motion"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "../../packages/blocks/src/stats-section/advanced-stats/index.tsx",
+   "type": "registry:block",
+   "local": "index.tsx"
+  },
+  {
+   "path": "./components/ui/timeline-animation.tsx",
+   "type": "registry:component",
+   "local": "timeline-animation.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/advanced-stats.json",
+  "sha256": "8645c85cee6f8367b3928ee152e388b330a3bce8d4ad13cbb1047f6682bbb0b2"
+ }
+}

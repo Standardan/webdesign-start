@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "portfolio-experience",
+ "dependencies": [
+  "motion"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "../../packages/blocks/src/experience-section/portfolio-experience.tsx",
+   "type": "registry:block",
+   "local": "portfolio-experience.tsx"
+  },
+  {
+   "path": "./components/ui/timeline-animation.tsx",
+   "type": "registry:component",
+   "local": "timeline-animation.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/portfolio-experience.json",
+  "sha256": "e856562b603ba26fbcffcef48ebdd78c9fc665bc6b79af555ea57dd0669181dc"
+ }
+}

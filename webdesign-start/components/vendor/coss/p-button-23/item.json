@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-button-23",
+ "description": "Outline like button with count",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "@coss/button"
+ ],
+ "categories": [
+  "button"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-button-23.tsx",
+   "type": "registry:block",
+   "local": "p-button-23.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-button-23.json",
+  "sha256": "1140fc890b1a7c525fe5b2440f114577dbfd7de2e45f3b0947f210c4555955f1"
+ }
+}

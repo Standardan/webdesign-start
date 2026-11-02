@@ -1,0 +1,20 @@
+{
+ "name": "ai-citations",
+ "type": "registry:component",
+ "dependencies": [
+  "lucide-react",
+  "motion"
+ ],
+ "files": [
+  {
+   "type": "registry:component",
+   "path": "/components/kokonutui/ai-citations.tsx",
+   "target": "components/kokonutui/ai-citations.tsx",
+   "local": "ai-citations.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://kokonutui.com/r/ai-citations.json",
+  "sha256": "3756c70c3066b84eabb614e026b737645282dd0289ddd5d04e29447bae479d6d"
+ }
+}

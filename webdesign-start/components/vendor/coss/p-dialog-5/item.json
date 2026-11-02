@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-dialog-5",
+ "description": "Dialog with long content",
+ "registryDependencies": [
+  "@coss/button",
+  "@coss/dialog"
+ ],
+ "categories": [
+  "dialog"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-dialog-5.tsx",
+   "type": "registry:block",
+   "local": "p-dialog-5.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-dialog-5.json",
+  "sha256": "e56ee65da20542db6028e3b1786052018cd9afee702bdc6b447b35216494dea8"
+ }
+}

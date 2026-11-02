@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "btn-rotating-gradient",
+ "dependencies": [],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/button/btn-rotating-gradient.tsx",
+   "type": "registry:component",
+   "local": "btn-rotating-gradient.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/btn-rotating-gradient.json",
+  "sha256": "1a90b9080b017045daccb7d2b65687368a5154f02e84cb815078c7251b0d4582"
+ }
+}

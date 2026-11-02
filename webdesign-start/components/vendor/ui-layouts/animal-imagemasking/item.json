@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "animal-imagemasking",
+ "dependencies": [
+  "motion"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/clip-path/animal-image-masking.tsx",
+   "type": "registry:component",
+   "local": "animal-image-masking.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/animal-imagemasking.json",
+  "sha256": "52dd9dd0e94bc8aebfa8ddf5450eda77a2e0a27283f05ec212647963f980cd74"
+ }
+}

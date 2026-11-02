@@ -1,0 +1,27 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-autocomplete-6",
+ "description": "Autocomplete autofilling the input with the highlighted item",
+ "registryDependencies": [
+  "@coss/autocomplete"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-64"
+ },
+ "categories": [
+  "autocomplete",
+  "input"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-autocomplete-6.tsx",
+   "type": "registry:block",
+   "local": "p-autocomplete-6.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-autocomplete-6.json",
+  "sha256": "bf911fbc8e88cbff7d0d50ff66a6fe9029f8f7f27735cabafd510e24b14dd99d"
+ }
+}

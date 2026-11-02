@@ -1,0 +1,23 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-select-21",
+ "description": "Auto width select",
+ "registryDependencies": [
+  "@coss/select"
+ ],
+ "categories": [
+  "select"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-select-21.tsx",
+   "type": "registry:block",
+   "local": "p-select-21.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-select-21.json",
+  "sha256": "ae96d9278a2ea20d1ed8f020fbef509005d362b59a6d70e6ad514140423d5735"
+ }
+}

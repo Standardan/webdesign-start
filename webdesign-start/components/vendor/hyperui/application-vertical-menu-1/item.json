@@ -1,0 +1,20 @@
+{
+ "name": "application-vertical-menu-1",
+ "type": "html",
+ "files": [
+  {
+   "path": "public/examples/application/vertical-menu/1-dark.html",
+   "local": "1-dark.html",
+   "sha256": "791805c580474779e292c5a26f495f8fa49345c7d9a9b67c135b03cd44c6da2a"
+  },
+  {
+   "path": "public/examples/application/vertical-menu/1.html",
+   "local": "1.html",
+   "sha256": "8cbd97298cb2c258ba4752e877078acd177840456a9ef0909b92d582ca9767bc"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/markmead/hyperui/tree/637323c8d3046645ac5f28edc2074d18f22a2b94/public/examples/application/vertical-menu",
+  "sha256": "5439c3e0d29ed509ee54934043690e66afbedc91871396989536325bdb98535b"
+ }
+}

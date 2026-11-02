@@ -1,0 +1,17 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "minimal-card",
+ "type": "registry:ui",
+ "description": "Clean and minimal card component with subtle styling and hover effects",
+ "files": [
+  {
+   "path": "registry/default/ui/minimal-card.tsx",
+   "type": "registry:ui",
+   "local": "minimal-card.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/minimal-card.json",
+  "sha256": "021015bd971b0f7768df94676ecbbb878b7ad1fb60e5fe2d1ef78947275ba07e"
+ }
+}

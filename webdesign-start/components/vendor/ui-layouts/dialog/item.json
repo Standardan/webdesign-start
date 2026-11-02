@@ -1,0 +1,22 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "dialog",
+ "dependencies": [
+  "motion",
+  "lucide-react"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./components/ui/dialog.tsx",
+   "type": "registry:component",
+   "local": "dialog.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/dialog.json",
+  "sha256": "8f617a9b6754149471087289c916d592d959903bbfd0793b8d502a2b5ba17cd7"
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "mac-genie",
+ "dependencies": [
+  "html-to-image",
+  "motion"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/mac/genie-effect.tsx",
+   "type": "registry:component",
+   "local": "genie-effect.tsx"
+  },
+  {
+   "path": "./components/ui/magnified-doc.tsx",
+   "type": "registry:component",
+   "local": "magnified-doc.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/mac-genie.json",
+  "sha256": "f1c3a2fe3903b093e79935ef722b1a4e9e78ba32cb5fe28fccf5ac1cf01bfca4"
+ }
+}

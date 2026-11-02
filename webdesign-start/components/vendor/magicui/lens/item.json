@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "lens",
+ "title": "Lens",
+ "description": "A interactive component that enables zooming into images, videos and other elements.",
+ "dependencies": [
+  "motion"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/magicui/lens.tsx",
+   "type": "registry:ui",
+   "local": "lens.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://magicui.design/r/lens.json",
+  "sha256": "bfeac87043996e9d88df820d35591faa221abea8547c40728ca45efe7aa209b3"
+ }
+}

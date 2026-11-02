@@ -1,0 +1,27 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "form",
+ "dependencies": [
+  "cn",
+  "radix-ui",
+  "@hookform/resolvers",
+  "zod",
+  "react-hook-form"
+ ],
+ "registryDependencies": [
+  "button",
+  "label"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/new-york-v4/ui/form.tsx",
+   "type": "registry:ui",
+   "local": "form.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://ui.shadcn.com/r/styles/new-york-v4/form.json",
+  "sha256": "0e1fde9ab64595d6feb30e05d9afd310669db871d7ab1c620d4f6793c325295e"
+ }
+}

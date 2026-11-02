@@ -1,0 +1,30 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "@base-ui/react",
+  "motion"
+ ],
+ "description": "Animated Progress for SmoothUI with Base UI / Radix twins, determinate and indeterminate states.",
+ "devDependencies": [],
+ "name": "progress",
+ "registryDependencies": [
+  "https://smoothui.dev/r/lib.json",
+  "https://smoothui.dev/r/tokens.json"
+ ],
+ "title": "Progress",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/progress/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/progress.json",
+  "sha256": "b519d81b982214b8ab9b427eee1c49967c5bc02e8bae84bba6f6ed9eb793232d"
+ }
+}

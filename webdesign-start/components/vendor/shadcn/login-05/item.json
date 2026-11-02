@@ -1,0 +1,36 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "login-05",
+ "description": "A simple email-only login page.",
+ "dependencies": [
+  "cn"
+ ],
+ "registryDependencies": [
+  "button",
+  "input",
+  "label",
+  "field"
+ ],
+ "categories": [
+  "authentication",
+  "login"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/new-york-v4/blocks/login-05/page.tsx",
+   "type": "registry:page",
+   "target": "app/login/page.tsx",
+   "local": "page.tsx"
+  },
+  {
+   "path": "registry/new-york-v4/blocks/login-05/components/login-form.tsx",
+   "type": "registry:component",
+   "local": "login-form.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://ui.shadcn.com/r/styles/new-york-v4/login-05.json",
+  "sha256": "e4f3a5f2f44a1c13c765c2c57ee8a65754b51adb5d62f698627742ead8bf4341"
+ }
+}

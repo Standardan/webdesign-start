@@ -1,0 +1,23 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-spinner-1",
+ "description": "Basic spinner",
+ "registryDependencies": [
+  "@coss/spinner"
+ ],
+ "categories": [
+  "spinner"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-spinner-1.tsx",
+   "type": "registry:block",
+   "local": "p-spinner-1.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-spinner-1.json",
+  "sha256": "f0e95136dc8e34ea205c22bb43838d8610d2e29322e28ed65377434b9311a8a4"
+ }
+}

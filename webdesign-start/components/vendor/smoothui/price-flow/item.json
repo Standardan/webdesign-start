@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [],
+ "description": "A PriceFlow component for SmoothUI.",
+ "devDependencies": [],
+ "name": "price-flow",
+ "registryDependencies": [],
+ "title": "Price Flow",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/price-flow/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/price-flow.json",
+  "sha256": "94daf35f4a31d69a168cf49285c05c756f174f58851f7c86d9202119a9235712"
+ }
+}

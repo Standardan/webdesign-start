@@ -1,0 +1,23 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "prompt-composer",
+ "type": "registry:ui",
+ "description": "Multiline prompt field with shader avatar, staggered placeholder, loading line, and send/attach chrome",
+ "dependencies": [
+  "@base-ui/react",
+  "@paper-design/shaders-react",
+  "lucide-react",
+  "motion"
+ ],
+ "files": [
+  {
+   "path": "registry/default/ui/prompt-composer.tsx",
+   "type": "registry:ui",
+   "local": "prompt-composer.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/prompt-composer.json",
+  "sha256": "e40bcea8e884e6e9aa70e22106094df53825aa85115e170db6f39294a49b6f29"
+ }
+}

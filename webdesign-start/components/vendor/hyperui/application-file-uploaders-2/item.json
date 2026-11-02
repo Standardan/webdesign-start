@@ -1,0 +1,20 @@
+{
+ "name": "application-file-uploaders-2",
+ "type": "html",
+ "files": [
+  {
+   "path": "public/examples/application/file-uploaders/2-dark.html",
+   "local": "2-dark.html",
+   "sha256": "2c99c0540dbbc4e02086ccb9768808d679006e71e9a2880e8e7ab964234943b1"
+  },
+  {
+   "path": "public/examples/application/file-uploaders/2.html",
+   "local": "2.html",
+   "sha256": "45e9fb67b226ea2a8ce0f0dd91e316fb470b8d1915e72a2787abb35f8c0aab7a"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/markmead/hyperui/tree/637323c8d3046645ac5f28edc2074d18f22a2b94/public/examples/application/file-uploaders",
+  "sha256": "3661f9c360dd5e97d4125c94c1aed7249fd75e7bb82abd06e75c7df92daf2990"
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "hero-video-dialog",
+ "title": "Hero Video Dialog",
+ "description": "A hero video dialog component.",
+ "dependencies": [
+  "motion"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/magicui/hero-video-dialog.tsx",
+   "type": "registry:ui",
+   "local": "hero-video-dialog.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://magicui.design/r/hero-video-dialog.json",
+  "sha256": "16f0c221d62eb23b4f9703428d2b73f7309a78343a1ba66997e798cc85f4cd0a"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-badge-14",
+ "description": "Full rounded badge (pill)",
+ "registryDependencies": [
+  "@coss/badge"
+ ],
+ "categories": [
+  "badge"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-badge-14.tsx",
+   "type": "registry:block",
+   "local": "p-badge-14.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-badge-14.json",
+  "sha256": "ef630c31ca0921595741ccdafe3cb7c69fe29b764eaba28850f0e7dfc4ad0d25"
+ }
+}

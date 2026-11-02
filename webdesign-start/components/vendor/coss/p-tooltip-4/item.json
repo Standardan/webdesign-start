@@ -1,0 +1,25 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-tooltip-4",
+ "description": "Vertical group with animated tooltip",
+ "registryDependencies": [
+  "@coss/button",
+  "@coss/group",
+  "@coss/tooltip"
+ ],
+ "categories": [
+  "tooltip"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-tooltip-4.tsx",
+   "type": "registry:block",
+   "local": "p-tooltip-4.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-tooltip-4.json",
+  "sha256": "7d4b9815219f87066c869d081a0f3ccced1adfe48a75bc637c214d4228eacb3a"
+ }
+}

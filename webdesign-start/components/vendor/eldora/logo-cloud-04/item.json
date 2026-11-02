@@ -1,0 +1,29 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "logo-cloud-04",
+ "description": "A logo cloud with motion.",
+ "dependencies": [
+  "motion/react"
+ ],
+ "categories": [
+  "logo-cloud"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/blocks/logo-cloud-04/page.tsx",
+   "type": "registry:page",
+   "target": "app/logo-cloud/page.tsx",
+   "local": "page.tsx"
+  },
+  {
+   "path": "registry/blocks/logo-cloud-04/components/logo-cloud-04.tsx",
+   "type": "registry:component",
+   "local": "logo-cloud-04.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.eldoraui.site/r/logo-cloud-04.json",
+  "sha256": "c56978e194b774d006db9f577da317f38a8fc31da2ac5248c9412056c5d67e2c"
+ }
+}

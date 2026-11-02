@@ -1,0 +1,31 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "combobox",
+ "type": "registry:ui",
+ "title": "combobox",
+ "description": "Autocomplete input and command palette with a list of suggestions.",
+ "author": "Hayden Bleasel <hello@haydenbleasel.com>",
+ "dependencies": [
+  "@radix-ui/react-use-controllable-state",
+  "lucide-react"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [
+  "button",
+  "command",
+  "popover"
+ ],
+ "css": {},
+ "files": [
+  {
+   "type": "registry:ui",
+   "path": "index.tsx",
+   "target": "components/kibo-ui/combobox/index.tsx",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.kibo-ui.com/r/combobox.json",
+  "sha256": "3d4a0d9e74228a9fc8a25409159b55305c2f6cd715bd7fa0d46298630a0135a7"
+ }
+}

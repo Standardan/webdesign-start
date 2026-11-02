@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "pagination",
+ "registryDependencies": [
+  "@coss/button"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/default/ui/pagination.tsx",
+   "type": "registry:ui",
+   "local": "pagination.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/pagination.json",
+  "sha256": "e0eb63bd9aa52b0448bc84bcf63c881f297d12e6e7cbad1a7048ced419e8e626"
+ }
+}

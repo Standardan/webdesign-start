@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "work-experience",
+ "dependencies": [
+  "motion"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "../../packages/blocks/src/experience-section/work-experience.tsx",
+   "type": "registry:block",
+   "local": "work-experience.tsx"
+  },
+  {
+   "path": "./components/ui/timeline-animation.tsx",
+   "type": "registry:component",
+   "local": "timeline-animation.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/work-experience.json",
+  "sha256": "1b7ed817a3825be4627ca9895ef7e8cb0684f2820e3af818f4c795ff135e8c28"
+ }
+}

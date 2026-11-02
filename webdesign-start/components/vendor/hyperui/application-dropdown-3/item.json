@@ -1,0 +1,20 @@
+{
+ "name": "application-dropdown-3",
+ "type": "html",
+ "files": [
+  {
+   "path": "public/examples/application/dropdown/3-dark.html",
+   "local": "3-dark.html",
+   "sha256": "570f16c93fed2e074a34269fac98b0f0dfb09752cea9049ddea02b43b12ff9be"
+  },
+  {
+   "path": "public/examples/application/dropdown/3.html",
+   "local": "3.html",
+   "sha256": "692e79bc93366f88d87e16d8173dee227311d6457a1a33bb69b7cb09cb26f447"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/markmead/hyperui/tree/637323c8d3046645ac5f28edc2074d18f22a2b94/public/examples/application/dropdown",
+  "sha256": "4b7e6ced85ff133a0080d8a24541117491b2ac8aac01abe1415ba9aebce1d57f"
+ }
+}

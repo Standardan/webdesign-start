@@ -1,0 +1,31 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "cmdk",
+  "motion",
+  "lucide-react",
+  "radix-ui"
+ ],
+ "description": "An animated Combobox component for SmoothUI with text filtering, async search, and keyboard navigation.",
+ "devDependencies": [],
+ "name": "combobox",
+ "registryDependencies": [
+  "https://smoothui.dev/r/smooth-button.json"
+ ],
+ "title": "Combobox",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/combobox/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/combobox.json",
+  "sha256": "7abfd7274cb44d6883959c4cc7eadf2ea13dae3657a277303871f7a4478a2830"
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "textoverlay-videomasking",
+ "dependencies": [
+  "motion"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/clip-path/text-overlay-video-masking.tsx",
+   "type": "registry:component",
+   "local": "text-overlay-video-masking.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/textoverlay-videomasking.json",
+  "sha256": "aa20d3efad94a1fa984c1f575ce916753384bc9dab9c65b3fd8123bad3ac63a0"
+ }
+}

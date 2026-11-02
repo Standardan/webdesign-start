@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "multi-layout-accordion",
+ "dependencies": [],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/accordion/multilayout.tsx",
+   "type": "registry:component",
+   "local": "multilayout.tsx"
+  },
+  {
+   "path": "./components/ui/accordion.tsx",
+   "type": "registry:component",
+   "local": "accordion.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/multi-layout-accordion.json",
+  "sha256": "2c54113a95d93a2074c5864a5c223a7197e4d3de59a91f362f8c7e819d226658"
+ }
+}

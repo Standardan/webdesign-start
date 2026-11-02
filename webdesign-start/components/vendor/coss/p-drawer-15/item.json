@@ -1,0 +1,29 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-drawer-15",
+ "description": "Chat composer pinned above the mobile keyboard",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "@coss/button",
+  "@coss/composer",
+  "@coss/drawer"
+ ],
+ "categories": [
+  "drawer",
+  "composer"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-drawer-15.tsx",
+   "type": "registry:block",
+   "local": "p-drawer-15.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-drawer-15.json",
+  "sha256": "00d809d38cf930d989072d9586e43102a8df48ff430149a07c518040f4b38673"
+ }
+}

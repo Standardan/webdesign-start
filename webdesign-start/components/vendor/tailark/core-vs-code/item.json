@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "core-vs-code",
+ "type": "registry:ui",
+ "title": "VS Code logo",
+ "description": "Tailark core vs-code svg logo",
+ "files": [
+  {
+   "path": "core/ui/svgs/vs-code.tsx",
+   "type": "registry:ui",
+   "target": "@ui/svgs/vs-code.tsx",
+   "local": "vs-code.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://tailark.com/r/core-vs-code.json",
+  "sha256": "7b7e7c8286f7e19a25540959a04befca081efec0ba7938f717f2ffae2d95d1b9"
+ }
+}

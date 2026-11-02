@@ -1,0 +1,30 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "@base-ui/react",
+  "motion"
+ ],
+ "description": "Animated Toggle primitive for SmoothUI with press scale and pressed background.",
+ "devDependencies": [],
+ "name": "toggle",
+ "registryDependencies": [
+  "https://smoothui.dev/r/lib.json",
+  "https://smoothui.dev/r/tokens.json"
+ ],
+ "title": "Toggle",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/toggle/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/toggle.json",
+  "sha256": "0a3084a07fe0afe7b8a787739631ca2f5f2ad31c7ef1b3a01af4602a46419def"
+ }
+}

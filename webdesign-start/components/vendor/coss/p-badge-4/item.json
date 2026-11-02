@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-badge-4",
+ "description": "Destructive badge",
+ "registryDependencies": [
+  "@coss/badge"
+ ],
+ "categories": [
+  "badge",
+  "error"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-badge-4.tsx",
+   "type": "registry:block",
+   "local": "p-badge-4.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-badge-4.json",
+  "sha256": "b435bf77b9a6cf487d0b97f9a3aa15111592c62b8349d9484cf636cc376394f9"
+ }
+}

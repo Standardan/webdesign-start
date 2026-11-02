@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "spotlight",
+ "dependencies": [],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./components/ui/spotlight.tsx",
+   "type": "registry:component",
+   "local": "spotlight.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/spotlight.json",
+  "sha256": "2e75f6f1f64d251bad73aa986319209d80da4a9a3bf14c0bd0ae394068e5334d"
+ }
+}

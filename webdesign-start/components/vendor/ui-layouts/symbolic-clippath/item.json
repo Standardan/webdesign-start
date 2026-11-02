@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "symbolic-clippath",
+ "dependencies": [
+  "motion"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/clip-path/clip-path-symbolic.tsx",
+   "type": "registry:component",
+   "local": "clip-path-symbolic.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/symbolic-clippath.json",
+  "sha256": "1e3bbace288d4b7e8e963400d8ac1c987fcd062ba2e2fc08aa344160c908f1b8"
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "cta-01",
+ "description": "CTA with heading, grid background, and animated side lines.",
+ "dependencies": [
+  "motion/react",
+  "next-themes"
+ ],
+ "registryDependencies": [
+  "utils"
+ ],
+ "categories": [
+  "cta"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/blocks/cta-01/page.tsx",
+   "type": "registry:page",
+   "target": "app/cta/page.tsx",
+   "local": "page.tsx"
+  },
+  {
+   "path": "registry/blocks/cta-01/components/cta.tsx",
+   "type": "registry:component",
+   "local": "cta.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.eldoraui.site/r/cta-01.json",
+  "sha256": "aa0de691361fe37f8539c03218760042131a61ec0b04ee1a6b3c181096762ca1"
+ }
+}

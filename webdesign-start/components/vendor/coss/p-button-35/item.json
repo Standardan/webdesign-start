@@ -1,0 +1,27 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-button-35",
+ "description": "Icon-only copy button with feedback",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "@coss/use-copy-to-clipboard",
+  "@coss/button"
+ ],
+ "categories": [
+  "button"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-button-35.tsx",
+   "type": "registry:block",
+   "local": "p-button-35.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-button-35.json",
+  "sha256": "138364eadbbfedb981e714293bd499bcc8db5a8f5ba8bf2e6eedceaf4c7e4026"
+ }
+}

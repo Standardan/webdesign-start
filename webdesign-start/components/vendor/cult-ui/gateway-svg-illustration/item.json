@@ -1,0 +1,17 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "gateway-svg-illustration",
+ "type": "registry:ui",
+ "description": "SVG illustration for gateway overhead",
+ "files": [
+  {
+   "path": "registry/default/ui/gateway-svg-illustration.tsx",
+   "type": "registry:ui",
+   "local": "gateway-svg-illustration.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/gateway-svg-illustration.json",
+  "sha256": "a769e44e0334aca85af3830253bc646dd1f6ecbe4d2ed4425c00eaf2133384ba"
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "textarea",
+ "type": "registry:ui",
+ "title": "Textarea",
+ "description": "Multiline text field with auto-grow, character count, and Input's label, hint and states.",
+ "dependencies": [
+  "react-aria-components@^1.17.0"
+ ],
+ "registryDependencies": [
+  "cx",
+  "input"
+ ],
+ "meta": {
+  "docsUrl": "https://www.boardui.com/components/textarea",
+  "example": "import { Textarea } from \"@/components/base/textarea/textarea\";\n\nexport function Example() {\n  return (\n    <Textarea\n      label=\"Release notes\"\n      isRequired\n      tooltip\n      placeholder=\"What changed in this version?\"\n      hint=\"Markdown is supported.\"\n      rows={4}\n    />\n  );\n}",
+  "snippets": [
+   {
+    "label": "sizes",
+    "code": "// medium (default) and small - the same two sizes as Input, so a\n// textarea stacked under an input lines up on both edges.\n<Textarea label=\"Description\" placeholder=\"Tell us about this workspace\" />\n<Textarea size=\"small\" label=\"Description\" placeholder=\"Tell us about this workspace\" />"
+   },
+   {
+    "label": "auto resize",
+    "code": "// Grows a line at a time from rows up to maxRows, then scrolls.\n// autoResize hides the native grab handle, since the field sizes itself.\n<Textarea\n  label=\"Message\"\n  placeholder=\"Write as much as you need\"\n  autoResize\n  rows={2}\n  maxRows={8}\n/>"
+   },
+   {
+    "label": "count",
+    "code": "// maxLength is enforced by the browser; showCount renders the counter\n// on the hint row. Works controlled or uncontrolled.\nconst [bio, setBio] = useState(\"\");\n\n<Textarea\n  label=\"Bio\"\n  value={bio}\n  onChange={setBio}\n  hint=\"Appears on your public profile.\"\n  maxLength={160}\n  showCount\n/>"
+   },
+   {
+    "label": "states",
+    "code": "// Hover / focus cross-fade the ring automatically. isDisabled and\n// isInvalid override them and repaint the field, hint and label.\n<Textarea label=\"Cover letter\" placeholder=\"Why are you a good fit?\" />\n<Textarea label=\"Cover letter\" defaultValue=\"I have shipped design systems for six years.\" />\n<Textarea label=\"Cover letter\" placeholder=\"Why are you a good fit?\" isDisabled />\n<Textarea label=\"Cover letter\" defaultValue=\"Too short.\" isInvalid hint=\"Please write at least 200 characters.\" />"
+   }
+  ]
+ },
+ "files": [
+  {
+   "path": "components/base/textarea/textarea.tsx",
+   "type": "registry:component",
+   "target": "components/base/textarea/textarea.tsx",
+   "local": "textarea.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.boardui.com/r/textarea.json",
+  "sha256": "b370013f5257c38d05c5c3b7778e343ff5e42ea8e1fb0ba4db58d818b2730e16"
+ }
+}

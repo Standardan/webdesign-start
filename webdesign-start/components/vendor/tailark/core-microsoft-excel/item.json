@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "core-microsoft-excel",
+ "type": "registry:ui",
+ "title": "Microsoft Excel logo",
+ "description": "Tailark core microsoft-excel svg logo",
+ "files": [
+  {
+   "path": "core/ui/svgs/microsoft-excel.tsx",
+   "type": "registry:ui",
+   "target": "@ui/svgs/microsoft-excel.tsx",
+   "local": "microsoft-excel.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://tailark.com/r/core-microsoft-excel.json",
+  "sha256": "80acd01b7b5917489b5f8b95f17037346fbafb43bc249c7e49025f68878cb7d5"
+ }
+}

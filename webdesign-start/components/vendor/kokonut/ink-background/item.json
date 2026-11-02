@@ -1,0 +1,17 @@
+{
+ "name": "ink-background",
+ "type": "registry:component",
+ "dependencies": [],
+ "files": [
+  {
+   "type": "registry:component",
+   "path": "/components/kokonutui/ink-background.tsx",
+   "target": "components/kokonutui/ink-background.tsx",
+   "local": "ink-background.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://kokonutui.com/r/ink-background.json",
+  "sha256": "47ec06307de889d8e65796181e4081e5fbe9c52601d89d7a090dc86532edf101"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "noise-texture",
+ "title": "Noise Texture",
+ "description": "An SVG fractal noise layer using feTurbulence, desaturation, and contrast controls for subtle texture overlays.",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/magicui/noise-texture.tsx",
+   "type": "registry:ui",
+   "local": "noise-texture.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://magicui.design/r/noise-texture.json",
+  "sha256": "3f631ab36b8c2ec1de49a85a43cca01723a6699e2c90b09443dd10462543e7aa"
+ }
+}

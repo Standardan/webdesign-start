@@ -1,0 +1,30 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "ai-instructions",
+ "type": "registry:ui",
+ "description": "Manage and toggle AI instructions with a popover, search, and create-dialog",
+ "dependencies": [
+  "@hugeicons/core-free-icons",
+  "@hugeicons/react"
+ ],
+ "registryDependencies": [
+  "button",
+  "command",
+  "dialog",
+  "hover-card",
+  "input",
+  "popover",
+  "textarea"
+ ],
+ "files": [
+  {
+   "path": "registry/default/ui/ai-instructions.tsx",
+   "type": "registry:ui",
+   "local": "ai-instructions.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/ai-instructions.json",
+  "sha256": "0daba66d3466df633891f262dda61d3ef7631079de0a65074936bec86a2ab996"
+ }
+}

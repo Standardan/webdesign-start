@@ -1,0 +1,23 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "dialog",
+ "dependencies": [
+  "@base-ui/react"
+ ],
+ "registryDependencies": [
+  "@coss/button",
+  "@coss/scroll-area"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/default/ui/dialog.tsx",
+   "type": "registry:ui",
+   "local": "dialog.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/dialog.json",
+  "sha256": "f67b1ecdb1a7e6dc357c2f5679d4554fee81065bfd7b329dd080712e27f4e0fc"
+ }
+}

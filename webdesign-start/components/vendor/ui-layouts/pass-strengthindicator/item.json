@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "pass-strengthindicator",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/form/password/pass-strength-indicator.tsx",
+   "type": "registry:component",
+   "local": "pass-strength-indicator.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/pass-strengthindicator.json",
+  "sha256": "fe9b52026648ece9c3c2c78d33554586cd1819b03bcecfc9375ee964ec1ec4c3"
+ }
+}

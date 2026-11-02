@@ -1,0 +1,18 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "particles",
+ "title": "Particles",
+ "description": "Particles are a fun way to add some visual flair to your website. They can be used to create a sense of depth, movement, and interactivity.",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/magicui/particles.tsx",
+   "type": "registry:ui",
+   "local": "particles.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://magicui.design/r/particles.json",
+  "sha256": "6962f99d2faca5cc4332f8deb6a4284eec82e59dd8cc52ecf305aca9b6439b32"
+ }
+}

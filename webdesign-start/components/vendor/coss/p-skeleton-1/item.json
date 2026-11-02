@@ -1,0 +1,28 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-skeleton-1",
+ "description": "Basic skeleton",
+ "registryDependencies": [
+  "@coss/avatar",
+  "@coss/button",
+  "@coss/skeleton"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:flex **:data-[slot=preview]:justify-center"
+ },
+ "categories": [
+  "skeleton"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-skeleton-1.tsx",
+   "type": "registry:block",
+   "local": "p-skeleton-1.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-skeleton-1.json",
+  "sha256": "21dcc41462bc2149455c80480dfc3f64038b138314374a1ed3bdf1602de62ce7"
+ }
+}

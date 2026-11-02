@@ -1,0 +1,20 @@
+{
+ "name": "ai-token-alternatives",
+ "type": "registry:component",
+ "dependencies": [
+  "lucide-react",
+  "motion"
+ ],
+ "files": [
+  {
+   "type": "registry:component",
+   "path": "/components/kokonutui/ai-token-alternatives.tsx",
+   "target": "components/kokonutui/ai-token-alternatives.tsx",
+   "local": "ai-token-alternatives.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://kokonutui.com/r/ai-token-alternatives.json",
+  "sha256": "e47d4203e030925ed0691dcc30ce9dc7c3fa84569895c59278653c5f9e96f501"
+ }
+}

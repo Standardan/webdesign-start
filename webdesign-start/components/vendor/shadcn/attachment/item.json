@@ -1,0 +1,23 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "attachment",
+ "dependencies": [
+  "cn",
+  "radix-ui"
+ ],
+ "registryDependencies": [
+  "button"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/new-york-v4/ui/attachment.tsx",
+   "type": "registry:ui",
+   "local": "attachment.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://ui.shadcn.com/r/styles/new-york-v4/attachment.json",
+  "sha256": "f956407828a239269d4a23503045f4b300aeeb84c7ff7eb076c07f5d75c9b0b0"
+ }
+}

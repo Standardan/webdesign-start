@@ -1,0 +1,22 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "input",
+ "type": "registry:ui",
+ "title": "Input",
+ "description": "Tailark Base UI Input component",
+ "registryDependencies": [
+  "@tailark/core-utils"
+ ],
+ "files": [
+  {
+   "path": "ui/input.tsx",
+   "type": "registry:ui",
+   "target": "@ui/input.tsx",
+   "local": "input.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://tailark.com/r/input.json",
+  "sha256": "627be168bc32983976ab6fce09deedfdc28b22221832cb6f90d6f20a8e6b7212"
+ }
+}

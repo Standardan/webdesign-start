@@ -1,0 +1,23 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "family-drawer",
+ "type": "registry:ui",
+ "description": "A multi-view drawer component with smooth animations, view navigation, and customizable content views",
+ "dependencies": [
+  "motion",
+  "react-use-measure",
+  "vaul",
+  "@radix-ui/react-slot"
+ ],
+ "files": [
+  {
+   "path": "registry/default/ui/family-drawer.tsx",
+   "type": "registry:ui",
+   "local": "family-drawer.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/family-drawer.json",
+  "sha256": "2fb90aff59de3d9906b0ec8ea661f700991aa626b4d86b6653fb94832a9336c5"
+ }
+}

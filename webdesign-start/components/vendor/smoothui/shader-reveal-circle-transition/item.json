@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [],
+ "description": "Demo 3 adaptation: noisy circular reveal with radial interpolation.",
+ "devDependencies": [],
+ "name": "shader-reveal-circle-transition",
+ "registryDependencies": [
+  "https://smoothui.dev/r/shader-reveal-transition.json"
+ ],
+ "title": "Shader Reveal Circle Transition",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/shader-reveal-circle-transition/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/shader-reveal-circle-transition.json",
+  "sha256": "636388e31579a9341a8d95f56dd4dea8ca1a74d0bdeb0d4a0168a39d81332f61"
+ }
+}

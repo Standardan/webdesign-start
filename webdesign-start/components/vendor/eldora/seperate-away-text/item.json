@@ -1,0 +1,23 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "seperate-away-text",
+ "title": "seperate-away-text",
+ "description": "A seperate away text component.",
+ "dependencies": [
+  "motion",
+  "react",
+  "clsx"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/eldoraui/seperate-away-text.tsx",
+   "type": "registry:ui",
+   "local": "seperate-away-text.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.eldoraui.site/r/seperate-away-text.json",
+  "sha256": "66f0d0b32d78213873e4fcde192170faceae448b90a949631482418957b7b8b0"
+ }
+}

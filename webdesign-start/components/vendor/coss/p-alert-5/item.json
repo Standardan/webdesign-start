@@ -1,0 +1,30 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-alert-5",
+ "description": "Success alert",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "@coss/alert"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full"
+ },
+ "categories": [
+  "alert",
+  "success"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-alert-5.tsx",
+   "type": "registry:block",
+   "local": "p-alert-5.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-alert-5.json",
+  "sha256": "b29e86e99dae9147d5ff8b279d7d05d1ba949fd7e42509b61355dff80fa4ec56"
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "name": "marketing-testimonials-3",
+ "type": "html",
+ "files": [
+  {
+   "path": "public/examples/marketing/testimonials/3.html",
+   "local": "3.html",
+   "sha256": "4d29da13cbe006be1c5fb1693e7889283ea30a94dc85c659431a6913aec6d6f2"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/markmead/hyperui/tree/637323c8d3046645ac5f28edc2074d18f22a2b94/public/examples/marketing/testimonials",
+  "sha256": "86f3c4fd4cf762cd0f9975fea9e300e0886eff0f1ed5b196f5bffe93e11748e7"
+ }
+}

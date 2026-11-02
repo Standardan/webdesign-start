@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "scroll-animation-repeat",
+ "dependencies": [
+  "motion"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/scroll-animation/repeat-scroll.tsx",
+   "type": "registry:component",
+   "local": "repeat-scroll.tsx"
+  },
+  {
+   "path": "./components/ui/scroll-animation.tsx",
+   "type": "registry:component",
+   "local": "scroll-animation.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/scroll-animation-repeat.json",
+  "sha256": "3420d59f535f53e328c978b87d27654e78a492a4c4c46978a296defae6c2da7c"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-toggle-2",
+ "description": "Toggle with outline",
+ "registryDependencies": [
+  "@coss/toggle"
+ ],
+ "categories": [
+  "toggle"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-toggle-2.tsx",
+   "type": "registry:block",
+   "local": "p-toggle-2.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-toggle-2.json",
+  "sha256": "2915810f4e82f5bf46d7c365481132ef482777d9ce1c69bcbdee3f7ae69a55d0"
+ }
+}

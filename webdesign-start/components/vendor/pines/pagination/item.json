@@ -1,0 +1,20 @@
+{
+ "name": "pagination",
+ "type": "html",
+ "files": [
+  {
+   "path": "elements/pagination-examples/example-01.html",
+   "local": "pagination-examples__example-01.html",
+   "sha256": "bafe734ef5b1b0c27ba6c0f6f72724e619d738354409b9627694ba41b415c9d8"
+  },
+  {
+   "path": "elements/pagination.html",
+   "local": "pagination.html",
+   "sha256": "52930cfd1967b0c25c6876c74dae1f19e8522bcd02ffd428ca634460cf7079eb"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/thedevdojo/pines/tree/58ef28be4c4e5793b809625887dc2d0b30d7310e/elements/pagination-examples",
+  "sha256": "3e0db944bf6d46fdea1b09c2e3a0cab94b66390c593873eb332c7c4cc57789d0"
+ }
+}

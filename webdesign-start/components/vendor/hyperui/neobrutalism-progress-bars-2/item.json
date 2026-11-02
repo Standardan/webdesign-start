@@ -1,0 +1,20 @@
+{
+ "name": "neobrutalism-progress-bars-2",
+ "type": "html",
+ "files": [
+  {
+   "path": "public/examples/neobrutalism/progress-bars/2-dark.html",
+   "local": "2-dark.html",
+   "sha256": "73de96974dc56113a965e54dde524d043ed0ed7bf03bea2b44f4e16ef0dcea97"
+  },
+  {
+   "path": "public/examples/neobrutalism/progress-bars/2.html",
+   "local": "2.html",
+   "sha256": "2c15a3a4d2ecc24cd65aec441f58a31a10f454e02bd187376ff390aa44e63af7"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/markmead/hyperui/tree/637323c8d3046645ac5f28edc2074d18f22a2b94/public/examples/neobrutalism/progress-bars",
+  "sha256": "60a93d4270aaff0c968e642454dc8d4550bfa45d7c572cc45df56b3eac6ebeca"
+ }
+}

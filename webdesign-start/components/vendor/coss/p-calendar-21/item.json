@@ -1,0 +1,28 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-calendar-21",
+ "description": "Range calendar with date presets",
+ "dependencies": [
+  "date-fns"
+ ],
+ "registryDependencies": [
+  "@coss/calendar",
+  "@coss/button"
+ ],
+ "categories": [
+  "calendar",
+  "button"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-calendar-21.tsx",
+   "type": "registry:block",
+   "local": "p-calendar-21.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-calendar-21.json",
+  "sha256": "15d896a30f4a23350c605167eb008f9af4dcd0a5576b1661a374bd8f4c9ea330"
+ }
+}

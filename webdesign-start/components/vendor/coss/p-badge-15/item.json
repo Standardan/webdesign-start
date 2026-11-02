@@ -1,0 +1,23 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-badge-15",
+ "description": "Badge with number after text",
+ "registryDependencies": [
+  "@coss/badge"
+ ],
+ "categories": [
+  "badge"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-badge-15.tsx",
+   "type": "registry:block",
+   "local": "p-badge-15.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-badge-15.json",
+  "sha256": "870443caa58abfc649ea4dc5083731c96cc7bf74528b731102b15cda9478a675"
+ }
+}

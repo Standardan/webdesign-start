@@ -1,0 +1,30 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "@base-ui/react",
+  "class-variance-authority",
+  "motion"
+ ],
+ "description": "A polished button component with gradient variants and press animation",
+ "devDependencies": [],
+ "name": "smooth-button",
+ "registryDependencies": [
+  "https://smoothui.dev/r/tokens.json"
+ ],
+ "title": "Smooth Button",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/smooth-button/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/smooth-button.json",
+  "sha256": "f54f4b3ec3d5aa2585cc9c5d5df61135b2d33e48f697c72c8e66cabb693453dc"
+ }
+}

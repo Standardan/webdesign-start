@@ -1,0 +1,22 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "tabs",
+ "dependencies": [
+  "@base-ui/react"
+ ],
+ "registryDependencies": [
+  "@coss/segmented-control"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/default/ui/tabs.tsx",
+   "type": "registry:ui",
+   "local": "tabs.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/tabs.json",
+  "sha256": "e99ac90e6ab9ee67a196626bdab4029ecd95955c17e6ccd77beed808b7ee893f"
+ }
+}

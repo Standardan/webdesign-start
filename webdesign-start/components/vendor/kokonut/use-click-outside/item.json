@@ -1,0 +1,17 @@
+{
+ "name": "use-click-outside",
+ "type": "registry:hook",
+ "description": "React hook that runs a callback when the user clicks outside the referenced element.",
+ "files": [
+  {
+   "type": "registry:hook",
+   "path": "/hooks/use-click-outside.ts",
+   "target": "hooks/use-click-outside.ts",
+   "local": "use-click-outside.ts"
+  }
+ ],
+ "_vendor": {
+  "url": "https://kokonutui.com/r/use-click-outside.json",
+  "sha256": "91961599ef37ace3a01dfcbf629f17a743fc807ba7d04c14aeeff9ac08b435ce"
+ }
+}

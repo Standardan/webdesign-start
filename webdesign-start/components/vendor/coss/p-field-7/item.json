@@ -1,0 +1,30 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-field-7",
+ "description": "Field with autocomplete",
+ "registryDependencies": [
+  "@coss/autocomplete",
+  "@coss/field"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-64"
+ },
+ "categories": [
+  "autocomplete",
+  "field",
+  "input",
+  "label"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-field-7.tsx",
+   "type": "registry:block",
+   "local": "p-field-7.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-field-7.json",
+  "sha256": "e629bb1b1437284539c6ee9baaed08ebac1cef7d8fbe1e8d31dad7232880de3f"
+ }
+}

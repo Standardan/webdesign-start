@@ -1,0 +1,30 @@
+{
+ "name": "banner",
+ "type": "html",
+ "files": [
+  {
+   "path": "elements/banner-examples/example-01.html",
+   "local": "banner-examples__example-01.html",
+   "sha256": "edd4922b022140fe28b1cf992aa6a50bc530caf7f6d272f2ad2ac8d3e5519d4b"
+  },
+  {
+   "path": "elements/banner-examples/example-02.html",
+   "local": "banner-examples__example-02.html",
+   "sha256": "8ea5fb4b2d5900223a0e9328093e49b94f404e359f156e1a678b6742396bf34b"
+  },
+  {
+   "path": "elements/banner.html",
+   "local": "banner.html",
+   "sha256": "d59ade2bf6b00190c719f5047c80db513457babe773434e343823bf334308f2b"
+  },
+  {
+   "path": "elements/banner.json",
+   "local": "banner.json",
+   "sha256": "a05f4d9a7ef437645835d71d72a3c98b62812ed654c25a29c7351ba504787cdd"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/thedevdojo/pines/tree/58ef28be4c4e5793b809625887dc2d0b30d7310e/elements/banner-examples",
+  "sha256": "2f7f485230facc518c59ee5cf8ef4c440516d91b75a6f8a708495a05ad48832a"
+ }
+}

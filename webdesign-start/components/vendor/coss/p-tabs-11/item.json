@@ -1,0 +1,29 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-tabs-11",
+ "description": "Vertical tabs with underline and icon before name",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "@coss/tabs"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full sm:**:data-[slot=preview]:max-w-80"
+ },
+ "categories": [
+  "tabs"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-tabs-11.tsx",
+   "type": "registry:block",
+   "local": "p-tabs-11.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-tabs-11.json",
+  "sha256": "7b38ab772d42950d6a79a6852e9a4b0b880296f265b081e05de47758cc831268"
+ }
+}

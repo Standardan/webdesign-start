@@ -1,0 +1,27 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "linear-modal-standalone",
+ "dependencies": [
+  "motion",
+  "lucide-react"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/linear-modal/standalone-version.tsx",
+   "type": "registry:component",
+   "local": "standalone-version.tsx"
+  },
+  {
+   "path": "./components/ui/linear-modal.tsx",
+   "type": "registry:component",
+   "local": "linear-modal.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/linear-modal-standalone.json",
+  "sha256": "f157a8107fc694fac027b451956a8c8b0bd84c226a4d87e298ef2d5d0c64fdfc"
+ }
+}

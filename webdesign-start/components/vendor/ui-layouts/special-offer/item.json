@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "special-offer",
+ "dependencies": [],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/countdown/special-offer.tsx",
+   "type": "registry:component",
+   "local": "special-offer.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/special-offer.json",
+  "sha256": "34cfbad3407ee39e13b45ab1313577abade701d6ebadcaf726992af67626649c"
+ }
+}

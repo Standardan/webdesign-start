@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "motion"
+ ],
+ "description": "A LiquidMetal component for SmoothUI.",
+ "devDependencies": [],
+ "name": "liquid-metal",
+ "registryDependencies": [],
+ "title": "Liquid Metal",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/liquid-metal/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/liquid-metal.json",
+  "sha256": "5e6fae1e5a0d8c85b3c8cb936958431a003394f2cfe2b81bb4a5d401d01bc0e0"
+ }
+}

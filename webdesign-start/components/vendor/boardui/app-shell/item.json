@@ -1,0 +1,346 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "app-shell",
+ "type": "registry:block",
+ "title": "App Shell",
+ "description": "Page frame for the chat starter: the sidebar, a phone drawer, and a titled content card, carrying the starter's own navigation so the sidebar only links to pages the app has.",
+ "dependencies": [
+  "@internationalized/date@^3.12.1",
+  "@remixicon/react@^4.9.0",
+  "motion@^12.42.2",
+  "react-aria-components@^1.17.0"
+ ],
+ "registryDependencies": [
+  "accordion",
+  "agent-chat",
+  "agent-thinking",
+  "announcement",
+  "auth-card",
+  "avatar",
+  "breadcrumb",
+  "button",
+  "button-group",
+  "carousel",
+  "checkbox",
+  "chevrons",
+  "chip",
+  "close-button",
+  "color-picker",
+  "cx",
+  "data-grid",
+  "data-table",
+  "date-calendar",
+  "direction",
+  "divider",
+  "drawer",
+  "file-upload",
+  "globals",
+  "icon-button",
+  "input",
+  "input-otp",
+  "kbd",
+  "link-button",
+  "meter",
+  "modal",
+  "notification",
+  "notification-center",
+  "orders-chart-card",
+  "pagination",
+  "progress",
+  "radio",
+  "revenue-chart-card",
+  "segmented-control",
+  "select",
+  "sidebar",
+  "skeleton",
+  "slider",
+  "social-button",
+  "spinner",
+  "stat-cards",
+  "switch",
+  "table",
+  "tabs",
+  "template-copy",
+  "textarea",
+  "theme-toggle",
+  "tooltip",
+  "tree-view",
+  "use-dismiss-on-outside-press"
+ ],
+ "files": [
+  {
+   "path": "components/application/app-shell/app-shell.tsx",
+   "type": "registry:component",
+   "target": "components/application/app-shell/app-shell.tsx",
+   "local": "app-shell.tsx"
+  },
+  {
+   "path": "components/application/app-shell/components-catalog.tsx",
+   "type": "registry:component",
+   "target": "components/application/app-shell/components-catalog.tsx",
+   "local": "components-catalog.tsx"
+  },
+  {
+   "path": "components/application/app-shell/notification-bell.tsx",
+   "type": "registry:component",
+   "target": "components/application/app-shell/notification-bell.tsx",
+   "local": "notification-bell.tsx"
+  },
+  {
+   "path": "components/application/app-shell/pro-offer-card.tsx",
+   "type": "registry:component",
+   "target": "components/application/app-shell/pro-offer-card.tsx",
+   "local": "pro-offer-card.tsx"
+  },
+  {
+   "path": "components/application/app-shell/starter-notifications.ts",
+   "type": "registry:component",
+   "target": "components/application/app-shell/starter-notifications.ts",
+   "local": "starter-notifications.ts"
+  },
+  {
+   "path": "components/application/dashboard/dashboard-user-menu.tsx",
+   "type": "registry:component",
+   "target": "components/application/dashboard/dashboard-user-menu.tsx",
+   "local": "dashboard-user-menu.tsx"
+  },
+  {
+   "path": "components/application/docs/accordion-preview.tsx",
+   "type": "registry:component",
+   "target": "components/application/docs/accordion-preview.tsx",
+   "local": "accordion-preview.tsx"
+  },
+  {
+   "path": "components/application/docs/color-picker-preview.tsx",
+   "type": "registry:component",
+   "target": "components/application/docs/color-picker-preview.tsx",
+   "local": "color-picker-preview.tsx"
+  },
+  {
+   "path": "components/application/docs/combobox-preview.tsx",
+   "type": "registry:component",
+   "target": "components/application/docs/combobox-preview.tsx",
+   "local": "combobox-preview.tsx"
+  },
+  {
+   "path": "components/application/docs/command-palette-preview.tsx",
+   "type": "registry:component",
+   "target": "components/application/docs/command-palette-preview.tsx",
+   "local": "command-palette-preview.tsx"
+  },
+  {
+   "path": "components/application/docs/component-preview-hrefs.ts",
+   "type": "registry:component",
+   "target": "components/application/docs/component-preview-hrefs.ts",
+   "local": "component-preview-hrefs.ts"
+  },
+  {
+   "path": "components/application/docs/component-previews-free.tsx",
+   "type": "registry:component",
+   "target": "components/application/docs/component-previews-free.tsx",
+   "local": "component-previews-free.tsx"
+  },
+  {
+   "path": "components/application/docs/components-index.ts",
+   "type": "registry:component",
+   "target": "components/application/docs/components-index.ts",
+   "local": "components-index.ts"
+  },
+  {
+   "path": "components/application/docs/context-menu-preview.tsx",
+   "type": "registry:component",
+   "target": "components/application/docs/context-menu-preview.tsx",
+   "local": "context-menu-preview.tsx"
+  },
+  {
+   "path": "components/application/docs/date-calendar-preview.tsx",
+   "type": "registry:component",
+   "target": "components/application/docs/date-calendar-preview.tsx",
+   "local": "date-calendar-preview.tsx"
+  },
+  {
+   "path": "components/application/docs/drawer-preview.tsx",
+   "type": "registry:component",
+   "target": "components/application/docs/drawer-preview.tsx",
+   "local": "drawer-preview.tsx"
+  },
+  {
+   "path": "components/application/docs/examples/data-grid-example.tsx",
+   "type": "registry:component",
+   "target": "components/application/docs/examples/data-grid-example.tsx",
+   "local": "data-grid-example.tsx"
+  },
+  {
+   "path": "components/application/docs/free-landing-previews.tsx",
+   "type": "registry:component",
+   "target": "components/application/docs/free-landing-previews.tsx",
+   "local": "free-landing-previews.tsx"
+  },
+  {
+   "path": "components/application/docs/meter-preview.tsx",
+   "type": "registry:component",
+   "target": "components/application/docs/meter-preview.tsx",
+   "local": "meter-preview.tsx"
+  },
+  {
+   "path": "components/application/docs/modal-preview.tsx",
+   "type": "registry:component",
+   "target": "components/application/docs/modal-preview.tsx",
+   "local": "modal-preview.tsx"
+  },
+  {
+   "path": "components/application/docs/number-field-preview.tsx",
+   "type": "registry:component",
+   "target": "components/application/docs/number-field-preview.tsx",
+   "local": "number-field-preview.tsx"
+  },
+  {
+   "path": "components/application/docs/popover-preview.tsx",
+   "type": "registry:component",
+   "target": "components/application/docs/popover-preview.tsx",
+   "local": "popover-preview.tsx"
+  },
+  {
+   "path": "components/application/docs/preview-images.ts",
+   "type": "registry:component",
+   "target": "components/application/docs/preview-images.ts",
+   "local": "preview-images.ts"
+  },
+  {
+   "path": "components/application/docs/progress-preview.tsx",
+   "type": "registry:component",
+   "target": "components/application/docs/progress-preview.tsx",
+   "local": "progress-preview.tsx"
+  },
+  {
+   "path": "components/application/docs/search-field-preview.tsx",
+   "type": "registry:component",
+   "target": "components/application/docs/search-field-preview.tsx",
+   "local": "search-field-preview.tsx"
+  },
+  {
+   "path": "components/application/docs/showcase-card.tsx",
+   "type": "registry:component",
+   "target": "components/application/docs/showcase-card.tsx",
+   "local": "showcase-card.tsx"
+  },
+  {
+   "path": "components/application/docs/skeleton-preview.tsx",
+   "type": "registry:component",
+   "target": "components/application/docs/skeleton-preview.tsx",
+   "local": "skeleton-preview.tsx"
+  },
+  {
+   "path": "components/application/docs/spinner-preview.tsx",
+   "type": "registry:component",
+   "target": "components/application/docs/spinner-preview.tsx",
+   "local": "spinner-preview.tsx"
+  },
+  {
+   "path": "components/application/docs/tag-group-preview.tsx",
+   "type": "registry:component",
+   "target": "components/application/docs/tag-group-preview.tsx",
+   "local": "tag-group-preview.tsx"
+  },
+  {
+   "path": "components/application/docs/time-field-preview.tsx",
+   "type": "registry:component",
+   "target": "components/application/docs/time-field-preview.tsx",
+   "local": "time-field-preview.tsx"
+  },
+  {
+   "path": "components/application/docs/toast-preview.tsx",
+   "type": "registry:component",
+   "target": "components/application/docs/toast-preview.tsx",
+   "local": "toast-preview.tsx"
+  },
+  {
+   "path": "components/application/docs/tree-view-preview.tsx",
+   "type": "registry:component",
+   "target": "components/application/docs/tree-view-preview.tsx",
+   "local": "tree-view-preview.tsx"
+  },
+  {
+   "path": "components/application/landing/hero-rays/hero-rays-config.ts",
+   "type": "registry:component",
+   "target": "components/application/landing/hero-rays/hero-rays-config.ts",
+   "local": "hero-rays-config.ts"
+  },
+  {
+   "path": "components/application/landing/hero-rays/hero-rays-shader.ts",
+   "type": "registry:component",
+   "target": "components/application/landing/hero-rays/hero-rays-shader.ts",
+   "local": "hero-rays-shader.ts"
+  },
+  {
+   "path": "components/application/landing/hero-rays/hero-rays.tsx",
+   "type": "registry:component",
+   "target": "components/application/landing/hero-rays/hero-rays.tsx",
+   "local": "hero-rays.tsx"
+  },
+  {
+   "path": "components/application/landing/pro-logo-mark.tsx",
+   "type": "registry:component",
+   "target": "components/application/landing/pro-logo-mark.tsx",
+   "local": "pro-logo-mark.tsx"
+  },
+  {
+   "path": "components/application/landing/tuning/tuning-types.ts",
+   "type": "registry:component",
+   "target": "components/application/landing/tuning/tuning-types.ts",
+   "local": "tuning-types.ts"
+  },
+  {
+   "path": "components/application/notification-center/notification-center-demo.tsx",
+   "type": "registry:component",
+   "target": "components/application/notification-center/notification-center-demo.tsx",
+   "local": "notification-center-demo.tsx"
+  },
+  {
+   "path": "components/application/settings/plan-art-flame.tsx",
+   "type": "registry:component",
+   "target": "components/application/settings/plan-art-flame.tsx",
+   "local": "plan-art-flame.tsx"
+  },
+  {
+   "path": "components/application/settings/settings-general.tsx",
+   "type": "registry:component",
+   "target": "components/application/settings/settings-general.tsx",
+   "local": "settings-general.tsx"
+  },
+  {
+   "path": "components/application/settings/settings-rows.tsx",
+   "type": "registry:component",
+   "target": "components/application/settings/settings-rows.tsx",
+   "local": "settings-rows.tsx"
+  },
+  {
+   "path": "components/application/templates/pro-prompt-card.tsx",
+   "type": "registry:component",
+   "target": "components/application/templates/pro-prompt-card.tsx",
+   "local": "pro-prompt-card.tsx"
+  },
+  {
+   "path": "components/application/templates/pro-prompt-rays.ts",
+   "type": "registry:component",
+   "target": "components/application/templates/pro-prompt-rays.ts",
+   "local": "pro-prompt-rays.ts"
+  },
+  {
+   "path": "components/base/date-picker/shared.tsx",
+   "type": "registry:component",
+   "target": "components/base/date-picker/shared.tsx",
+   "local": "shared.tsx"
+  },
+  {
+   "path": "components/base/dropdown/menu-styles.ts",
+   "type": "registry:component",
+   "target": "components/base/dropdown/menu-styles.ts",
+   "local": "menu-styles.ts"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.boardui.com/r/app-shell.json",
+  "sha256": "6ea2109cae2746f6cae12790d2b7b91ff7fe814dc6903a9f879a1c29063a6b53"
+ }
+}

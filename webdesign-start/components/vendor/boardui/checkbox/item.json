@@ -1,0 +1,50 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "checkbox",
+ "type": "registry:ui",
+ "title": "Checkbox",
+ "description": "React Aria checkbox with animated tick and indeterminate state.",
+ "dependencies": [
+  "react-aria-components@^1.17.0"
+ ],
+ "registryDependencies": [
+  "cx",
+  "globals"
+ ],
+ "meta": {
+  "docsUrl": "https://www.boardui.com/components/checkbox",
+  "example": "import { Checkbox } from \"@/components/base/checkbox/checkbox\";\n\nexport function Example() {\n  return (\n    <div className=\"flex items-center gap-6\">\n      <Checkbox aria-label=\"Unchecked\" />\n      <Checkbox defaultSelected aria-label=\"Checked\" />\n      <Checkbox isIndeterminate aria-label=\"Indeterminate\" />\n      <Checkbox isDisabled aria-label=\"Disabled\" />\n    </div>\n  );\n}",
+  "snippets": [
+   {
+    "label": "sizes",
+    "code": "<Checkbox size=\"md\" defaultSelected /> {/* 16px (default) */}\n<Checkbox size=\"sm\" defaultSelected /> {/* 14px */}"
+   },
+   {
+    "label": "label",
+    "code": "{/* children become the label - clicking it toggles the box */}\n<Checkbox defaultSelected>Remember me</Checkbox>\n<Checkbox>Send me product updates</Checkbox>\n\n{/* Controlled */}\n<Checkbox isSelected={checked} onChange={setChecked}>Terms</Checkbox>"
+   },
+   {
+    "label": "card",
+    "code": "import { CheckboxCard } from \"@/components/base/checkbox/checkbox-card\";\n\n<CheckboxCard title=\"Item title\" description=\"This is for you to check.\" />\n<CheckboxCard defaultSelected title=\"Item title\" description=\"This is for you to check.\" />\n<CheckboxCard title=\"No description\" />"
+   }
+  ]
+ },
+ "files": [
+  {
+   "path": "components/base/checkbox/checkbox-glyph.tsx",
+   "type": "registry:component",
+   "target": "components/base/checkbox/checkbox-glyph.tsx",
+   "local": "checkbox-glyph.tsx"
+  },
+  {
+   "path": "components/base/checkbox/checkbox.tsx",
+   "type": "registry:component",
+   "target": "components/base/checkbox/checkbox.tsx",
+   "local": "checkbox.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.boardui.com/r/checkbox.json",
+  "sha256": "6210fdb4c54aab6dd89db3ae1bc387596a2dbacde62896aecaa2a7e15ece859c"
+ }
+}

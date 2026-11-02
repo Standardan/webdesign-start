@@ -1,0 +1,17 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "merging-bubbles",
+ "type": "registry:ui",
+ "description": "Merging bubbles visualization",
+ "files": [
+  {
+   "path": "registry/default/ui/merging-bubbles.tsx",
+   "type": "registry:ui",
+   "local": "merging-bubbles.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/merging-bubbles.json",
+  "sha256": "65a3fe389431363b53f86b10578c648a4225dcfefdd327163e6e744571b1ce71"
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-badge-11",
+ "description": "Badge with icon",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "@coss/badge"
+ ],
+ "categories": [
+  "badge"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-badge-11.tsx",
+   "type": "registry:block",
+   "local": "p-badge-11.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-badge-11.json",
+  "sha256": "5a2afa20ffa55fec596ce16a9905c074123684f702ae0df78c65543b70b38c72"
+ }
+}

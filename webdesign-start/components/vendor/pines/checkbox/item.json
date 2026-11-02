@@ -1,0 +1,30 @@
+{
+ "name": "checkbox",
+ "type": "html",
+ "files": [
+  {
+   "path": "elements/checkbox-examples/example-01.html",
+   "local": "checkbox-examples__example-01.html",
+   "sha256": "a85762078816b841b88b952caa41c88ade0e9212be69d5ba00fdcb046d03a71f"
+  },
+  {
+   "path": "elements/checkbox-examples/example-02.html",
+   "local": "checkbox-examples__example-02.html",
+   "sha256": "e1888d773be010fe84bd1b014295de7f9ecc849152872dbd5199f5292f9fefe7"
+  },
+  {
+   "path": "elements/checkbox-examples/example-03.html",
+   "local": "checkbox-examples__example-03.html",
+   "sha256": "6e56c9e287e714ba78e55520fa3c7e42ee2748da463704b256e919e2a9885641"
+  },
+  {
+   "path": "elements/checkbox.html",
+   "local": "checkbox.html",
+   "sha256": "59f02a736ae85e8a92b4f51ea77de3819c417440cb477c6522c7f7f28cb6893d"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/thedevdojo/pines/tree/58ef28be4c4e5793b809625887dc2d0b30d7310e/elements/checkbox-examples",
+  "sha256": "4204a93e9bf7b6ec435507c32c502d07a8231063506095444023e7507057197f"
+ }
+}

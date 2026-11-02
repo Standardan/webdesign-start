@@ -1,0 +1,11 @@
+{
+ "id": "kibo",
+ "repo": "https://github.com/shadcnblocks/kibo",
+ "license": "MIT",
+ "license_path": "license.md",
+ "commit": "3d63cdb15b79d972e3dc38a10997987672f9b263",
+ "fetched": "2026-11-01",
+ "registry_sha256": "7f3ff90a3ee0cda5bc25bd07f7bac73aa237e88b1c8b2593efb8c49271ca139d",
+ "items": 40,
+ "skipped": []
+}

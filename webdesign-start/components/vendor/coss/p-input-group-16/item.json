@@ -1,0 +1,28 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-input-group-16",
+ "description": "Input group with loading spinner",
+ "registryDependencies": [
+  "@coss/input-group",
+  "@coss/spinner"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-64"
+ },
+ "categories": [
+  "input group",
+  "spinner"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-input-group-16.tsx",
+   "type": "registry:block",
+   "local": "p-input-group-16.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-input-group-16.json",
+  "sha256": "a342630d4393a33535451c567093f4702c0007fab5f67788880d516f96c977ed"
+ }
+}

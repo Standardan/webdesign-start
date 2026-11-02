@@ -1,0 +1,45 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "meter",
+ "type": "registry:ui",
+ "title": "Meter",
+ "description": "A level within a known range (storage, seats, quotas) with status tones, drawn on Progress's track and built on React Aria.",
+ "dependencies": [
+  "react-aria-components@^1.17.0"
+ ],
+ "registryDependencies": [
+  "cx",
+  "input",
+  "progress"
+ ],
+ "meta": {
+  "docsUrl": "https://www.boardui.com/components/meter",
+  "example": "import { Meter } from \"@/components/base/meter/meter\";\n\nexport function Example() {\n  return (\n    <div className=\"flex w-full max-w-[400px] flex-col gap-6\">\n      <Meter label=\"Storage\" value={72} valueLabel=\"7.2 of 10 GB\" />\n      <Meter\n        label=\"Seats\"\n        value={19}\n        maxValue={20}\n        valueLabel=\"19 of 20\"\n        tone=\"warning\"\n        description=\"Add seats before inviting more teammates.\"\n      />\n      <Meter label=\"API requests this month\" value={96} tone=\"error\" />\n    </div>\n  );\n}",
+  "snippets": [
+   {
+    "label": "tones",
+    "code": "<Meter label=\"Accent\" value={40} />                  // the default\n<Meter label=\"Success\" value={55} tone=\"success\" />\n<Meter label=\"Warning\" value={78} tone=\"warning\" />\n<Meter label=\"Error\" value={94} tone=\"error\" />"
+   },
+   {
+    "label": "threshold",
+    "code": "const toneFor = (percent: number): MeterTone =>\n  percent >= 90 ? \"error\" : percent >= 75 ? \"warning\" : \"accent\";\n\n<Meter label=\"Storage\" value={used} tone={toneFor(used)} />"
+   },
+   {
+    "label": "rtl",
+    "code": "import { DirectionProvider } from \"@/components/foundations/direction/direction\";\n\n<DirectionProvider locale=\"ar\">\n  <Meter label=\"التخزين\" value={72} />\n  <Meter label=\"المقاعد\" value={19} maxValue={20} tone=\"warning\" />\n</DirectionProvider>"
+   }
+  ]
+ },
+ "files": [
+  {
+   "path": "components/base/meter/meter.tsx",
+   "type": "registry:component",
+   "target": "components/base/meter/meter.tsx",
+   "local": "meter.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.boardui.com/r/meter.json",
+  "sha256": "56ee68659436509dc47e32e033c34ab5fb967da45b2d9e181a266bee36782f78"
+ }
+}

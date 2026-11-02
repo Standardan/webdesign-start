@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "tags-input-no-edit",
+ "dependencies": [],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/form/tags-input/tagsedit-false.tsx",
+   "type": "registry:component",
+   "local": "tagsedit-false.tsx"
+  },
+  {
+   "path": "./components/ui/tags-input.tsx",
+   "type": "registry:component",
+   "local": "tags-input.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/tags-input-no-edit.json",
+  "sha256": "2048e81fba5a0386dfe84df945cea19210781bd519da1edd8adf10bf92eb4338"
+ }
+}

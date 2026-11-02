@@ -1,0 +1,17 @@
+{
+ "name": "dynamic-text",
+ "type": "registry:component",
+ "dependencies": [],
+ "files": [
+  {
+   "type": "registry:component",
+   "path": "/components/kokonutui/dynamic-text.tsx",
+   "target": "components/kokonutui/dynamic-text.tsx",
+   "local": "dynamic-text.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://kokonutui.com/r/dynamic-text.json",
+  "sha256": "26c7d230a2dd46b1e3c8d75e3075ba256b60a83f0a7053dd764ed19855a83e74"
+ }
+}

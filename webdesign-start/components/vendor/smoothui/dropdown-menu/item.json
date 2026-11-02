@@ -1,0 +1,30 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "@base-ui/react",
+  "lucide-react",
+  "motion"
+ ],
+ "description": "An animated Dropdown Menu component for SmoothUI with spring animations, nested submenus, and keyboard navigation.",
+ "devDependencies": [],
+ "name": "dropdown-menu",
+ "registryDependencies": [
+  "https://smoothui.dev/r/lib.json"
+ ],
+ "title": "Dropdown Menu",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/dropdown-menu/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/dropdown-menu.json",
+  "sha256": "2c42979ec513f608dc82e56628e323008cf473e29408c253326c305ce248ddb7"
+ }
+}

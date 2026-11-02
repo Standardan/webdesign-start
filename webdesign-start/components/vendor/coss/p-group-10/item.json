@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-group-10",
+ "description": "Nested groups",
+ "registryDependencies": [
+  "@coss/button",
+  "@coss/group"
+ ],
+ "categories": [
+  "group"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-group-10.tsx",
+   "type": "registry:block",
+   "local": "p-group-10.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-group-10.json",
+  "sha256": "a2609c78d63b6a18c9e6a9f7298f59a345945171c41bd813e81270aaf5fa1b2e"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "multi-selector-default",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/form/multiple-selector.tsx",
+   "type": "registry:component",
+   "local": "multiple-selector.tsx"
+  },
+  {
+   "path": "./components/ui/multi-selector.tsx",
+   "type": "registry:component",
+   "local": "multi-selector.tsx"
+  },
+  {
+   "path": "./components/website/ui/button.tsx",
+   "type": "registry:component",
+   "local": "button.tsx"
+  },
+  {
+   "path": "./components/website/ui/popover.tsx",
+   "type": "registry:component",
+   "local": "popover.tsx"
+  },
+  {
+   "path": "./components/website/ui/command.tsx",
+   "type": "registry:component",
+   "local": "command.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/multi-selector-default.json",
+  "sha256": "f0a893e87fd0daa7cb33a4714a67c6acbdb6af3433387dfa076dc2539f294713"
+ }
+}

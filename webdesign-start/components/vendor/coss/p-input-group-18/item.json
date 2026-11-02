@@ -1,0 +1,35 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-input-group-18",
+ "description": "Input group with badge and menu",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "@coss/badge",
+  "@coss/button",
+  "@coss/input-group",
+  "@coss/menu"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-64"
+ },
+ "categories": [
+  "badge",
+  "dropdown",
+  "input group",
+  "menu"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-input-group-18.tsx",
+   "type": "registry:block",
+   "local": "p-input-group-18.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-input-group-18.json",
+  "sha256": "0d3219ea893c00d1dbdd0da612fa567d7e94d49d18d9ae4873d118bfe5ed6eba"
+ }
+}

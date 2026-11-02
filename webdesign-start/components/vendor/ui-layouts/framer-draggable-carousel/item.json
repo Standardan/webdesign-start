@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "framer-draggable-carousel",
+ "dependencies": [
+  "motion"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/carousel/framer/framer-draggable-carousel.tsx",
+   "type": "registry:component",
+   "local": "framer-draggable-carousel.tsx"
+  },
+  {
+   "path": "./components/ui/carousel.tsx",
+   "type": "registry:component",
+   "local": "carousel.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/framer-draggable-carousel.json",
+  "sha256": "1746427ab4b6572e2187bffb25754a09f7375c559f60d83ae35c09c6b2bf44ac"
+ }
+}

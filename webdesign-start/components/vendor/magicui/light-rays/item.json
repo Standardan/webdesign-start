@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "light-rays",
+ "title": "Light Rays",
+ "description": "A component with animated light rays which shine down from above.",
+ "dependencies": [
+  "motion"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/magicui/light-rays.tsx",
+   "type": "registry:ui",
+   "local": "light-rays.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://magicui.design/r/light-rays.json",
+  "sha256": "df32c14af7c88e8a598f4381d8e0335932ea3700d29f44f62b483b41ed0ad689"
+ }
+}

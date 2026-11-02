@@ -1,0 +1,35 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-date-picker-8",
+ "description": "Date picker with select-like trigger",
+ "dependencies": [
+  "date-fns",
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "@coss/calendar",
+  "@coss/popover",
+  "@coss/select"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-64"
+ },
+ "categories": [
+  "date picker",
+  "calendar",
+  "popover",
+  "button"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-date-picker-8.tsx",
+   "type": "registry:block",
+   "local": "p-date-picker-8.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-date-picker-8.json",
+  "sha256": "57ca0abadd2351acb2d1813d2092b38322aca791d641ec5056fa81bf56de0820"
+ }
+}

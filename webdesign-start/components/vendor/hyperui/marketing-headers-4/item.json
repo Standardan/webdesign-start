@@ -1,0 +1,20 @@
+{
+ "name": "marketing-headers-4",
+ "type": "html",
+ "files": [
+  {
+   "path": "public/examples/marketing/headers/4-dark.html",
+   "local": "4-dark.html",
+   "sha256": "6568b23e3bda62eaa230b218ba3aa44f4874517501dff5b0809dfe54ca83aff9"
+  },
+  {
+   "path": "public/examples/marketing/headers/4.html",
+   "local": "4.html",
+   "sha256": "01421345cc672b53880ea96fdb4c38c10dc62fb883d1ee2c923432a5b586b538"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/markmead/hyperui/tree/637323c8d3046645ac5f28edc2074d18f22a2b94/public/examples/marketing/headers",
+  "sha256": "52a6c458ff5ada0311c1f6e8210e78cfc46d2b146a2b9d33dab968da9370494d"
+ }
+}

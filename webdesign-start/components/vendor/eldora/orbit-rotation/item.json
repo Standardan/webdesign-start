@@ -1,0 +1,35 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "orbit-rotation",
+ "title": "orbit-rotation",
+ "description": "An orbit rotation component with customizable icons.",
+ "dependencies": [
+  "react",
+  "react-icons"
+ ],
+ "registryDependencies": [
+  "utils"
+ ],
+ "css": {
+  "@keyframes orbit-spin": {
+   "from": {
+    "transform": "rotate(0deg)"
+   },
+   "to": {
+    "transform": "rotate(360deg)"
+   }
+  }
+ },
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/eldoraui/orbit-rotation.tsx",
+   "type": "registry:ui",
+   "local": "orbit-rotation.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.eldoraui.site/r/orbit-rotation.json",
+  "sha256": "f717792b2fd98678e56003879ebacb0437b672512585747a0acd1596d45ab61c"
+ }
+}

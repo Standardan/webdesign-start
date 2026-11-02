@@ -1,0 +1,36 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "hero-share-app",
+ "dependencies": [
+  "motion"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "../../packages/blocks/src/hero-section/hero-share-app.tsx",
+   "type": "registry:block",
+   "local": "hero-share-app.tsx"
+  },
+  {
+   "path": "./components/ui/motion-drawer.tsx",
+   "type": "registry:component",
+   "local": "motion-drawer.tsx"
+  },
+  {
+   "path": "./components/ui/timeline-animation.tsx",
+   "type": "registry:component",
+   "local": "timeline-animation.tsx"
+  },
+  {
+   "path": "./hooks/use-media-query.tsx",
+   "type": "registry:component",
+   "local": "use-media-query.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/hero-share-app.json",
+  "sha256": "2ddffdccada88a7c7b8daa7daa1f765ac12deff319fde5ab86b2bfc16fcbc3f1"
+ }
+}

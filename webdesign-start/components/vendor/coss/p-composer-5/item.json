@@ -1,0 +1,31 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-composer-5",
+ "description": "Composer with a custom suggestion list",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "@coss/button",
+  "@coss/composer"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-xl"
+ },
+ "categories": [
+  "composer",
+  "text editor"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-composer-5.tsx",
+   "type": "registry:block",
+   "local": "p-composer-5.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-composer-5.json",
+  "sha256": "6954de9f435364c039d71b68cb6feb03939991137e3fca8763dbdd6980091f96"
+ }
+}

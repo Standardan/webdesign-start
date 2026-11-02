@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "core-copyright-year",
+ "type": "registry:ui",
+ "title": "Copyright Year",
+ "description": "Cached current year for copyright footers",
+ "files": [
+  {
+   "path": "core/ui/copyright-year.tsx",
+   "type": "registry:ui",
+   "target": "@ui/copyright-year.tsx",
+   "local": "copyright-year.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://tailark.com/r/core-copyright-year.json",
+  "sha256": "0245e3357c41c1b6d190226ce34385925cd45a51e58dcae43d776114af17dea0"
+ }
+}

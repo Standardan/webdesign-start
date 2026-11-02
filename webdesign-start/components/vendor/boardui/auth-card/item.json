@@ -1,0 +1,110 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "auth-card",
+ "type": "registry:block",
+ "title": "Auth Card",
+ "description": "Sign-in and sign-up cards with social providers stacked with labels or inline as icons, plus email fields and a CTA.",
+ "dependencies": [
+  "@remixicon/react@^4.9.0"
+ ],
+ "registryDependencies": [
+  "button",
+  "checkbox",
+  "cx",
+  "direction",
+  "divider",
+  "input",
+  "input-otp",
+  "link-button",
+  "social-button",
+  "template-copy"
+ ],
+ "assets": [
+  {
+   "url": "/carousel/floral.webp",
+   "target": "public/carousel/floral.webp"
+  },
+  {
+   "url": "/carousel/kitchen.webp",
+   "target": "public/carousel/kitchen.webp"
+  },
+  {
+   "url": "/carousel/seafood.webp",
+   "target": "public/carousel/seafood.webp"
+  },
+  {
+   "url": "/carousel/shark-collage.webp",
+   "target": "public/carousel/shark-collage.webp"
+  },
+  {
+   "url": "/carousel/space-squid.webp",
+   "target": "public/carousel/space-squid.webp"
+  },
+  {
+   "url": "/carousel/sunrise.webp",
+   "target": "public/carousel/sunrise.webp"
+  },
+  {
+   "url": "/carousel/vending-machine.webp",
+   "target": "public/carousel/vending-machine.webp"
+  }
+ ],
+ "meta": {
+  "docsUrl": "https://www.boardui.com/components/auth-card",
+  "example": "import { AuthCard } from \"@/components/application/auth/auth-card\";\n\nexport function Example() {\n  return (\n    <AuthCard\n      mode=\"signin\"\n      layout=\"stacked\"\n      providers={[\"google\", \"apple\", \"github\"]}\n      onSubmit={(data) => signIn(\"credentials\", Object.fromEntries(data))}\n      onProvider={(provider) => signIn(provider)}\n    />\n  );\n}",
+  "snippets": [
+   {
+    "label": "layout",
+    "code": "{/* Stacked: full-width buttons with labels, under the form */}\n<AuthCard layout=\"stacked\" providers={[\"google\", \"apple\", \"github\"]} />\n\n{/* Inline: icon-only squares, under the form */}\n<AuthCard\n  layout=\"inline\"\n  providers={[\"google\", \"apple\", \"github\", \"x\", \"figma\", \"slack\"]}\n/>\n\n{/* Grid: icon-only buttons across equal columns */}\n<AuthCard layout=\"grid\" providers={[\"apple\", \"google\", \"figma\"]} />"
+   },
+   {
+    "label": "split",
+    "code": "import { AuthMediaCarousel } from \"@/components/application/auth/auth-media-carousel\";\n\n<AuthCard\n  mode=\"signup\"\n  layout=\"grid\"\n  centered\n  confirmPassword\n  providers={[\"apple\", \"google\", \"figma\"]}\n  footnote=\"By clicking continue, you agree to our Terms of Service and Privacy Policy.\"\n  media={\n    <AuthMediaCarousel\n      slides={[\n        { src: \"/art/one.webp\" },\n        { src: \"/art/two.webp\" },\n        { src: \"/art/three.webp\" },\n        { src: \"/art/four.webp\" },\n      ]}\n    />\n  }\n/>\n\n{/* Any node works — a single image, a video, a gradient */}\n<AuthCard media={<img src=\"/art/one.webp\" alt=\"\" className=\"size-full object-cover\" />} />"
+   },
+   {
+    "label": "logo",
+    "code": "{/* logo takes a node, so it is your mark, not a src the card owns */}\n<AuthCard\n  centered\n  logo={<ProLogoMark scale={40 / 56} animated />}\n  title=\"Sign in to BoardUI Pro\"\n  description=\"Your license unlocks every Pro component and template.\"\n/>\n\n{/* Left-aligned when centered is off */}\n<AuthCard mode=\"signup\" logo={<AppLogo className=\"size-10\" />} />"
+   },
+   {
+    "label": "verify",
+    "code": "<AuthCard\n  mode=\"verify\"\n  email=\"mertcan@boardui.com\"\n  codeLength={6}\n  onComplete={(code) => verifyCode(code)}\n  onResend={() => resend()}\n/>\n\n{/* Four boxes instead of six */}\n<AuthCard mode=\"verify\" email={email} codeLength={4} />"
+   },
+   {
+    "label": "mode",
+    "code": "<AuthCard mode=\"signin\" />   {/* Welcome back, remember me, forgot password */}\n<AuthCard mode=\"signup\" />   {/* Adds a name field and the terms line */}"
+   },
+   {
+    "label": "provider",
+    "code": "{/* Any of the 24 social button brands, in any order */}\n<AuthCard providers={[\"google\", \"microsoft\", \"okta\"]} />\n\n{/* Email only: pass an empty array and the divider disappears with it */}\n<AuthCard providers={[]} />"
+   },
+   {
+    "label": "wiring",
+    "code": "<AuthCard\n  mode=\"signup\"\n  // The form is uncontrolled; you get its FormData on submit.\n  onSubmit={(data) => {\n    const email = data.get(\"email\");\n    const password = data.get(\"password\");\n    // ...hand these to your auth library\n  }}\n  onProvider={(provider) => signIn(provider)}\n  switchHref=\"/sign-in\"\n/>"
+   }
+  ]
+ },
+ "files": [
+  {
+   "path": "components/application/auth/auth-card.tsx",
+   "type": "registry:component",
+   "target": "components/application/auth/auth-card.tsx",
+   "local": "auth-card.tsx"
+  },
+  {
+   "path": "components/application/auth/auth-media-carousel.tsx",
+   "type": "registry:component",
+   "target": "components/application/auth/auth-media-carousel.tsx",
+   "local": "auth-media-carousel.tsx"
+  },
+  {
+   "path": "components/base/social-button/social-providers.ts",
+   "type": "registry:component",
+   "target": "components/base/social-button/social-providers.ts",
+   "local": "social-providers.ts"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.boardui.com/r/auth-card.json",
+  "sha256": "334f65d6dbd7be9ed9275239b58c607e101df586c5b9a0e78d9624bde1c0bc78"
+ }
+}

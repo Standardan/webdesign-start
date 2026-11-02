@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "noise-effect",
+ "dependencies": [],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/noise-effect/section-noise.tsx",
+   "type": "registry:component",
+   "local": "section-noise.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/noise-effect.json",
+  "sha256": "ef9e9f21a1aa8a2df5bb476bf4af96fd962003a1a3a5d025caa8301cd520cc0f"
+ }
+}

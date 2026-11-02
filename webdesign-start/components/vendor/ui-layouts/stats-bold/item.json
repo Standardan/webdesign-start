@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "stats-bold",
+ "dependencies": [
+  "motion"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "../../packages/blocks/src/stats-section/stats-bold.tsx",
+   "type": "registry:block",
+   "local": "stats-bold.tsx"
+  },
+  {
+   "path": "./components/ui/timeline-animation.tsx",
+   "type": "registry:component",
+   "local": "timeline-animation.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/stats-bold.json",
+  "sha256": "6485c22b7c51c113eb209ef738f72c85cc744c36d6b9d0cc56dee0110fbe4020"
+ }
+}

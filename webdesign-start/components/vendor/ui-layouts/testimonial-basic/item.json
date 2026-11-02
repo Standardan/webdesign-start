@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "testimonial-basic",
+ "dependencies": [
+  "motion"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "../../packages/blocks/src/testimonial-section/testimonial-basic.tsx",
+   "type": "registry:block",
+   "local": "testimonial-basic.tsx"
+  },
+  {
+   "path": "./components/ui/timeline-animation.tsx",
+   "type": "registry:component",
+   "local": "timeline-animation.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/testimonial-basic.json",
+  "sha256": "227dd747c215c7ab53fb1bc8056fd4f7128f733515fda3c6d010fa5bf6456099"
+ }
+}

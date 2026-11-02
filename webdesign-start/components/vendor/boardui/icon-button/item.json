@@ -1,0 +1,34 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "icon-button",
+ "type": "registry:ui",
+ "title": "Icon Button",
+ "description": "Square icon-only button in two sizes.",
+ "dependencies": [],
+ "registryDependencies": [
+  "cx",
+  "directional-icon"
+ ],
+ "meta": {
+  "docsUrl": "https://www.boardui.com/components/icon-button",
+  "example": "import { RiEditLine, RiNotificationLine } from \"@remixicon/react\";\nimport { IconButton } from \"@/components/base/buttons/icon-button\";\n\nexport function Example() {\n  return (\n    <div className=\"flex items-center gap-3\">\n      <IconButton icon={RiNotificationLine} aria-label=\"Notifications\" />\n      <IconButton icon={RiEditLine} aria-label=\"Edit\" />\n    </div>\n  );\n}",
+  "snippets": [
+   {
+    "label": "sizes",
+    "code": "<IconButton icon={RiEditLine} size=\"medium\" aria-label=\"Edit\" /> {/* 36px, 20px icon */}\n<IconButton icon={RiEditLine} size=\"small\" aria-label=\"Edit\" />  {/* 32px, 16px icon */}\n\n{/* Disabled */}\n<IconButton icon={RiEditLine} aria-label=\"Edit\" disabled />"
+   }
+  ]
+ },
+ "files": [
+  {
+   "path": "components/base/buttons/icon-button.tsx",
+   "type": "registry:component",
+   "target": "components/base/buttons/icon-button.tsx",
+   "local": "icon-button.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.boardui.com/r/icon-button.json",
+  "sha256": "259c39e6914e3f3bf918ff0d6a76e20eb2cc7f1310a61de05409165718ea1c66"
+ }
+}

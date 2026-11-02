@@ -1,0 +1,28 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "motion"
+ ],
+ "description": "Grid team section block with hover effects",
+ "devDependencies": [],
+ "name": "team-1",
+ "registryDependencies": [
+  "https://smoothui.dev/r/data.json"
+ ],
+ "title": "Team 1",
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/team-1/index.tsx",
+   "type": "registry:block",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/team-1.json",
+  "sha256": "78e156418ba872f7540643ea28e53dccc6fe9421e15348184bb8589bbe9db5f8"
+ }
+}

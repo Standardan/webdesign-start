@@ -1,0 +1,23 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-scroll-area-2",
+ "description": "Horizontal scroll area",
+ "registryDependencies": [
+  "@coss/scroll-area"
+ ],
+ "categories": [
+  "scroll area"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-scroll-area-2.tsx",
+   "type": "registry:block",
+   "local": "p-scroll-area-2.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-scroll-area-2.json",
+  "sha256": "df1a0945c4ffda70c30c9bad9ee8870c0292afebfcffddb853c858b727a55b77"
+ }
+}

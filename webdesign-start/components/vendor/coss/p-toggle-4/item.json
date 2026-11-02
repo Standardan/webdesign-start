@@ -1,0 +1,23 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-toggle-4",
+ "description": "Small toggle",
+ "registryDependencies": [
+  "@coss/toggle"
+ ],
+ "categories": [
+  "toggle"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-toggle-4.tsx",
+   "type": "registry:block",
+   "local": "p-toggle-4.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-toggle-4.json",
+  "sha256": "b4daad19dc7d32613e6a419ab7bd66e4bddf7ce85fa4b5347496598904cf6c16"
+ }
+}

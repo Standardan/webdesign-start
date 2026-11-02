@@ -1,0 +1,25 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "sortable-list",
+ "type": "registry:ui",
+ "description": "Drag-and-drop sortable list component with smooth animations and reordering",
+ "dependencies": [
+  "motion",
+  "react-use-measure",
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "checkbox"
+ ],
+ "files": [
+  {
+   "path": "registry/default/ui/sortable-list.tsx",
+   "type": "registry:ui",
+   "local": "sortable-list.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/sortable-list.json",
+  "sha256": "e4629aa4cf5432f8b46c2cb71a96a7d35394882273954c45aa19d4d6ccc8601f"
+ }
+}

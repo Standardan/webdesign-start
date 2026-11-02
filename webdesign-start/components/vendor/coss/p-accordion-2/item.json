@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-accordion-2",
+ "description": "Accordion with one panel open",
+ "registryDependencies": [
+  "@coss/accordion"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full sm:**:data-[slot=preview]:max-w-[80%]"
+ },
+ "categories": [
+  "accordion"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-accordion-2.tsx",
+   "type": "registry:block",
+   "local": "p-accordion-2.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-accordion-2.json",
+  "sha256": "03382df6b3492eb7bb665620a69ad01de42b47f543984de49a4da4e3fbbdfa1b"
+ }
+}

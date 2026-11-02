@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "liquid-glass-sidebar-menu",
+ "dependencies": [
+  "motion"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/liquid-glass/sidebar-menu.tsx",
+   "type": "registry:component",
+   "local": "sidebar-menu.tsx"
+  },
+  {
+   "path": "./components/ui/liquid-glass.tsx",
+   "type": "registry:component",
+   "local": "liquid-glass.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/liquid-glass-sidebar-menu.json",
+  "sha256": "63f99cbbbc64dd8c0f0ffe6ca78d36165b3dd2067e985e9fede9295c3deee05c"
+ }
+}

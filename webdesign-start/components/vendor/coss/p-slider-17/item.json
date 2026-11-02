@@ -1,0 +1,23 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-slider-17",
+ "description": "Vertical slider",
+ "registryDependencies": [
+  "@coss/slider"
+ ],
+ "categories": [
+  "slider"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-slider-17.tsx",
+   "type": "registry:block",
+   "local": "p-slider-17.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-slider-17.json",
+  "sha256": "6fcd8b2ba1314d28e2aefed09d267b46f04af1e8901d1c052ff45af71cd64fb5"
+ }
+}

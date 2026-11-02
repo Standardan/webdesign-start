@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "calendar",
+ "dependencies": [
+  "@daypicker/react",
+  "lucide-react"
+ ],
+ "registryDependencies": [],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/default/ui/calendar.tsx",
+   "type": "registry:ui",
+   "local": "calendar.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/calendar.json",
+  "sha256": "b8375052e90e1d348a9cc730805f20b98ff6948cc82f918b6e73f81ef1400d0a"
+ }
+}

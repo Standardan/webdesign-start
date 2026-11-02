@@ -1,0 +1,20 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "mock-browser-window",
+ "type": "registry:ui",
+ "description": "A customizable browser window mockup component with support for Chrome, Safari, and generic styles, customizable sidebars, and themes",
+ "registryDependencies": [
+  "texture-overlay"
+ ],
+ "files": [
+  {
+   "path": "registry/default/ui/mock-browser-window.tsx",
+   "type": "registry:ui",
+   "local": "mock-browser-window.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/mock-browser-window.json",
+  "sha256": "d6cdbcb20169158543a95f50802474062c2f982435deab9872f1b732280bdfa3"
+ }
+}

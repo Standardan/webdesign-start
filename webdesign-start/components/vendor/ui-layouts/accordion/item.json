@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "accordion",
+ "dependencies": [],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./components/ui/accordion.tsx",
+   "type": "registry:component",
+   "local": "accordion.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/accordion.json",
+  "sha256": "2c722ea48dc99499d3f9f8bb4a9b182c601fc51f6e226902cfe6d07eab66fb23"
+ }
+}

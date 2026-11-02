@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-group-11",
+ "description": "Group with popup",
+ "registryDependencies": [
+  "@coss/badge",
+  "@coss/button",
+  "@coss/group",
+  "@coss/popover"
+ ],
+ "categories": [
+  "group"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-group-11.tsx",
+   "type": "registry:block",
+   "local": "p-group-11.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-group-11.json",
+  "sha256": "64004ef885db8a4cd549ec368a50ec49289fc997b7ade474d3625d9a4a287c32"
+ }
+}

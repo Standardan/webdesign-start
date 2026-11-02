@@ -1,0 +1,17 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "illustration-fluid-rendering",
+ "type": "registry:ui",
+ "description": "Fluid rendering illustration",
+ "files": [
+  {
+   "path": "registry/default/ui/illustration-fluid-rendering.tsx",
+   "type": "registry:ui",
+   "local": "illustration-fluid-rendering.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/illustration-fluid-rendering.json",
+  "sha256": "16487d6a1866746ad213789bf5420c6487d954fa152b96916043e821fe1c3a53"
+ }
+}

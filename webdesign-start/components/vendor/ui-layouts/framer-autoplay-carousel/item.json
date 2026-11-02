@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "framer-autoplay-carousel",
+ "dependencies": [
+  "motion"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/carousel/framer/framer-autoplay.tsx",
+   "type": "registry:component",
+   "local": "framer-autoplay.tsx"
+  },
+  {
+   "path": "./components/ui/carousel.tsx",
+   "type": "registry:component",
+   "local": "carousel.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/framer-autoplay-carousel.json",
+  "sha256": "f50a2fc9ccf7d2c1c7d32ef557e3949b4c7e2d917823d6b094ef6d204090ecd2"
+ }
+}

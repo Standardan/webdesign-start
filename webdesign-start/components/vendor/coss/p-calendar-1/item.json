@@ -1,0 +1,23 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-calendar-1",
+ "description": "Basic calendar",
+ "registryDependencies": [
+  "@coss/calendar"
+ ],
+ "categories": [
+  "calendar"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-calendar-1.tsx",
+   "type": "registry:block",
+   "local": "p-calendar-1.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-calendar-1.json",
+  "sha256": "c6316656b00aa5aa075234082e04c8743f9f4a69e789d65a0557778da4dd6155"
+ }
+}

@@ -1,0 +1,2 @@
+# Vendored component source must stay byte-identical to upstream (run_check.py compares hashes).
+webdesign-start/components/vendor/** -text

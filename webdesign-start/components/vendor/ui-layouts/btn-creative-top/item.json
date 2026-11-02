@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "btn-creative-top",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/button/btn-creative-top.tsx",
+   "type": "registry:component",
+   "local": "btn-creative-top.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/btn-creative-top.json",
+  "sha256": "9a0aed227afeceaa2d795a31c45e50dfd199d5b3d000ef2716764e7e412b4c0d"
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-drawer-8",
+ "description": "Nested right drawers with inset variant",
+ "registryDependencies": [
+  "@coss/button",
+  "@coss/drawer",
+  "@coss/field",
+  "@coss/input"
+ ],
+ "categories": [
+  "drawer"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-drawer-8.tsx",
+   "type": "registry:block",
+   "local": "p-drawer-8.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-drawer-8.json",
+  "sha256": "c2cddbf846f1589cabc6549d208929b7d40a31656e1138a9b3297f3a16790654"
+ }
+}

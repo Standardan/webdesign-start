@@ -1,0 +1,22 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "loader",
+ "type": "registry:ui",
+ "title": "Loader",
+ "description": "Tailark Base UI Loader component",
+ "registryDependencies": [
+  "@tailark/core-utils"
+ ],
+ "files": [
+  {
+   "path": "ui/loader.tsx",
+   "type": "registry:ui",
+   "target": "@ui/loader.tsx",
+   "local": "loader.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://tailark.com/r/loader.json",
+  "sha256": "224a3e984ab01cd9403be47d651c44287dbe1f0b75184c697cabc8e610597126"
+ }
+}

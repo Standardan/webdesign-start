@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "text-3d-flip",
+ "title": "Text 3D Flip",
+ "description": "A text effect that flips each letter in 3D with a staggered animation on hover.",
+ "dependencies": [
+  "motion"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/magicui/text-3d-flip.tsx",
+   "type": "registry:ui",
+   "local": "text-3d-flip.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://magicui.design/r/text-3d-flip.json",
+  "sha256": "4d4442c56e45c8fc45fb47d7f8bbf045065b10b7a80dbaf4fc1708f9f88ec7b1"
+ }
+}

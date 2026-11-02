@@ -1,0 +1,18 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "grid-pattern",
+ "title": "Grid Pattern",
+ "description": "A background grid pattern made with SVGs, fully customizable using Tailwind CSS.",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/magicui/grid-pattern.tsx",
+   "type": "registry:ui",
+   "local": "grid-pattern.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://magicui.design/r/grid-pattern.json",
+  "sha256": "537129ff91a194954e2ab8e2c98feaaecc0f5e65b80b9ca5f33c59c03c199456"
+ }
+}

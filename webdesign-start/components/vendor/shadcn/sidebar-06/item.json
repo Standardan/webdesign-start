@@ -1,0 +1,44 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "sidebar-06",
+ "description": "A sidebar with submenus as dropdowns.",
+ "registryDependencies": [
+  "sidebar",
+  "breadcrumb",
+  "separator",
+  "card",
+  "dropdown-menu"
+ ],
+ "categories": [
+  "sidebar",
+  "dashboard"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/new-york-v4/blocks/sidebar-06/page.tsx",
+   "type": "registry:page",
+   "target": "app/dashboard/page.tsx",
+   "local": "page.tsx"
+  },
+  {
+   "path": "registry/new-york-v4/blocks/sidebar-06/components/app-sidebar.tsx",
+   "type": "registry:component",
+   "local": "app-sidebar.tsx"
+  },
+  {
+   "path": "registry/new-york-v4/blocks/sidebar-06/components/nav-main.tsx",
+   "type": "registry:component",
+   "local": "nav-main.tsx"
+  },
+  {
+   "path": "registry/new-york-v4/blocks/sidebar-06/components/sidebar-opt-in-form.tsx",
+   "type": "registry:component",
+   "local": "sidebar-opt-in-form.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://ui.shadcn.com/r/styles/new-york-v4/sidebar-06.json",
+  "sha256": "52c5a8308c6ac9d519a2e118fd5f49b859570f631e3ad3126059fb5344c7154d"
+ }
+}

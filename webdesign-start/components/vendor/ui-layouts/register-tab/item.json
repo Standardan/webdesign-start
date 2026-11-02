@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "register-tab",
+ "dependencies": [
+  "motion"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./components/ui/tab.tsx",
+   "type": "registry:component",
+   "local": "tab.tsx"
+  },
+  {
+   "path": "./registry/components/tabs/register-tab.tsx",
+   "type": "registry:component",
+   "local": "register-tab.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/register-tab.json",
+  "sha256": "13528a685c14d2a5b3c859bb69cdf56407b25bbbdd2b7b48f804f6ff3a467231"
+ }
+}

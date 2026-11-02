@@ -1,0 +1,17 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "illustration-cursor",
+ "type": "registry:ui",
+ "description": "Cursor illustration and demo for collaboration UI",
+ "files": [
+  {
+   "path": "registry/default/ui/illustration-cursor.tsx",
+   "type": "registry:ui",
+   "local": "illustration-cursor.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/illustration-cursor.json",
+  "sha256": "b201adce86f1c6504a0af5827e4ca76b49da766132062dc6775cd30c29d49fbf"
+ }
+}

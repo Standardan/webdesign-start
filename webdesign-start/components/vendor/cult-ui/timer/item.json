@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "timer",
+ "type": "registry:ui",
+ "description": "Countdown timer component with customizable duration and visual styles",
+ "dependencies": [
+  "class-variance-authority",
+  "lucide-react"
+ ],
+ "files": [
+  {
+   "path": "registry/default/ui/timer.tsx",
+   "type": "registry:ui",
+   "local": "timer.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/timer.json",
+  "sha256": "4b178acbd1f58c7b87fc4329ba8d80e930248030b71bd76ee6fedd320e539deb"
+ }
+}

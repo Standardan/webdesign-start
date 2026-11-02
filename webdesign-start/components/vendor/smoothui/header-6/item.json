@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "motion"
+ ],
+ "description": "Minimal hero block with clean typography",
+ "devDependencies": [],
+ "name": "header-6",
+ "registryDependencies": [],
+ "title": "Header 6",
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/header-6/index.tsx",
+   "type": "registry:block",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/header-6.json",
+  "sha256": "b7658553ac5d8bd59865093119061869f0430d88126c6379cb5d266fb794be1e"
+ }
+}

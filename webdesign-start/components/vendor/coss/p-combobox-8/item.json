@@ -1,0 +1,27 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-combobox-8",
+ "description": "Combobox with grouped items",
+ "registryDependencies": [
+  "@coss/combobox"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-64"
+ },
+ "categories": [
+  "combobox",
+  "input"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-combobox-8.tsx",
+   "type": "registry:block",
+   "local": "p-combobox-8.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-combobox-8.json",
+  "sha256": "831d56c8f6e51261efaac426212263c87cf64a8aff37da7b51778a35405abcf2"
+ }
+}

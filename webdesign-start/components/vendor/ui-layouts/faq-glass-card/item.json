@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "faq-glass-card",
+ "dependencies": [
+  "motion"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "../../packages/blocks/src/faq-section/faq-glass-card.tsx",
+   "type": "registry:block",
+   "local": "faq-glass-card.tsx"
+  },
+  {
+   "path": "./components/ui/timeline-animation.tsx",
+   "type": "registry:component",
+   "local": "timeline-animation.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/faq-glass-card.json",
+  "sha256": "076b6633b5d45f0253f86869db56d5544147a4004d70eda6f7c87daf77c60f14"
+ }
+}

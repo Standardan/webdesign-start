@@ -1,0 +1,31 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "align-slider",
+ "dependencies": [
+  "embla-carousel",
+  "lucide-react",
+  "embla-carousel-class-names",
+  "embla-carousel-react",
+  "embla-carousel-autoplay",
+  "motion"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/carousel/align-slider.tsx",
+   "type": "registry:component",
+   "local": "align-slider.tsx"
+  },
+  {
+   "path": "./components/ui/carousel.tsx",
+   "type": "registry:component",
+   "local": "carousel.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/align-slider.json",
+  "sha256": "52aea430140b9902a027344929f21bca5b0c9807c015520118e01cbaf30a9949"
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-group-2",
+ "description": "Group with input",
+ "registryDependencies": [
+  "@coss/button",
+  "@coss/group",
+  "@coss/input",
+  "@coss/tooltip",
+  "@coss/use-copy-to-clipboard"
+ ],
+ "categories": [
+  "group",
+  "input"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-group-2.tsx",
+   "type": "registry:block",
+   "local": "p-group-2.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-group-2.json",
+  "sha256": "9c8a4529b348443c56cdde4253d8f9ef93f9cbdbdee180c98cb495051f905a35"
+ }
+}

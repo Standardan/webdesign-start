@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "halo-segmented",
+ "type": "registry:ui",
+ "description": "Segmented control with frosted track, gradient rim, and spring sliding thumb",
+ "dependencies": [
+  "@base-ui/react",
+  "motion"
+ ],
+ "files": [
+  {
+   "path": "registry/default/ui/halo-segmented.tsx",
+   "type": "registry:ui",
+   "local": "halo-segmented.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/halo-segmented.json",
+  "sha256": "e390d4a88eda58c611b54f6e101966aa60c53ca158e6ee0203a4036aa62fee60"
+ }
+}

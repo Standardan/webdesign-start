@@ -1,0 +1,20 @@
+{
+ "name": "ai-diff-review",
+ "type": "registry:component",
+ "dependencies": [
+  "lucide-react",
+  "motion"
+ ],
+ "files": [
+  {
+   "type": "registry:component",
+   "path": "/components/kokonutui/ai-diff-review.tsx",
+   "target": "components/kokonutui/ai-diff-review.tsx",
+   "local": "ai-diff-review.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://kokonutui.com/r/ai-diff-review.json",
+  "sha256": "c0802a8d5678efbce66a04382ab15d366f3a1f017ce5975246ccff0fd2d143d5"
+ }
+}

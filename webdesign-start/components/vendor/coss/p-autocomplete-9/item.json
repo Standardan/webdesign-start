@@ -1,0 +1,27 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-autocomplete-9",
+ "description": "Autocomplete with trigger and clear buttons",
+ "registryDependencies": [
+  "@coss/autocomplete"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-64"
+ },
+ "categories": [
+  "autocomplete",
+  "input"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-autocomplete-9.tsx",
+   "type": "registry:block",
+   "local": "p-autocomplete-9.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-autocomplete-9.json",
+  "sha256": "1e552aa802ee5b375884b8362e24545dc207ffd87ea3f671ec77cf4eea9e25e7"
+ }
+}

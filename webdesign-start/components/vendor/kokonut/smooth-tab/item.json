@@ -1,0 +1,20 @@
+{
+ "name": "smooth-tab",
+ "type": "registry:component",
+ "dependencies": [
+  "motion",
+  "lucide-react"
+ ],
+ "files": [
+  {
+   "type": "registry:component",
+   "path": "/components/kokonutui/smooth-tab.tsx",
+   "target": "components/kokonutui/smooth-tab.tsx",
+   "local": "smooth-tab.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://kokonutui.com/r/smooth-tab.json",
+  "sha256": "8ede4399e3ffc97bb19910bc57c84ce7b8ba0bf5f28e2d465f781fea920df403"
+ }
+}

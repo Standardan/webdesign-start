@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "progress",
+ "dependencies": [
+  "@base-ui/react"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/default/ui/progress.tsx",
+   "type": "registry:ui",
+   "local": "progress.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/progress.json",
+  "sha256": "5271a18e13c1119719167cb73d44e1cac5d9d8700622670bf600b1e8f80a53f4"
+ }
+}

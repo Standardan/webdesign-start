@@ -1,0 +1,23 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-avatar-8",
+ "description": "Avatar with muted status dot",
+ "registryDependencies": [
+  "@coss/avatar"
+ ],
+ "categories": [
+  "avatar"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-avatar-8.tsx",
+   "type": "registry:block",
+   "local": "p-avatar-8.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-avatar-8.json",
+  "sha256": "d68d5b8a9565916bebad2c4cf93b450cfc341df3455350d291e52a5e136def28"
+ }
+}

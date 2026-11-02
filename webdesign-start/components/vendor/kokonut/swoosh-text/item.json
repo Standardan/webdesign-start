@@ -1,0 +1,16 @@
+{
+ "name": "swoosh-text",
+ "type": "registry:component",
+ "files": [
+  {
+   "type": "registry:component",
+   "path": "/components/kokonutui/swoosh-text.tsx",
+   "target": "components/kokonutui/swoosh-text.tsx",
+   "local": "swoosh-text.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://kokonutui.com/r/swoosh-text.json",
+  "sha256": "f4d1b7a0df685aad22abde8f7ac18260f2ea79ac94121fdab46e359483c5043d"
+ }
+}

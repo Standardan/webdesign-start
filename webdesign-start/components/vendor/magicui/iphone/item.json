@@ -1,0 +1,18 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "iphone",
+ "title": "iPhone",
+ "description": "A mockup of the iPhone",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/magicui/iphone.tsx",
+   "type": "registry:ui",
+   "local": "iphone.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://magicui.design/r/iphone.json",
+  "sha256": "d5bb7d701e374fd7a56887c1dca7ec09a96f7f171d050826d7723aaf659cc4ca"
+ }
+}

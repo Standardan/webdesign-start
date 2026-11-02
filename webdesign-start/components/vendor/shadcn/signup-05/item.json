@@ -1,0 +1,35 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "signup-05",
+ "description": "A simple signup form with social providers.",
+ "dependencies": [
+  "cn"
+ ],
+ "registryDependencies": [
+  "button",
+  "input",
+  "label"
+ ],
+ "categories": [
+  "authentication",
+  "signup"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/new-york-v4/blocks/signup-05/page.tsx",
+   "type": "registry:page",
+   "target": "app/signup/page.tsx",
+   "local": "page.tsx"
+  },
+  {
+   "path": "registry/new-york-v4/blocks/signup-05/components/signup-form.tsx",
+   "type": "registry:component",
+   "local": "signup-form.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://ui.shadcn.com/r/styles/new-york-v4/signup-05.json",
+  "sha256": "3218bdae526ce098ecaf9312bf8b75175875267b18b02cfb69fa5ae6a1f62c64"
+ }
+}

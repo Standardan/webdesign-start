@@ -1,0 +1,28 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-combobox-5",
+ "description": "Combobox with label",
+ "registryDependencies": [
+  "@coss/combobox",
+  "@coss/label"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-64"
+ },
+ "categories": [
+  "combobox",
+  "input"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-combobox-5.tsx",
+   "type": "registry:block",
+   "local": "p-combobox-5.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-combobox-5.json",
+  "sha256": "ffd01901e56dec09e8c2f2105d35cfc8b52786c5601c3a9a097a0c0f3febc44a"
+ }
+}

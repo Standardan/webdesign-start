@@ -1,0 +1,20 @@
+{
+ "name": "seat-map",
+ "type": "registry:component",
+ "dependencies": [
+  "lucide-react",
+  "motion"
+ ],
+ "files": [
+  {
+   "type": "registry:component",
+   "path": "/components/kokonutui/seat-map.tsx",
+   "target": "components/kokonutui/seat-map.tsx",
+   "local": "seat-map.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://kokonutui.com/r/seat-map.json",
+  "sha256": "e23e81475459a8babef3ba8b94ba0e4f4de59cea58b5e51e5f1158c4423dab92"
+ }
+}

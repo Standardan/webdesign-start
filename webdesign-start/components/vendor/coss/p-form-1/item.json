@@ -1,0 +1,32 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-form-1",
+ "description": "Input in a form",
+ "registryDependencies": [
+  "@coss/button",
+  "@coss/field",
+  "@coss/form",
+  "@coss/input"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-64"
+ },
+ "categories": [
+  "button",
+  "field",
+  "form",
+  "input"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-form-1.tsx",
+   "type": "registry:block",
+   "local": "p-form-1.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-form-1.json",
+  "sha256": "b47449e7494da882e4516bf97808fc2ed442bf601f63480dff44cb34f65609a7"
+ }
+}

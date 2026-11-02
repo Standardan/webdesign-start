@@ -1,0 +1,22 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "code-comparison",
+ "title": "Code Comparison",
+ "description": "A component which compares two code snippets.",
+ "dependencies": [
+  "shiki",
+  "next-themes"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/magicui/code-comparison.tsx",
+   "type": "registry:ui",
+   "local": "code-comparison.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://magicui.design/r/code-comparison.json",
+  "sha256": "1ffa560714051b094072eb815b679a57349e16d78a71a5cc324321304e37db44"
+ }
+}

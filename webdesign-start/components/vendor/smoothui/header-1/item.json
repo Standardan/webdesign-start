@@ -1,0 +1,37 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "lucide-react",
+  "motion"
+ ],
+ "description": "Modern header block with navigation and mobile menu",
+ "devDependencies": [],
+ "name": "header-1",
+ "registryDependencies": [
+  "https://smoothui.dev/r/smooth-button.json",
+  "https://smoothui.dev/r/shared.json",
+  "https://smoothui.dev/r/tokens.json"
+ ],
+ "title": "Header 1",
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/header-1/index.tsx",
+   "type": "registry:block",
+   "local": "index.tsx"
+  },
+  {
+   "path": "hero-grid.module.css",
+   "target": "components/smoothui/header-1/hero-grid.module.css",
+   "type": "registry:block",
+   "local": "hero-grid.module.css"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/header-1.json",
+  "sha256": "937a671d765fc9c97c47921bc100d7fbed6863adb9bb78706f05f985671ff65d"
+ }
+}

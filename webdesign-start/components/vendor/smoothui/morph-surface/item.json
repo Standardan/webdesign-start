@@ -1,0 +1,36 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "class-variance-authority",
+  "motion"
+ ],
+ "description": "Feedback dock that morphs from a compact pill into a panel and back, with a spring layout transition.",
+ "devDependencies": [],
+ "name": "morph-surface",
+ "registryDependencies": [
+  "https://smoothui.dev/r/smooth-button.json",
+  "https://smoothui.dev/r/siri-orb.json"
+ ],
+ "title": "Morph Surface",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/morph-surface/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  },
+  {
+   "path": "use-click-outside.tsx",
+   "target": "components/smoothui/morph-surface/use-click-outside.tsx",
+   "type": "registry:ui",
+   "local": "use-click-outside.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/morph-surface.json",
+  "sha256": "9f3b354fbb32f3d9cfa46d082794012f6568ad6abf8d954618addcdb967b35b1"
+ }
+}

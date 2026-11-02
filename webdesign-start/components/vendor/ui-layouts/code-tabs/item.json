@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "code-tabs",
+ "dependencies": [],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/code/code-tabs.tsx",
+   "type": "registry:component",
+   "local": "code-tabs.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/code-tabs.json",
+  "sha256": "253361467d6c2bd71618088aa99ddbc28445dc1023cfadad743674619a669705"
+ }
+}

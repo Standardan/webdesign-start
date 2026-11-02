@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-toast-1",
+ "description": "Default stacked toast with title and description",
+ "registryDependencies": [
+  "@coss/button",
+  "@coss/toast"
+ ],
+ "categories": [
+  "toast"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-toast-1.tsx",
+   "type": "registry:block",
+   "local": "p-toast-1.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-toast-1.json",
+  "sha256": "567c701ce015f74125589b45855489952ccbc159c636bd5fcd4068a6c429a822"
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "motion"
+ ],
+ "description": "A SoftBlurIn text animation component for SmoothUI.",
+ "devDependencies": [],
+ "name": "soft-blur-in",
+ "registryDependencies": [],
+ "title": "Soft Blur In",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/soft-blur-in/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/soft-blur-in.json",
+  "sha256": "4b2cc649c7cf49292c7e24509dc77d6f1278364de69aad94e706742827d619cb"
+ }
+}

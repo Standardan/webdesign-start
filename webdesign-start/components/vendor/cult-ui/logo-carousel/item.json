@@ -1,0 +1,20 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "logo-carousel",
+ "type": "registry:ui",
+ "description": "Animated logo carousel with staggered animations and customizable columns",
+ "dependencies": [
+  "motion"
+ ],
+ "files": [
+  {
+   "path": "registry/default/ui/logo-carousel.tsx",
+   "type": "registry:ui",
+   "local": "logo-carousel.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/logo-carousel.json",
+  "sha256": "92c366844796d68c63a5a0549f8673e2f1e7f0911ec7e7f54d234281bafe185e"
+ }
+}

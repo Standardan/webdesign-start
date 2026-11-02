@@ -1,0 +1,23 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-avatar-4",
+ "description": "Avatars with different radii",
+ "registryDependencies": [
+  "@coss/avatar"
+ ],
+ "categories": [
+  "avatar"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-avatar-4.tsx",
+   "type": "registry:block",
+   "local": "p-avatar-4.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-avatar-4.json",
+  "sha256": "5971b0b2715221a4a1f31d67b3de827f141f05e7a531e759c06feb00fe1b0bb9"
+ }
+}

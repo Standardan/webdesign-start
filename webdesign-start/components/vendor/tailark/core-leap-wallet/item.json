@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "core-leap-wallet",
+ "type": "registry:ui",
+ "title": "Leap Wallet logo",
+ "description": "Tailark core leap-wallet svg logo",
+ "files": [
+  {
+   "path": "core/ui/svgs/leap-wallet.tsx",
+   "type": "registry:ui",
+   "target": "@ui/svgs/leap-wallet.tsx",
+   "local": "leap-wallet.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://tailark.com/r/core-leap-wallet.json",
+  "sha256": "842c5d4786698de0a57d2977fa90fc096d20bf169f2cbedef479b92f7e8784aa"
+ }
+}

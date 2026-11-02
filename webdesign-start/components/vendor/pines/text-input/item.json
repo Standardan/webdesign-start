@@ -1,0 +1,15 @@
+{
+ "name": "text-input",
+ "type": "html",
+ "files": [
+  {
+   "path": "elements/text-input.html",
+   "local": "text-input.html",
+   "sha256": "84ca5055bea6e3e26c85d5f59a51970dbf6bcfa4411c082cf88d2d8c92b90992"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/thedevdojo/pines/tree/58ef28be4c4e5793b809625887dc2d0b30d7310e/elements",
+  "sha256": "00f5a9846aba61b5c9e3f556574dc21ca84dcd2426c283cfe5719c2f85210ed3"
+ }
+}

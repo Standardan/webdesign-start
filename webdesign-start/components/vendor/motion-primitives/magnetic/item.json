@@ -1,0 +1,25 @@
+{
+ "name": "magnetic",
+ "type": "registry:ui",
+ "registryDependencies": [],
+ "dependencies": [
+  "motion"
+ ],
+ "devDependencies": [],
+ "tailwind": {},
+ "cssVars": {
+  "light": {},
+  "dark": {}
+ },
+ "files": [
+  {
+   "path": "magnetic.tsx",
+   "type": "registry:ui",
+   "local": "magnetic.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://motion-primitives.com/c/magnetic.json",
+  "sha256": "9705d691c616a4cc26faa77a2c1e771547fc15d2e9827fa2da0fe0512a29ae60"
+ }
+}

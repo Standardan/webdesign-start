@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "warp-background",
+ "title": "Warp Background",
+ "description": "A card with a time warping background effect.",
+ "dependencies": [
+  "motion"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/magicui/warp-background.tsx",
+   "type": "registry:ui",
+   "local": "warp-background.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://magicui.design/r/warp-background.json",
+  "sha256": "4e61ca41eec23d6f129275569a4fb9b175ea66a3f4a9acc3d7033ce0a2ab69ae"
+ }
+}

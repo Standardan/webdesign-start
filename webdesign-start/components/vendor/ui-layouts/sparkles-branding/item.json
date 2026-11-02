@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "sparkles-branding",
+ "dependencies": [],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/external/sparkles-branding.txt",
+   "type": "registry:component",
+   "local": "sparkles-branding.txt"
+  },
+  {
+   "path": "./registry/components/external/sparkles.txt",
+   "type": "registry:component",
+   "local": "sparkles.txt"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/sparkles-branding.json",
+  "sha256": "6ebc7df2310135ee812715d64cbea8b3422fbc7da86a885f41872db4295510e9"
+ }
+}

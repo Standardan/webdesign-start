@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "icon-cloud",
+ "title": "Icon Cloud",
+ "description": "An interactive 3D tag cloud component",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "button"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/magicui/icon-cloud.tsx",
+   "type": "registry:ui",
+   "local": "icon-cloud.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://magicui.design/r/icon-cloud.json",
+  "sha256": "0c4bc1ce3a21814b0b8362b549a63ec55e1f35b82decddce4144bc00b1a011ba"
+ }
+}

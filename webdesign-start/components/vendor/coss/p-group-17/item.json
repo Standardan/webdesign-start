@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-group-17",
+ "description": "Group with input and currency text",
+ "registryDependencies": [
+  "@coss/group",
+  "@coss/input",
+  "@coss/label"
+ ],
+ "categories": [
+  "group",
+  "input"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-group-17.tsx",
+   "type": "registry:block",
+   "local": "p-group-17.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-group-17.json",
+  "sha256": "bbd493b97681025665e5a5188fc3958a1ba20981f2fa41836a4c7ed7afdf2d0d"
+ }
+}

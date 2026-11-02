@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "core-y-combinator",
+ "type": "registry:ui",
+ "title": "Y Combinator logo",
+ "description": "Tailark core y-combinator svg logo",
+ "files": [
+  {
+   "path": "core/ui/svgs/y-combinator.tsx",
+   "type": "registry:ui",
+   "target": "@ui/svgs/y-combinator.tsx",
+   "local": "y-combinator.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://tailark.com/r/core-y-combinator.json",
+  "sha256": "2dd8ee7463b1b3287340fa4963bd16f423a38aced59e57ac0080b9eec0191d73"
+ }
+}

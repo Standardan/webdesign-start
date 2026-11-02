@@ -1,0 +1,22 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "responsive-header",
+ "dependencies": [
+  "motion",
+  "lucide-react"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./components/ui/responsive-header.tsx",
+   "type": "registry:component",
+   "local": "responsive-header.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/responsive-header.json",
+  "sha256": "bd702632ceecccc5e90283016421ce8dc1a9dcf60451ca7782add96e07e0af6a"
+ }
+}

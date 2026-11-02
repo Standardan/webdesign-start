@@ -1,0 +1,23 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "alert-dialog",
+ "dependencies": [
+  "cn",
+  "radix-ui"
+ ],
+ "registryDependencies": [
+  "button"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/new-york-v4/ui/alert-dialog.tsx",
+   "type": "registry:ui",
+   "local": "alert-dialog.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://ui.shadcn.com/r/styles/new-york-v4/alert-dialog.json",
+  "sha256": "03c0d4de131a9b049e9080724666045c8785074af7e07040a0a0f922a810e7c2"
+ }
+}

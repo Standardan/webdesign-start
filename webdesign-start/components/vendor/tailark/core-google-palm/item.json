@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "core-google-palm",
+ "type": "registry:ui",
+ "title": "Google PaLM logo",
+ "description": "Tailark core google-palm svg logo",
+ "files": [
+  {
+   "path": "core/ui/svgs/google-palm.tsx",
+   "type": "registry:ui",
+   "target": "@ui/svgs/google-palm.tsx",
+   "local": "google-palm.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://tailark.com/r/core-google-palm.json",
+  "sha256": "2879751598248de114f1bdba4b3323c04ebe84bc1b73db1b586d1bb60eabbd95"
+ }
+}

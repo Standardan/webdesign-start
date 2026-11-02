@@ -1,0 +1,22 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "scroll-text",
+ "dependencies": [
+  "motion",
+  "@motionone/utils"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./components/ui/scroll-text.tsx",
+   "type": "registry:component",
+   "local": "scroll-text.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/scroll-text.json",
+  "sha256": "f5d48347ef3e2824b0fe0f8e5f3d547f98b588ba49da1b85113342afde2f786d"
+ }
+}

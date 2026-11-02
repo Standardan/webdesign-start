@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "r3f-blob",
+ "dependencies": [
+  "three",
+  "@types/three",
+  "@react-three/fiber",
+  "@react-three/drei"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/external/r3f-blob.txt",
+   "type": "registry:component",
+   "local": "r3f-blob.txt"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/r3f-blob.json",
+  "sha256": "4b9982a43ceb6b47c1ef0364e884450587d2ccc60ebb3417edd0ff6e623b2670"
+ }
+}

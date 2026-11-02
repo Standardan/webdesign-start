@@ -1,0 +1,20 @@
+{
+ "name": "application-checkboxes-2",
+ "type": "html",
+ "files": [
+  {
+   "path": "public/examples/application/checkboxes/2-dark.html",
+   "local": "2-dark.html",
+   "sha256": "a4420b3704dc45c92e822c0aa187ded1f2a41752dcbc8b44f81078b8b7d853f7"
+  },
+  {
+   "path": "public/examples/application/checkboxes/2.html",
+   "local": "2.html",
+   "sha256": "9141ec75546a6351bab41a4b7988e75df33c3432f6b0db9c612bb1c191adfd55"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/markmead/hyperui/tree/637323c8d3046645ac5f28edc2074d18f22a2b94/public/examples/application/checkboxes",
+  "sha256": "a00994486c16f2ca1b0be1b2912ecd084a10f8fc64af256f92b458f72ae26844"
+ }
+}

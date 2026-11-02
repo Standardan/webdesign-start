@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "btn-bg-shine",
+ "dependencies": [],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/button/btn-bg-shine.tsx",
+   "type": "registry:component",
+   "local": "btn-bg-shine.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/btn-bg-shine.json",
+  "sha256": "bfec18377a2f5c0b5f423b917158a267f6b6cbbb8608be4efe43b9ec5549cea1"
+ }
+}

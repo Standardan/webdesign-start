@@ -1,0 +1,56 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "tree-view",
+ "type": "registry:ui",
+ "title": "Tree View",
+ "description": "Nested folders and structured content with expandable branches, selection, guide lines, and keyboard navigation.",
+ "dependencies": [
+  "@remixicon/react@^4.9.0",
+  "motion@^12.42.2",
+  "react-aria-components@^1.17.0"
+ ],
+ "registryDependencies": [
+  "cx",
+  "direction"
+ ],
+ "meta": {
+  "docsUrl": "https://www.boardui.com/components/tree-view",
+  "example": "import { TreeView, TreeViewItem } from \"@/components/base/tree-view/tree-view\";\n\nexport function Example() {\n  return (\n    <TreeView\n      aria-label=\"Project files\"\n      defaultExpandedKeys={[\"src\", \"components\"]}\n      defaultSelectedKeys={[\"components\"]}\n      className=\"max-w-sm\"\n    >\n      <TreeViewItem id=\"src\" label=\"src\">\n        <TreeViewItem id=\"components\" label=\"components\">\n          <TreeViewItem id=\"button\" label=\"button.tsx\" iconClassName=\"text-accent-700\" />\n          <TreeViewItem id=\"button-styles\" label=\"button.module.css\" iconClassName=\"text-chart-5-active\" />\n          <TreeViewItem id=\"input\" label=\"input.tsx\" iconClassName=\"text-accent-700\" />\n        </TreeViewItem>\n        <TreeViewItem id=\"hooks\" label=\"hooks\">\n          <TreeViewItem id=\"use-theme\" label=\"use-theme.ts\" iconClassName=\"text-accent-700\" />\n          <TreeViewItem id=\"use-media-query\" label=\"use-media-query.ts\" iconClassName=\"text-accent-700\" />\n        </TreeViewItem>\n        <TreeViewItem id=\"page\" label=\"page.tsx\" iconClassName=\"text-accent-700\" />\n      </TreeViewItem>\n      <TreeViewItem id=\"public\" label=\"public\">\n        <TreeViewItem id=\"logo\" label=\"logo.svg\" iconClassName=\"text-chart-5-active\" />\n        <TreeViewItem id=\"favicon\" label=\"favicon.ico\" />\n      </TreeViewItem>\n      <TreeViewItem id=\"readme\" label=\"README.md\" iconClassName=\"text-chart-1-active\" />\n      <TreeViewItem id=\"package\" label=\"package.json\" />\n      <TreeViewItem id=\"tsconfig\" label=\"tsconfig.json\" />\n    </TreeView>\n  );\n}",
+  "snippets": [
+   {
+    "label": "controlled",
+    "code": "import { useState } from \"react\";\nimport type { Key, Selection } from \"react-aria-components\";\nimport { TreeView, TreeViewCollection, TreeViewItem } from \"@/components/base/tree-view/tree-view\";\n\ninterface FileNode {\n  id: string;\n  name: string;\n  children?: FileNode[];\n}\n\nconst files: FileNode[] = [\n  { id: \"design\", name: \"Design\", children: [\n    { id: \"logo\", name: \"Logo.svg\" },\n    { id: \"colors\", name: \"Colors.fig\" },\n  ] },\n  { id: \"notes\", name: \"Project notes.md\" },\n];\n\nfunction renderFile(item: FileNode) {\n  return (\n    <TreeViewItem id={item.id} label={item.name}>\n      <TreeViewCollection items={item.children ?? []}>{renderFile}</TreeViewCollection>\n    </TreeViewItem>\n  );\n}\n\nexport function Example() {\n  const [expandedKeys, setExpandedKeys] = useState<Set<Key>>(new Set([\"design\"]));\n  const [selectedKeys, setSelectedKeys] = useState<Selection>(new Set([\"logo\"]));\n\n  return (\n    <TreeView\n      aria-label=\"Workspace files\"\n      items={files}\n      expandedKeys={expandedKeys}\n      onExpandedChange={setExpandedKeys}\n      selectedKeys={selectedKeys}\n      onSelectionChange={setSelectedKeys}\n    >\n      {renderFile}\n    </TreeView>\n  );\n}"
+   },
+   {
+    "label": "multiple",
+    "code": "<TreeView\n  aria-label=\"Documents to share\"\n  selectionMode=\"multiple\"\n  defaultExpandedKeys={[\"documents\"]}\n  defaultSelectedKeys={[\"overview\", \"guidelines\"]}\n>\n  <TreeViewItem id=\"documents\" label=\"Documents\" trailingContent=\"3 files\">\n    <TreeViewItem id=\"overview\" label=\"Overview.md\" />\n    <TreeViewItem id=\"guidelines\" label=\"Guidelines.md\" />\n    <TreeViewItem id=\"changelog\" label=\"Changelog.md\" />\n  </TreeViewItem>\n</TreeView>"
+   },
+   {
+    "label": "states",
+    "code": "import { RiFolder3Line } from \"@remixicon/react\";\n\n<TreeView aria-label=\"Repository files\" size=\"sm\" showGuides={false}>\n  <TreeViewItem id=\"index\" label=\"index.tsx\" />\n  <TreeViewItem id=\"private\" label=\"Private files\" isDisabled trailingContent=\"Restricted\" />\n  <TreeViewItem id=\"archive\" label=\"Archive\" icon={RiFolder3Line} trailingContent=\"Empty\" />\n</TreeView>\n\n<TreeView aria-label=\"Search results\" renderEmptyState={() => \"No matching files.\"}>\n  {[]}\n</TreeView>"
+   },
+   {
+    "label": "rtl",
+    "code": "import { DirectionProvider } from \"@/components/foundations/direction/direction\";\nimport { TreeView, TreeViewItem } from \"@/components/base/tree-view/tree-view\";\n\n<DirectionProvider locale=\"ar\">\n  <TreeView aria-label=\"ملفات المشروع\" defaultExpandedKeys={[\"project\"]}>\n    <TreeViewItem id=\"project\" label=\"المشروع\">\n      <TreeViewItem id=\"design\" label=\"التصميم\">\n        <TreeViewItem id=\"logo\" label=\"الشعار.svg\" />\n      </TreeViewItem>\n      <TreeViewItem id=\"notes\" label=\"الملاحظات.md\" />\n    </TreeViewItem>\n  </TreeView>\n</DirectionProvider>"
+   }
+  ]
+ },
+ "files": [
+  {
+   "path": "components/base/dropdown/menu-styles.ts",
+   "type": "registry:component",
+   "target": "components/base/dropdown/menu-styles.ts",
+   "local": "menu-styles.ts"
+  },
+  {
+   "path": "components/base/tree-view/tree-view.tsx",
+   "type": "registry:component",
+   "target": "components/base/tree-view/tree-view.tsx",
+   "local": "tree-view.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.boardui.com/r/tree-view.json",
+  "sha256": "18d9ede2016eb52387e827e21f04131cec16a7c1566202dbb15191db063b5525"
+ }
+}

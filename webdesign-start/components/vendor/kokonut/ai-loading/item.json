@@ -1,0 +1,20 @@
+{
+ "name": "ai-loading",
+ "type": "registry:component",
+ "dependencies": [
+  "lucide-react",
+  "motion"
+ ],
+ "files": [
+  {
+   "type": "registry:component",
+   "path": "/components/kokonutui/ai-loading.tsx",
+   "target": "components/kokonutui/ai-loading.tsx",
+   "local": "ai-loading.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://kokonutui.com/r/ai-loading.json",
+  "sha256": "ec08e7fc996db96a0f1c4b456a95958dd7bc8cc6d1813c3fc59927c2b326010b"
+ }
+}

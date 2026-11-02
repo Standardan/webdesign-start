@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [],
+ "description": "Inline Alert for SmoothUI — info, success, warning, and destructive banners.",
+ "devDependencies": [],
+ "name": "alert",
+ "registryDependencies": [],
+ "title": "Alert",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/alert/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/alert.json",
+  "sha256": "e23d51efaa49f90e08fd492fc6205fb1a01fd629d465c0ec92dc4634275b48cb"
+ }
+}

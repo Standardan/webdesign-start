@@ -1,0 +1,31 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "autostart-slider",
+ "dependencies": [
+  "embla-carousel",
+  "lucide-react",
+  "embla-carousel-class-names",
+  "embla-carousel-react",
+  "embla-carousel-autoplay",
+  "motion"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/carousel/autostart-slider.tsx",
+   "type": "registry:component",
+   "local": "autostart-slider.tsx"
+  },
+  {
+   "path": "./components/ui/carousel.tsx",
+   "type": "registry:component",
+   "local": "carousel.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/autostart-slider.json",
+  "sha256": "a26808df0ec036914a46047a7ff4e56916dea1024771134e69aacfd74725c8c8"
+ }
+}

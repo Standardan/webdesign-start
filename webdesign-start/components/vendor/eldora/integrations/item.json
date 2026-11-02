@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "integrations",
+ "title": "integrations",
+ "description": "An integrations component.",
+ "dependencies": [
+  "react",
+  "motion",
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "utils"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/eldoraui/integrations.tsx",
+   "type": "registry:ui",
+   "local": "integrations.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.eldoraui.site/r/integrations.json",
+  "sha256": "2bf6764523cc38090b1a12cbda6de9f30ace6ef86956e817168c40bf76f7dccc"
+ }
+}

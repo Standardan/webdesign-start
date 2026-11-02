@@ -1,0 +1,25 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "select",
+ "type": "registry:ui",
+ "title": "Select",
+ "description": "Tailark Base UI Select component",
+ "dependencies": [
+  "@base-ui/react"
+ ],
+ "registryDependencies": [
+  "@tailark/core-utils"
+ ],
+ "files": [
+  {
+   "path": "ui/select.tsx",
+   "type": "registry:ui",
+   "target": "@ui/select.tsx",
+   "local": "select.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://tailark.com/r/select.json",
+  "sha256": "de8e63bff139c5c32e001a2e0e33ad4339c7ea5f315e2cf27d146668a1898a24"
+ }
+}

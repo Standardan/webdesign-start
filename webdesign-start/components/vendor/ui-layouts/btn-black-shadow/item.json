@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "btn-black-shadow",
+ "dependencies": [],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/button/btn-black-shadow.tsx",
+   "type": "registry:component",
+   "local": "btn-black-shadow.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/btn-black-shadow.json",
+  "sha256": "c739c84a2f39d7db033d05c31e19226fe986b70b538599dd923a79be846b5735"
+ }
+}

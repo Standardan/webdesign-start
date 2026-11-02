@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "chart-pie-separator-none",
+ "registryDependencies": [
+  "card",
+  "chart"
+ ],
+ "categories": [
+  "charts",
+  "charts-pie"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/new-york-v4/charts/chart-pie-separator-none.tsx",
+   "type": "registry:block",
+   "local": "chart-pie-separator-none.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://ui.shadcn.com/r/styles/new-york-v4/chart-pie-separator-none.json",
+  "sha256": "8a3d2d12955c72470ca1f160a91008a3494a8300ffdd0f7fc267d506738dd9ee"
+ }
+}

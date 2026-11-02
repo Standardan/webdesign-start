@@ -1,0 +1,28 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "testimonal-03",
+ "description": "A testimonial card grid.",
+ "dependencies": [],
+ "registryDependencies": [],
+ "categories": [
+  "testimonials"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/blocks/testimonal-03/page.tsx",
+   "type": "registry:page",
+   "target": "app/testimonial/page.tsx",
+   "local": "page.tsx"
+  },
+  {
+   "path": "registry/blocks/testimonal-03/components/testimonal-03.tsx",
+   "type": "registry:component",
+   "local": "testimonal-03.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.eldoraui.site/r/testimonal-03.json",
+  "sha256": "f837ba8f538fa52e63f8c1b3791aece9450cb0848c258bb368535c508d56837d"
+ }
+}

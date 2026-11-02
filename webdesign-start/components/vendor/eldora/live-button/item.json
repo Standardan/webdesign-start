@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "live-button",
+ "title": "live-button",
+ "description": "A live button component.",
+ "dependencies": [
+  "react"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/eldoraui/live-button.tsx",
+   "type": "registry:ui",
+   "local": "live-button.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.eldoraui.site/r/live-button.json",
+  "sha256": "45ed92ddd7d6e8aaab0b177656b2649fd39f1c6cd0db98532b9de33be39b5b59"
+ }
+}

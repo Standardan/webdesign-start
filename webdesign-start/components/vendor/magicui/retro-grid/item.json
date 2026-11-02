@@ -1,0 +1,18 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "retro-grid",
+ "title": "Retro Grid",
+ "description": "An animated scrolling retro grid effect",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/magicui/retro-grid.tsx",
+   "type": "registry:ui",
+   "local": "retro-grid.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://magicui.design/r/retro-grid.json",
+  "sha256": "3628e2c600ec28930c21ca8dacff548018289a81bd5f65ab3233602c0fad585a"
+ }
+}

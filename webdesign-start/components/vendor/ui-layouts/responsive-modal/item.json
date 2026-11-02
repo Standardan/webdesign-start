@@ -1,0 +1,22 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "responsive-modal",
+ "dependencies": [
+  "motion",
+  "lucide-react"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./components/ui/responsive-modal.tsx",
+   "type": "registry:component",
+   "local": "responsive-modal.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/responsive-modal.json",
+  "sha256": "9344ade809cdb19bf0cdb30c14c335c07c87feb9eba5dd05862e012a8a7e48d0"
+ }
+}

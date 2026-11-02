@@ -1,0 +1,27 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-drawer-14",
+ "description": "Left drawer with swipe area",
+ "registryDependencies": [
+  "@coss/button",
+  "@coss/drawer"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-md"
+ },
+ "categories": [
+  "drawer"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-drawer-14.tsx",
+   "type": "registry:block",
+   "local": "p-drawer-14.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-drawer-14.json",
+  "sha256": "641a03f0e4d6e97fdc88e7dae5da5f9b7cf518cddb9cf78f51a159b2a83dd698"
+ }
+}

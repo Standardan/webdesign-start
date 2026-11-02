@@ -1,0 +1,25 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-button-18",
+ "description": "Custom loading button with manual Spinner",
+ "registryDependencies": [
+  "@coss/button",
+  "@coss/spinner"
+ ],
+ "categories": [
+  "button",
+  "loading"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-button-18.tsx",
+   "type": "registry:block",
+   "local": "p-button-18.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-button-18.json",
+  "sha256": "dca358b00616fa21e1df8eaec7aac2149db1cbcfdb969fa86ddaafcc826955b7"
+ }
+}

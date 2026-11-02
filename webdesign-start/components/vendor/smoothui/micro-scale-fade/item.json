@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "motion"
+ ],
+ "description": "A MicroScaleFade text animation component for SmoothUI.",
+ "devDependencies": [],
+ "name": "micro-scale-fade",
+ "registryDependencies": [],
+ "title": "Micro Scale Fade",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/micro-scale-fade/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/micro-scale-fade.json",
+  "sha256": "efbbd4acd5ebac427d962f1911b105868613c835753d6fc7fd5679c516f04f42"
+ }
+}

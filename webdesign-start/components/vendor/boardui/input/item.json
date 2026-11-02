@@ -1,0 +1,60 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "input",
+ "type": "registry:ui",
+ "title": "Input",
+ "description": "Text input with label, hint text, error states, and leading icon support.",
+ "dependencies": [
+  "@remixicon/react@^4.9.0",
+  "react-aria-components@^1.17.0"
+ ],
+ "registryDependencies": [
+  "cx"
+ ],
+ "meta": {
+  "docsUrl": "https://www.boardui.com/components/input",
+  "example": "import { Input } from \"@/components/base/input/input\";\nimport { RiUserSmileLine, RiQuestionLine } from \"@remixicon/react\";\n\nexport function Example() {\n  return (\n    <Input\n      label=\"Email\"\n      type=\"email\"\n      isRequired\n      tooltip\n      placeholder=\"Enter your email\"\n      hint=\"This is a hint about this input.\"\n      errorMessage=\"Enter a valid email address.\"\n      leadingIcon={RiUserSmileLine}\n      trailingIcon={RiQuestionLine}\n    />\n  );\n}",
+  "snippets": [
+   {
+    "label": "size",
+    "code": "// medium (default, 36px) and small (32px).\n<Input size=\"medium\" label=\"Email\" placeholder=\"Enter your email\" /* … */ />\n<Input size=\"small\" label=\"Email\" placeholder=\"Enter your email\" /* … */ />"
+   },
+   {
+    "label": "states",
+    "code": "// Hover / focus cross-fade the ring automatically. isDisabled and\n// isInvalid override them and repaint the field, hint and label.\n<Input label=\"Email\" placeholder=\"Enter your email\" /* default */ />\n<Input label=\"Email\" value=\"hello@example.com\" /* filled */ />\n<Input label=\"Email\" placeholder=\"Enter your email\" isDisabled />\n<Input label=\"Email\" value=\"not-a-real-email\" isInvalid />"
+   },
+   {
+    "label": "error message",
+    "code": "// errorMessage replaces the hint while the field is invalid. With isRequired\n// alone, React Aria validates natively on submit: it blocks the form, marks\n// the field invalid and focuses it, without the browser's own bubble.\n<form onSubmit={save}>\n  <Input\n    label=\"Name\"\n    isRequired\n    placeholder=\"Enter your name\"\n    hint=\"Shown on your profile.\"\n    errorMessage=\"Enter your name.\"\n  />\n  <Button type=\"submit\" size=\"small\">Save</Button>\n</form>\n\n// validationBehavior=\"aria\": the form always submits, and the field is\n// invalid only when you say so.\n<Input\n  label=\"Name\"\n  validationBehavior=\"aria\"\n  isInvalid={submitted && !name}\n  value={name}\n  onChange={setName}\n  errorMessage=\"Enter your name.\"\n/>"
+   },
+   {
+    "label": "phone",
+    "code": "import * as Flags from \"country-flag-icons/react/3x2\";\nimport { getCountryDataList } from \"countries-list\";\nimport { Select, SelectItem } from \"@/components/base/select/select\";\n\n// Real ISO countries that ship a flag + a dial code, sorted by name.\nconst COUNTRIES = getCountryDataList()\n  .filter((c) => Flags[c.iso2] && c.phone.length > 0)\n  .map((c) => ({ iso2: c.iso2, name: c.name, dial: c.phone[0] }))\n  .sort((a, b) => a.name.localeCompare(b.name));\n\n// The country-code Select goes in the input's leading addon slot.\n<Input\n  label=\"Phone Number\"\n  placeholder=\"(123) 000-0000\"\n  leadingAddon={<CountryCodeSelect />}\n  trailingIcon={RiQuestionLine}\n/>\n\nfunction CountryCodeSelect() {\n  const [iso2, setIso2] = useState(\"US\");\n  const dial = COUNTRIES.find((c) => c.iso2 === iso2)?.dial;\n  return (\n    <Select\n      aria-label=\"Country code\"\n      selectedKey={iso2}\n      onSelectionChange={(key) => setIso2(String(key))}\n      triggerClassName=\"rounded-lg px-1.5 py-1\"\n      popoverClassName=\"w-[220px]\"\n      renderValue={() => <><Flag iso2={iso2} /> +{dial}</>}\n    >\n      {COUNTRIES.map((c) => (\n        <SelectItem key={c.iso2} id={c.iso2} textValue={c.name}>\n          <Flag iso2={c.iso2} />\n          <span className=\"flex-1 truncate\">{c.name}</span>\n          <span className=\"text-text-tertiary\">+{c.dial}</span>\n        </SelectItem>\n      ))}\n    </Select>\n  );\n}"
+   }
+  ]
+ },
+ "files": [
+  {
+   "path": "components/base/input/hint-text.tsx",
+   "type": "registry:component",
+   "target": "components/base/input/hint-text.tsx",
+   "local": "hint-text.tsx"
+  },
+  {
+   "path": "components/base/input/input.tsx",
+   "type": "registry:component",
+   "target": "components/base/input/input.tsx",
+   "local": "input.tsx"
+  },
+  {
+   "path": "components/base/input/label.tsx",
+   "type": "registry:component",
+   "target": "components/base/input/label.tsx",
+   "local": "label.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.boardui.com/r/input.json",
+  "sha256": "6c5dcf85978dc319551d0efad8d8282d5269f765e01d49c85efef3b3b8d1678a"
+ }
+}

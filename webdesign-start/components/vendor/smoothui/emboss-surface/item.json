@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "motion"
+ ],
+ "description": "An EmbossSurface component for SmoothUI.",
+ "devDependencies": [],
+ "name": "emboss-surface",
+ "registryDependencies": [],
+ "title": "Emboss Surface",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/emboss-surface/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/emboss-surface.json",
+  "sha256": "2daf1744d15f0b0fee1bf5658356760150e91b5ec6d588e35dbf404260c62001"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-badge-3",
+ "description": "Secondary badge",
+ "registryDependencies": [
+  "@coss/badge"
+ ],
+ "categories": [
+  "badge"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-badge-3.tsx",
+   "type": "registry:block",
+   "local": "p-badge-3.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-badge-3.json",
+  "sha256": "ea2e71100abe0e204657df6f8e92618f3dbb5989421872bf8e7daa4e19396bfc"
+ }
+}

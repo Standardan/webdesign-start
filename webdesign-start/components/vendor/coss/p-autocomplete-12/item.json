@@ -1,0 +1,29 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-autocomplete-12",
+ "description": "Autocomplete with async items loading",
+ "registryDependencies": [
+  "@coss/autocomplete",
+  "@coss/spinner"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-64"
+ },
+ "categories": [
+  "autocomplete",
+  "input",
+  "async"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-autocomplete-12.tsx",
+   "type": "registry:block",
+   "local": "p-autocomplete-12.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-autocomplete-12.json",
+  "sha256": "245bed4c67c8dc4429199b98355b0750e5a557026ac3528290e8b854f1eac03b"
+ }
+}

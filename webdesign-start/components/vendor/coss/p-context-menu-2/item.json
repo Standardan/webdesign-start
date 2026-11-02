@@ -1,0 +1,27 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-context-menu-2",
+ "description": "Context menu with link items",
+ "registryDependencies": [
+  "@coss/context-menu"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-sm"
+ },
+ "categories": [
+  "context menu",
+  "menu"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-context-menu-2.tsx",
+   "type": "registry:block",
+   "local": "p-context-menu-2.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-context-menu-2.json",
+  "sha256": "e8ccf7668ac67c35058047607c96d7b9c17e861da2a6989d17d2f783bcc1f29d"
+ }
+}

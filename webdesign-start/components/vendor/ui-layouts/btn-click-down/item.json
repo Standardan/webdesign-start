@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "btn-click-down",
+ "dependencies": [],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/button/btn-click-down.tsx",
+   "type": "registry:component",
+   "local": "btn-click-down.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/btn-click-down.json",
+  "sha256": "5d76db723cf7f07bc6ba9be511f6e3bf009b814d3dab3b1029693514b65a3355"
+ }
+}

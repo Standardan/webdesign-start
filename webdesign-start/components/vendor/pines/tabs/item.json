@@ -1,0 +1,25 @@
+{
+ "name": "tabs",
+ "type": "html",
+ "files": [
+  {
+   "path": "elements/tabs-examples/example-01.html",
+   "local": "tabs-examples__example-01.html",
+   "sha256": "4306e800b279ed7a83aa171e86a458e28c4372e8e0c6d7dfe22a957cc0e93505"
+  },
+  {
+   "path": "elements/tabs.html",
+   "local": "tabs.html",
+   "sha256": "39005803eb7298b919ce5643f8cea44744a09fddc7d4be6ccd82668542edf5b9"
+  },
+  {
+   "path": "elements/tabs.json",
+   "local": "tabs.json",
+   "sha256": "e3b854edd960ec1b63873fb0f1ea5e98a4013131dba4c7fba5d37785a1ceacec"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/thedevdojo/pines/tree/58ef28be4c4e5793b809625887dc2d0b30d7310e/elements/tabs-examples",
+  "sha256": "33ad3c64ec992e7db73c21ab93dd4a3d348065b3298c2c640041d685913373c6"
+ }
+}

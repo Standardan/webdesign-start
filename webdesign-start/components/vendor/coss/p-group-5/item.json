@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-group-5",
+ "description": "Group with disabled button",
+ "registryDependencies": [
+  "@coss/button",
+  "@coss/group",
+  "@coss/menu"
+ ],
+ "categories": [
+  "button",
+  "group"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-group-5.tsx",
+   "type": "registry:block",
+   "local": "p-group-5.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-group-5.json",
+  "sha256": "30c340f99148d19d648bdc49de84c5056aaac034ec8a526a0204cb2e633ef9eb"
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "@base-ui/react",
+  "lucide-react",
+  "motion"
+ ],
+ "description": "Animated Dialog and AlertDialog components for SmoothUI.",
+ "devDependencies": [],
+ "name": "dialog",
+ "registryDependencies": [
+  "https://smoothui.dev/r/lib.json"
+ ],
+ "title": "Dialog",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/dialog/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/dialog.json",
+  "sha256": "0bbe70d4c60c5ffba1a123e853fa10aa1b207f36c5558608c05458c369d9fd75"
+ }
+}

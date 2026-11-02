@@ -1,0 +1,39 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "composer-loader",
+ "type": "registry:block",
+ "title": "Composer Loader",
+ "description": "Loading state that wraps a chat composer — an iridescent light band orbiting the rim with a soft inward bloom, fading in while the agent works.",
+ "dependencies": [],
+ "registryDependencies": [
+  "cx",
+  "globals",
+  "template-copy"
+ ],
+ "meta": {
+  "docsUrl": "https://www.boardui.com/components/composer-loader",
+  "example": "\"use client\";\n\nimport { ComposerLoader } from \"@/components/application/composer-loader/composer-loader\";\n\nexport function Example() {\n  return (\n    <ComposerLoader active>\n      {/* The wrapped composer must not paint its own surface — the light\n          layers between the pill background and the content. */}\n      <Composer className=\"bg-transparent shadow-none\" />\n    </ComposerLoader>\n  );\n}",
+  "snippets": [
+   {
+    "label": "conversation",
+    "code": "const [waiting, setWaiting] = useState(false);\n\nasync function send(message: string) {\n  setWaiting(true);           // light fades in, AgentThinking appears\n  await complete(message);\n  setWaiting(false);          // reply landed — everything fades out\n}\n\n{waiting && <AgentThinking variant=\"infinity\" />}\n<ComposerLoader active={waiting}>\n  <Composer className=\"bg-transparent shadow-none\" />\n</ComposerLoader>"
+   },
+   {
+    "label": "options",
+    "code": "{/* Everything ships tuned; override per surface as needed */}\n<ComposerLoader\n  colors={[\"#5eead4\", \"#46baec\", \"#e633a4\", \"#00faa7\"]}\n  speed={4.5}        // seconds per lap\n  arc={120}          // how much of the rim the band occupies\n  intensity={0.7}\n  bloom={16}         // how far the light bleeds inward, px\n  bloomStrength={0.3}\n  reverse={false}\n  radius={26}        // omit for a full pill\n>\n  ...\n</ComposerLoader>"
+   }
+  ]
+ },
+ "files": [
+  {
+   "path": "components/application/composer-loader/composer-loader.tsx",
+   "type": "registry:component",
+   "target": "components/application/composer-loader/composer-loader.tsx",
+   "local": "composer-loader.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.boardui.com/r/composer-loader.json",
+  "sha256": "304c856a9b3fbeda0a74b55c71d5ff77fc1d47558be4f7c0519ba9babcd46e52"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "core-salesforce",
+ "type": "registry:ui",
+ "title": "Salesforce logo",
+ "description": "Tailark core salesforce svg logo",
+ "files": [
+  {
+   "path": "core/ui/svgs/salesforce.tsx",
+   "type": "registry:ui",
+   "target": "@ui/svgs/salesforce.tsx",
+   "local": "salesforce.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://tailark.com/r/core-salesforce.json",
+  "sha256": "8fc06627e8cf25578a1f7688342a95cf2a5fa9dd1f3e5a08635515630ba20fba"
+ }
+}

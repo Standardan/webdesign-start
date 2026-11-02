@@ -1,0 +1,23 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-scroll-area-5",
+ "description": "Horizontal scroll area with scrollbar gutter",
+ "registryDependencies": [
+  "@coss/scroll-area"
+ ],
+ "categories": [
+  "scroll area"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-scroll-area-5.tsx",
+   "type": "registry:block",
+   "local": "p-scroll-area-5.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-scroll-area-5.json",
+  "sha256": "8079d903fa5331d7f91503da7a579c2f72cec6fad2103bfa36a1ad87503a518f"
+ }
+}

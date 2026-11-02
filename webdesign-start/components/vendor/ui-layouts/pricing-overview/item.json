@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "pricing-overview",
+ "dependencies": [
+  "motion"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "../../packages/blocks/src/pricing-section/pricing-overview.tsx",
+   "type": "registry:block",
+   "local": "pricing-overview.tsx"
+  },
+  {
+   "path": "./components/ui/timeline-animation.tsx",
+   "type": "registry:component",
+   "local": "timeline-animation.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/pricing-overview.json",
+  "sha256": "000bc89e4fea45f7fb4b3368c01d8e8789e6f34df327475078a5180a58882f8e"
+ }
+}

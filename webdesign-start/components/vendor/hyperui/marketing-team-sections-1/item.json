@@ -1,0 +1,20 @@
+{
+ "name": "marketing-team-sections-1",
+ "type": "html",
+ "files": [
+  {
+   "path": "public/examples/marketing/team-sections/1-dark.html",
+   "local": "1-dark.html",
+   "sha256": "e527b83c6ba52ce056a1583a40b10051683dffffad9843d7643b4a9571fca6d6"
+  },
+  {
+   "path": "public/examples/marketing/team-sections/1.html",
+   "local": "1.html",
+   "sha256": "d1a744a7c54bd454922b55d446a1ff9ef5921c5ff673e5002283030fefb6c076"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/markmead/hyperui/tree/637323c8d3046645ac5f28edc2074d18f22a2b94/public/examples/marketing/team-sections",
+  "sha256": "9cb11edcc512774605efe6f95e71075a2a9227d965741fb4b9d2f9357f45de81"
+ }
+}

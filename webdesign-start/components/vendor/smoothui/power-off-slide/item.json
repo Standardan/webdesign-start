@@ -1,0 +1,27 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "motion",
+  "lucide-react"
+ ],
+ "description": "A PowerOffSlide component for SmoothUI.",
+ "devDependencies": [],
+ "name": "power-off-slide",
+ "registryDependencies": [],
+ "title": "Power Off Slide",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/power-off-slide/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/power-off-slide.json",
+  "sha256": "b744b4a9bedec18e16968ad9b2c0934fa7ef58afb823fe3b4ac73a1f18c3debd"
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "name": "liquid-slider",
+ "type": "registry:component",
+ "dependencies": [],
+ "files": [
+  {
+   "type": "registry:component",
+   "path": "/components/kokonutui/liquid-slider.tsx",
+   "target": "components/kokonutui/liquid-slider.tsx",
+   "local": "liquid-slider.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://kokonutui.com/r/liquid-slider.json",
+  "sha256": "c81ba4736b75efe5022b20db812ed5e1578f9409dd3bb75de7ca6c80b923a6cf"
+ }
+}

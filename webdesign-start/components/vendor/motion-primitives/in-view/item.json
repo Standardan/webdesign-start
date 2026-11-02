@@ -1,0 +1,25 @@
+{
+ "name": "in-view",
+ "type": "registry:ui",
+ "registryDependencies": [],
+ "dependencies": [
+  "motion"
+ ],
+ "devDependencies": [],
+ "tailwind": {},
+ "cssVars": {
+  "light": {},
+  "dark": {}
+ },
+ "files": [
+  {
+   "path": "in-view.tsx",
+   "type": "registry:ui",
+   "local": "in-view.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://motion-primitives.com/c/in-view.json",
+  "sha256": "524c6297eba2b97100ca13caa8f5bd2ad27bccadf59d9582cf0e2963c2cd175a"
+ }
+}

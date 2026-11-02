@@ -1,0 +1,39 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-date-picker-3",
+ "description": "Date picker with field and dropdown navigation",
+ "dependencies": [
+  "date-fns",
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "@coss/button",
+  "@coss/calendar",
+  "@coss/combobox",
+  "@coss/field",
+  "@coss/popover"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-64"
+ },
+ "categories": [
+  "date picker",
+  "calendar",
+  "popover",
+  "button",
+  "field",
+  "combobox"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-date-picker-3.tsx",
+   "type": "registry:block",
+   "local": "p-date-picker-3.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-date-picker-3.json",
+  "sha256": "77daecd59cf2f92d8fdea21a1376a9bc252670628dca2d69a65c49e1022c2eea"
+ }
+}

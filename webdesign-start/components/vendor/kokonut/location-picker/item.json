@@ -1,0 +1,20 @@
+{
+ "name": "location-picker",
+ "type": "registry:component",
+ "dependencies": [
+  "lucide-react",
+  "motion"
+ ],
+ "files": [
+  {
+   "type": "registry:component",
+   "path": "/components/kokonutui/location-picker.tsx",
+   "target": "components/kokonutui/location-picker.tsx",
+   "local": "location-picker.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://kokonutui.com/r/location-picker.json",
+  "sha256": "8a99bf1ec45d5174a32db84c61c03af95e714ef13368a0e21a96d787fdcf0187"
+ }
+}

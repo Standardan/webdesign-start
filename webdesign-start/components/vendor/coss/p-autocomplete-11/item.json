@@ -1,0 +1,27 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-autocomplete-11",
+ "description": "Autocomplete with limited number of results",
+ "registryDependencies": [
+  "@coss/autocomplete"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-64"
+ },
+ "categories": [
+  "autocomplete",
+  "input"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-autocomplete-11.tsx",
+   "type": "registry:block",
+   "local": "p-autocomplete-11.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-autocomplete-11.json",
+  "sha256": "8c8e08d02c8283f63f5a65ef8e7d119b8335aadbf7411273dcf74730c57a807f"
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "motion"
+ ],
+ "description": "A SpringScaleIn text animation component for SmoothUI.",
+ "devDependencies": [],
+ "name": "spring-scale-in",
+ "registryDependencies": [],
+ "title": "Spring Scale In",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/spring-scale-in/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/spring-scale-in.json",
+  "sha256": "825c7c008a8fef45ab5befbf182cceea53cad58c689ce6ef6282d9f69050bf7a"
+ }
+}

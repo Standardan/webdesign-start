@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "direction-provider",
+ "dependencies": [
+  "@base-ui/react"
+ ],
+ "type": "registry:lib",
+ "files": [
+  {
+   "path": "registry/default/base-ui/direction-provider.ts",
+   "type": "registry:lib",
+   "local": "direction-provider.ts"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/direction-provider.json",
+  "sha256": "6d9e62a5d6eff5c35c0a5fe6d599d312d5fd23b6325105a19a2a5f2980d3f10f"
+ }
+}

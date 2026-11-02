@@ -1,0 +1,20 @@
+{
+ "name": "popover",
+ "type": "html",
+ "files": [
+  {
+   "path": "elements/popover.html",
+   "local": "popover.html",
+   "sha256": "35530081302ea2cafc1517a8fa48b68417e1d49de0e9f29006a766f354d9437a"
+  },
+  {
+   "path": "elements/popover.json",
+   "local": "popover.json",
+   "sha256": "4afda3b98604086905e3059d7ad860fc8795e4c104b1ce10eb50b9458693a1ab"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/thedevdojo/pines/tree/58ef28be4c4e5793b809625887dc2d0b30d7310e/elements",
+  "sha256": "639a5fc16a95473cebab09582f84f003f99306dd139b5dd3dad863770a6c634a"
+ }
+}

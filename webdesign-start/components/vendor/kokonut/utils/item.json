@@ -1,0 +1,21 @@
+{
+ "name": "utils",
+ "type": "registry:lib",
+ "description": "The cn utility for merging Tailwind CSS classes, built on clsx and tailwind-merge.",
+ "dependencies": [
+  "clsx",
+  "tailwind-merge"
+ ],
+ "files": [
+  {
+   "type": "registry:lib",
+   "path": "/lib/utils.ts",
+   "target": "lib/utils.ts",
+   "local": "utils.ts"
+  }
+ ],
+ "_vendor": {
+  "url": "https://kokonutui.com/r/utils.json",
+  "sha256": "51e32ff4d2e4b41e66f9342f8b7727d909242a4267b734acec94c2c2350e614b"
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-input-group-20",
+ "description": "Input group with search icon",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "@coss/input-group"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-64"
+ },
+ "categories": [
+  "input",
+  "input group",
+  "search"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-input-group-20.tsx",
+   "type": "registry:block",
+   "local": "p-input-group-20.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-input-group-20.json",
+  "sha256": "257365da7527b9a990ebf14d0ab13f13eb6b3d9a047ed98b13d58e9005fcaba2"
+ }
+}

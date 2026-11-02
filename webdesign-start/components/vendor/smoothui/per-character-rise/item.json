@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "motion"
+ ],
+ "description": "A PerCharacterRise text animation component for SmoothUI.",
+ "devDependencies": [],
+ "name": "per-character-rise",
+ "registryDependencies": [],
+ "title": "Per Character Rise",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/per-character-rise/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/per-character-rise.json",
+  "sha256": "fc53848050fcf52f69b981addc695cce67e8b3ebfa9f2a1f7caeeaa8e3587667"
+ }
+}

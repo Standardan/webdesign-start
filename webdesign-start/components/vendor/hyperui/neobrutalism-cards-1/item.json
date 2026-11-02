@@ -1,0 +1,20 @@
+{
+ "name": "neobrutalism-cards-1",
+ "type": "html",
+ "files": [
+  {
+   "path": "public/examples/neobrutalism/cards/1-dark.html",
+   "local": "1-dark.html",
+   "sha256": "03132a705a4ea1bb1bc3629a1934e666c66414d16c831f53075e58f048a583b4"
+  },
+  {
+   "path": "public/examples/neobrutalism/cards/1.html",
+   "local": "1.html",
+   "sha256": "c3d0270cb7e43492dfb7505cd8d25576aae085397dfdeb264d1bd22065fbc1dc"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/markmead/hyperui/tree/637323c8d3046645ac5f28edc2074d18f22a2b94/public/examples/neobrutalism/cards",
+  "sha256": "f0fb6b60315b04dd7f6224afad49b7f240516a20ef87dbc186ad90ffb96144fd"
+ }
+}

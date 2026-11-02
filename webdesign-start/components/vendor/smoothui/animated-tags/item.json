@@ -1,0 +1,27 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "motion",
+  "lucide-react"
+ ],
+ "description": "A AnimatedTags component for SmoothUI.",
+ "devDependencies": [],
+ "name": "animated-tags",
+ "registryDependencies": [],
+ "title": "Animated Tags",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/animated-tags/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/animated-tags.json",
+  "sha256": "f8dff258182469a21070d3de9d753b9595424ad6b6a98c5a9b1029255de72b8d"
+ }
+}

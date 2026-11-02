@@ -1,9 +1,29 @@
 # Changelog
 
-## Unreleased
+## 5.0.0 — 2026-11-01
 
-- Replace the component shortlist with the official BoardUI skill/MCP/registry workflow. Preview/client bundles carry a checked implementation appendix and source/usage/license receipts; actual component use and compile logs are required for BoardUI builds. Prompt-only, audit and small-change routing remains unchanged.
-- Add `component_handoff_version: 1` for newly authored preview/client run records. This added gate is incompatible with older receipts; consumers must adopt it explicitly. Keep the fixed Business Quality Contract and prompt-contract version 2 unchanged. No automatic production-pin update.
+Three previews built from loose spoken requests (a beach coffee bar, mountain cabins, a performance bike shop) passed every receipt and still fell short of the gallery: the installed skill had no component library, the cabin rendered in a system Palatino the owner called ugly, and nothing in preview mode looked at whether the page was as finished as the pages it learned from.
+
+- **Real fonts by default.** Business Quality Contract clause 3 now asks for licensed web fonts embedded in the build (for example `@fontsource`), with a system stack only when the user asks for no font files. This is a deliberate change to the fixed contract bytes; `prompt_contract_version` stays 2, so bundles written with the old clause 3 fail the contract check and need a fresh bundle. `craft.md` §9 drops its menu of system stacks and explains what they render on Windows and Android; the `build-standards.md` token example no longer names a system stack, and first-pass check 1 fails a page that runs on system fonts unless the user asked for that.
+- **Reference parity in preview mode.** After the six objective checks, the preview is compared once with the gallery pages the run studied, at the same size, on six fixed axes: finished at load, crafted detail, type, below the fold, depth and content. Gaps are fixed in the same build within the same direction, two attempts each, or the run ends unresolved. `objective_check.parity` holds the receipts (reference screenshots that must be this run's gallery picks, a verdict and observation per axis, a fix and result per gap); finding code `PARITY`. This replaces "no benchmark comparison" for previews; past-work comparison, ledgers, rankings and second directions remain client-site only or excluded.
+- **Unknowns are designed, not left as holes.** The direction now decides how each section looks finished while most facts are unknown: labelled sample content in its real shape, research-backed general content, and unknown contact facts folded into one compact line instead of sections of bracketed fields.
+- Calibration note: the client-site `layout_audit.js` was tried as the preview fix and rejected after it reported more "AI tells" on the gallery's own coffee page than on any of the three previews; a screen-coverage metric was also tried and did not separate the gallery from the previews.
+
+### Also in 5.0.0 (component library)
+
+- **Vendored component library.** `webdesign-start/components/` now holds about 2,300 components from 14 MIT libraries (React + Tailwind: shadcn/ui, BoardUI free, coss ui, Magic UI, Motion Primitives, Cult UI, Kokonut UI, Eldora UI, SmoothUI, Tailark, Kibo UI, UI Layouts; HTML: HyperUI, Pines), with licences, upstream commits and per-item digests, sorted into 18 categories of our own. `CATALOG.md` indexes one file per category. BoardUI is one library among them instead of the only source, because its catalog covers dashboards and agent interfaces but not most small-business surfaces.
+- **Sites are built from the library.** Two unprompted salon test builds read the catalog and still hand-built every surface. Each excuse traced to the skill: the stack was fixed as hand-written HTML before looking, HTML snippets had no Tailwind in a single file, the direction was written custom first, and a line exempted hero mechanisms. Fixes:
+  - **Site starter:** `components/starter/` (Vite + React + Tailwind v4, compiled to one self-contained `index.html`) is the default single-file build. `components scaffold` creates it, and `components add` installs items with rewritten imports, merged CSS and npm dependencies.
+  - **Choose components in the direction:** they are picked while writing the direction, and the paragraph names each chosen catalog id.
+  - **Native needs an objective `reason_code`:** `no-match`, `honesty`, `accessibility` or `licence`.
+  - **React items must be considered,** and every page needs a depth-layer item unless the user's request for a plain page is quoted.
+  - **The build must prove use:** site files import each item, tokens were replaced, and `site/dist/index.html` is self-contained.
+
+  Verified with a real build: 13 components from 10 libraries compile into one 1 MB file that renders and works with no network requests. All 1,987 React items install offline; the 42 whose upstream never published imported files are flagged and hidden.
+- **Components are looked up, not just permitted.** The `components` step lists the page's surfaces, the catalog items considered for each, and a choice per surface; going native needs its own reason per surface, and copied or empty reasons fail. Library sources must be byte-identical to the vendored files. Integrated files must differ from the upstream copies (no demo styling); React items need a compile receipt. New `run_check.py components find|add|appendix` commands copy items and their requirements with receipts and write the hash-bound appendix.
+- `component_handoff_version: 2` for new preview/client run records; version 1 receipts (BoardUI-only) are refreshed with real evidence, never migrated. The fixed Business Quality Contract and prompt-contract version 2 are unchanged.
+- Maintainer tool `tools/vendor_components.py` (`fetch` refreshes from upstream registries and repositories, `index` recategorizes offline).
+- Tests write fixtures in binary-exact UTF-8, so the run-check suites pass on Windows (they failed on CRLF and cp1252 before).
 - Permit multi-file React/Tailwind source and compiled static delivery without discarding the existing native/static path. No Pro activation, dependency-policy relaxation, merge or deployment is implied.
 
 ## 4.0.0 — 2026-10-26

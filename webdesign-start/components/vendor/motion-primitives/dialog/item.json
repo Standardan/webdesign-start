@@ -1,0 +1,30 @@
+{
+ "name": "dialog",
+ "type": "registry:ui",
+ "registryDependencies": [],
+ "dependencies": [
+  "motion"
+ ],
+ "devDependencies": [],
+ "tailwind": {},
+ "cssVars": {
+  "light": {},
+  "dark": {}
+ },
+ "files": [
+  {
+   "path": "dialog.tsx",
+   "type": "registry:ui",
+   "local": "dialog.tsx"
+  },
+  {
+   "path": "hooks/usePreventScroll.tsx",
+   "type": "registry:hook",
+   "local": "usePreventScroll.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://motion-primitives.com/c/dialog.json",
+  "sha256": "d0545992a54ef840b655793f0362c629b5f663ffa47d1b40c948558cef557782"
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "name": "application-steps-1",
+ "type": "html",
+ "files": [
+  {
+   "path": "public/examples/application/steps/1-dark.html",
+   "local": "1-dark.html",
+   "sha256": "071cdec49d792f7395280b890e63520dbf4453f4c0477eb44df6ac44f38c1cde"
+  },
+  {
+   "path": "public/examples/application/steps/1.html",
+   "local": "1.html",
+   "sha256": "66dcc58ad11b6ebb3ce27fd860d1ca5859280972f5eba7d70d51f459b82a9bf7"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/markmead/hyperui/tree/637323c8d3046645ac5f28edc2074d18f22a2b94/public/examples/application/steps",
+  "sha256": "0e0b08d2f15f9e4b8532d7d47c3b0140d5494938fbf05c1f9dccd9f8304229e8"
+ }
+}

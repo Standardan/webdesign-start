@@ -1,0 +1,34 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "breadcrumb",
+ "type": "registry:ui",
+ "title": "Breadcrumb",
+ "description": "Icon-capable breadcrumb trail.",
+ "dependencies": [],
+ "registryDependencies": [
+  "chevrons",
+  "cx"
+ ],
+ "meta": {
+  "docsUrl": "https://www.boardui.com/components/breadcrumb",
+  "example": "import { RiHomeLine } from \"@remixicon/react\";\nimport { Breadcrumb, BreadcrumbItem } from \"@/components/base/breadcrumb/breadcrumb\";\n\nexport function Example() {\n  return (\n    <Breadcrumb aria-label=\"Pages\">\n      <BreadcrumbItem href=\"/dashboard\">Dashboard</BreadcrumbItem>\n      <BreadcrumbItem href=\"/projects\">Projects</BreadcrumbItem>\n      <BreadcrumbItem current icon={RiHomeLine}>\n        BoardUI\n      </BreadcrumbItem>\n    </Breadcrumb>\n  );\n}",
+  "snippets": [
+   {
+    "label": "avatar",
+    "code": "{/* Items take arbitrary leading content - avatars, icons, dots */}\n<Breadcrumb aria-label=\"Team\">\n  <BreadcrumbItem href=\"#\">\n    <Avatar size=\"xs\" color=\"blue\" initials=\"B\" />\n    Board team\n  </BreadcrumbItem>\n  <BreadcrumbItem current icon={RiHomeLine}>Home</BreadcrumbItem>\n</Breadcrumb>"
+   }
+  ]
+ },
+ "files": [
+  {
+   "path": "components/base/breadcrumb/breadcrumb.tsx",
+   "type": "registry:component",
+   "target": "components/base/breadcrumb/breadcrumb.tsx",
+   "local": "breadcrumb.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.boardui.com/r/breadcrumb.json",
+  "sha256": "15ec77574bb50fd5e37bf6d157905ffe7eb03226585cc77983c0beea92abd811"
+ }
+}

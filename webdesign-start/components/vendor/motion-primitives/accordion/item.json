@@ -1,0 +1,25 @@
+{
+ "name": "accordion",
+ "type": "registry:ui",
+ "registryDependencies": [],
+ "dependencies": [
+  "motion"
+ ],
+ "devDependencies": [],
+ "tailwind": {},
+ "cssVars": {
+  "light": {},
+  "dark": {}
+ },
+ "files": [
+  {
+   "path": "accordion.tsx",
+   "type": "registry:ui",
+   "local": "accordion.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://motion-primitives.com/c/accordion.json",
+  "sha256": "ef880c4eefb2081de63b68ead7c339c3551af3376e6743fd6e4188dea49716eb"
+ }
+}

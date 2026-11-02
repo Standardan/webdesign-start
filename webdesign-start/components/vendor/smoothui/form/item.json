@@ -1,0 +1,29 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "lucide-react",
+  "motion"
+ ],
+ "description": "A lightweight, composable Form component with animated error messages and full accessibility support.",
+ "devDependencies": [],
+ "name": "form",
+ "registryDependencies": [
+  "https://smoothui.dev/r/lib.json"
+ ],
+ "title": "Form",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/form/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/form.json",
+  "sha256": "fa3e7bbd45ddff0be75533dcc353becdd14547a2c3052b907dd68921f434c311"
+ }
+}

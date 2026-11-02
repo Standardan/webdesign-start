@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-select-5",
+ "description": "Select without item alignment",
+ "registryDependencies": [
+  "@coss/select"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-64"
+ },
+ "categories": [
+  "select"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-select-5.tsx",
+   "type": "registry:block",
+   "local": "p-select-5.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-select-5.json",
+  "sha256": "d3b79a3faff1d8d009f91147443065008d1785f6cbd6182e60293758aba9a0dd"
+ }
+}

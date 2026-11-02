@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "btn-hover-left-flip",
+ "dependencies": [],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/button/btn-hover-left-flip.tsx",
+   "type": "registry:component",
+   "local": "btn-hover-left-flip.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/btn-hover-left-flip.json",
+  "sha256": "6bd822e965120a533f12050a95b9da932ee1d0ffccc79b64e07753390078ead5"
+ }
+}

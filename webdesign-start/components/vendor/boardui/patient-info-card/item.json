@@ -1,0 +1,31 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "patient-info-card",
+ "type": "registry:block",
+ "title": "Patient Info Card",
+ "description": "Profile card with avatar and label/value detail rows.",
+ "dependencies": [
+  "@remixicon/react@^4.9.0"
+ ],
+ "registryDependencies": [
+  "avatar",
+  "button",
+  "cx",
+  "template-copy"
+ ],
+ "meta": {
+  "docsUrl": "https://www.boardui.com/components/medical-profile"
+ },
+ "files": [
+  {
+   "path": "components/application/medical/patient-info-card.tsx",
+   "type": "registry:component",
+   "target": "components/application/medical/patient-info-card.tsx",
+   "local": "patient-info-card.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.boardui.com/r/patient-info-card.json",
+  "sha256": "611841d02acac35ca8cc404f2f8d242290c748f33193bb419bc588befe35bab1"
+ }
+}

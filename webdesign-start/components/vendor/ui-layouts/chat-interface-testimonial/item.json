@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "chat-interface-testimonial",
+ "dependencies": [
+  "motion"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "../../packages/blocks/src/testimonial-section/chat-interface.tsx",
+   "type": "registry:block",
+   "local": "chat-interface.tsx"
+  },
+  {
+   "path": "./components/ui/timeline-animation.tsx",
+   "type": "registry:component",
+   "local": "timeline-animation.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/chat-interface-testimonial.json",
+  "sha256": "a1ad6061ed85259c534e9f03701314916a327f356ecfdb51c482da65d020d455"
+ }
+}

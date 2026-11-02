@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "halo-badge",
+ "type": "registry:ui",
+ "description": "Badge with optional layout animation, live status dot, and gradient rim aligned with Halo Button / Card",
+ "dependencies": [
+  "class-variance-authority",
+  "motion"
+ ],
+ "registryDependencies": [
+  "badge"
+ ],
+ "files": [
+  {
+   "path": "registry/default/ui/halo-badge.tsx",
+   "type": "registry:ui",
+   "local": "halo-badge.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/halo-badge.json",
+  "sha256": "4d2d8b659bdf620d13dd2ada16f4a8dae25cbff2b80bf6ce1e186cba1354849b"
+ }
+}

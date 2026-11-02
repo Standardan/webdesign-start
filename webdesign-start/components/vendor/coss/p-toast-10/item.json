@@ -1,0 +1,25 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-toast-10",
+ "description": "Deduplicated success toast",
+ "registryDependencies": [
+  "@coss/button",
+  "@coss/toast"
+ ],
+ "categories": [
+  "toast",
+  "button"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-toast-10.tsx",
+   "type": "registry:block",
+   "local": "p-toast-10.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-toast-10.json",
+  "sha256": "e51e36690990daefe998f5b857bda168ee0fbfbdb819eaf17cfa16146f0ea343"
+ }
+}

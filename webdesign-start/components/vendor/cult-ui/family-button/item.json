@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "family-button",
+ "type": "registry:ui",
+ "description": "Button component with family-style design and interactive hover effects",
+ "dependencies": [
+  "lucide-react",
+  "motion"
+ ],
+ "files": [
+  {
+   "path": "registry/default/ui/family-button.tsx",
+   "type": "registry:ui",
+   "local": "family-button.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/family-button.json",
+  "sha256": "31c7586ddae16c52d58925545f2a7bab491b3a42e23dcf0e2da0fbd4ca52533e"
+ }
+}

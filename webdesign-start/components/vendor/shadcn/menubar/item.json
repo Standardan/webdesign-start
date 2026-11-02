@@ -1,0 +1,20 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "menubar",
+ "dependencies": [
+  "cn",
+  "radix-ui"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/new-york-v4/ui/menubar.tsx",
+   "type": "registry:ui",
+   "local": "menubar.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://ui.shadcn.com/r/styles/new-york-v4/menubar.json",
+  "sha256": "a2e17191b5c4fda9e05ca144845ccb687bd8b23665e27032d95f1d20635bc48f"
+ }
+}

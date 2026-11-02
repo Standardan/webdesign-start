@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "timeline-animation-default",
+ "dependencies": [
+  "motion"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/timeline-animation/index.tsx",
+   "type": "registry:component",
+   "local": "index.tsx"
+  },
+  {
+   "path": "./components/ui/timeline-animation.tsx",
+   "type": "registry:component",
+   "local": "timeline-animation.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/timeline-animation-default.json",
+  "sha256": "96dbc7cee97a163efb5c3e393065a7417437316c0d8628a5f07528d8cb45d636"
+ }
+}

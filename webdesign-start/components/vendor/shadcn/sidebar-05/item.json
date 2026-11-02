@@ -1,0 +1,39 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "sidebar-05",
+ "description": "A sidebar with collapsible submenus.",
+ "registryDependencies": [
+  "sidebar",
+  "breadcrumb",
+  "separator",
+  "label",
+  "collapsible"
+ ],
+ "categories": [
+  "sidebar",
+  "dashboard"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/new-york-v4/blocks/sidebar-05/page.tsx",
+   "type": "registry:page",
+   "target": "app/dashboard/page.tsx",
+   "local": "page.tsx"
+  },
+  {
+   "path": "registry/new-york-v4/blocks/sidebar-05/components/app-sidebar.tsx",
+   "type": "registry:component",
+   "local": "app-sidebar.tsx"
+  },
+  {
+   "path": "registry/new-york-v4/blocks/sidebar-05/components/search-form.tsx",
+   "type": "registry:component",
+   "local": "search-form.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://ui.shadcn.com/r/styles/new-york-v4/sidebar-05.json",
+  "sha256": "9019aac1370e767d5c7f7690b7bcc7f39c74b6e7f45f4f558c067aa6e5bc1f53"
+ }
+}

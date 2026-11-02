@@ -1,0 +1,27 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-group-22",
+ "description": "Group with two number inputs for range",
+ "registryDependencies": [
+  "@coss/group",
+  "@coss/label",
+  "@coss/number-field"
+ ],
+ "categories": [
+  "group",
+  "label",
+  "number field"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-group-22.tsx",
+   "type": "registry:block",
+   "local": "p-group-22.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-group-22.json",
+  "sha256": "58113fee26ce3bcdde7a9141443fae6eee2f0122932ae8bd4b2b0dd02d950471"
+ }
+}

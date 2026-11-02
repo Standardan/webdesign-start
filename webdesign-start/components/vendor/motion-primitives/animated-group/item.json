@@ -1,0 +1,25 @@
+{
+ "name": "animated-group",
+ "type": "registry:ui",
+ "registryDependencies": [],
+ "dependencies": [
+  "motion"
+ ],
+ "devDependencies": [],
+ "tailwind": {},
+ "cssVars": {
+  "light": {},
+  "dark": {}
+ },
+ "files": [
+  {
+   "path": "animated-group.tsx",
+   "type": "registry:ui",
+   "local": "animated-group.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://motion-primitives.com/c/animated-group.json",
+  "sha256": "5179e4be7b70ce05dc87b2982a42d7f85c6ba09ec9f90d5f6057b151efc005bb"
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "name": "signature-pad",
+ "type": "registry:component",
+ "dependencies": [],
+ "files": [
+  {
+   "type": "registry:component",
+   "path": "/components/kokonutui/signature-pad.tsx",
+   "target": "components/kokonutui/signature-pad.tsx",
+   "local": "signature-pad.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://kokonutui.com/r/signature-pad.json",
+  "sha256": "9db3a7bbb431f07228dad229b81246ad81f3e371e3944a752194acc0efce9ab3"
+ }
+}

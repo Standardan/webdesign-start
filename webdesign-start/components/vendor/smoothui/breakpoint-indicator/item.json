@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "motion"
+ ],
+ "description": "A BreakpointIndicator component for SmoothUI.",
+ "devDependencies": [],
+ "name": "breakpoint-indicator",
+ "registryDependencies": [],
+ "title": "Breakpoint Indicator",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/breakpoint-indicator/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/breakpoint-indicator.json",
+  "sha256": "501428434a12ba3c30f4a24d9d40072a64db3641857bcbe3118a626dd153202d"
+ }
+}

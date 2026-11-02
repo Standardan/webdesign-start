@@ -1,0 +1,20 @@
+{
+ "name": "application-charts-7",
+ "type": "html",
+ "files": [
+  {
+   "path": "public/examples/application/charts/7-dark.html",
+   "local": "7-dark.html",
+   "sha256": "a8baa0faf79dfa0ec186ce9680fffa7a330f08f87714e308f911a34ee2eba607"
+  },
+  {
+   "path": "public/examples/application/charts/7.html",
+   "local": "7.html",
+   "sha256": "7ca0b39b64b0b99e4b28fe3628a187799987dedd9d8c2286e11d0d1f5ccfbb38"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/markmead/hyperui/tree/637323c8d3046645ac5f28edc2074d18f22a2b94/public/examples/application/charts",
+  "sha256": "ec6722e4d967184d435131208e199f79b60db6c47b3598ecc606c1c6a9ff638e"
+ }
+}

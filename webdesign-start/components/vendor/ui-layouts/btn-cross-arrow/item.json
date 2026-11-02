@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "btn-cross-arrow",
+ "dependencies": [],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/button/btn-cross-arrow.tsx",
+   "type": "registry:component",
+   "local": "btn-cross-arrow.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/btn-cross-arrow.json",
+  "sha256": "e07a19c522a10936ba20da43efa638bacde50e9b7ddd85fd1e16beb4b5f9092d"
+ }
+}

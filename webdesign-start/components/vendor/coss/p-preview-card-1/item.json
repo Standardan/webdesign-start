@@ -1,0 +1,27 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-preview-card-1",
+ "description": "Preview card with popup",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "@coss/button",
+  "@coss/preview-card"
+ ],
+ "categories": [
+  "preview card"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-preview-card-1.tsx",
+   "type": "registry:block",
+   "local": "p-preview-card-1.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-preview-card-1.json",
+  "sha256": "4757d4e503e3954099505d6ea2a897401e702dba040e534fe74c3261aaeaade3"
+ }
+}

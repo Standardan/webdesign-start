@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "animated-beam-multiple-output",
+ "dependencies": [],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/animated-beam/multiple-output.tsx",
+   "type": "registry:component",
+   "local": "multiple-output.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/animated-beam-multiple-output.json",
+  "sha256": "66f3a9a6ff5750ed0ccd16714f55710458a8c36c3327ecec5f88dd09dcfb00b4"
+ }
+}

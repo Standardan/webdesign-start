@@ -1,0 +1,36 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "features-01",
+ "description": "Features section with accordion and image carousel.",
+ "dependencies": [
+  "motion/react",
+  "@radix-ui/react-accordion",
+  "lucide-react"
+ ],
+ "categories": [
+  "features"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/blocks/features-01/page.tsx",
+   "type": "registry:page",
+   "target": "app/features/page.tsx",
+   "local": "page.tsx"
+  },
+  {
+   "path": "registry/blocks/features-01/components/features.tsx",
+   "type": "registry:component",
+   "local": "features.tsx"
+  },
+  {
+   "path": "registry/blocks/features-01/components/section.tsx",
+   "type": "registry:component",
+   "local": "section.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.eldoraui.site/r/features-01.json",
+  "sha256": "5d7b46327319a52472221f9168839a1e6d2b4b49bdefdad9547dd7decaaf8c58"
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "morph-surface",
+ "type": "registry:ui",
+ "description": "A morphing surface component with smooth animations, customizable dimensions, and configurable content",
+ "dependencies": [
+  "motion"
+ ],
+ "files": [
+  {
+   "path": "registry/default/ui/morph-surface.tsx",
+   "type": "registry:ui",
+   "local": "morph-surface.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/morph-surface.json",
+  "sha256": "3c23259be5850a943c032080bd1d1a0e7fc065f1169919a681598416596bd242"
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "name": "card-flip",
+ "type": "registry:component",
+ "files": [
+  {
+   "type": "registry:component",
+   "path": "/components/kokonutui/card-flip.tsx",
+   "target": "components/kokonutui/card-flip.tsx",
+   "local": "card-flip.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://kokonutui.com/r/card-flip.json",
+  "sha256": "9f115d8f29746856885f7a68276949babd28f422a4b368be12da00b9f2619420"
+ }
+}

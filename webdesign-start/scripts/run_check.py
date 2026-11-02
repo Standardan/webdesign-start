@@ -8,11 +8,18 @@ steps are remembered. Standard library only.
   python run_check.py check --project DIR           check every step; exit 0 only when nothing is open
   python run_check.py check --project DIR --through contract
                                                     check the steps up to and including one step (pre-build gate)
+  python run_check.py components find WORDS [--category C] [--stack html|react]
+                                                    search the vendored component catalog (components/)
+  python run_check.py components add ID... --project DIR
+                                                    copy catalog items and what they require into .webdesign-start/upstream
+                                                    and record their source receipts
+  python run_check.py components appendix --project DIR
+                                                    write the implementation block of components.md and its sha256
 
 Routes: preview, client, small-change, audit, prompt-only.
 
 Finding codes: JSON STATUS OPEN NOTE SKIP EVIDENCE UPDATE FACTS GALLERY PARAGRAPH CONTRACT BUILD
-CHECKS SHOT APPROVAL AUDITS RUBRIC DEFECT FINAL RESEARCH SYNTHESIS CRITIQUE CONTRACT_VERSION. A clean result means every receipt exists and
+CHECKS SHOT APPROVAL AUDITS RUBRIC DEFECT FINAL RESEARCH SYNTHESIS CRITIQUE CONTRACT_VERSION COMPONENTS PARITY. A clean result means every receipt exists and
 agrees with the rules; it does not judge taste.
 """
 from __future__ import annotations
@@ -25,6 +32,8 @@ import re
 import struct
 import sys
 from urllib.parse import unquote, urlsplit
+
+import component_install
 from pathlib import Path
 
 SKILL_DIR = Path(__file__).resolve().parent.parent
@@ -51,13 +60,13 @@ STEP_HELP = {
     "critique": "save critique.json: final prompt/synthesis hashes and one bounded evidence-backed critique; non-pass stays open",
     "gallery": "2-3 'picks'; save each fetched prompt text to a file and give its 'path'",
     "paragraph": "write the paragraph to 'path' (default .webdesign-start/paragraph.md)",
-    "components": "record BoardUI source receipts or a reasoned native choice; hash the implementation appendix included in the bundle",
+    "components": "pick library items while writing the paragraph (it names them); 'components scaffold', 'components add' each, then 'components appendix'",
     "contract": "write the builder bundle (paragraph + unchanged contract + facts + build line) to 'path'",
     "approval": "the user's approval in their own words, in 'quote'",
     "first_frame": "'screenshots' of the first frame, and the user's 'quote' or 'waived': true",
     "build": "the built 'files' and 'builder' (fresh or self)",
     "first_pass": "all nine first-pass 'checks' from build-standards.md with result and evidence",
-    "objective_check": "'screenshots' at 1440x900 and 390x844 and the six preview 'checks' from review.md",
+    "objective_check": "'screenshots' at 1440x900 and 390x844, the six preview 'checks' and the reference 'parity' record from review.md",
     "polish": "'audits': output files of copy_audit.js, layout_audit.js and page_audit.js",
     "review": "'screenshots' and the eight 'rubric' verdicts from review.md",
     "ledger": "the ledger entry path in 'evidence'",
@@ -71,6 +80,8 @@ STEP_HELP = {
 FIRST_PASS = ["fonts", "overflow", "phone_first_screen", "small_text", "facts_trace", "assets_note",
               "drawn_art", "links_controls", "tokens_motion"]
 PREVIEW_CHECKS = ["facts", "rights", "assets", "layout", "function", "access"]
+# Reference parity (review.md): the preview's render beside the gallery pages this run studied, on fixed axes.
+PARITY_AXES = ["finished_at_load", "crafted_detail", "type", "below_fold", "depth", "content"]
 RUBRIC = ["composition", "typography", "spacing", "imagery_color", "coherence", "detail",
           "interaction_states", "mobile"]
 RESEARCH_FIELDS = ["audience", "primary_decision", "differentiation", "asset_strategy"]
@@ -85,17 +96,54 @@ VAGUE_SOURCES = {"", "assumed", "assumption", "guess", "guessed", "unknown", "ty
 SCALES = (1.0, 1.25, 1.5, 1.75, 2.0, 2.5, 3.0)
 
 
-COMPONENT_SOURCE_FIELDS = ("name", "source_url", "revision", "source_path", "source_sha256", "license_path", "usage_path")
+COMPONENT_HANDOFF_VERSION = 2
+COMPONENT_SOURCE_FIELDS = ("id", "source_url", "revision", "source_path", "source_sha256", "license_path", "usage_path")
+SURFACE_FIELDS = ("surface", "choice", "reason_code", "reason")
+# Native is allowed only for these objective blockers; taste and effort are not on the list.
+NATIVE_REASON_CODES = {"no-match", "honesty", "accessibility", "licence"}
+# At least one chosen item from these gives the page depth beyond flat type and boxes.
+VISUAL_CATEGORIES = {"backgrounds-effects", "text-effects", "motion-interaction", "media-gallery"}
+COMPONENTS_DIR = SKILL_DIR / "components"
+UPSTREAM_DIR = f"{RECORD_DIR}/upstream"
+_LIBRARY: dict | None = None
+
+
+def component_library() -> dict:
+    """The vendored catalog plus the library manifest, loaded once."""
+    global _LIBRARY
+    if _LIBRARY is None:
+        catalog_path, sources_path = COMPONENTS_DIR / "catalog.json", COMPONENTS_DIR / "sources.json"
+        catalog = json.loads(catalog_path.read_text(encoding="utf-8")) if catalog_path.is_file() else {}
+        sources = json.loads(sources_path.read_text(encoding="utf-8")) if sources_path.is_file() else {}
+        libs = {lib["id"]: lib for lib in sources.get("libraries", [])}
+        for lib in catalog.get("libraries", []):
+            libs.setdefault(lib["id"], {}).update(commit=lib.get("commit"))
+        _LIBRARY = {"items": {i["id"]: i for i in catalog.get("items", [])}, "libs": libs,
+                    "categories": {c["id"] for c in catalog.get("categories", [])}}
+    return _LIBRARY
+
+
+def requirement_closure(ids) -> set[str]:
+    """Catalog items plus every catalog item they transitively require."""
+    items, seen, todo = component_library()["items"], set(), list(ids)
+    while todo:
+        cid = todo.pop()
+        if cid in seen:
+            continue
+        seen.add(cid)
+        todo.extend(items.get(cid, {}).get("requires", []))
+    return seen
 
 
 def implementation_payload(entry: dict) -> dict:
     """Exact machine-readable descriptor handed to the builder, not just a receipt."""
-    payload = {"mode": entry.get("mode"), "stack": entry.get("stack")}
-    if entry.get("mode") == "native":
-        payload["reason"] = entry.get("reason")
-    else:
+    surfaces = entry.get("surfaces")
+    payload = {"mode": entry.get("mode"), "stack": entry.get("stack"),
+               "surfaces": [{k: s[k] for k in SURFACE_FIELDS if s.get(k)} for s in surfaces if isinstance(s, dict)]
+               if isinstance(surfaces, list) else []}
+    if entry.get("mode") == "library":
         sources = entry.get("sources")
-        payload["sources"] = [{key: item.get(key) for key in COMPONENT_SOURCE_FIELDS}
+        payload["sources"] = [{key: item.get(key) for key in COMPONENT_SOURCE_FIELDS if item.get(key) is not None}
                               for item in sources if isinstance(item, dict)] if isinstance(sources, list) else []
     return payload
 
@@ -444,8 +492,9 @@ class Checker:
         return p
 
     @staticmethod
-    def official_component_url(value):
-        if not isinstance(value, str):
+    def library_url(lib: dict, value) -> bool:
+        """An https URL on the library's own registry host or its GitHub repository."""
+        if not isinstance(value, str) or not lib:
             return False
         try:
             u = urlsplit(value)
@@ -453,12 +502,76 @@ class Checker:
                 return False
             if any(part in {".", ".."} for part in unquote(u.path).split("/")) or "\\" in unquote(u.path):
                 return False
-            if u.hostname in {"boardui.com", "www.boardui.com"}:
+            hosts = {urlsplit(lib[k]).hostname for k in ("registry", "item_url") if lib.get(k)}
+            hosts |= {h.removeprefix("www.") for h in hosts} | {"www." + h for h in hosts if h and not h.startswith("www.")}
+            if u.hostname in hosts:
                 return bool(u.path and u.path != "/")
-            return (u.hostname in {"github.com", "raw.githubusercontent.com"}
-                    and u.path.startswith("/BoardUI/boardui/"))
+            repo = urlsplit(lib.get("repo", "")).path.rstrip("/")
+            return bool(repo) and u.hostname in {"github.com", "raw.githubusercontent.com"} and u.path.startswith(repo + "/")
         except ValueError:
             return False
+
+    def surfaces(self, step, e) -> tuple[list[str], int]:
+        """Library first: every surface looks at React items, chooses one, or names an objective blocker."""
+        lib = component_library()
+        surfaces = e.get("surfaces")
+        if not isinstance(surfaces, list) or not surfaces:
+            self.find("COMPONENTS", step, "list the page's 'surfaces' (each interactive part and section) with the catalog items considered for each")
+            return [], 0
+        react_categories = {i["category"] for i in lib["items"].values()
+                            if i["stack"].startswith("react") and not i.get("unresolved")}
+        chosen, reasons = [], []
+        for s in surfaces:
+            if not isinstance(s, dict):
+                self.find("COMPONENTS", step, "each surface must be an object")
+                continue
+            name = s.get("surface") if self.text(s.get("surface")) else "?"
+            if name == "?":
+                self.find("COMPONENTS", step, "each surface needs a 'surface' name")
+            if s.get("category") not in lib["categories"]:
+                self.find("COMPONENTS", step, f"surface '{name}': 'category' must be a catalog category (components/CATALOG.md)")
+            considered = s.get("considered")
+            if not isinstance(considered, list) or not considered:
+                self.find("COMPONENTS", step, f"surface '{name}': list the catalog items you looked at in 'considered'")
+                considered = []
+            for cid in considered:
+                if not isinstance(cid, str) or cid.split("/", 1)[0] not in lib["libs"] or "/" not in cid:
+                    self.find("COMPONENTS", step, f"surface '{name}': '{cid}' is not library/name for a library in components/sources.json")
+                elif lib["items"].get(cid, {}).get("unresolved"):
+                    self.find("COMPONENTS", step, f"surface '{name}': '{cid}' imports files its upstream never published; pick another")
+            # The React libraries hold most of the polished work; HTML snippets alone are not a search.
+            if s.get("category") in react_categories and not any(
+                    str(lib["items"].get(c, {}).get("stack", "")).startswith("react") for c in considered):
+                self.find("COMPONENTS", step, f"surface '{name}': consider at least one React item from its category; they compile into the single file")
+            choice = s.get("choice")
+            if choice == "native":
+                reason, code = s.get("reason"), s.get("reason_code")
+                if code not in NATIVE_REASON_CODES:
+                    self.find("COMPONENTS", step, f"surface '{name}': native needs a 'reason_code' naming an objective blocker "
+                                                   f"({', '.join(sorted(NATIVE_REASON_CODES))}); taste, effort and 'simpler' are not blockers")
+                if not self.text(reason) or len(str(reason).split()) < 12:
+                    self.find("COMPONENTS", step, f"surface '{name}': native needs a specific 'reason': which considered item fails and why it cannot be configured or patched")
+                else:
+                    reasons.append(" ".join(str(reason).lower().split()))
+            elif isinstance(choice, str) and choice in considered:
+                chosen.append(choice)
+            else:
+                self.find("COMPONENTS", step, f"surface '{name}': 'choice' must be one of 'considered' or 'native'")
+        if len(set(reasons)) < len(reasons):
+            self.find("COMPONENTS", step, "the same native reason is copied across surfaces; give each surface its own")
+        visual = [c for s in surfaces if isinstance(s, dict) for c in [s.get("choice")]
+                  if c in chosen and lib["items"].get(c, {}).get("category") in VISUAL_CATEGORIES]
+        if not visual and not self.text(e.get("depth_waiver")):
+            self.find("COMPONENTS", step, "no library item gives the page depth: choose one from "
+                                           f"{', '.join(sorted(VISUAL_CATEGORIES))} (or quote the user asking for a plain page in 'depth_waiver')")
+        para = self.path(self.record.get("steps", {}).get("paragraph", {}).get("path", f"{RECORD_DIR}/paragraph.md"))
+        if chosen and para.is_file():
+            text = para.read_text(encoding="utf-8", errors="replace")
+            unnamed = [c for c in chosen if c not in text]
+            if unnamed:
+                self.find("COMPONENTS", step, "choose components while writing the direction: the paragraph must name each chosen item "
+                                               f"(missing: {', '.join(unnamed)})")
+        return chosen, len(reasons)
 
     def v_components(self, step, e):
         appendix = self.component_file(step, e.get("path"), e.get("sha256") or "")
@@ -469,78 +582,135 @@ class Checker:
                 if len(blocks) != 1 or json.loads(blocks[0]) != implementation_payload(e):
                     raise ValueError("descriptor differs from receipt")
             except (ValueError, TypeError):
-                self.find("COMPONENTS", step, "appendix needs one implementation JSON block matching mode, stack and source descriptors or native reason")
+                self.find("COMPONENTS", step, "appendix needs one implementation JSON block matching the receipt (run: run_check.py components appendix)")
         if not self.text(e.get("stack")):
             self.find("COMPONENTS", step, "record the actual stack and output mode")
-        mode = e.get("mode")
-        if mode == "native":
-            if not self.text(e.get("reason")):
-                self.find("COMPONENTS", step, "native mode requires a concrete reason, not a BoardUI claim")
-            if e.get("sources"):
-                self.find("COMPONENTS", step, "native mode cannot claim BoardUI source integration")
-            return "native choice recorded; no BoardUI integration claimed"
-        if mode != "boardui":
-            self.find("COMPONENTS", step, "mode must be boardui or native")
-            return "invalid mode"
+        chosen, natives = self.surfaces(step, e)
+        mode = "library" if chosen else "native"
+        if e.get("mode") != mode:
+            self.find("COMPONENTS", step, f"mode must be '{mode}' for these surface choices")
         sources = e.get("sources")
-        if not isinstance(sources, list) or not sources:
-            self.find("COMPONENTS", step, "BoardUI mode needs nonempty source receipts")
-            return "missing source receipts"
-        names = set()
+        if mode == "native":
+            if sources:
+                self.find("COMPONENTS", step, "native mode cannot claim component sources")
+            return f"{natives} surface(s), all native with their own reasons"
+        if not isinstance(sources, list):
+            sources = []
+        lib = component_library()
+        ids = set()
         for source in sources:
             if not isinstance(source, dict):
                 self.find("COMPONENTS", step, "each source receipt must be an object")
                 continue
-            name = source.get("name")
-            if not self.text(name) or name in names:
-                self.find("COMPONENTS", step, "source names must be nonempty and unique")
-            if isinstance(name, str):
-                names.add(name)
-            if not self.official_component_url(source.get("source_url")):
-                self.find("COMPONENTS", step, "source_url must identify an official BoardUI source")
+            sid = source.get("id")
+            if not self.text(sid) or sid in ids:
+                self.find("COMPONENTS", step, "source ids must be nonempty and unique")
+                continue
+            ids.add(sid)
+            library = lib["libs"].get(sid.split("/", 1)[0], {})
+            item = lib["items"].get(sid)
+            src = self.component_file(step, source.get("source_path"), source.get("source_sha256") or "")
             revision = source.get("revision")
-            if not isinstance(revision, str) or not (re.fullmatch(r"[0-9a-f]{40}", revision)
-                    or revision == "sha256:" + str(source.get("source_sha256") or "")
-                    and re.fullmatch(r"sha256:[0-9a-f]{64}", revision)):
-                self.find("COMPONENTS", step, "revision must be an immutable commit SHA or the source SHA-256 digest")
-            self.component_file(step, source.get("source_path"), source.get("source_sha256") or "")
-            self.component_file(step, source.get("license_path"))
-            self.component_file(step, source.get("usage_path"))
-        return "source receipts checked; not proof of runtime integration"
+            if item:
+                if source.get("source_url") != item["source_url"]:
+                    self.find("COMPONENTS", step, f"'{sid}': source_url must match the catalog entry")
+                if revision not in {"sha256:" + item["sha256"], library.get("commit")}:
+                    self.find("COMPONENTS", step, f"'{sid}': revision must be the catalog digest or the vendored commit")
+                vendored = {hashlib.sha256((COMPONENTS_DIR / item["path"] / f).read_bytes()).hexdigest()
+                            for f in item["files"] + ["item.json"] if (COMPONENTS_DIR / item["path"] / f).is_file()}
+                if src is not None and hashlib.sha256(src.read_bytes()).hexdigest() not in vendored:
+                    self.find("COMPONENTS", step, f"'{sid}': source_path is not byte-identical to a vendored file of that item (copy it with run_check.py components add)")
+            elif library:
+                if not self.library_url(library, source.get("source_url")):
+                    self.find("COMPONENTS", step, f"'{sid}': source_url must be on that library's official registry or repository")
+                if not isinstance(revision, str) or not (re.fullmatch(r"[0-9a-f]{40}", revision)
+                        or revision == "sha256:" + str(source.get("source_sha256") or "")
+                        and re.fullmatch(r"sha256:[0-9a-f]{64}", revision)):
+                    self.find("COMPONENTS", step, f"'{sid}': revision must be an immutable commit SHA or the source SHA-256 digest")
+            else:
+                self.find("COMPONENTS", step, f"'{sid}': unknown library; vendored libraries are listed in components/sources.json")
+            lic = self.component_file(step, source.get("license_path"))
+            if lic is not None and b"Permission is hereby granted" not in lic.read_bytes():
+                self.find("COMPONENTS", step, f"'{sid}': license_path is not the MIT licence text")
+            if source.get("usage_path") is not None:
+                self.component_file(step, source.get("usage_path"))
+        missing = sorted(set(chosen) - ids)
+        if missing:
+            self.find("COMPONENTS", step, f"chosen items without a source receipt: {', '.join(missing)}")
+        extra = sorted(ids - requirement_closure(chosen))
+        if extra:
+            self.find("COMPONENTS", step, f"source receipts no surface chose or requires: {', '.join(extra)}")
+        return f"{len(chosen)} surface(s) from the library, {natives} native; source bytes checked, not runtime use"
 
     def component_build(self, step, e):
         components = self.record.get("steps", {}).get("components", {})
-        if not isinstance(components, dict) or components.get("mode") != "boardui":
+        if not isinstance(components, dict) or components.get("mode") != "library":
             return
+        lib = component_library()
         sources = components.get("sources")
-        sources = sources if isinstance(sources, list) else []
-        by_name = {s["name"]: s for s in sources if isinstance(s, dict) and isinstance(s.get("name"), str)}
+        by_id = {s["id"]: s for s in sources if isinstance(s, dict) and isinstance(s.get("id"), str)} if isinstance(sources, list) else {}
+        chosen = {s.get("choice") for s in components.get("surfaces") or [] if isinstance(s, dict) and s.get("choice") != "native"}
         used = e.get("used_components")
         if not isinstance(used, list) or not used:
-            self.find("COMPONENTS", step, "BoardUI build needs used_components evidence")
+            self.find("COMPONENTS", step, "a library build needs 'used_components' evidence")
             used = []
+        manifest = component_install.load_manifest(self.project)
+        installed = (manifest or {}).get("installed", {})
         seen = set()
         for item in used:
-            if not isinstance(item, dict) or not isinstance(item.get("name"), str):
-                self.find("COMPONENTS", step, "used_components entries need a source name")
+            if not isinstance(item, dict) or not isinstance(item.get("id"), str):
+                self.find("COMPONENTS", step, "used_components entries need a source 'id'")
                 continue
-            name = item["name"]
-            if name not in by_name or name in seen:
-                self.find("COMPONENTS", step, "used component must match one unique source receipt")
-            seen.add(name)
+            sid = item["id"]
+            if sid not in by_id:
+                self.find("COMPONENTS", step, f"used component '{sid}' has no source receipt")
+            seen.add(sid)
             p = self.component_file(step, item.get("path"), item.get("sha256") or "")
-            source_path = by_name.get(name, {}).get("source_path")
-            if p is not None and isinstance(source_path, str) and p.resolve() == self.path(source_path).resolve():
-                self.find("COMPONENTS", step, "keep upstream source snapshot separate from integrated file")
-        if seen != set(by_name):
-            self.find("COMPONENTS", step, "every selected source needs integrated-file evidence")
+            if p is None:
+                continue
+            rel = p.resolve().relative_to(self.project.resolve()).as_posix()
+            if "/src/vendor/" in "/" + rel or rel.startswith(UPSTREAM_DIR):
+                self.find("COMPONENTS", step, f"'{sid}': 'path' must be the site's own source that uses the component, not the library copy")
+                continue
+            module = installed.get(sid, {}).get("module")
+            if module:
+                if module not in p.read_text(encoding="utf-8", errors="replace"):
+                    self.find("COMPONENTS", step, f"'{sid}': {item.get('path')} does not import \"{module}\"")
+            else:
+                source_path = by_id.get(sid, {}).get("source_path")
+                if isinstance(source_path, str) and self.path(source_path).is_file() \
+                        and p.read_bytes() == self.path(source_path).read_bytes():
+                    self.find("COMPONENTS", step, f"'{sid}': integrated file is still the upstream demo; restyle it to the site's tokens")
+        if not chosen <= seen:
+            self.find("COMPONENTS", step, f"every chosen item needs evidence of use: {', '.join(sorted(chosen - seen))}")
+        stacks = {lib["items"].get(sid, {}).get("stack") or lib["libs"].get(sid.split("/", 1)[0], {}).get("stack", "")
+                  for sid in chosen}
+        if not any(str(s).startswith("react") for s in stacks):
+            return
+        if manifest is None:
+            self.find("COMPONENTS", step, "React components are built in the site starter: run 'run_check.py components scaffold', then add")
+            return
+        app = self.project / manifest["app"]
+        css = app / "src" / "index.css"
+        if css.is_file() and hashlib.sha256(component_install.root_css_block(css.read_text(encoding="utf-8")).encode()).hexdigest() \
+                == component_install.starter_root_sha():
+            self.find("COMPONENTS", step, "src/index.css still has the starter's :root tokens; set the direction's palette, radius and fonts")
         compile_result = e.get("compile")
         if not isinstance(compile_result, dict):
-            self.find("COMPONENTS", step, "BoardUI build needs a compile receipt")
+            self.find("COMPONENTS", step, "React components need a 'compile' receipt")
             return
         if compile_result.get("status") != "pass" or not self.text(compile_result.get("command")):
             self.find("COMPONENTS", step, "compile receipt needs the command and pass status")
         self.component_file(step, compile_result.get("output_path"))
+        built = app / "dist" / "index.html"
+        if not built.is_file():
+            self.find("COMPONENTS", step, f"no compiled {manifest['app']}/dist/index.html")
+        else:
+            html = built.read_text(encoding="utf-8", errors="replace")
+            if re.search(r"<script[^>]+\bsrc=|<link[^>]+rel=[\"']?stylesheet", html, re.I):
+                self.find("COMPONENTS", step, "dist/index.html still loads scripts or stylesheets from separate files; build with the starter's single-file config")
+            if f"{manifest['app']}/dist/index.html" not in [str(f).replace("\\", "/") for f in e.get("files") or []]:
+                self.find("COMPONENTS", step, f"list {manifest['app']}/dist/index.html in build 'files'")
 
     def v_contract(self, step, e):
         p = self.existing(step, e.get("path", f"{RECORD_DIR}/bundle.md"), "builder bundle")
@@ -580,7 +750,39 @@ class Checker:
         return self.checks(step, e, FIRST_PASS)
 
     def v_objective_check(self, step, e):
-        return self.screenshots(step, e) + "; " + self.checks(step, e, PREVIEW_CHECKS)
+        detail = self.screenshots(step, e) + "; " + self.checks(step, e, PREVIEW_CHECKS)
+        return detail + "; " + self.parity(step, e.get("parity"))
+
+    def parity(self, step: str, p) -> str:
+        if not isinstance(p, dict):
+            self.find("PARITY", step, "no 'parity' record: compare the render with the studied gallery pages (review.md)")
+            return "no parity"
+        picks = {str(x.get("page", "")).strip() for x in (self.record.get("steps", {}).get("gallery", {}).get("picks") or [])
+                 if isinstance(x, dict)}
+        refs = p.get("references") if isinstance(p.get("references"), list) else []
+        for ref in refs:
+            if not isinstance(ref, dict) or str(ref.get("page", "")).strip() not in picks:
+                self.find("PARITY", step, f"reference {ref.get('page') if isinstance(ref, dict) else ref!r} is not one of this run's gallery picks")
+        if not refs:
+            self.find("PARITY", step, "'references' needs a 1440x900 screenshot of at least one studied gallery page")
+        else:
+            self.screenshots(step, {"screenshots": refs}, ("1440x900",))
+        axes = p.get("axes") if isinstance(p.get("axes"), dict) else {}
+        gaps = 0
+        for axis in PARITY_AXES:
+            a = axes.get(axis)
+            if not isinstance(a, dict) or a.get("verdict") not in {"level", "gap"}:
+                self.find("PARITY", step, f"axis '{axis}' needs a verdict: level or gap")
+                continue
+            if not str(a.get("evidence", "")).strip():
+                self.find("PARITY", step, f"axis '{axis}' has no observation from the two screenshots")
+            if a["verdict"] == "gap":
+                gaps += 1
+                if not str(a.get("fix", "")).strip():
+                    self.find("PARITY", step, f"axis '{axis}' names a gap but no fix")
+                if a.get("result") not in {"fixed", "unresolved"}:
+                    self.find("PARITY", step, f"axis '{axis}': result must be fixed or unresolved")
+        return f"{len(refs)} reference(s), {gaps} gap(s)"
 
     def v_approval(self, step, e):
         if not str(e.get("quote", "")).strip():
@@ -664,8 +866,8 @@ class Checker:
                 or self.record.get("prompt_contract_version") != 2):
             self.find("CONTRACT_VERSION", "-", "design routes require prompt_contract_version 2; review and refresh evidence with the pinned checker, never auto-migrate old receipts")
         if route in {"preview", "client"} and (type(self.record.get("component_handoff_version")) is not int
-                or self.record.get("component_handoff_version") != 1):
-            self.find("COMPONENTS", "-", "build routes require component_handoff_version 1; refresh real evidence, never auto-migrate receipts")
+                or self.record.get("component_handoff_version") != COMPONENT_HANDOFF_VERSION):
+            self.find("COMPONENTS", "-", f"build routes require component_handoff_version {COMPONENT_HANDOFF_VERSION}; refresh real evidence, never auto-migrate receipts")
         order = ROUTES[route]
         if through is not None:
             if through not in order:
@@ -725,8 +927,11 @@ class Checker:
         status = final.get("status", "pending")
         steps = (self.record.get("steps") or {}).values()
         unverified = any(isinstance(s, dict) and s.get("status") == "unverified" for s in steps)
+        parity = ((self.record.get("steps") or {}).get("objective_check") or {}).get("parity")
+        axes = parity.get("axes") if isinstance(parity, dict) and isinstance(parity.get("axes"), dict) else {}
         failed = any(isinstance(s, dict) and s.get("status") == "failed" for s in steps) or any(
-            d.get("status") == "unresolved" for d in self.record.get("defects") or [])
+            d.get("status") == "unresolved" for d in self.record.get("defects") or []) or any(
+            isinstance(a, dict) and a.get("result") == "unresolved" for a in axes.values())
         blocking = [f for f in self.findings if not f.startswith(("NOTE",))]
         if status == "pending":
             self.find("FINAL", "final", "set final.status to ready, unverified or unresolved")
@@ -754,11 +959,14 @@ def template(route: str, project: Path) -> dict:
             "synthesis": {"path": f"{RECORD_DIR}/synthesis.json"},
             "critique": {"path": f"{RECORD_DIR}/critique.json"},
             "paragraph": {"path": f"{RECORD_DIR}/paragraph.md"}, "contract": {"path": f"{RECORD_DIR}/bundle.md"},
-            "components": {"mode": "", "stack": "", "path": f"{RECORD_DIR}/components.md", "sha256": "", "sources": []},
+            "components": {"mode": "", "stack": "", "surfaces": [{"surface": "", "category": "", "considered": [], "choice": "", "reason_code": "", "reason": ""}],
+                           "path": f"{RECORD_DIR}/components.md", "sha256": "", "sources": []},
             "build": {"files": ["index.html"], "builder": ""}, "change": {"files": []},
             "first_pass": {"checks": {k: {"result": "", "evidence": ""} for k in FIRST_PASS}},
             "objective_check": {"screenshots": [{"path": "", "viewport": "1440x900"}, {"path": "", "viewport": "390x844"}],
-                                "checks": {k: {"result": "", "evidence": ""} for k in PREVIEW_CHECKS}},
+                                "checks": {k: {"result": "", "evidence": ""} for k in PREVIEW_CHECKS},
+                                "parity": {"references": [{"page": "", "path": "", "viewport": "1440x900"}],
+                                           "axes": {k: {"verdict": "", "evidence": "", "fix": "", "result": ""} for k in PARITY_AXES}}},
             "approval": {"quote": ""}, "first_frame": {"screenshots": [], "quote": "", "waived": False},
             "polish": {"audits": {k: "" for k in AUDIT_SCRIPTS}},
             "review": {"screenshots": [], "rubric": {k: {"verdict": "", "evidence": ""} for k in RUBRIC}},
@@ -770,11 +978,127 @@ def template(route: str, project: Path) -> dict:
     return {
         "schema": 1, "route": route, "skill_version": version,
         **({"prompt_contract_version": 2} if route in {"preview", "client", "prompt-only"} else {}),
-        **({"component_handoff_version": 1} if route in {"preview", "client"} else {}),
+        **({"component_handoff_version": COMPONENT_HANDOFF_VERSION} if route in {"preview", "client"} else {}),
         "created": _dt.datetime.now().isoformat(timespec="seconds"),
         "request": "", "pages": 1, "facts": [], "unknowns": [],
         "steps": steps, "defects": [], "final": {"status": "pending", "note": ""},
     }
+
+
+def components_command(args, project: Path, record_path: Path) -> int:
+    """find: search the catalog. add: copy items (and what they require) with receipts. appendix: write the handoff block."""
+    # Catalog text holds arrows and symbols a Windows console code page cannot encode.
+    if hasattr(sys.stdout, "reconfigure"):
+        sys.stdout.reconfigure(errors="replace")
+    lib = component_library()
+    if not lib["items"]:
+        print("run_check: no components/catalog.json beside this skill; reinstall or update the skill")
+        return 2
+    if args.action == "find":
+        terms = [t.lower() for t in args.terms]
+        hits = []
+        for item in lib["items"].values():
+            text = " ".join([item["id"], item["title"], item["description"], item["category"]]).lower()
+            if item.get("unresolved"):
+                continue
+            if all(t in text for t in terms) and (not args.category or item["category"] == args.category) \
+                    and (not args.stack or item["stack"].startswith(args.stack)):
+                hits.append(item)
+        for item in hits[:60]:
+            desc = " ".join((item["description"] or item["title"]).split())[:80]
+            print(f"{item['id']:<48} {item['category']:<20} {item['stack']:<22} {desc}")
+        print(f"{len(hits)} match(es)" + (" (first 60 shown)" if len(hits) > 60 else ""))
+        return 0
+
+    if args.action == "scaffold":
+        app, created = component_install.scaffold(project, args.app)
+        print(f"run_check: {'created' if created else 'kept existing'} site starter at {app}")
+        print("  Vite + React + Tailwind v4; 'npm install' then 'npm run build' writes one self-contained dist/index.html.")
+        print("  Replace the :root tokens in src/index.css with the direction's palette; components add installs into src/vendor/.")
+        return 0
+
+    try:
+        record = json.loads(record_path.read_text(encoding="utf-8"))
+        entry = record["steps"]["components"]
+    except (OSError, ValueError, KeyError):
+        print(f"run_check: no preview/client run record with a components step at {record_path}")
+        return 2
+
+    if args.action == "add":
+        unknown = [t for t in args.terms if t not in lib["items"]]
+        if unknown or not args.terms:
+            print(f"run_check: not in the catalog: {', '.join(unknown) or '(none given)'}; try: components find <words>")
+            return 2
+        sources = [s for s in entry.get("sources") or [] if isinstance(s, dict)]
+        have = {s.get("id") for s in sources}
+        npm, css = set(), []
+        for cid in sorted(requirement_closure(args.terms)):
+            item = lib["items"].get(cid)
+            if item is None:
+                print(f"  note: {cid} is required but not vendored; fetch it from its official registry")
+                continue
+            lib_id, name = cid.split("/", 1)
+            src_dir, dest = COMPONENTS_DIR / item["path"], project / UPSTREAM_DIR / lib_id / name
+            dest.mkdir(parents=True, exist_ok=True)
+            for f in item["files"] + ["item.json"]:
+                (dest / f).write_bytes((src_dir / f).read_bytes())
+            licence = project / UPSTREAM_DIR / lib_id / "LICENSE"
+            licence.write_bytes((COMPONENTS_DIR / "vendor" / lib_id / "LICENSE").read_bytes())
+            code = [f for f in item["files"] if not f.endswith(".json")]
+            main_file = next((f for f in code if f.rsplit(".", 1)[0] == name), code[0] if code else
+                             (item["files"][0] if item["files"] else "item.json"))
+            npm.update(item["dependencies"])
+            meta = json.loads((src_dir / "item.json").read_text(encoding="utf-8"))
+            if meta.get("css") or meta.get("cssVars"):
+                css.append(cid)
+            if cid in have:
+                continue
+            sources.append({"id": cid, "source_url": item["source_url"], "revision": "sha256:" + item["sha256"],
+                            "source_path": f"{UPSTREAM_DIR}/{lib_id}/{name}/{main_file}",
+                            "source_sha256": hashlib.sha256((dest / main_file).read_bytes()).hexdigest(),
+                            "license_path": f"{UPSTREAM_DIR}/{lib_id}/LICENSE"})
+            have.add(cid)
+            print(f"  added {cid} → {UPSTREAM_DIR}/{lib_id}/{name}/ ({len(item['files'])} file(s), {item['stack']})")
+        entry["sources"] = sources
+        record_path.write_text(json.dumps(record, indent=2) + "\n", encoding="utf-8")
+        if component_install.load_manifest(project) is None:
+            if npm:
+                print("  npm dependencies: " + " ".join(sorted(npm)))
+            if css:
+                print("  CSS or CSS variables to merge from item.json: " + ", ".join(css))
+            print("No site starter yet: run 'components scaffold' and add again to install these into it.")
+            return 0
+        closure = [lib["items"][c] for c in sorted(requirement_closure(args.terms)) if c in lib["items"]]
+        report = component_install.install(project, closure)
+        for cid, module in report["imports"].items():
+            if cid in args.terms:
+                print(f"  import from \"{module}\"   ({cid})")
+        for note in report["notes"]:
+            print("  " + note)
+        if report["deps"]:
+            print("  added to package.json: " + " ".join(report["deps"]) + "  (run npm install)")
+        for miss in report["unresolved"]:
+            print("  UNRESOLVED import " + miss)
+        print("Use them in the site's own files (src/App.tsx and its sections) and list those files in build.used_components.")
+        return 0
+
+    path = project / (entry.get("path") or f"{RECORD_DIR}/components.md")
+    block = "```implementation\n" + json.dumps(implementation_payload(entry), indent=1, ensure_ascii=False) + "\n```"
+    if path.is_file():
+        text = path.read_text(encoding="utf-8")
+        text, n = re.subn(r"^```implementation\n.*?^```[ \t]*$", lambda _: block, text, count=1, flags=re.M | re.S)
+        if not n:
+            text = block + "\n\n" + text
+    else:
+        text = (block + "\n\nDependencies and versions: \nTheme and token wiring: \n"
+                "Build command and output directory: \nLimitations: \n")
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(text, encoding="utf-8", newline="")
+    entry["path"] = path.relative_to(project).as_posix() if path.is_relative_to(project) else str(path)
+    entry["sha256"] = hashlib.sha256(path.read_bytes()).hexdigest()
+    record_path.write_text(json.dumps(record, indent=2) + "\n", encoding="utf-8")
+    print(f"run_check: wrote {entry['path']} and its sha256; rerun this after editing the prose, then paste the file into the bundle unchanged")
+    return 0
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -787,9 +1111,19 @@ def main(argv: list[str] | None = None) -> int:
     check = sub.add_parser("check")
     check.add_argument("--project", default=".")
     check.add_argument("--through")
+    comp = sub.add_parser("components", help="find, add and hand off vendored components")
+    comp.add_argument("action", choices=["find", "scaffold", "add", "appendix"])
+    comp.add_argument("--app", default="site", help="scaffold: folder for the site starter (default site)")
+    comp.add_argument("terms", nargs="*", help="find: search words; add: catalog ids (library/name)")
+    comp.add_argument("--project", default=".")
+    comp.add_argument("--category")
+    comp.add_argument("--stack", help="find: html or react")
     args = parser.parse_args(argv)
     project = Path(args.project).resolve()
     record_path = project / RECORD_DIR / RECORD_NAME
+
+    if args.command == "components":
+        return components_command(args, project, record_path)
 
     if args.command == "init":
         if record_path.exists() and not args.force:

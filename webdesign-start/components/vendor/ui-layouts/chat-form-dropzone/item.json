@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "chat-form-dropzone",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/form/file-upload/chat-form.tsx",
+   "type": "registry:component",
+   "local": "chat-form.tsx"
+  },
+  {
+   "path": "./components/ui/file-upload.tsx",
+   "type": "registry:component",
+   "local": "file-upload.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/chat-form-dropzone.json",
+  "sha256": "1fd3a169d377cef318421f6578303e65e7234be2a53399310db8f6db500a6d88"
+ }
+}

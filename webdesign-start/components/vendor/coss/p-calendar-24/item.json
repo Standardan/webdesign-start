@@ -1,0 +1,29 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-calendar-24",
+ "description": "Pricing calendar with custom day buttons",
+ "dependencies": [
+  "date-fns"
+ ],
+ "registryDependencies": [
+  "@coss/calendar"
+ ],
+ "meta": {
+  "colSpan": 2
+ },
+ "categories": [
+  "calendar"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-calendar-24.tsx",
+   "type": "registry:block",
+   "local": "p-calendar-24.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-calendar-24.json",
+  "sha256": "08419145578cb99a473665ad1129439c91b268b7883701e7e57db6249eefe243"
+ }
+}

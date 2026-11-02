@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "progressive-carousel",
+ "dependencies": [
+  "motion"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./components/ui/progressive-carousel.tsx",
+   "type": "registry:component",
+   "local": "progressive-carousel.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/progressive-carousel.json",
+  "sha256": "9c6992d6d64e55bcb6a2a61b0c1cb2fb2352f491814ea1b23666da45fd150331"
+ }
+}

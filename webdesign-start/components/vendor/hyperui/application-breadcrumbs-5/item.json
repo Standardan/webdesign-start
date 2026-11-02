@@ -1,0 +1,20 @@
+{
+ "name": "application-breadcrumbs-5",
+ "type": "html",
+ "files": [
+  {
+   "path": "public/examples/application/breadcrumbs/5-dark.html",
+   "local": "5-dark.html",
+   "sha256": "a7e43fd7a774033ece0c92d4b228ac2fce298dbad1acf63262d90e7333033f1f"
+  },
+  {
+   "path": "public/examples/application/breadcrumbs/5.html",
+   "local": "5.html",
+   "sha256": "7ce992a287598d2a18e0bfc21df46e92e6e720ceb61e261050907210f93f2a1d"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/markmead/hyperui/tree/637323c8d3046645ac5f28edc2074d18f22a2b94/public/examples/application/breadcrumbs",
+  "sha256": "5e62c8dcc5616d878607d3b8ffbc8e39dc23824bdb096d16f77dc0a314e91a24"
+ }
+}

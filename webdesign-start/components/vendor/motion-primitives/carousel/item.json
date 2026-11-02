@@ -1,0 +1,25 @@
+{
+ "name": "carousel",
+ "type": "registry:ui",
+ "registryDependencies": [],
+ "dependencies": [
+  "motion"
+ ],
+ "devDependencies": [],
+ "tailwind": {},
+ "cssVars": {
+  "light": {},
+  "dark": {}
+ },
+ "files": [
+  {
+   "path": "carousel.tsx",
+   "type": "registry:ui",
+   "local": "carousel.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://motion-primitives.com/c/carousel.json",
+  "sha256": "a3bbfc26a40d7a43ac950128a1902c6a1f22f2be8f395c93e764ceba42012a0d"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "btn-text-change",
+ "dependencies": [],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/button/btn-text-change.tsx",
+   "type": "registry:component",
+   "local": "btn-text-change.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/btn-text-change.json",
+  "sha256": "6859543963548c447f54328c0c341fc90d87020a7d6041fecc2f4d4442ee7a4e"
+ }
+}

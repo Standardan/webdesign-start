@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "chart-radar-multiple",
+ "registryDependencies": [
+  "card",
+  "chart"
+ ],
+ "categories": [
+  "charts",
+  "charts-radar"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/new-york-v4/charts/chart-radar-multiple.tsx",
+   "type": "registry:block",
+   "local": "chart-radar-multiple.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://ui.shadcn.com/r/styles/new-york-v4/chart-radar-multiple.json",
+  "sha256": "7784671491c63b6e3cadc6111cd625e5cd406d5291dd6d0b9da436b148595012"
+ }
+}

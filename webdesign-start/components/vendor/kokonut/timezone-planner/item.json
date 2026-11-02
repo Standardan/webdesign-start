@@ -1,0 +1,19 @@
+{
+ "name": "timezone-planner",
+ "type": "registry:component",
+ "dependencies": [
+  "motion"
+ ],
+ "files": [
+  {
+   "type": "registry:component",
+   "path": "/components/kokonutui/timezone-planner.tsx",
+   "target": "components/kokonutui/timezone-planner.tsx",
+   "local": "timezone-planner.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://kokonutui.com/r/timezone-planner.json",
+  "sha256": "28a52cc867bfc3a3d53b0d59203e84e335f6a2525b05545247b82fcfc561d284"
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "motion",
+  "lucide-react"
+ ],
+ "description": "A InteractiveImageSelector component for SmoothUI.",
+ "devDependencies": [],
+ "name": "interactive-image-selector",
+ "registryDependencies": [
+  "https://smoothui.dev/r/tokens.json"
+ ],
+ "title": "Interactive Image Selector",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/interactive-image-selector/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/interactive-image-selector.json",
+  "sha256": "c6600e4cab6715e66a7c8e86ebd074aef1a27a429027bcedac7fc2e6e3f9b895"
+ }
+}

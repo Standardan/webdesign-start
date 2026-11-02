@@ -1,0 +1,25 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "motion-primitives-text-shimmer",
+ "type": "registry:component",
+ "title": "Text Shimmer",
+ "description": "Tailark motion primitives text-shimmer component",
+ "dependencies": [
+  "motion"
+ ],
+ "registryDependencies": [
+  "@tailark/core-utils"
+ ],
+ "files": [
+  {
+   "path": "core/motion-primitives/text-shimmer.tsx",
+   "type": "registry:component",
+   "target": "@ui/motion-primitives/text-shimmer.tsx",
+   "local": "text-shimmer.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://tailark.com/r/motion-primitives-text-shimmer.json",
+  "sha256": "dc9860b7b0560af36a956da091538485ad3a12722b5a7117aea248d100df952b"
+ }
+}

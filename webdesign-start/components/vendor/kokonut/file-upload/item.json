@@ -1,0 +1,20 @@
+{
+ "name": "file-upload",
+ "type": "registry:component",
+ "dependencies": [
+  "lucide-react",
+  "motion"
+ ],
+ "files": [
+  {
+   "type": "registry:component",
+   "path": "/components/kokonutui/file-upload.tsx",
+   "target": "components/kokonutui/file-upload.tsx",
+   "local": "file-upload.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://kokonutui.com/r/file-upload.json",
+  "sha256": "343641f752cad8ebfaf83060af7dbf6ed5f1bfa921a0b53858adab5cd3f84a32"
+ }
+}

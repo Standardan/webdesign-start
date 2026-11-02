@@ -1,0 +1,23 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "fade-text",
+ "title": "fade-text",
+ "description": "A combined fade text component with support for in, up, and down directions.",
+ "dependencies": [
+  "motion",
+  "react",
+  "clsx"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/eldoraui/fade-text.tsx",
+   "type": "registry:ui",
+   "local": "fade-text.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.eldoraui.site/r/fade-text.json",
+  "sha256": "245054e631ddc4a8e716f7fd9ffc9a0ef4fb0936344250e1602fcad351e93897"
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "motion",
+  "react-use-measure"
+ ],
+ "description": "A InfiniteSlider component for SmoothUI.",
+ "devDependencies": [],
+ "name": "infinite-slider",
+ "registryDependencies": [],
+ "title": "Infinite Slider",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/infinite-slider/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/infinite-slider.json",
+  "sha256": "5ecbfc5f3ea45a865690eefd2dddd2702611184462d0a64cb12697a73d62f922"
+ }
+}

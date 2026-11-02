@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "cutout-card",
+ "type": "registry:ui",
+ "description": "Image card with cutout corners, hover motion, inset labels, pins, and reveal actions",
+ "dependencies": [
+  "motion",
+  "@radix-ui/react-use-controllable-state"
+ ],
+ "files": [
+  {
+   "path": "registry/default/ui/cutout-card.tsx",
+   "type": "registry:ui",
+   "local": "cutout-card.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/cutout-card.json",
+  "sha256": "90afbbd5bbcb16557ad109c401de7cd600438bba86b956c03a1fe0059ff4d4c0"
+ }
+}

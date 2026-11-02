@@ -1,0 +1,15 @@
+{
+ "name": "application-skip-links-1",
+ "type": "html",
+ "files": [
+  {
+   "path": "public/examples/application/skip-links/1.html",
+   "local": "1.html",
+   "sha256": "780844637b7f8b96908c84bfc94a4358d0c4ae23f6890f83956aeb8ee0d568d5"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/markmead/hyperui/tree/637323c8d3046645ac5f28edc2074d18f22a2b94/public/examples/application/skip-links",
+  "sha256": "3262152425bb3383331b3ceb482102c4405a7549c4f1006b54ad79889e14eaff"
+ }
+}

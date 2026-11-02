@@ -1,0 +1,22 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "illustration-card-grid",
+ "type": "registry:ui",
+ "description": "Grid of cards with gateway illustrations",
+ "registryDependencies": [
+  "https://cult-ui.com/r/gateway-endpoint-illustration.json",
+  "https://cult-ui.com/r/gateway-route-illustration.json",
+  "https://cult-ui.com/r/gateway-svg-illustration.json"
+ ],
+ "files": [
+  {
+   "path": "registry/default/ui/illustration-card-grid.tsx",
+   "type": "registry:ui",
+   "local": "illustration-card-grid.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/illustration-card-grid.json",
+  "sha256": "1486c059e9220cead8bcd3db337a3eb27d981bafdf05dd1e1fe800393fa8a7b2"
+ }
+}

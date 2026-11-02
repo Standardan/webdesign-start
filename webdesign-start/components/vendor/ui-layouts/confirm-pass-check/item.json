@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "confirm-pass-check",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/form/password/confirm-pass-check.tsx",
+   "type": "registry:component",
+   "local": "confirm-pass-check.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/confirm-pass-check.json",
+  "sha256": "aa4163aab6d6a22274d2c74ad821dc05122b9cf7c429299065811d23208283c7"
+ }
+}

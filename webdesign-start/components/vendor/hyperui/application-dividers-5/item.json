@@ -1,0 +1,20 @@
+{
+ "name": "application-dividers-5",
+ "type": "html",
+ "files": [
+  {
+   "path": "public/examples/application/dividers/5-dark.html",
+   "local": "5-dark.html",
+   "sha256": "50e664875b971ed3e52976e20dc1f0617dfa3e0923ddf50ec4edec63fabd825b"
+  },
+  {
+   "path": "public/examples/application/dividers/5.html",
+   "local": "5.html",
+   "sha256": "0e532d2f4516240ae42046f5316b990e2d2f9a451b9fddefc2b72bc1ec9c3217"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/markmead/hyperui/tree/637323c8d3046645ac5f28edc2074d18f22a2b94/public/examples/application/dividers",
+  "sha256": "a8014690c1d9a8bdacd3d99698c22df88375e24d440c60ffbbb37d0f07f59ed3"
+ }
+}

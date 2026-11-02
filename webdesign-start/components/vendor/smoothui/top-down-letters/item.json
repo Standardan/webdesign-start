@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "motion"
+ ],
+ "description": "A TopDownLetters text animation component for SmoothUI.",
+ "devDependencies": [],
+ "name": "top-down-letters",
+ "registryDependencies": [],
+ "title": "Top Down Letters",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/top-down-letters/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/top-down-letters.json",
+  "sha256": "5860b9dbb7050f1363da61b391be4ed2b92f9538c02383fbd0fd8ec0b0393cb8"
+ }
+}

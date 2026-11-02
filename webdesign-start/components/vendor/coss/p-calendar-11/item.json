@@ -1,0 +1,23 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-calendar-11",
+ "description": "Calendar with right-aligned navigation",
+ "registryDependencies": [
+  "@coss/calendar"
+ ],
+ "categories": [
+  "calendar"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-calendar-11.tsx",
+   "type": "registry:block",
+   "local": "p-calendar-11.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-calendar-11.json",
+  "sha256": "839da4a9bd14f6701dfe2070b0111dae3c56319a1ee2f221e09fc5c162a44ee5"
+ }
+}

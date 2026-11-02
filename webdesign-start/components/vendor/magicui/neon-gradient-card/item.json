@@ -1,0 +1,33 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "neon-gradient-card",
+ "title": "Neon Gradient Card",
+ "description": "A beautiful neon card effect",
+ "cssVars": {
+  "theme": {
+   "animate-background-position-spin": "background-position-spin 3000ms infinite alternate"
+  }
+ },
+ "css": {
+  "@keyframes background-position-spin": {
+   "0%": {
+    "background-position": "top center"
+   },
+   "100%": {
+    "background-position": "bottom center"
+   }
+  }
+ },
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/magicui/neon-gradient-card.tsx",
+   "type": "registry:ui",
+   "local": "neon-gradient-card.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://magicui.design/r/neon-gradient-card.json",
+  "sha256": "018dcb4dc5497ca9a2b8a562ed723d92e7ab6e700481f509723073c24dcb2f65"
+ }
+}

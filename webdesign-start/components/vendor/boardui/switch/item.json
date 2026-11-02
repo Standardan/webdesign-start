@@ -1,0 +1,39 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "switch",
+ "type": "registry:ui",
+ "title": "Switch",
+ "description": "Skeuomorphic toggle switch in two sizes.",
+ "dependencies": [
+  "react-aria-components@^1.17.0"
+ ],
+ "registryDependencies": [
+  "cx"
+ ],
+ "meta": {
+  "docsUrl": "https://www.boardui.com/components/switch",
+  "example": "import { Switch } from \"@/components/base/switch/switch\";\n\nexport function Example() {\n  return (\n    <div className=\"flex items-center gap-6\">\n      <Switch defaultSelected>Enable notifications</Switch>\n      <Switch shape=\"rectangle\" size=\"sm\" aria-label=\"Compact\" />\n    </div>\n  );\n}",
+  "snippets": [
+   {
+    "label": "states",
+    "code": "{/* Controlled */}\n<Switch isSelected={enabled} onChange={setEnabled} />\n\n{/* Disabled */}\n<Switch isDisabled defaultSelected />\n\n{/* With label (react-aria associates it automatically) */}\n<Switch>Auto-sync to cloud</Switch>"
+   },
+   {
+    "label": "card",
+    "code": "import { RiNotification4Line, RiMoonLine } from \"@remixicon/react\";\nimport { SwitchCard } from \"@/components/base/switch/switch-card\";\n\nexport function Example() {\n  return (\n    <div className=\"flex max-w-md flex-col gap-4\">\n      <SwitchCard\n        icon={RiNotification4Line}\n        title=\"Push notifications\"\n        description=\"Get notified when something needs your attention.\"\n        defaultSelected\n      />\n      {/* icon is optional - pass the component reference, not <RiMoonLine /> */}\n      <SwitchCard icon={RiMoonLine} title=\"Dark mode\" />\n    </div>\n  );\n}"
+   }
+  ]
+ },
+ "files": [
+  {
+   "path": "components/base/switch/switch.tsx",
+   "type": "registry:component",
+   "target": "components/base/switch/switch.tsx",
+   "local": "switch.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.boardui.com/r/switch.json",
+  "sha256": "344b5efdaaf47034dcffb46eae378bee3ed27b3a02fe306fb8e5f9044b13a66a"
+ }
+}

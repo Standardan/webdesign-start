@@ -1,0 +1,20 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "context-menu",
+ "dependencies": [
+  "cn",
+  "radix-ui"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/new-york-v4/ui/context-menu.tsx",
+   "type": "registry:ui",
+   "local": "context-menu.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://ui.shadcn.com/r/styles/new-york-v4/context-menu.json",
+  "sha256": "e9680a7b71840b7203e1625acab8754d7c18122b66289baf281c3a6e31246ada"
+ }
+}

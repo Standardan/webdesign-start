@@ -1,0 +1,20 @@
+{
+ "name": "marketing-faqs-2",
+ "type": "html",
+ "files": [
+  {
+   "path": "public/examples/marketing/faqs/2-dark.html",
+   "local": "2-dark.html",
+   "sha256": "7c3567612e4d48224304c8a3105cdfb68a4f4ab33d04bdd3f61cd9044436eef4"
+  },
+  {
+   "path": "public/examples/marketing/faqs/2.html",
+   "local": "2.html",
+   "sha256": "d06bae35a8bda9d452dfabefd4dd54bef47c52abc2c14c503da662cb6e328eec"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/markmead/hyperui/tree/637323c8d3046645ac5f28edc2074d18f22a2b94/public/examples/marketing/faqs",
+  "sha256": "9270124f65a67cc8c845f4724b1f6a444d587ecf4a3df076d313e7847180987f"
+ }
+}

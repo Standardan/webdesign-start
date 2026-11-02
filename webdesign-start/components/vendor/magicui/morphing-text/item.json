@@ -1,0 +1,18 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "morphing-text",
+ "title": "Morphing Text",
+ "description": "A dynamic text morphing component for Magic UI.",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/magicui/morphing-text.tsx",
+   "type": "registry:ui",
+   "local": "morphing-text.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://magicui.design/r/morphing-text.json",
+  "sha256": "1d4dc364ae02505299c7c2d48431e6b3e808e3126025752068aeaeb07130a323"
+ }
+}

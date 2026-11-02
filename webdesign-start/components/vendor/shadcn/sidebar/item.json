@@ -1,0 +1,73 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "sidebar",
+ "dependencies": [
+  "cn",
+  "radix-ui",
+  "class-variance-authority",
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "button",
+  "separator",
+  "sheet",
+  "tooltip",
+  "input",
+  "use-mobile",
+  "skeleton"
+ ],
+ "tailwind": {
+  "config": {
+   "theme": {
+    "extend": {
+     "colors": {
+      "sidebar": {
+       "DEFAULT": "hsl(var(--sidebar-background))",
+       "foreground": "hsl(var(--sidebar-foreground))",
+       "primary": "hsl(var(--sidebar-primary))",
+       "primary-foreground": "hsl(var(--sidebar-primary-foreground))",
+       "accent": "hsl(var(--sidebar-accent))",
+       "accent-foreground": "hsl(var(--sidebar-accent-foreground))",
+       "border": "hsl(var(--sidebar-border))",
+       "ring": "hsl(var(--sidebar-ring))"
+      }
+     }
+    }
+   }
+  }
+ },
+ "cssVars": {
+  "light": {
+   "sidebar-background": "0 0% 98%",
+   "sidebar-foreground": "240 5.3% 26.1%",
+   "sidebar-primary": "240 5.9% 10%",
+   "sidebar-primary-foreground": "0 0% 98%",
+   "sidebar-accent": "240 4.8% 95.9%",
+   "sidebar-accent-foreground": "240 5.9% 10%",
+   "sidebar-border": "220 13% 91%",
+   "sidebar-ring": "217.2 91.2% 59.8%"
+  },
+  "dark": {
+   "sidebar-background": "240 5.9% 10%",
+   "sidebar-foreground": "240 4.8% 95.9%",
+   "sidebar-primary": "224.3 76.3% 48%",
+   "sidebar-primary-foreground": "0 0% 100%",
+   "sidebar-accent": "240 3.7% 15.9%",
+   "sidebar-accent-foreground": "240 4.8% 95.9%",
+   "sidebar-border": "240 3.7% 15.9%",
+   "sidebar-ring": "217.2 91.2% 59.8%"
+  }
+ },
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/new-york-v4/ui/sidebar.tsx",
+   "type": "registry:ui",
+   "local": "sidebar.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://ui.shadcn.com/r/styles/new-york-v4/sidebar.json",
+  "sha256": "421f1735955361a12466c5c6e7d4c1124cc7f76422b4fdd5dcdf8451b8ae4052"
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "name": "tip-selector",
+ "type": "registry:component",
+ "dependencies": [
+  "lucide-react",
+  "motion"
+ ],
+ "files": [
+  {
+   "type": "registry:component",
+   "path": "/components/kokonutui/tip-selector.tsx",
+   "target": "components/kokonutui/tip-selector.tsx",
+   "local": "tip-selector.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://kokonutui.com/r/tip-selector.json",
+  "sha256": "9160b77321d48ad91a0357ad1728597ba00cf6b698047c7c3f3818f0f338af4d"
+ }
+}

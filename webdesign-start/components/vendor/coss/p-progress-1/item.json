@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-progress-1",
+ "description": "Basic progress bar",
+ "registryDependencies": [
+  "@coss/progress"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-64"
+ },
+ "categories": [
+  "progress"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-progress-1.tsx",
+   "type": "registry:block",
+   "local": "p-progress-1.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-progress-1.json",
+  "sha256": "3a71b13c3ba5d02a5f577f3c8be08c71579f233f4c187316cbd88f4af6761577"
+ }
+}

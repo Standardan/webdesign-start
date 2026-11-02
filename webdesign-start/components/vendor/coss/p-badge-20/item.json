@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-badge-20",
+ "description": "Removable badge",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "@coss/badge"
+ ],
+ "categories": [
+  "badge"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-badge-20.tsx",
+   "type": "registry:block",
+   "local": "p-badge-20.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-badge-20.json",
+  "sha256": "c903c73187f14ef089eafcf8798797ac237a34ad73705191f6137a099fa1fa85"
+ }
+}

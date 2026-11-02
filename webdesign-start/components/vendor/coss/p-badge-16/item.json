@@ -1,0 +1,23 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-badge-16",
+ "description": "Status badge - Paid",
+ "registryDependencies": [
+  "@coss/badge"
+ ],
+ "categories": [
+  "badge"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-badge-16.tsx",
+   "type": "registry:block",
+   "local": "p-badge-16.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-badge-16.json",
+  "sha256": "5b52cbc4423fa3089be23618b07a4f0bacfd854d538e7bed287bae09f1ec467e"
+ }
+}

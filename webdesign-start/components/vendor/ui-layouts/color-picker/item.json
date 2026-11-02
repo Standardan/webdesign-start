@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "color-picker",
+ "dependencies": [],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./components/ui/color-picker.tsx",
+   "type": "registry:component",
+   "local": "color-picker.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/color-picker.json",
+  "sha256": "ac9a7176fff932cc3fc70204afa41529e1eb941b781b3e55ec97636bee5d8d39"
+ }
+}

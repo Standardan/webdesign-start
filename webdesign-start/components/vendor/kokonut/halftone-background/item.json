@@ -1,0 +1,17 @@
+{
+ "name": "halftone-background",
+ "type": "registry:component",
+ "dependencies": [],
+ "files": [
+  {
+   "type": "registry:component",
+   "path": "/components/kokonutui/halftone-background.tsx",
+   "target": "components/kokonutui/halftone-background.tsx",
+   "local": "halftone-background.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://kokonutui.com/r/halftone-background.json",
+  "sha256": "2cff247c9857a054b5e5c0c70b8a816635004491584cce02fc973ca8bf156f2d"
+ }
+}

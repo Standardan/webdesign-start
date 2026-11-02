@@ -1,0 +1,23 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-calendar-9",
+ "description": "Calendar with rounded day buttons",
+ "registryDependencies": [
+  "@coss/calendar"
+ ],
+ "categories": [
+  "calendar"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-calendar-9.tsx",
+   "type": "registry:block",
+   "local": "p-calendar-9.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-calendar-9.json",
+  "sha256": "1ec9d5d9910b54397796beb76473035679a43726d6d1a78c5642d21b48a99955"
+ }
+}

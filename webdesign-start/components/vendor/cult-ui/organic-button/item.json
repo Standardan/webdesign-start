@@ -1,0 +1,22 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "organic-button",
+ "type": "registry:ui",
+ "description": "Anchor-based CTA with fixed SVG end caps, shared surface colors via CSS variables, and size and animation variants",
+ "dependencies": [
+  "@radix-ui/react-slot",
+  "class-variance-authority",
+  "lucide-react"
+ ],
+ "files": [
+  {
+   "path": "registry/default/ui/organic-button.tsx",
+   "type": "registry:ui",
+   "local": "organic-button.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/organic-button.json",
+  "sha256": "9185ed14dba544db5308ee6f06cc16063115e12d4fbf0751d880d9d679392e74"
+ }
+}

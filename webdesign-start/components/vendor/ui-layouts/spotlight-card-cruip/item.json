@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "spotlight-card-cruip",
+ "dependencies": [],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/spotlight-cards/spotlight-card-cruip.tsx",
+   "type": "registry:component",
+   "local": "spotlight-card-cruip.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/spotlight-card-cruip.json",
+  "sha256": "fece5ca4e3d911ded103913bb4e371b115aa22160d0568e3b03621154e91f93b"
+ }
+}

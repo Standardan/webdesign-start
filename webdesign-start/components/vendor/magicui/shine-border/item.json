@@ -1,0 +1,36 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "shine-border",
+ "title": "Shine Border",
+ "description": "Shine border is an animated background border effect.",
+ "cssVars": {
+  "theme": {
+   "animate-shine": "shine var(--duration) infinite linear"
+  }
+ },
+ "css": {
+  "@keyframes shine": {
+   "0%": {
+    "background-position": "0% 0%"
+   },
+   "50%": {
+    "background-position": "100% 100%"
+   },
+   "to": {
+    "background-position": "0% 0%"
+   }
+  }
+ },
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/magicui/shine-border.tsx",
+   "type": "registry:ui",
+   "local": "shine-border.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://magicui.design/r/shine-border.json",
+  "sha256": "d3716534c355e3bfc04f6ef8c216e141877d7c963f2c5af038a7bfcd0c43b8aa"
+ }
+}

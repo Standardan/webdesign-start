@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "static-range-slider",
+ "dependencies": [],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/form/slider/static-range-slider.tsx",
+   "type": "registry:component",
+   "local": "static-range-slider.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/static-range-slider.json",
+  "sha256": "ea0cbe9e1d18275085d20fdc223e97ce98d4975c5e39a5c39519e7fc1d586666"
+ }
+}

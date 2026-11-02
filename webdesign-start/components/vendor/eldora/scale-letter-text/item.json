@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "scale-letter-text",
+ "title": "scale-letter-text",
+ "description": "A scale letter text component.",
+ "dependencies": [
+  "react"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/eldoraui/scale-letter-text.tsx",
+   "type": "registry:ui",
+   "local": "scale-letter-text.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.eldoraui.site/r/scale-letter-text.json",
+  "sha256": "85c8ef8d27e56e046dbb0efde2271bf7eb3bce40f54a0be4ceed67e6fa910851"
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "color-picker",
+ "type": "registry:ui",
+ "description": "Interactive color picker component with HSL support and preset colors",
+ "dependencies": [
+  "motion",
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "button",
+  "input",
+  "label",
+  "popover"
+ ],
+ "files": [
+  {
+   "path": "registry/default/ui/color-picker.tsx",
+   "type": "registry:ui",
+   "local": "color-picker.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/color-picker.json",
+  "sha256": "168ad02dc21b37c2c9273ddc2215474b6a94a035731b87fcbd919084c7f30dae"
+ }
+}

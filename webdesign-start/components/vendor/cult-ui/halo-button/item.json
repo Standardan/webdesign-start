@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "halo-button",
+ "type": "registry:ui",
+ "description": "Primary action button with animated gradient rim, frosted fill, staggered label, and loading spinner",
+ "dependencies": [
+  "@base-ui/react",
+  "motion"
+ ],
+ "files": [
+  {
+   "path": "registry/default/ui/halo-button.tsx",
+   "type": "registry:ui",
+   "local": "halo-button.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/halo-button.json",
+  "sha256": "418e62428d0ec6f839209c57d6c6ab9799137021211e397a01b1b2b3b14ea7d0"
+ }
+}

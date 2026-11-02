@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-slider-7",
+ "description": "Range slider",
+ "registryDependencies": [
+  "@coss/slider"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-64"
+ },
+ "categories": [
+  "slider"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-slider-7.tsx",
+   "type": "registry:block",
+   "local": "p-slider-7.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-slider-7.json",
+  "sha256": "acce30fc4aa0d082bd930bda3b415593126b3705d8906b49d7c65a9cc48dcfb3"
+ }
+}

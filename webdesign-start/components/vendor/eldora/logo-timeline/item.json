@@ -1,0 +1,35 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "logo-timeline",
+ "title": "logo-timeline",
+ "description": "An animated logo timeline component with horizontal scrolling logos.",
+ "dependencies": [
+  "react",
+  "motion"
+ ],
+ "registryDependencies": [
+  "utils"
+ ],
+ "css": {
+  "@keyframes move-x": {
+   "from": {
+    "transform": "translateX(-100%)"
+   },
+   "to": {
+    "transform": "translateX(100%)"
+   }
+  }
+ },
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/eldoraui/logo-timeline.tsx",
+   "type": "registry:ui",
+   "local": "logo-timeline.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.eldoraui.site/r/logo-timeline.json",
+  "sha256": "a9882dbcabad14e8813d6c0b8c651248c2aa7b2f44cf4e49c836c673c6e61902"
+ }
+}

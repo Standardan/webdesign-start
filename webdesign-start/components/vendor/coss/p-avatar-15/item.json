@@ -1,0 +1,23 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-avatar-15",
+ "description": "Avatar group with the last avatar on top",
+ "registryDependencies": [
+  "@coss/avatar"
+ ],
+ "categories": [
+  "avatar"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-avatar-15.tsx",
+   "type": "registry:block",
+   "local": "p-avatar-15.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-avatar-15.json",
+  "sha256": "9fd0016d8ad50dc46aff8ace4f44b0161270696e172f85f32a1ca394fcd12369"
+ }
+}

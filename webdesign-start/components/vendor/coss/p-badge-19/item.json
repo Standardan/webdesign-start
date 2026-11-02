@@ -1,0 +1,31 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-badge-19",
+ "description": "Selectable badge with checkbox",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "@coss/badge",
+  "@coss/checkbox"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:flex"
+ },
+ "categories": [
+  "badge",
+  "checkbox"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-badge-19.tsx",
+   "type": "registry:block",
+   "local": "p-badge-19.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-badge-19.json",
+  "sha256": "5f948b722dfed5b8422288c52ad1de5bb8b38e3dda5b7a5469932a466d8a3055"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "select",
+ "dependencies": [
+  "@base-ui/react"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/default/ui/select.tsx",
+   "type": "registry:ui",
+   "local": "select.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/select.json",
+  "sha256": "cdede6727f1da01f51a222ba855d6eef108dbfa5759150de749aed0bd1a703ec"
+ }
+}

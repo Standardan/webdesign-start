@@ -1,0 +1,42 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-switch-9",
+ "description": "Weekly availability editor with From/To labeled time groups",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "@coss/button",
+  "@coss/checkbox",
+  "@coss/checkbox-group",
+  "@coss/combobox",
+  "@coss/group",
+  "@coss/label",
+  "@coss/popover",
+  "@coss/switch",
+  "@coss/tooltip"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full sm:**:data-[slot=preview]:max-w-4xl",
+  "colSpan": 2
+ },
+ "categories": [
+  "switch",
+  "combobox",
+  "group",
+  "popover",
+  "time"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-switch-9.tsx",
+   "type": "registry:block",
+   "local": "p-switch-9.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-switch-9.json",
+  "sha256": "124492c85fe58ed7b3cb9949183aefb18334469f24f6eb353881210b3e13d9fe"
+ }
+}

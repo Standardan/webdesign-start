@@ -1,0 +1,23 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-slider-18",
+ "description": "Vertical range slider",
+ "registryDependencies": [
+  "@coss/slider"
+ ],
+ "categories": [
+  "slider"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-slider-18.tsx",
+   "type": "registry:block",
+   "local": "p-slider-18.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-slider-18.json",
+  "sha256": "976437b0c2728d0572c401333d1136e49a09a7cec0dffbbe77290a18fa6fb7d6"
+ }
+}

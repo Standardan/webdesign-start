@@ -1,0 +1,31 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-composer-4",
+ "description": "Composer surface with a native textarea",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "@coss/button",
+  "@coss/composer"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-xl"
+ },
+ "categories": [
+  "composer",
+  "textarea"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-composer-4.tsx",
+   "type": "registry:block",
+   "local": "p-composer-4.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-composer-4.json",
+  "sha256": "97325e995bbdc8e2df0ebbda46c0cf0a2647341d48b18bbce3cdaca71e4386c7"
+ }
+}

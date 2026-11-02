@@ -1,0 +1,18 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "android",
+ "title": "Android",
+ "description": "A mockup of an Android device.",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/magicui/android.tsx",
+   "type": "registry:ui",
+   "local": "android.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://magicui.design/r/android.json",
+  "sha256": "67405f24ea0dd79b8b5bde3e34baaf8472aae886422d6f859daeb750e5fd7a5e"
+ }
+}

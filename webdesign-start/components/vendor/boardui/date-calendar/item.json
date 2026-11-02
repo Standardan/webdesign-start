@@ -1,0 +1,50 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "date-calendar",
+ "type": "registry:ui",
+ "title": "Date Calendar",
+ "description": "Inline month calendar for a date or a range, on Date Picker's month panel, with today marked and unavailable days struck through, on React Aria's Calendar.",
+ "dependencies": [
+  "@internationalized/date@^3.12.1",
+  "react-aria-components@^1.17.0"
+ ],
+ "registryDependencies": [
+  "cx"
+ ],
+ "meta": {
+  "docsUrl": "https://www.boardui.com/components/date-calendar",
+  "example": "import { useState } from \"react\";\nimport { getLocalTimeZone, today } from \"@internationalized/date\";\nimport { DateCalendar } from \"@/components/base/date-picker/date-calendar\";\n\nexport function Example() {\n  const [date, setDate] = useState(today(getLocalTimeZone()).add({ days: 2 }));\n  return (\n    <DateCalendar\n      aria-label=\"Delivery date\"\n      value={date}\n      onChange={setDate}\n      minValue={today(getLocalTimeZone())}\n    />\n  );\n}",
+  "snippets": [
+   {
+    "label": "range",
+    "code": "import { DateRangeCalendar } from \"@/components/base/date-picker/date-calendar\";\n\nconst [range, setRange] = useState({ start: nextWeek, end: nextWeek.add({ days: 4 }) });\n\n<DateRangeCalendar aria-label=\"Stay\" value={range} onChange={setRange} minValue={today(getLocalTimeZone())} />"
+   },
+   {
+    "label": "availability",
+    "code": "import { getLocalTimeZone, isWeekend, today } from \"@internationalized/date\";\nimport { useLocale } from \"react-aria-components\";\n\nconst { locale } = useLocale();\nconst now = today(getLocalTimeZone());\n\n<DateCalendar\n  aria-label=\"Appointment date\"\n  minValue={now}\n  maxValue={now.add({ weeks: 6 })}\n  isDateUnavailable={(date) => isWeekend(date, locale)}\n/>"
+   },
+   {
+    "label": "rtl",
+    "code": "import { DirectionProvider } from \"@/components/foundations/direction/direction\";\n\n<DirectionProvider locale=\"ar\">\n  <DateCalendar aria-label=\"تاريخ التسليم\" />\n</DirectionProvider>"
+   }
+  ]
+ },
+ "files": [
+  {
+   "path": "components/base/date-picker/date-calendar.tsx",
+   "type": "registry:component",
+   "target": "components/base/date-picker/date-calendar.tsx",
+   "local": "date-calendar.tsx"
+  },
+  {
+   "path": "components/base/date-picker/shared.tsx",
+   "type": "registry:component",
+   "target": "components/base/date-picker/shared.tsx",
+   "local": "shared.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.boardui.com/r/date-calendar.json",
+  "sha256": "221616e754780a113ec21aff9ce2227b7cf22bed4845b3e199fef1dfd2166912"
+ }
+}

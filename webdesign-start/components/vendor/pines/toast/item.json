@@ -1,0 +1,20 @@
+{
+ "name": "toast",
+ "type": "html",
+ "files": [
+  {
+   "path": "elements/toast.html",
+   "local": "toast.html",
+   "sha256": "1f2e31206b5dec3bfb64bb6fba2d99ddbfec4d03a2fac03fa5049114eb93ca3a"
+  },
+  {
+   "path": "elements/toast.json",
+   "local": "toast.json",
+   "sha256": "a71acbebfa63e13fd4e659b42f3b2b0bbb89e63e3cbb96d24358e53b7602c0f5"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/thedevdojo/pines/tree/58ef28be4c4e5793b809625887dc2d0b30d7310e/elements",
+  "sha256": "78512237ce6f11d7c6c18d8b7bb94ee6fbd8bbd4fd681ae79f54948aafbf2626"
+ }
+}

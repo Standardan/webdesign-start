@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-avatar-11",
+ "description": "Rounded avatar with notification badge",
+ "registryDependencies": [
+  "@coss/avatar",
+  "@coss/badge"
+ ],
+ "categories": [
+  "avatar"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-avatar-11.tsx",
+   "type": "registry:block",
+   "local": "p-avatar-11.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-avatar-11.json",
+  "sha256": "75c2968c3103c5cc23e337d3471569efe4bb9c6be08a799b9ad4ada7c0eb1d54"
+ }
+}

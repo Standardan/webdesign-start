@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "motion"
+ ],
+ "description": "A SharedAxisX text animation component for SmoothUI.",
+ "devDependencies": [],
+ "name": "shared-axis-x",
+ "registryDependencies": [],
+ "title": "Shared Axis X",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/shared-axis-x/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/shared-axis-x.json",
+  "sha256": "14b3b63609becaf5c6110bc414e3f6b0c54fd523610006cb49c6a7444c5e04eb"
+ }
+}

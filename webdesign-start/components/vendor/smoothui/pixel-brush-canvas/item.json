@@ -1,0 +1,28 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "motion"
+ ],
+ "description": "A PixelBrushCanvas component for SmoothUI.",
+ "devDependencies": [],
+ "name": "pixel-brush-canvas",
+ "registryDependencies": [
+  "https://smoothui.dev/r/tokens.json"
+ ],
+ "title": "Pixel Brush Canvas",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/pixel-brush-canvas/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/pixel-brush-canvas.json",
+  "sha256": "ca89b9da5dddeb22c7767c4230d06ff27486ac6fc30501a0869538e6e3e702c0"
+ }
+}

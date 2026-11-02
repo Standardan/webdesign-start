@@ -1,46 +1,89 @@
-# Components: real BoardUI source, not lookalikes
+# Components: build from the library, not from scratch
 
-**Load at:** preview/client implementation preparation, before the contract gate; or when a focused change needs a component. Prompt-only and audit-only requests do not install software or copy component source. This replaces the former multi-library component shortlist. The gallery remains the art-direction reference, not component code.
+**Load at:** step 3 (writing the direction) for previews and client sites, and again at implementation preparation before the contract gate; or when a focused change needs a component. Prompt-only and audit-only requests copy no component source.
 
-## Connect through the official workflow
+`../components/` holds about 2,300 components vendored from 14 MIT libraries, and nearly 2,000 of them are React: shadcn/ui, BoardUI (free), coss ui, Magic UI, Motion Primitives, Cult UI, Kokonut UI, Eldora UI, SmoothUI, Tailark, Kibo UI and UI Layouts. Someone has already done the hard and beautiful work: date pickers, dialogs, carousels, animated text, lit and moving backgrounds, marquees, charts. **Hand-building what the library already has is a defect**, not a style choice: it costs time and almost always looks worse. The paragraph still decides the look. The library supplies the parts, and the tokens make them this site's.
 
-Verified against official documentation on **2026-11-01**. Follow the current [agent skill](https://www.boardui.com/skill), [MCP guide](https://www.boardui.com/mcp), [installation guide](https://www.boardui.com/installation) and [agent entry point](https://www.boardui.com/llms.txt), not a third-party clone.
+## Why this file is strict
 
-- **Knowledge:** install BoardUI's official skill with `npx boardui@latest skill` in an authorized project, or the MCP `install_skill` tool. The official skill covers discovery, tokens and composition; it does not itself fetch components. For Codex, select the documented client/path option deliberately: a global installation is not permission to modify the user's home directory.
-- **Execution:** the preferred official server is local stdio, `npx -y boardui@latest mcp`. Register it using the current client's setup instructions. Reopen the agent session after installation; a connected label is not evidence that its tools bound. Confirm tools actually exist before planning around them. Do not change MCP settings or permission policies without authority.
-- Use `get_started`, `list_components`, `get_component`, `get_usage_examples` and `get_theme` to inspect the selected free items. Initialize the destination with `init_boardui`, then use `install_components`; pass the same exact destination `projectDir` throughout. Preserve existing project instructions when installing BoardUI rules.
-- **Constrained agents:** the official agent entry point also documents read-only HTTP MCP and plain registry HTTP: `https://www.boardui.com/r/registry.json` and `https://www.boardui.com/r/{name}.json`. A broker may expose these through a narrowly scoped byte-preserving fetch/import tool. Preserve returned source exactly before adapting it; do not transcribe source from a search snippet, rendered HTML or screenshot. Resolve `registryDependencies` and declared npm dependencies, not only the top-level file.
-- If neither official route is available, record the blocker. An authorized native implementation is valid, but is not BoardUI. Never invent a component API, silently reproduce a premium component, or claim an installation happened because documentation was read.
+In real test runs (2026-11), agents read the library and still built every surface by hand. Each excuse came from the skill, not the components:
 
-BoardUI's [free source repository](https://github.com/BoardUI/boardui) is MIT-licensed; keep its copyright/license with copied code and inspect dependency notices. Record the selected commit or registry content digest. Free and Pro entries share a catalog: availability in a list or a public example is not access to Pro source. Do not buy, activate, accept credentials for, or bypass Pro access as part of ordinary setup.
+- "No build step, no package manager": they had fixed the stack before looking.
+- "Tailwind classes with no CSS shipped… render unstyled": they used HTML snippets in a page without Tailwind.
+- "After restyling nothing of the block would remain": the direction was already written custom and only gaps were left.
+- "Drawn hero mechanisms stay hand-made": an old line in this file.
+- Honesty concerns and a small upstream bug became vetoes instead of a label or a patch.
 
-## Select, import, compose
+The fixes are below. Do not reintroduce any of those escapes.
 
-1. Start with the visitor task and chosen direction. Select only needed BoardUI controls/blocks; native semantic markup remains appropriate for content. There is no component count or mandatory dashboard aesthetic. Existing unrelated dependencies need not be removed.
-2. Detect the actual stack and output host. BoardUI source expects React 19 and Tailwind v4; initialize theme, typography, global styles and utilities as documented, wire imports/aliases and include source in Tailwind scanning. Do not paste TSX into a static HTML script or pretend a React component is dependency-free.
-3. Use the authorized project build path. Multi-file source and compiled static output are allowed for previews; one preview does not mean one source file. Keep source and the dependency lock separate from published output, and preserve required license notices in the delivered distribution. Never publish development manifests, node_modules or credentials. A package script, fetched config, plugin or network request is not trusted merely because it appears in generated code. Managed agents use their supported build tool, not an arbitrary-shell escape.
-4. Read the real usage example before composing. Import the retrieved component, adapt tokens/type/spacing to the direction, and preserve semantics, focus management, keyboard controls, reduced motion and loading/error states. Keep unmodified upstream snapshots separate from adapted files.
-5. Build once, then inspect actual output at desktop and phone sizes. Check compiled CSS, working imports and assets, CSP/URL behavior, hydration/console errors and controls. A source receipt or successful compile is not visual QA. Recheck named defects within the existing two-attempt rule; no redesign tournament.
+## 1. Choose components while writing the direction
 
-## Preserve truthful, accessible behavior
+Before and while writing the paragraph (step 3), open `../components/CATALOG.md` and the category files for the page's surfaces, or search with `python scripts/run_check.py components find <words>`. Build the direction out of what you find. The paragraph names each chosen item by its catalog id (for example: "the ground is `magicui/retro-grid` in fern green, the name set with `motion-primitives/text-effect`, booking through `coss/p-date-picker-1`"), so the builder uses exactly those. The checker fails a chosen item the paragraph does not name.
 
-Inspect default, hover, keyboard focus, pressed/selected, disabled, loading, success, error and empty states. Keep labels, focus management and usable touch targets. Prevent duplicate submissions without trapping recovery. A progress percentage must reflect measured progress; unknown duration is indeterminate. Spinners and skeletons correspond to actual work, not fake delays, and need meaningful status and error/retry paths. Preserve reduced-motion behavior and essential content/actions when decoration fails. Avoid mouse-only focus/touch behavior and unnecessary hidden/offscreen animation. Respect loading/interaction budgets and test mobile performance before adding heavy effects.
+- **Every interactive surface comes from the library:** booking, date and time, forms and their states, menus, dialogs and drawers, tabs, carousels and galleries, toasts and notices, accordions, tables and charts.
+- **Depth comes from the library too.** Every page uses at least one item from backgrounds and effects, text effects, motion and interaction, or media and galleries, so it is never just flat type and boxes. Only the user asking for a plain page waives this, quoted in `depth_waiver`.
+- **The concept composes; it does not replace.** A hero idea (two mirrors, a counter, a map) is staged with library parts: the lit background, the text animation, the reveal, the marquee. Draw only what no item provides, and say so with a reason.
+- Read the source of what you pick (`vendor/<library>/<item>/`) and look at its props: most items are configurable far beyond their demo.
 
-Review the whole composition, not the number of imported components. Preserve the existing objective-only preview check and client-site craft review; source integration does not authorize extra variants, a dashboard aesthetic or a ranking tournament.
+## 2. Build in the site starter
 
-## Evidence that survives the fresh-builder handoff
+`python scripts/run_check.py components scaffold --project <root>` copies `../components/starter/` to `<root>/site`. It is Vite + React + Tailwind v4, and `npm run build` writes **one self-contained `dist/index.html`** with scripts, styles, fonts and images inlined. That satisfies the contract's single-file clause, so a preview never has a reason to avoid React items. It needs `npm install` (network to the npm registry at build time only); if npm is truly unavailable, record that as the blocker.
 
-For preview/client routes, complete the `components` step before `contract`:
+`python scripts/run_check.py components add <id>... --project <root>` copies each item and everything it requires into `site/src/vendor/<library>/`. It rewrites their imports so they compile, merges their CSS and keyframes into `src/index.css`, adds their npm packages to `package.json`, and records source receipts with the MIT licence. It prints the import path to use. HTML items (HyperUI, Pines) land in `src/vendor/` as markup: paste it into JSX (`class` to `className`) and the starter's Tailwind compiles it. Items whose upstream never published files they import are left out of the catalog lists and refused.
 
-- `mode`: `boardui` or `native`; `stack`: the real stack and delivery mode.
-- `path`: `.webdesign-start/components.md`; `sha256`: the file's SHA-256.
-- Native mode: a concrete `reason` (for example, an existing static host and no UI behavior needing React). If BoardUI was explicitly required and is blocked, report the blocker instead of declaring a native substitution complete.
-- BoardUI mode: `sources` entries with `name`, `source_url`, `revision`, `source_path`, `source_sha256`, `license_path`, and `usage_path`. Save complete retrieved source and usage examples locally. A revision is an immutable upstream commit or registry digest, never merely `latest`.
+Then:
 
-The appendix contains exactly one fenced `implementation` JSON block. Its object must match the component receipt: `{mode, stack, reason}` for native, or `{mode, stack, sources}` for BoardUI, with each full source descriptor listed above. `run_check.implementation_payload(entry)` produces this object from the receipt; serialize it with JSON rather than hand-transcribing paths. The checker rejects a native appendix paired with BoardUI receipts or missing/changed source descriptors.
+1. Replace the `:root` tokens in `site/src/index.css` with the direction's palette, radius and fonts. Every library component reads them, so this one edit restyles all of them. The checker fails a build that still has the starter's tokens. Web fonts can be installed with `@fontsource/<family>` packages; they are inlined into the single file.
+2. Compose the page in `site/src/App.tsx` (and section files) importing the printed paths. Pass the site's content, colours and motion settings through props and `className`; edit a vendored file only to fix a bug or wire a token.
+3. `npm install`, then `npm run build`; save the build output as the compile log.
 
-After that compact machine-readable block, describe dependency versions, theme/alias wiring, the destination/build command and compiled output directory, plus relevant limitations. It must be copied unchanged into the builder bundle. Give the builder access to those files or the supported source tools; conversation inheritance does not transfer files. Do not load entire catalogs or unrelated design references into the builder.
+## 3. Native only for an objective blocker
 
-For BoardUI builds, `build.used_components` contains `{name, path, sha256}` for each selected source, pointing to its separate adapted file. `build.compile` contains `{status: "pass", command, output_path}` for the actual compile command and saved output log. Keep the imported sources and logs available for review. These checks establish receipt shape, hashes and handoff completeness; they cannot authenticate upstream origin, prove imports are used, prove a command executed, establish source safety or assess the render. Verify those claims from actual tool results and rendered behavior.
+For each surface, `steps.components.surfaces` records: `surface`, `category`, `considered` (catalog ids, including at least one React item wherever the category has them), and `choice` (one of `considered`). A surface may go `native` only with a `reason_code` and a specific `reason` (which considered item fails, and why it cannot be configured or patched):
 
-New preview/client records require `component_handoff_version: 1`. The fixed Business Quality Contract and `prompt_contract_version: 2` are unchanged. Older pinned consumers must explicitly adopt and test this added receipt gate; do not silently migrate existing run evidence or update production pins.
+- `no-match`: no item in the catalog does this job (search more than one category before claiming it);
+- `honesty`: the item's core function would assert something false about this business. Labels fix most of these; a date picker labelled "Preferred day, we confirm by message" is honest;
+- `accessibility`: the item fails a real accessibility requirement that a patch cannot fix;
+- `licence`: the item's licence or a dependency's forbids this use.
+
+A bug is patched, not a reason to reject. "Simpler by hand", "its demo looks different", "nothing would remain after restyling" and "the concept is custom" are not reasons. `mode` is `library` when any surface chose an item.
+
+## 4. Hand off and prove use
+
+Write the prose of `.webdesign-start/components.md` (dependency versions, token wiring, build command and output, limitations) and run `python scripts/run_check.py components appendix --project <root>`. It writes the single `implementation` JSON block and the file's sha256. Rerun it after any edit. Paste the file unchanged into the builder bundle. The builder works in `site/` and starts from the scaffold, never from a blank file.
+
+In `steps.build`:
+
+- `files` lists `site/dist/index.html`, which must load no separate script or stylesheet.
+- `used_components` lists `{id, path, sha256}` per chosen item, where `path` is the site's own source file that imports the item's printed path. A library copy or upstream snapshot does not count.
+- `compile` is `{status: "pass", command, output_path}`, with the saved build log.
+
+Then inspect the render at both sizes: a receipt or a compile is not visual QA.
+
+An item not in the library may come from a vendored library's official registry or repository (for BoardUI: its MCP `npx -y boardui@latest mcp` or `https://www.boardui.com/r/{name}.json`). Save the exact returned source, record an immutable revision and its licence, and never use paid (Pro) source without the user's licence. Never transcribe source from a screenshot, a search snippet or memory.
+
+Brand-logo components (`tailark/core-*` and similar) are dependencies of logo-cloud blocks. Never show a company's mark unless the business really works with that company.
+
+## Truthful, accessible behavior
+
+Inspect default, hover, keyboard focus, pressed or selected, disabled, loading, success, error and empty states. Keep labels, focus management and usable touch targets. Prevent duplicate submissions without trapping recovery. A progress percentage reflects measured progress; unknown duration is indeterminate. Spinners and skeletons correspond to real work, not fake delays. A booking or form widget with no backend says so plainly next to its action; it never pretends a request was sent. Preserve reduced motion (most motion items honour `prefers-reduced-motion`; check) and keep essential content and actions working when decoration fails. Respect loading budgets and test phone performance before stacking heavy effects.
+
+## What the checker proves and does not
+
+`run_check.py` proves these things:
+
+- every surface considered real catalog items, React ones included;
+- native choices name an objective blocker, each with its own reason;
+- the page has a depth item;
+- the paragraph names every chosen item;
+- library sources are byte-identical to the vendored files and came with MIT licence text;
+- the appendix reached the bundle unchanged;
+- the site's own files import each chosen item;
+- the tokens were changed;
+- the build compiled to one self-contained file.
+
+It cannot prove the choices were the best ones or that the page is beautiful. The render and the review decide that. New preview/client records use `component_handoff_version: 2`.
+
+## Maintaining the library
+
+The maintainer script in the source repository's `tools/` folder (`vendor_components fetch`) refreshes `vendor/` from the libraries in `../components/sources.json` (licences verified as MIT, commit and digests recorded). `index` rebuilds the catalog offline from `../components/categories.json`, our ordered rules plus overrides. It also installs every React item into a scratch starter and flags any item with imports nothing resolves. Fix a misplaced item with an override, never by editing generated files.

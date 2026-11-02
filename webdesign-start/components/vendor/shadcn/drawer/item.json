@@ -1,0 +1,20 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "drawer",
+ "dependencies": [
+  "cn",
+  "vaul"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/new-york-v4/ui/drawer.tsx",
+   "type": "registry:ui",
+   "local": "drawer.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://ui.shadcn.com/r/styles/new-york-v4/drawer.json",
+  "sha256": "3a7c12a2ebfd888f76d3eb5a19ab12f64a8b09d37b8138492b39ac32e4fd8d09"
+ }
+}

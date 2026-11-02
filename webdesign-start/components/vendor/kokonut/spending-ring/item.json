@@ -1,0 +1,16 @@
+{
+ "name": "spending-ring",
+ "type": "registry:component",
+ "files": [
+  {
+   "type": "registry:component",
+   "path": "/components/kokonutui/spending-ring.tsx",
+   "target": "components/kokonutui/spending-ring.tsx",
+   "local": "spending-ring.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://kokonutui.com/r/spending-ring.json",
+  "sha256": "966c030bf38a3a047ec36ff0662d35e5f731583f185351d6dcf01af485e4687c"
+ }
+}

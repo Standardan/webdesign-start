@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [],
+ "description": "Demo 2 adaptation: vertical-progress zoom mix translated into a UI frame transition.",
+ "devDependencies": [],
+ "name": "shader-reveal-zoom-transition",
+ "registryDependencies": [
+  "https://smoothui.dev/r/shader-reveal-transition.json"
+ ],
+ "title": "Shader Reveal Zoom Transition",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/shader-reveal-zoom-transition/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/shader-reveal-zoom-transition.json",
+  "sha256": "18fcddbe961c886e8bc6ba93c69eee580b71f69dac9e30c45721cf10ddcd9f6a"
+ }
+}

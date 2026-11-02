@@ -1,0 +1,32 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "gsap"
+ ],
+ "description": "A GooeyPopover component for SmoothUI.",
+ "devDependencies": [],
+ "name": "gooey-popover",
+ "registryDependencies": [],
+ "title": "Gooey Popover",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/gooey-popover/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  },
+  {
+   "path": "use-click-outside.tsx",
+   "target": "components/smoothui/gooey-popover/use-click-outside.tsx",
+   "type": "registry:ui",
+   "local": "use-click-outside.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/gooey-popover.json",
+  "sha256": "e92fea75470b4389c5d6b9b4a7ad9a7f094ce8b38b84a006e9ad60d420f8a171"
+ }
+}

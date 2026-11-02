@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "creative-experience",
+ "dependencies": [
+  "motion"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "../../packages/blocks/src/experience-section/creative-experience.tsx",
+   "type": "registry:block",
+   "local": "creative-experience.tsx"
+  },
+  {
+   "path": "./components/ui/timeline-animation.tsx",
+   "type": "registry:component",
+   "local": "timeline-animation.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/creative-experience.json",
+  "sha256": "b771f03c3fd1168d1faf2c78b937a5bdba47a4682901b62942c0854a83a7768c"
+ }
+}

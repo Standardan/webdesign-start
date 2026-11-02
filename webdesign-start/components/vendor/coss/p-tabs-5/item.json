@@ -1,0 +1,23 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-tabs-5",
+ "description": "Tabs with full rounded triggers",
+ "registryDependencies": [
+  "@coss/tabs"
+ ],
+ "categories": [
+  "tabs"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-tabs-5.tsx",
+   "type": "registry:block",
+   "local": "p-tabs-5.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-tabs-5.json",
+  "sha256": "630f330d3b7d7cdfbf1c6c41324c7826cef3f709b4f3e61a0592d1780d1979be"
+ }
+}

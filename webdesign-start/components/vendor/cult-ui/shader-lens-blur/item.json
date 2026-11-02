@@ -1,0 +1,23 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "shader-lens-blur",
+ "type": "registry:ui",
+ "description": "WebGL shader component with lens blur effects and mouse interaction",
+ "dependencies": [
+  "motion",
+  "three",
+  "jotai",
+  "next-themes"
+ ],
+ "files": [
+  {
+   "path": "registry/default/ui/shader-lens-blur.tsx",
+   "type": "registry:ui",
+   "local": "shader-lens-blur.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/shader-lens-blur.json",
+  "sha256": "361fb02ae6d6d56152ef40c3460fb0738aa750029c45122c94c826465a123443"
+ }
+}

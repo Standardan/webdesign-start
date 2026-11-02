@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "boxgrid",
+ "dependencies": [
+  "motion"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/grid/box-grid.tsx",
+   "type": "registry:component",
+   "local": "box-grid.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/boxgrid.json",
+  "sha256": "eca544f72ee1d0aa22b86d90348a0bb5a05642ab058ebec9a3188f0b3c0085f1"
+ }
+}

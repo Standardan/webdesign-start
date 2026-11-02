@@ -1,0 +1,43 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "slider",
+ "type": "registry:ui",
+ "title": "Slider",
+ "description": "Single-value and min/max range sliders with exact-value bubbles and keyboard controls.",
+ "dependencies": [
+  "react-aria-components@^1.17.0"
+ ],
+ "registryDependencies": [
+  "cx"
+ ],
+ "meta": {
+  "docsUrl": "https://www.boardui.com/components/slider",
+  "example": "import { RangeSlider, Slider } from \"@/components/base/slider/slider\";\n\nexport function Example() {\n  return (\n    <div className=\"flex max-w-md flex-col gap-10\">\n      <Slider label=\"Volume\" defaultValue={42} />\n      <RangeSlider\n        label=\"Monthly budget\"\n        defaultValue={[25, 75]}\n        formatValue={(value) => `$${value}`}\n      />\n    </div>\n  );\n}",
+  "snippets": [
+   {
+    "label": "range",
+    "code": "<RangeSlider\n  label=\"Price range\"\n  defaultValue={[200, 800]}\n  minValue={0}\n  maxValue={1000}\n  step={50}\n  formatValue={(value) => currency.format(value)}\n/>"
+   },
+   {
+    "label": "controlled",
+    "code": "const [volume, setVolume] = useState(40);\nconst [priceRange, setPriceRange] = useState([200, 800]);\n\n<Slider value={volume} onChange={setVolume} />\n\n<RangeSlider\n  value={priceRange}\n  onChange={setPriceRange}\n  onChangeEnd={(range) => saveRange(range)}\n/>"
+   },
+   {
+    "label": "states",
+    "code": "<Slider defaultValue={64} />\n\n{/* Hide the exact-value bubble when the surrounding UI shows the value */}\n<Slider defaultValue={36} showTooltip={false} />\n\n<RangeSlider defaultValue={[20, 70]} isDisabled />"
+   }
+  ]
+ },
+ "files": [
+  {
+   "path": "components/base/slider/slider.tsx",
+   "type": "registry:component",
+   "target": "components/base/slider/slider.tsx",
+   "local": "slider.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.boardui.com/r/slider.json",
+  "sha256": "43e3cff77c2471a6f544f297702151f4ae571e058716584f627a574ce4c09d39"
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "motion"
+ ],
+ "description": "A GravityStars particle background component for SmoothUI.",
+ "devDependencies": [],
+ "name": "gravity-stars",
+ "registryDependencies": [],
+ "title": "Gravity Stars",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/gravity-stars/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/gravity-stars.json",
+  "sha256": "c21d85a49992b87daf49bb32b0b508be36a9862fde6851aadd54577fb899881a"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "core-bolt",
+ "type": "registry:ui",
+ "title": "Bolt logo",
+ "description": "Tailark core bolt svg logo",
+ "files": [
+  {
+   "path": "core/ui/svgs/bolt.tsx",
+   "type": "registry:ui",
+   "target": "@ui/svgs/bolt.tsx",
+   "local": "bolt.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://tailark.com/r/core-bolt.json",
+  "sha256": "6213add63f370dd93d3ad7a14803d015517ec2a1cf0ef17e8ee6dfd29d4fdebe"
+ }
+}

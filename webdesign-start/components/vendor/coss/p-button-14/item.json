@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-button-14",
+ "description": "Small icon button",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "@coss/button"
+ ],
+ "categories": [
+  "button"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-button-14.tsx",
+   "type": "registry:block",
+   "local": "p-button-14.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-button-14.json",
+  "sha256": "084db9a6225a8d0f08f6d097084684f3aab35b4253c2ed7a45ecf8f35d1d7c3e"
+ }
+}

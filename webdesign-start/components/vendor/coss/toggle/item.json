@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "toggle",
+ "dependencies": [
+  "@base-ui/react"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/default/ui/toggle.tsx",
+   "type": "registry:ui",
+   "local": "toggle.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/toggle.json",
+  "sha256": "3907559d26e0cef2baa27ea818b2cbf7a047eb380126f1989bc5b78ae73b97f8"
+ }
+}

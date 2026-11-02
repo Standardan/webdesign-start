@@ -1,0 +1,34 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "checkbox-card",
+ "type": "registry:ui",
+ "title": "Checkbox Card",
+ "description": "Bordered selectable card driven by a checkbox.",
+ "dependencies": [
+  "react-aria-components@^1.17.0"
+ ],
+ "registryDependencies": [
+  "cx"
+ ],
+ "meta": {
+  "docsUrl": "https://www.boardui.com/components/checkbox"
+ },
+ "files": [
+  {
+   "path": "components/base/checkbox/checkbox-card.tsx",
+   "type": "registry:component",
+   "target": "components/base/checkbox/checkbox-card.tsx",
+   "local": "checkbox-card.tsx"
+  },
+  {
+   "path": "components/base/checkbox/checkbox-glyph.tsx",
+   "type": "registry:component",
+   "target": "components/base/checkbox/checkbox-glyph.tsx",
+   "local": "checkbox-glyph.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.boardui.com/r/checkbox-card.json",
+  "sha256": "aa758ca42fef03e166f3ac91c1e37e7798123c545607a05fda7915e3d1b225df"
+ }
+}

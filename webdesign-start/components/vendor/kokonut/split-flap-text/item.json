@@ -1,0 +1,17 @@
+{
+ "name": "split-flap-text",
+ "type": "registry:component",
+ "dependencies": [],
+ "files": [
+  {
+   "type": "registry:component",
+   "path": "/components/kokonutui/split-flap-text.tsx",
+   "target": "components/kokonutui/split-flap-text.tsx",
+   "local": "split-flap-text.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://kokonutui.com/r/split-flap-text.json",
+  "sha256": "c3e16ab246933334ffbc16b031d4faf3fb5c0e6aee858cce0d2259472d393969"
+ }
+}

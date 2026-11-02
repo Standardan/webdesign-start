@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-otp-field-10",
+ "description": "Masked OTP field",
+ "registryDependencies": [
+  "@coss/otp-field",
+  "@coss/field"
+ ],
+ "categories": [
+  "otp field",
+  "input",
+  "field"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-otp-field-10.tsx",
+   "type": "registry:block",
+   "local": "p-otp-field-10.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-otp-field-10.json",
+  "sha256": "8dfd94f763d160955e7b35ebebcf9b4c76d160398e037295f9c15578cc7925e2"
+ }
+}

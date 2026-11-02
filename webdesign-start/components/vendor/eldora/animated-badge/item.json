@@ -1,0 +1,22 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "animated-badge",
+ "title": "animated-badge",
+ "description": "An animated badge component.",
+ "dependencies": [
+  "motion",
+  "lucide-react"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/eldoraui/animated-badge.tsx",
+   "type": "registry:ui",
+   "local": "animated-badge.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.eldoraui.site/r/animated-badge.json",
+  "sha256": "ebb58a1bb68c9f6f437df4d89f46e963a70f0b0686409432abcdd9424a88ef39"
+ }
+}

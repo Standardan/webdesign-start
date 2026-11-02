@@ -1,0 +1,25 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-toggle-group-9",
+ "description": "Toggle group with tooltips",
+ "registryDependencies": [
+  "@coss/toggle-group",
+  "@coss/tooltip"
+ ],
+ "categories": [
+  "toggle",
+  "toggle group"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-toggle-group-9.tsx",
+   "type": "registry:block",
+   "local": "p-toggle-group-9.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-toggle-group-9.json",
+  "sha256": "f730626fadfb22b391112b1de640b94048230cf8ef847ea7419f0d67762bd692"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-scroll-area-3",
+ "description": "Scroll area with both directions",
+ "registryDependencies": [
+  "@coss/scroll-area"
+ ],
+ "categories": [
+  "scroll area"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-scroll-area-3.tsx",
+   "type": "registry:block",
+   "local": "p-scroll-area-3.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-scroll-area-3.json",
+  "sha256": "f5c185d3d8f28c9e31f5ba0fa9b59b85f98aef5c0522d5bef21c3ba94f56eeba"
+ }
+}

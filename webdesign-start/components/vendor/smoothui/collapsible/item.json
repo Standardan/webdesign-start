@@ -1,0 +1,28 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "@base-ui/react",
+  "lucide-react",
+  "motion"
+ ],
+ "description": "Animated Collapsible primitive for SmoothUI with CSS height panel animation.",
+ "devDependencies": [],
+ "name": "collapsible",
+ "registryDependencies": [],
+ "title": "Collapsible",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/collapsible/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/collapsible.json",
+  "sha256": "e1d4319a1cabfe3eee4448933bf4296d8c2a0715418e7d5fc32e96be99482f3b"
+ }
+}

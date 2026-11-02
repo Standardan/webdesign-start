@@ -1,0 +1,30 @@
+{
+ "name": "command",
+ "type": "html",
+ "files": [
+  {
+   "path": "elements/command-examples/example-01.html",
+   "local": "command-examples__example-01.html",
+   "sha256": "48bc676a916284bef03ecebd36295daf58bd7e7d68168ce99deea255f2cda546"
+  },
+  {
+   "path": "elements/command-examples/example-02.html",
+   "local": "command-examples__example-02.html",
+   "sha256": "0909582aa823a64b7ad322ea6eb28e53e374e398490555260564789d41949917"
+  },
+  {
+   "path": "elements/command.html",
+   "local": "command.html",
+   "sha256": "f6cc720b558369d107e252bc8806b633d9d18c8aeed2e70bd0ac25785e6c1585"
+  },
+  {
+   "path": "elements/command.json",
+   "local": "command.json",
+   "sha256": "a1993550884626d9a233cb816623fe27c7e6dd311618e40a5d423f34559cd7c2"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/thedevdojo/pines/tree/58ef28be4c4e5793b809625887dc2d0b30d7310e/elements/command-examples",
+  "sha256": "1e0b77cff444d6087b8ba2bd22fd0b7739867cc9d4623be18e3e854afb12bb9c"
+ }
+}

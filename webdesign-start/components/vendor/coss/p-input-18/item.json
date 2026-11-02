@@ -1,0 +1,28 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-input-18",
+ "description": "Input with characters remaining counter",
+ "registryDependencies": [
+  "@coss/field",
+  "@coss/input"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-64"
+ },
+ "categories": [
+  "field",
+  "input"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-input-18.tsx",
+   "type": "registry:block",
+   "local": "p-input-18.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-input-18.json",
+  "sha256": "80b0d591dcf8c661124a9c1d5eb15ae11e4a897094fa79ecc545012a1808538e"
+ }
+}

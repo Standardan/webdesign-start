@@ -1,0 +1,20 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "shadow-card",
+ "type": "registry:ui",
+ "description": "Composable marketing card with L-shaped extrusion, optional pixel gradient mesh, and Radix Slot on the root",
+ "dependencies": [
+  "@radix-ui/react-slot"
+ ],
+ "files": [
+  {
+   "path": "registry/default/ui/shadow-card.tsx",
+   "type": "registry:ui",
+   "local": "shadow-card.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/shadow-card.json",
+  "sha256": "e2bb96770ee7a2daa189fa78b3b4cea1bf857c558bf56fa0138636220253bbb2"
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "core-suggestion",
+ "type": "registry:component",
+ "title": "Suggestion",
+ "description": "Tailark core suggestion component",
+ "registryDependencies": [
+  "@tailark/core-utils",
+  "@tailark/button",
+  "@tailark/scroll-area"
+ ],
+ "files": [
+  {
+   "path": "core/components/suggestion.tsx",
+   "type": "registry:component",
+   "target": "@components/suggestion.tsx",
+   "local": "suggestion.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://tailark.com/r/core-suggestion.json",
+  "sha256": "a0507c3485f03ad492c8c5f8ede53806faa5d65f57c16e3e1b43d9baaf4d4d18"
+ }
+}

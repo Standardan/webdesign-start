@@ -1,0 +1,18 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "flickering-grid",
+ "title": "Flickering Grid",
+ "description": "A flickering grid background made with SVGs, fully customizable using Tailwind CSS.",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/magicui/flickering-grid.tsx",
+   "type": "registry:ui",
+   "local": "flickering-grid.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://magicui.design/r/flickering-grid.json",
+  "sha256": "a1099a44b2bd41a0f967bed70aed3533856534d6efe8d0b9986247714fa69322"
+ }
+}

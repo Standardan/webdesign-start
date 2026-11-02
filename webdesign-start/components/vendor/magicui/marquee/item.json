@@ -1,0 +1,42 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "marquee",
+ "title": "Marquee",
+ "description": "An infinite scrolling component that can be used to display text, images, or videos.",
+ "cssVars": {
+  "theme": {
+   "animate-marquee": "marquee var(--duration) infinite linear",
+   "animate-marquee-vertical": "marquee-vertical var(--duration) linear infinite"
+  }
+ },
+ "css": {
+  "@keyframes marquee": {
+   "from": {
+    "transform": "translateX(0)"
+   },
+   "to": {
+    "transform": "translateX(calc(-100% - var(--gap)))"
+   }
+  },
+  "@keyframes marquee-vertical": {
+   "from": {
+    "transform": "translateY(0)"
+   },
+   "to": {
+    "transform": "translateY(calc(-100% - var(--gap)))"
+   }
+  }
+ },
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/magicui/marquee.tsx",
+   "type": "registry:ui",
+   "local": "marquee.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://magicui.design/r/marquee.json",
+  "sha256": "adfa61e1a61fe4ba1b94b6da7e964b6fc57ab70f38d395025e8f66f713083704"
+ }
+}

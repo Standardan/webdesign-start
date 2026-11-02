@@ -1,0 +1,22 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "linear-modal",
+ "dependencies": [
+  "motion",
+  "lucide-react"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./components/ui/linear-modal.tsx",
+   "type": "registry:component",
+   "local": "linear-modal.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/linear-modal.json",
+  "sha256": "b99d8358daad5e42d016a173cab77246191e09f195cea5debe5ff7c583efa243"
+ }
+}

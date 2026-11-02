@@ -1,0 +1,25 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-tabs-10",
+ "description": "Tabs with count badge",
+ "registryDependencies": [
+  "@coss/badge",
+  "@coss/tabs"
+ ],
+ "categories": [
+  "tabs",
+  "badge"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-tabs-10.tsx",
+   "type": "registry:block",
+   "local": "p-tabs-10.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-tabs-10.json",
+  "sha256": "1838c6e210ec4c056e4ca1ba9f3ef494acb5c5681aa5eab0b4ea3ccb5e5c8da3"
+ }
+}

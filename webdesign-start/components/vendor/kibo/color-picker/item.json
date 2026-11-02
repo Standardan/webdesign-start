@@ -1,0 +1,34 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "color-picker",
+ "type": "registry:ui",
+ "title": "color-picker",
+ "description": "Allows users to select a color. Modeled after the color picker in Figma.",
+ "author": "Hayden Bleasel <hello@haydenbleasel.com>",
+ "dependencies": [
+  "color",
+  "lucide-react",
+  "radix-ui"
+ ],
+ "devDependencies": [
+  "@types/color"
+ ],
+ "registryDependencies": [
+  "button",
+  "input",
+  "select"
+ ],
+ "css": {},
+ "files": [
+  {
+   "type": "registry:ui",
+   "path": "index.tsx",
+   "target": "components/kibo-ui/color-picker/index.tsx",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.kibo-ui.com/r/color-picker.json",
+  "sha256": "a99b73e7cec2cbced48d52dc5cd800d07af97ad1c86fac8f7cc444d5abf8ba9c"
+ }
+}

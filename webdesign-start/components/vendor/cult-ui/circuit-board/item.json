@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "circuit-board",
+ "type": "registry:ui",
+ "description": "Animated SVG circuit illustration with glowing traces and a central chip, for hero or product sections",
+ "dependencies": [
+  "lucide-react",
+  "motion"
+ ],
+ "files": [
+  {
+   "path": "registry/default/ui/circuit-board.tsx",
+   "type": "registry:ui",
+   "local": "circuit-board.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/circuit-board.json",
+  "sha256": "5849294a30b18776538516af6876e169394c556fb35eed79c907a09344be4bc4"
+ }
+}

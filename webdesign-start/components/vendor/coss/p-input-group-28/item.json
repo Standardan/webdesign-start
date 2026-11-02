@@ -1,0 +1,34 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-input-group-28",
+ "description": "Message composer with attachment buttons",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "@coss/button",
+  "@coss/input-group",
+  "@coss/tooltip"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-80"
+ },
+ "categories": [
+  "button",
+  "input group",
+  "textarea",
+  "tooltip"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-input-group-28.tsx",
+   "type": "registry:block",
+   "local": "p-input-group-28.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-input-group-28.json",
+  "sha256": "911a78200654c27caf7fd24852f70b729c588b3b4a61064f9eab442f80f621df"
+ }
+}

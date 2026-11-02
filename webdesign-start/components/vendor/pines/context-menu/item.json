@@ -1,0 +1,30 @@
+{
+ "name": "context-menu",
+ "type": "html",
+ "files": [
+  {
+   "path": "elements/context-menu-examples/example-01.html",
+   "local": "context-menu-examples__example-01.html",
+   "sha256": "2afaf73b0a906209f52a025da63e57ef9bcd69d113f8105b3e7a7781c2a7a1c6"
+  },
+  {
+   "path": "elements/context-menu-examples/example-02.html",
+   "local": "context-menu-examples__example-02.html",
+   "sha256": "f324f92196a3c6f4fc7408c8bfe84ebafe85c2da281add0a69a059e2bd366714"
+  },
+  {
+   "path": "elements/context-menu.html",
+   "local": "context-menu.html",
+   "sha256": "c961c4824b4369b47b73f2240d1886666ec08be08ebe5319c73eb86decdd0d9e"
+  },
+  {
+   "path": "elements/context-menu.json",
+   "local": "context-menu.json",
+   "sha256": "5b636e889854f11ee32aa29ee69beff0b99de28f63e1e3e1c8fc6bcbb0229d1f"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/thedevdojo/pines/tree/58ef28be4c4e5793b809625887dc2d0b30d7310e/elements/context-menu-examples",
+  "sha256": "6bb92e5d733a1afdecb2eaa7e932a4aaaa21503f5bcac35c31b1519f80076951"
+ }
+}

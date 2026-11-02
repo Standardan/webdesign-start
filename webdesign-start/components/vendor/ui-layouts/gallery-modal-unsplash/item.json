@@ -1,0 +1,22 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "gallery-modal-unsplash",
+ "dependencies": [
+  "motion",
+  "lucide-react"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/modal/gallery-modal/unsplash-modal.tsx",
+   "type": "registry:component",
+   "local": "unsplash-modal.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/gallery-modal-unsplash.json",
+  "sha256": "0ce92a5f18657f1dba45da5b08a70eaf671e5146fae206bd2fa8d261d4d587b5"
+ }
+}

@@ -1,0 +1,65 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "social-button",
+ "type": "registry:ui",
+ "title": "Social Button",
+ "description": "Sign-in buttons for 24 providers, with brand logos, three colour treatments and an icon-only form.",
+ "dependencies": [],
+ "registryDependencies": [
+  "cx"
+ ],
+ "meta": {
+  "docsUrl": "https://www.boardui.com/components/social-button",
+  "example": "import { SocialButton } from \"@/components/base/social-button/social-button\";\n\nexport function Example() {\n  return (\n    <div className=\"flex flex-col gap-3\">\n      <SocialButton brand=\"google\" />\n      <SocialButton brand=\"github\" appearance=\"black\" />\n      <SocialButton brand=\"slack\" appearance=\"white\" />\n    </div>\n  );\n}",
+  "snippets": [
+   {
+    "label": "appearance",
+    "code": "{/* Colorful: the brand colour in the primary Button's gradient (default) */}\n<SocialButton brand=\"google\" appearance=\"colorful\" />\n\n{/* Black: the same shape in high-contrast solid */}\n<SocialButton brand=\"google\" appearance=\"black\" />\n\n{/* White: outlined, and the one that shows the real multi-colour mark */}\n<SocialButton brand=\"google\" appearance=\"white\" />"
+   },
+   {
+    "label": "size",
+    "code": "<SocialButton brand=\"slack\" size=\"medium\" />  {/* 36px, like Button medium */}\n<SocialButton brand=\"slack\" size=\"small\" />   {/* 32px, like Button small */}\n\n{/* Drop the fixed width when the container should decide */}\n<SocialButton brand=\"slack\" fullWidth />"
+   },
+   {
+    "label": "icon only",
+    "code": "<SocialButton brand=\"google\" appearance=\"white\" iconOnly />\n<SocialButton brand=\"apple\" appearance=\"white\" iconOnly />\n<SocialButton brand=\"github\" appearance=\"white\" iconOnly />\n\n{/* The brand name stays as the accessible name when the label is hidden */}"
+   },
+   {
+    "label": "custom",
+    "code": "import { RiShieldKeyholeLine } from \"@remixicon/react\";\n\n<SocialButton\n  brand=\"custom\"\n  config={{\n    icon: <RiShieldKeyholeLine className=\"size-5\" />,\n    label: \"Okta SSO\",\n    color: \"#0f172a\",\n  }}\n/>\n\n{/* label defaults to \"SSO\" and color to black */}\n<SocialButton brand=\"custom\" config={{ icon: <RiShieldKeyholeLine className=\"size-5\" /> }} />"
+   },
+   {
+    "label": "link",
+    "code": "{/* An OAuth start is a navigation, so pass href and get an anchor */}\n<SocialButton brand=\"github\" href=\"/api/auth/github\" />\n\n{/* Otherwise it is a button */}\n<SocialButton brand=\"github\" onClick={() => signIn(\"github\")} />"
+   },
+   {
+    "label": "label",
+    "code": "<SocialButton brand=\"google\" />                        {/* Continue with Google */}\n<SocialButton brand=\"google\">Sign up with Google</SocialButton>\n<SocialButton brand=\"google\">Log in</SocialButton>"
+   }
+  ]
+ },
+ "files": [
+  {
+   "path": "components/base/social-button/social-button.tsx",
+   "type": "registry:component",
+   "target": "components/base/social-button/social-button.tsx",
+   "local": "social-button.tsx"
+  },
+  {
+   "path": "components/base/social-button/social-color-logos.ts",
+   "type": "registry:component",
+   "target": "components/base/social-button/social-color-logos.ts",
+   "local": "social-color-logos.ts"
+  },
+  {
+   "path": "components/base/social-button/social-providers.ts",
+   "type": "registry:component",
+   "target": "components/base/social-button/social-providers.ts",
+   "local": "social-providers.ts"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.boardui.com/r/social-button.json",
+  "sha256": "af6b2f01bfd9c80d93e4d25a30c8d0f8e3c270e1f3bae4c7c90efa2fd195f091"
+ }
+}

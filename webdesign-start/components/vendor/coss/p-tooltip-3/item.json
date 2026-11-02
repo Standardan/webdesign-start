@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-tooltip-3",
+ "description": "Toggle group animated tooltip",
+ "registryDependencies": [
+  "@coss/toggle-group",
+  "@coss/tooltip"
+ ],
+ "categories": [
+  "tooltip"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-tooltip-3.tsx",
+   "type": "registry:block",
+   "local": "p-tooltip-3.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-tooltip-3.json",
+  "sha256": "e23f784a1a4c7f61399c90f26acc01ab8767c8bb8d78d6f5ae1a00ef62798a5c"
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-card-6",
+ "description": "Framed card with header and footer",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "@coss/button",
+  "@coss/card",
+  "@coss/field",
+  "@coss/form",
+  "@coss/input",
+  "@coss/select"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:flex **:data-[slot=preview]:justify-center"
+ },
+ "categories": [
+  "card",
+  "form"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-card-6.tsx",
+   "type": "registry:block",
+   "local": "p-card-6.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-card-6.json",
+  "sha256": "eaabe2fee5ab95795bc72c8a10fb57a598e9ed43916483f0a52c64410cad7fe8"
+ }
+}

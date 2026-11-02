@@ -1,0 +1,207 @@
+{
+  "about": "Hand-edited manifest of the component libraries vendored into this folder. Licences were verified on GitHub on 2026-11-01; only MIT libraries are vendored. tools/vendor_components.py reads this file and regenerates vendor/, catalog.json, CATALOG.md and catalog/.",
+  "libraries": [
+    {
+      "id": "shadcn",
+      "name": "shadcn/ui",
+      "repo": "https://github.com/shadcn-ui/ui",
+      "license": "MIT",
+      "kind": "registry",
+      "stack": "react-tailwind",
+      "look": "Neutral, restrained primitives; the base most other React libraries build on. Dashboard, sidebar, login and chart blocks.",
+      "registry": "https://ui.shadcn.com/r/styles/new-york-v4/registry.json",
+      "item_url": "https://ui.shadcn.com/r/styles/new-york-v4/{name}.json",
+      "types": ["registry:ui", "registry:block", "registry:hook", "registry:lib"]
+    },
+    {
+      "id": "boardui",
+      "name": "BoardUI (free)",
+      "repo": "https://github.com/BoardUI/boardui",
+      "license": "MIT",
+      "kind": "registry",
+      "stack": "react19-tailwind4",
+      "look": "Polished dashboard and agent-interface system on React Aria: forms, date/time, overlays, data grid, chart cards. Brings its own theme tokens; replace them with the site's.",
+      "registry": "https://www.boardui.com/r/registry.json",
+      "item_url": "https://www.boardui.com/r/{name}.json",
+      "types": ["registry:ui", "registry:block", "registry:lib"]
+    },
+    {
+      "id": "coss",
+      "name": "coss ui (successor of Origin UI)",
+      "repo": "https://github.com/cosscom/ui",
+      "license": "MIT",
+      "kind": "registry",
+      "stack": "react-tailwind",
+      "look": "Cal.com's design system: dense, practical primitives plus hundreds of small variants (p-*) of inputs, selects, buttons, menus and dialogs.",
+      "registry": "https://coss.com/ui/r/registry.json",
+      "item_url": "https://coss.com/ui/r/{name}.json",
+      "types": ["registry:ui", "registry:block", "registry:hook", "registry:lib"]
+    },
+    {
+      "id": "magicui",
+      "name": "Magic UI",
+      "repo": "https://github.com/magicuidesign/magicui",
+      "license": "MIT",
+      "kind": "registry",
+      "stack": "react-tailwind-motion",
+      "look": "Animated marketing effects: marquees, text animations, number tickers, beams, globes, backgrounds, device mockups.",
+      "registry": "https://magicui.design/r/registry.json",
+      "item_url": "https://magicui.design/r/{name}.json",
+      "types": ["registry:ui", "registry:lib"]
+    },
+    {
+      "id": "motion-primitives",
+      "name": "Motion Primitives",
+      "repo": "https://github.com/ibelick/motion-primitives",
+      "license": "MIT",
+      "kind": "registry",
+      "stack": "react-tailwind-motion",
+      "look": "Small, tasteful motion building blocks: text effects, reveals, morphing dialogs, docks, spotlight, scroll progress.",
+      "registry": "https://motion-primitives.com/c/registry.json",
+      "item_url": "https://motion-primitives.com/c/{name}.json",
+      "types": ["registry:ui"]
+    },
+    {
+      "id": "cult-ui",
+      "name": "Cult UI",
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "license": "MIT",
+      "kind": "registry",
+      "stack": "react-tailwind-motion",
+      "look": "Tactile, expressive components: textured buttons and cards, dynamic island, 3D carousel, docks, typewriters.",
+      "registry": "https://www.cult-ui.com/r/registry.json",
+      "item_url": "https://www.cult-ui.com/r/{name}.json",
+      "types": ["registry:ui"]
+    },
+    {
+      "id": "kokonut",
+      "name": "Kokonut UI",
+      "repo": "https://github.com/kokonut-labs/kokonutui",
+      "license": "MIT",
+      "kind": "registry",
+      "stack": "react-tailwind-motion",
+      "look": "Bold interactive pieces and generative backgrounds: card flips, smooth drawers, dials, halftone and flow-field backgrounds.",
+      "registry": "https://kokonutui.com/r/registry.json",
+      "item_url": "https://kokonutui.com/r/{name}.json",
+      "types": ["registry:component", "registry:hook", "registry:lib"]
+    },
+    {
+      "id": "eldora",
+      "name": "Eldora UI",
+      "repo": "https://github.com/karthikmudunuri/eldoraui",
+      "license": "MIT",
+      "kind": "registry",
+      "stack": "react-tailwind-motion",
+      "look": "Animated components plus a small set of marketing blocks (headers, logo clouds, testimonials, pricing, footer).",
+      "registry": "https://www.eldoraui.site/r/registry.json",
+      "item_url": "https://www.eldoraui.site/r/{name}.json",
+      "types": ["registry:ui", "registry:block", "registry:lib"]
+    },
+    {
+      "id": "smoothui",
+      "name": "SmoothUI",
+      "repo": "https://github.com/educlopez/smoothui",
+      "license": "MIT",
+      "kind": "registry",
+      "stack": "react-tailwind-motion",
+      "look": "Smooth micro-interactions and many AI/agent interface parts, plus marketing blocks.",
+      "registry": "https://smoothui.dev/r/registry.json",
+      "item_url": "https://smoothui.dev/r/{name}.json",
+      "types": ["registry:ui", "registry:block", "registry:component", "registry:lib", "registry:theme"]
+    },
+    {
+      "id": "tailark",
+      "name": "Tailark",
+      "repo": "https://github.com/tailark/blocks",
+      "license": "MIT",
+      "kind": "registry",
+      "stack": "react-tailwind",
+      "look": "Marketing page blocks: heroes, bento, features, pricing, testimonials, CTAs, FAQ, footers, logo clouds, contact, stats.",
+      "registry": "https://tailark.com/r/registry.json",
+      "item_url": "https://tailark.com/r/{name}.json",
+      "types": ["registry:block", "registry:component", "registry:ui", "registry:hook", "registry:lib"]
+    },
+    {
+      "id": "kibo",
+      "name": "Kibo UI",
+      "repo": "https://github.com/shadcnblocks/kibo",
+      "license": "MIT",
+      "kind": "registry",
+      "stack": "react-tailwind",
+      "look": "Composable functional pieces: kanban, gantt, calendar, table, editor, color picker, dropzone, QR code, code block.",
+      "registry": "https://www.kibo-ui.com/r/registry.json",
+      "item_url": "https://www.kibo-ui.com/r/{name}.json",
+      "types": ["registry:ui"]
+    },
+    {
+      "id": "ui-layouts",
+      "name": "UI Layouts",
+      "repo": "https://github.com/ui-layouts/uilayouts",
+      "license": "MIT",
+      "kind": "registry",
+      "stack": "react-tailwind-motion",
+      "look": "Large mixed set: button hover effects, scroll animations, galleries, image reveals, and hero/feature/about blocks.",
+      "registry": "https://www.ui-layouts.com/r/registry.json",
+      "item_url": "https://www.ui-layouts.com/r/{name}.json",
+      "types": ["registry:component", "registry:block"]
+    },
+    {
+      "id": "hyperui",
+      "name": "HyperUI",
+      "repo": "https://github.com/markmead/hyperui",
+      "license": "MIT",
+      "kind": "github-html",
+      "stack": "html-tailwind",
+      "look": "Plain HTML + Tailwind v4 snippets, no JavaScript framework. Application, marketing and neobrutalism sets, each with a dark variant. Best fit for single-file previews.",
+      "include": "^public/examples/(application|marketing|neobrutalism|templates)/[^/]+/[^/]+\\.html$",
+      "group": "^public/examples/([^/]+)/([^/]+)/(\\d+)(?:-dark)?\\.html$"
+    },
+    {
+      "id": "pines",
+      "name": "Pines",
+      "repo": "https://github.com/thedevdojo/pines",
+      "license": "MIT",
+      "kind": "github-html",
+      "stack": "html-alpine-tailwind",
+      "look": "Alpine + Tailwind interactive elements (modals, slide-overs, date picker, tabs, toasts, command, image gallery) that work in one HTML file.",
+      "include": "^elements/[^/]+(\\.html|\\.json|-examples/[^/]+\\.html)$",
+      "group": "^elements/([^/.]+?)(?:-examples/[^/]+\\.html|\\.html|\\.json)$"
+    }
+  ],
+  "not_vendored": {
+    "about": "MIT libraries used as npm or CDN dependencies rather than copied source, plus permissive but non-MIT or restricted sources that were deliberately left out.",
+    "npm": [
+      {"name": "Motion", "repo": "https://github.com/motiondivision/motion", "license": "MIT", "use": "animation engine most React components here depend on"},
+      {"name": "Recharts", "repo": "https://github.com/recharts/recharts", "license": "MIT", "use": "charts behind shadcn chart blocks"},
+      {"name": "Chart.js", "repo": "https://github.com/chartjs/Chart.js", "license": "MIT", "use": "canvas charts for single-file dashboards"},
+      {"name": "uPlot", "repo": "https://github.com/leeoniya/uPlot", "license": "MIT", "use": "very fast time-series charts"},
+      {"name": "Sonner", "repo": "https://github.com/emilkowalski/sonner", "license": "MIT", "use": "toasts"},
+      {"name": "Vaul", "repo": "https://github.com/emilkowalski/vaul", "license": "MIT", "use": "mobile drawers"},
+      {"name": "cmdk", "repo": "https://github.com/dip/cmdk", "license": "MIT", "use": "command menus"},
+      {"name": "Embla Carousel", "repo": "https://github.com/davidjerleke/embla-carousel", "license": "MIT", "use": "carousels"},
+      {"name": "NumberFlow", "repo": "https://github.com/barvian/number-flow", "license": "MIT", "use": "animated numbers"},
+      {"name": "Radix Primitives", "repo": "https://github.com/radix-ui/primitives", "license": "MIT", "use": "unstyled accessible behavior"},
+      {"name": "Headless UI", "repo": "https://github.com/tailwindlabs/headlessui", "license": "MIT", "use": "unstyled accessible behavior (React/Vue)"}
+    ],
+    "cdn_kits": [
+      {"name": "daisyUI", "repo": "https://github.com/saadeghi/daisyui", "license": "MIT", "use": "CSS component classes for single-file pages"},
+      {"name": "Basecoat", "repo": "https://github.com/hunvreus/basecoat", "license": "MIT", "use": "shadcn look in plain HTML + Tailwind, no React"},
+      {"name": "Flowbite", "repo": "https://github.com/themesberg/flowbite", "license": "MIT", "use": "HTML + Tailwind + small JS components"},
+      {"name": "Franken UI", "repo": "https://github.com/franken-ui/ui", "license": "MIT", "use": "HTML-first components"},
+      {"name": "Web Awesome", "repo": "https://github.com/shoelace-style/webawesome", "license": "MIT", "use": "framework-free web components (successor of the archived Shoelace)"}
+    ],
+    "dashboard_templates": [
+      {"name": "shadcn-admin", "repo": "https://github.com/satnaing/shadcn-admin", "license": "MIT"},
+      {"name": "next-shadcn-dashboard-starter", "repo": "https://github.com/Kiranism/next-shadcn-dashboard-starter", "license": "MIT"},
+      {"name": "TailAdmin (free)", "repo": "https://github.com/TailAdmin/tailadmin-free-tailwind-dashboard-template", "license": "MIT"}
+    ],
+    "excluded": [
+      {"name": "React Bits", "repo": "https://github.com/DavidHDev/react-bits", "reason": "MIT plus Commons Clause: redistribution of the components themselves is restricted"},
+      {"name": "Aceternity UI", "repo": "https://ui.aceternity.com", "reason": "no official repository or general licence established"},
+      {"name": "Preline", "repo": "https://github.com/htmlstreamofficial/preline", "reason": "custom licence, not MIT"},
+      {"name": "Tremor", "repo": "https://github.com/tremorlabs/tremor", "reason": "Apache-2.0 (permissive, but this library is MIT-only)"},
+      {"name": "HeroUI", "repo": "https://github.com/heroui-inc/heroui", "reason": "Apache-2.0 (permissive, but this library is MIT-only)"},
+      {"name": "BoardUI Pro", "repo": "https://www.boardui.com/pricing", "reason": "paid licence; only free items are vendored"}
+    ]
+  }
+}

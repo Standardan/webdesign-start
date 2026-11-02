@@ -1,0 +1,33 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-button-40",
+ "description": "Download button with progress and cancel action",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "@coss/button",
+  "@coss/group",
+  "@coss/spinner",
+  "@coss/toast",
+  "@coss/tooltip"
+ ],
+ "categories": [
+  "button",
+  "group",
+  "tooltip",
+  "toast"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-button-40.tsx",
+   "type": "registry:block",
+   "local": "p-button-40.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-button-40.json",
+  "sha256": "3f71814121624e90a55c4121616e9868eb57d9eb94bd4420f1ddbdae1ca8bfd5"
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "drag-items",
+ "dependencies": [
+  "motion"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/drag/drag-items.tsx",
+   "type": "registry:component",
+   "local": "drag-items.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/drag-items.json",
+  "sha256": "8f9558a1674d09a5405016eb6c7aaca05686ee6ca49213fb7b7dc75b4e4af3cd"
+ }
+}

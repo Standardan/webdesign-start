@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "alert-dialog",
+ "dependencies": [
+  "@base-ui/react"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/default/ui/alert-dialog.tsx",
+   "type": "registry:ui",
+   "local": "alert-dialog.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/alert-dialog.json",
+  "sha256": "b368fffd75e71e2211b47842dce002ae7db0e183318071ba0eb2a9ae47a29cc7"
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "name": "combobox",
+ "type": "html",
+ "files": [
+  {
+   "path": "elements/combobox.html",
+   "local": "combobox.html",
+   "sha256": "9f75ff75a161fb4f15f1355689c048019b5162817f07e625c81ce9aae1f005db"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/thedevdojo/pines/tree/58ef28be4c4e5793b809625887dc2d0b30d7310e/elements",
+  "sha256": "7e266c8825c8ffff17c954e532b6977f7f629250329a8b792af786089921accd"
+ }
+}

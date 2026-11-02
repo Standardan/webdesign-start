@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "chart-radar-grid-circle-no-lines",
+ "registryDependencies": [
+  "card",
+  "chart"
+ ],
+ "categories": [
+  "charts",
+  "charts-radar"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/new-york-v4/charts/chart-radar-grid-circle-no-lines.tsx",
+   "type": "registry:block",
+   "local": "chart-radar-grid-circle-no-lines.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://ui.shadcn.com/r/styles/new-york-v4/chart-radar-grid-circle-no-lines.json",
+  "sha256": "6358c1b7db8f7cf61832acb214143a3dd56055998039fa50df0a80112efba55f"
+ }
+}

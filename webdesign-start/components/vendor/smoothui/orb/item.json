@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "motion"
+ ],
+ "description": "An Orb component for SmoothUI.",
+ "devDependencies": [],
+ "name": "orb",
+ "registryDependencies": [],
+ "title": "Orb",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/orb/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/orb.json",
+  "sha256": "816e40a443e54d1b4bb9cdf488610a52dd547446e5c7c6b9d38fd86414bc42d0"
+ }
+}

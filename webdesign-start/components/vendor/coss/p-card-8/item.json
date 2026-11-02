@@ -1,0 +1,34 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-card-8",
+ "description": "Card within a frame and footer",
+ "registryDependencies": [
+  "@coss/button",
+  "@coss/card",
+  "@coss/field",
+  "@coss/form",
+  "@coss/frame",
+  "@coss/input",
+  "@coss/select"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:flex **:data-[slot=preview]:justify-center"
+ },
+ "categories": [
+  "card",
+  "form",
+  "frame"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-card-8.tsx",
+   "type": "registry:block",
+   "local": "p-card-8.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-card-8.json",
+  "sha256": "c5f8c71bdca9f277cb11f769741b17bfa6dd160836b94e7eed67608c6d67d643"
+ }
+}

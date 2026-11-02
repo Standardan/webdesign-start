@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "core-beacon",
+ "type": "registry:ui",
+ "title": "Beacon logo",
+ "description": "Tailark core beacon svg logo",
+ "files": [
+  {
+   "path": "core/ui/svgs/beacon.tsx",
+   "type": "registry:ui",
+   "target": "@ui/svgs/beacon.tsx",
+   "local": "beacon.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://tailark.com/r/core-beacon.json",
+  "sha256": "296a69f4c6f46cf116cd4d30c8172ddda2b6f59d46e868112cc2581b2da3abef"
+ }
+}

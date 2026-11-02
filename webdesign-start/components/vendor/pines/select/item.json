@@ -1,0 +1,20 @@
+{
+ "name": "select",
+ "type": "html",
+ "files": [
+  {
+   "path": "elements/select.html",
+   "local": "select.html",
+   "sha256": "be673a9390c18aed5012bdc223cbc1ae87c84ced7ada77e6ca7466fcedd13e52"
+  },
+  {
+   "path": "elements/select.json",
+   "local": "select.json",
+   "sha256": "2f6307efebbce0ad83af752231fb3376f0a73fda5b5abb2564b9db65725348fc"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/thedevdojo/pines/tree/58ef28be4c4e5793b809625887dc2d0b30d7310e/elements",
+  "sha256": "8d6bd660eb140e853434ac28037a4fda3cad0f9d1311e0f34f34768f2c2c3419"
+ }
+}

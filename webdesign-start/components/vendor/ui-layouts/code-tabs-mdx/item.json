@@ -1,0 +1,31 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "code-tabs-mdx",
+ "dependencies": [
+  "shiki"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./components/website/code-components/code-tabs-mdx.tsx",
+   "type": "registry:component",
+   "local": "code-tabs-mdx.tsx"
+  },
+  {
+   "path": "./lib/shiki-highlighter.ts",
+   "type": "registry:component",
+   "local": "shiki-highlighter.ts"
+  },
+  {
+   "path": "./components/website/code-components/copy-button.tsx",
+   "type": "registry:component",
+   "local": "copy-button.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/code-tabs-mdx.json",
+  "sha256": "31954a4e00d8560cb9ec7290edd08ba450c5ce8b641808e5e7c2ed75cb347d15"
+ }
+}

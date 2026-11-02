@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "meter",
+ "dependencies": [
+  "@base-ui/react"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/default/ui/meter.tsx",
+   "type": "registry:ui",
+   "local": "meter.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/meter.json",
+  "sha256": "cb3f0fa0cc638226d94407b7298a18971dd36f45456d35648a0e48224df76361"
+ }
+}

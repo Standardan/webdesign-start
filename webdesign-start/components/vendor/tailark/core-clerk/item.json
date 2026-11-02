@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "core-clerk",
+ "type": "registry:ui",
+ "title": "Clerk logo",
+ "description": "Tailark core clerk svg logo",
+ "files": [
+  {
+   "path": "core/ui/svgs/clerk.tsx",
+   "type": "registry:ui",
+   "target": "@ui/svgs/clerk.tsx",
+   "local": "clerk.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://tailark.com/r/core-clerk.json",
+  "sha256": "54166d61b9a607a2ce87382ceee416a32adddf23a144e8f0525259d1955f6158"
+ }
+}

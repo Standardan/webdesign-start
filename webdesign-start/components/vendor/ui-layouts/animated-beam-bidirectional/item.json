@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "animated-beam-bidirectional",
+ "dependencies": [],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/animated-beam/bidirectional.tsx",
+   "type": "registry:component",
+   "local": "bidirectional.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/animated-beam-bidirectional.json",
+  "sha256": "44d4380f3f689ebe8c19a8f8335c3d6fcbb2376745d7d0c44617a9c3065d2ab5"
+ }
+}

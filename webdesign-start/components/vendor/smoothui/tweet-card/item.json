@@ -1,0 +1,32 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "react-tweet"
+ ],
+ "description": "A beautiful tweet card component for displaying Twitter/X posts.",
+ "devDependencies": [],
+ "name": "tweet-card",
+ "registryDependencies": [],
+ "title": "Tweet Card",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "client.tsx",
+   "target": "components/smoothui/tweet-card/client.tsx",
+   "type": "registry:ui",
+   "local": "client.tsx"
+  },
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/tweet-card/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/tweet-card.json",
+  "sha256": "39bd5da937f2fabacb6fb2a0e56b9115c370a31c7cb1b3530736dc759dacd4f9"
+ }
+}

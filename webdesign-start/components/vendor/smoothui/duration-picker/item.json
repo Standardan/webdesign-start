@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "motion"
+ ],
+ "description": "A DurationPicker component for SmoothUI.",
+ "devDependencies": [],
+ "name": "duration-picker",
+ "registryDependencies": [],
+ "title": "Duration Picker",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/duration-picker/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/duration-picker.json",
+  "sha256": "3f83c8b57947b2413220e9be0b1c2165d8e079c61065200a6aba0bd2c5846166"
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "feature-carousel",
+ "type": "registry:ui",
+ "description": "Feature carousel component with smooth transitions and customizable layouts",
+ "dependencies": [
+  "motion",
+  "clsx",
+  "react-wrap-balancer"
+ ],
+ "files": [
+  {
+   "path": "registry/default/ui/feature-carousel.tsx",
+   "type": "registry:ui",
+   "local": "feature-carousel.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/feature-carousel.json",
+  "sha256": "d71af12eda3d5f59ca61b3113532344df3e63d94dcd5ac430f99414629236b9b"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "core-gmail",
+ "type": "registry:ui",
+ "title": "Gmail logo",
+ "description": "Tailark core gmail svg logo",
+ "files": [
+  {
+   "path": "core/ui/svgs/gmail.tsx",
+   "type": "registry:ui",
+   "target": "@ui/svgs/gmail.tsx",
+   "local": "gmail.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://tailark.com/r/core-gmail.json",
+  "sha256": "3b714a3c80974b1124319fb9657c2656e23c4462bc6982a8a9fce8dce163174f"
+ }
+}

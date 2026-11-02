@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "core-firebase",
+ "type": "registry:ui",
+ "title": "Firebase logo",
+ "description": "Tailark core firebase svg logo",
+ "files": [
+  {
+   "path": "core/ui/svgs/firebase.tsx",
+   "type": "registry:ui",
+   "target": "@ui/svgs/firebase.tsx",
+   "local": "firebase.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://tailark.com/r/core-firebase.json",
+  "sha256": "4a13dec83d33d4e4d1e128697298e1759914016419ef650cdcfd4f468192bcff"
+ }
+}

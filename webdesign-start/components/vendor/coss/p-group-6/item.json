@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-group-6",
+ "description": "Group with default button",
+ "registryDependencies": [
+  "@coss/button",
+  "@coss/group",
+  "@coss/menu"
+ ],
+ "categories": [
+  "button",
+  "group"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-group-6.tsx",
+   "type": "registry:block",
+   "local": "p-group-6.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-group-6.json",
+  "sha256": "f22bfc559d4fd09e089345d94a1a24028a0488c05bc9a5cb5c5548d39539d243"
+ }
+}

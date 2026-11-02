@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "creative-imagemasking",
+ "dependencies": [
+  "motion"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/clip-path/creative-image-masking.tsx",
+   "type": "registry:component",
+   "local": "creative-image-masking.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/creative-imagemasking.json",
+  "sha256": "30fc79733900b8910b7726edaa9155c48f06a371bb32034bf8f75e29de141d23"
+ }
+}

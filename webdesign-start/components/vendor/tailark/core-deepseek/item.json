@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "core-deepseek",
+ "type": "registry:ui",
+ "title": "Deepseek logo",
+ "description": "Tailark core deepseek svg logo",
+ "files": [
+  {
+   "path": "core/ui/svgs/deepseek.tsx",
+   "type": "registry:ui",
+   "target": "@ui/svgs/deepseek.tsx",
+   "local": "deepseek.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://tailark.com/r/core-deepseek.json",
+  "sha256": "60776ff26f3220c13992336b202a5973d803d57d9b908bd3325b441d76284e41"
+ }
+}

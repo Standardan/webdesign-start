@@ -1,0 +1,17 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "security-checkpoint",
+ "type": "registry:ui",
+ "description": "Security checkpoint illustration or component",
+ "files": [
+  {
+   "path": "registry/default/ui/security-checkpoint.tsx",
+   "type": "registry:ui",
+   "local": "security-checkpoint.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/security-checkpoint.json",
+  "sha256": "17dc6ae35cb599208bca73f0b724edfc33877403df0b98fe9ce9c508d02e2e87"
+ }
+}

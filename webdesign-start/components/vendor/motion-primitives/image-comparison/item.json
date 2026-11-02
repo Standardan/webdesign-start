@@ -1,0 +1,25 @@
+{
+ "name": "image-comparison",
+ "type": "registry:ui",
+ "registryDependencies": [],
+ "dependencies": [
+  "motion"
+ ],
+ "devDependencies": [],
+ "tailwind": {},
+ "cssVars": {
+  "light": {},
+  "dark": {}
+ },
+ "files": [
+  {
+   "path": "image-comparison.tsx",
+   "type": "registry:ui",
+   "local": "image-comparison.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://motion-primitives.com/c/image-comparison.json",
+  "sha256": "2bd6a9fd7d07b82a8836e9bbb9a482c334bb253e5ac6294797f21f0274fac7c6"
+ }
+}

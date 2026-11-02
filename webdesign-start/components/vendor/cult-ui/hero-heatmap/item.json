@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "hero-heatmap",
+ "type": "registry:ui",
+ "description": "Split-layout hero section with responsive Heatmap shader visuals, CTA, and tech stack badges",
+ "dependencies": [
+  "@paper-design/shaders-react"
+ ],
+ "registryDependencies": [
+  "badge",
+  "button"
+ ],
+ "files": [
+  {
+   "path": "registry/default/ui/hero-heatmap.tsx",
+   "type": "registry:ui",
+   "local": "hero-heatmap.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/hero-heatmap.json",
+  "sha256": "bcedec73289ae6743eac05a5d0477d69e5302e323a96fc0b24d9977058e363dd"
+ }
+}

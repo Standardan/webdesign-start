@@ -1,0 +1,22 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "command",
+ "dependencies": [
+  "@base-ui/react"
+ ],
+ "registryDependencies": [
+  "@coss/autocomplete"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/default/ui/command.tsx",
+   "type": "registry:ui",
+   "local": "command.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/command.json",
+  "sha256": "c0acdb520b485319ab22e90606b872cce09322f5ffd8f17680ecd0402155dbde"
+ }
+}

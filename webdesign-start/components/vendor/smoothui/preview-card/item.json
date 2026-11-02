@@ -1,0 +1,29 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "@base-ui/react",
+  "motion"
+ ],
+ "description": "Hover preview card for SmoothUI with Base UI / Radix HoverCard twins and Motion overlay.",
+ "devDependencies": [],
+ "name": "preview-card",
+ "registryDependencies": [
+  "https://smoothui.dev/r/lib.json"
+ ],
+ "title": "Preview Card",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/preview-card/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/preview-card.json",
+  "sha256": "8337f019b9b18b295f4074263c32c47861f0ea67a903ef4bbfc188bb2bff7b4e"
+ }
+}

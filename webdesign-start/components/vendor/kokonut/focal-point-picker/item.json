@@ -1,0 +1,16 @@
+{
+ "name": "focal-point-picker",
+ "type": "registry:component",
+ "files": [
+  {
+   "type": "registry:component",
+   "path": "/components/kokonutui/focal-point-picker.tsx",
+   "target": "components/kokonutui/focal-point-picker.tsx",
+   "local": "focal-point-picker.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://kokonutui.com/r/focal-point-picker.json",
+  "sha256": "338952ab9f6835c7f758b894795af7a51ae9867d2090b4c43e474ef46fe72919"
+ }
+}

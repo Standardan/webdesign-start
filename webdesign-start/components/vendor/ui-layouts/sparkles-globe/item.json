@@ -1,0 +1,29 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "sparkles-globe",
+ "dependencies": [],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/external/sparkles-globe.txt",
+   "type": "registry:component",
+   "local": "sparkles-globe.txt"
+  },
+  {
+   "path": "./registry/components/external/sparkles.txt",
+   "type": "registry:component",
+   "local": "sparkles.txt"
+  },
+  {
+   "path": "./components/ui/globe.tsx",
+   "type": "registry:component",
+   "local": "globe.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/sparkles-globe.json",
+  "sha256": "5fd51f079d03fb84659b4de23f48b8477b27ccd2a2a3176c071fd368871f3b4d"
+ }
+}

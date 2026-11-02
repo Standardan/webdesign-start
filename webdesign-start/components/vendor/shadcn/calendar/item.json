@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "calendar",
+ "dependencies": [
+  "cn",
+  "react-day-picker@latest",
+  "date-fns"
+ ],
+ "registryDependencies": [
+  "button"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/new-york-v4/ui/calendar.tsx",
+   "type": "registry:ui",
+   "local": "calendar.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://ui.shadcn.com/r/styles/new-york-v4/calendar.json",
+  "sha256": "746d0f9d907a20959c28b1e9ea38e163a28487c1219d45db5c457733fc3066ac"
+ }
+}

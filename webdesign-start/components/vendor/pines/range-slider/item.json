@@ -1,0 +1,15 @@
+{
+ "name": "range-slider",
+ "type": "html",
+ "files": [
+  {
+   "path": "elements/range-slider.html",
+   "local": "range-slider.html",
+   "sha256": "522be8ff90d86399c63f479945d6ca282db6f6ad2d26634197427e79ddbdedbd"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/thedevdojo/pines/tree/58ef28be4c4e5793b809625887dc2d0b30d7310e/elements",
+  "sha256": "475623ae3408d17329d468b175e2193e7ef096d7162b08c0f9b7e91397b46d61"
+ }
+}

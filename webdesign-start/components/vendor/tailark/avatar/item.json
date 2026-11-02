@@ -1,0 +1,25 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "avatar",
+ "type": "registry:ui",
+ "title": "Avatar",
+ "description": "Tailark Base UI Avatar component",
+ "dependencies": [
+  "@base-ui/react"
+ ],
+ "registryDependencies": [
+  "@tailark/core-utils"
+ ],
+ "files": [
+  {
+   "path": "ui/avatar.tsx",
+   "type": "registry:ui",
+   "target": "@ui/avatar.tsx",
+   "local": "avatar.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://tailark.com/r/avatar.json",
+  "sha256": "6126b5a630bc85c7f6149772ff4f5b08f3bb13b6b2e156f18dd548c1d08712e1"
+ }
+}

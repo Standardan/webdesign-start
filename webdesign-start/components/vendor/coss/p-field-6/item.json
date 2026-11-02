@@ -1,0 +1,31 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-field-6",
+ "description": "Input group with field",
+ "registryDependencies": [
+  "@coss/button",
+  "@coss/field",
+  "@coss/input-group"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-64"
+ },
+ "categories": [
+  "button",
+  "field",
+  "input",
+  "input group"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-field-6.tsx",
+   "type": "registry:block",
+   "local": "p-field-6.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-field-6.json",
+  "sha256": "6ce79c9b452d16db9e4580f2365f0c3d2b8b736360d22f04be69c541fd641900"
+ }
+}

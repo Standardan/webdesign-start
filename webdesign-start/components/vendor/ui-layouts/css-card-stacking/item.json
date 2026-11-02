@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "css-card-stacking",
+ "dependencies": [],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/external/css-card-stacking.txt",
+   "type": "registry:component",
+   "local": "css-card-stacking.txt"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/css-card-stacking.json",
+  "sha256": "5fa6b05930dbba693deea10984bb8307ecfce86ec2de6896551ce54182c4cf98"
+ }
+}

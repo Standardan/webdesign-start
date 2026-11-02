@@ -1,0 +1,28 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "@base-ui/react"
+ ],
+ "description": "Accessible Toolbar for SmoothUI with Base UI / Radix twins for grouped controls.",
+ "devDependencies": [],
+ "name": "toolbar",
+ "registryDependencies": [
+  "https://smoothui.dev/r/tokens.json"
+ ],
+ "title": "Toolbar",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/toolbar/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/toolbar.json",
+  "sha256": "e293c42ffe91077d3b32d21ead23615ca6477fb7f1ca8130d8cd26f4bb44c653"
+ }
+}

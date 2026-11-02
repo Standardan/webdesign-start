@@ -1,0 +1,63 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "date-picker",
+ "type": "registry:ui",
+ "title": "Date Picker",
+ "description": "Single-date picker with month navigation, built on React Aria.",
+ "dependencies": [
+  "@internationalized/date@^3.12.1",
+  "@remixicon/react@^4.9.0",
+  "motion@^12.42.2",
+  "react-aria-components@^1.17.0"
+ ],
+ "registryDependencies": [
+  "button",
+  "cx",
+  "template-copy",
+  "use-dismiss-on-outside-press"
+ ],
+ "meta": {
+  "docsUrl": "https://www.boardui.com/components/date-picker",
+  "example": "import { DatePicker } from \"@/components/base/date-picker/date-picker\";\n\nexport function Example() {\n  return <DatePicker aria-label=\"Meeting date\" />;\n}",
+  "snippets": [
+   {
+    "label": "quick select",
+    "code": "// Computed with @internationalized/date, re-derived each time the popover opens:\nToday, Yesterday, Last week, This month, Last month, This year, Last year, All time\n\n// Clicking a preset sets the *pending* range (Apply still commits it):\n<button onClick={() => setPendingValue(preset.range)}>{preset.label}</button>"
+   },
+   {
+    "label": "controlled",
+    "code": "const [value, setValue] = useState<DateRangeValue | null>(null);\n\n<DateRangePicker aria-label=\"Report period\" value={value} onChange={setValue} />"
+   },
+   {
+    "label": "uncontrolled",
+    "code": "<DateRangePicker\n  aria-label=\"Report period\"\n  defaultValue={{ start: someStart, end: someEnd }}\n  onChange={(value) => console.log(value)}\n/>"
+   },
+   {
+    "label": "disabled",
+    "code": "<DateRangePicker aria-label=\"Report period\" isDisabled />"
+   },
+   {
+    "label": "single controlled",
+    "code": "const [value, setValue] = useState<CalendarDate | null>(null);\n\n<DatePicker aria-label=\"Due date\" value={value} onChange={setValue} />"
+   }
+  ]
+ },
+ "files": [
+  {
+   "path": "components/base/date-picker/date-picker.tsx",
+   "type": "registry:component",
+   "target": "components/base/date-picker/date-picker.tsx",
+   "local": "date-picker.tsx"
+  },
+  {
+   "path": "components/base/date-picker/shared.tsx",
+   "type": "registry:component",
+   "target": "components/base/date-picker/shared.tsx",
+   "local": "shared.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.boardui.com/r/date-picker.json",
+  "sha256": "36e77d0293daaead84fd939a1104e456904f4be49122185f41a738203cead3bf"
+ }
+}

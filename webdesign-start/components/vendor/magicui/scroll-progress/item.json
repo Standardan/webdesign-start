@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "scroll-progress",
+ "title": "Scroll Progress",
+ "description": "Animated Scroll Progress for your pages",
+ "dependencies": [
+  "motion"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/magicui/scroll-progress.tsx",
+   "type": "registry:ui",
+   "local": "scroll-progress.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://magicui.design/r/scroll-progress.json",
+  "sha256": "f78b3c1ed4b33049934f83815b9029b1473d7e18c990fdecad39c1417a279f54"
+ }
+}

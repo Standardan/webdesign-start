@@ -1,0 +1,30 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "agent-runtime",
+ "type": "registry:lib",
+ "title": "Agent runtime",
+ "description": "Streaming chat endpoint for agent templates: one AI_API_KEY from OpenAI, Anthropic, Google, OpenRouter, Groq, xAI or Vercel AI Gateway (or any OpenAI-compatible server by URL), a config probe for unconfigured deploys, and the message contract the BoardUI chat UI installs against.",
+ "dependencies": [
+  "@ai-sdk/anthropic@^4.0.47",
+  "@ai-sdk/google@^4.0.61",
+  "@ai-sdk/openai@^4.0.53",
+  "ai@^7.0.87",
+  "zod@^4.5.4"
+ ],
+ "registryDependencies": [],
+ "meta": {
+  "docsUrl": "https://www.boardui.com/components/chat-starter"
+ },
+ "files": [
+  {
+   "path": "app/api/chat/route.ts",
+   "type": "registry:file",
+   "target": "app/api/chat/route.ts",
+   "local": "route.ts"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.boardui.com/r/agent-runtime.json",
+  "sha256": "7391a30227909123ea759c0a09c0f31ce48a2564b7e4339d503091ec5d0f0008"
+ }
+}

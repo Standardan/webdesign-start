@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "startup-plans",
+ "dependencies": [
+  "motion"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "../../packages/blocks/src/pricing-section/startup-plans.tsx",
+   "type": "registry:block",
+   "local": "startup-plans.tsx"
+  },
+  {
+   "path": "./components/ui/timeline-animation.tsx",
+   "type": "registry:component",
+   "local": "timeline-animation.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/startup-plans.json",
+  "sha256": "0e9fb3058edc5163083923bc49b1173472e2a72b94e90cba824404ebe3ff927e"
+ }
+}

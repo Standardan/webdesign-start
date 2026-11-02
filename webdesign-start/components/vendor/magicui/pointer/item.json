@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "pointer",
+ "title": "Pointer",
+ "description": "A component that displays a pointer when hovering over an element",
+ "dependencies": [
+  "motion"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/magicui/pointer.tsx",
+   "type": "registry:ui",
+   "local": "pointer.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://magicui.design/r/pointer.json",
+  "sha256": "d7074fb07d5fd091f256357068aaab018d22d53b13864b9e75d6e98bc50ab768"
+ }
+}

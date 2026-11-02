@@ -1,0 +1,27 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-number-field-9",
+ "description": "Number field with step",
+ "registryDependencies": [
+  "@coss/number-field"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-64"
+ },
+ "categories": [
+  "number field",
+  "input"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-number-field-9.tsx",
+   "type": "registry:block",
+   "local": "p-number-field-9.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-number-field-9.json",
+  "sha256": "0cd3192a2d3daa58d57ef3c164b8443dca48ea4a3545addc3a1a7b3043f36f77"
+ }
+}

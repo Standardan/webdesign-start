@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "announcement",
+ "type": "registry:ui",
+ "title": "announcement",
+ "description": "A compound badge designed to display an announcement.",
+ "author": "Hayden Bleasel <hello@haydenbleasel.com>",
+ "dependencies": [],
+ "devDependencies": [],
+ "registryDependencies": [
+  "badge"
+ ],
+ "css": {},
+ "files": [
+  {
+   "type": "registry:ui",
+   "path": "index.tsx",
+   "target": "components/kibo-ui/announcement/index.tsx",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.kibo-ui.com/r/announcement.json",
+  "sha256": "81fbb4bcbe611009b6ddfca0d9c8b05929d0e29e3ff312e2f0e9a8c331fa2318"
+ }
+}

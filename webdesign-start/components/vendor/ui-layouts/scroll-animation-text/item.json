@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "scroll-animation-text",
+ "dependencies": [
+  "motion"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/scroll-animation/text-scroll.tsx",
+   "type": "registry:component",
+   "local": "text-scroll.tsx"
+  },
+  {
+   "path": "./components/ui/scroll-animation.tsx",
+   "type": "registry:component",
+   "local": "scroll-animation.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/scroll-animation-text.json",
+  "sha256": "014ea4f3039fb913edd8db9376a05af74a658d91f5f98fe0da3a5617cc44e552"
+ }
+}

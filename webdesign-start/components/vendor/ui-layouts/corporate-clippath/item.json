@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "corporate-clippath",
+ "dependencies": [
+  "motion"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/clip-path/clip-path-corporate.tsx",
+   "type": "registry:component",
+   "local": "clip-path-corporate.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/corporate-clippath.json",
+  "sha256": "c2e84379b13e9db374d4dfc626de851825bdbb16555d2fd5efcae4f2f02d1b9f"
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "radio-card",
+ "type": "registry:ui",
+ "title": "Radio Card",
+ "description": "Bordered selectable card driven by a radio — the radio flavor of Checkbox Card.",
+ "dependencies": [
+  "react-aria-components@^1.17.0"
+ ],
+ "registryDependencies": [
+  "cx",
+  "radio"
+ ],
+ "meta": {
+  "docsUrl": "https://www.boardui.com/components/radio"
+ },
+ "files": [
+  {
+   "path": "components/base/radio/radio-card.tsx",
+   "type": "registry:component",
+   "target": "components/base/radio/radio-card.tsx",
+   "local": "radio-card.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.boardui.com/r/radio-card.json",
+  "sha256": "7ac63768bce4d854890cb3138bf605764436e0f7361cadf82fc9198f309d3d5a"
+ }
+}

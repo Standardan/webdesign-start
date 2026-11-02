@@ -1,0 +1,39 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "spinner",
+ "type": "registry:ui",
+ "title": "Spinner",
+ "description": "Orbiting light drawn in three layers (a crisp arc, a tight glow and a wide bloom) in five sizes and any text colour, announced as loading.",
+ "dependencies": [
+  "react-aria-components@^1.17.0"
+ ],
+ "registryDependencies": [
+  "cx"
+ ],
+ "meta": {
+  "docsUrl": "https://www.boardui.com/components/spinner",
+  "example": "import { Spinner } from \"@/components/base/spinner/spinner\";\n\nexport function Example() {\n  return (\n    <div className=\"flex items-end gap-6\">\n      <Spinner size=\"xs\" />\n      <Spinner size=\"sm\" />\n      <Spinner size=\"md\" />\n      <Spinner size=\"lg\" />\n      <Spinner size=\"xl\" />\n    </div>\n  );\n}",
+  "snippets": [
+   {
+    "label": "color",
+    "code": "<Spinner size=\"lg\" />                                // accent\n<Spinner size=\"lg\" className=\"text-text-secondary\" />  // muted\n<Spinner size=\"lg\" className=\"text-white\" />           // on a primary surface\n<Spinner size=\"lg\" track={false} />                    // the light alone"
+   },
+   {
+    "label": "button",
+    "code": "import { Button } from \"@/components/base/buttons/button\";\nimport { SpinnerGlyph } from \"@/components/base/spinner/spinner\";\n\n// Button's icon slot passes a size class; the glyph keeps its own box.\nfunction ButtonSpinner({ className }: { className?: string }) {\n  return <SpinnerGlyph size=\"sm\" className={cx(className, \"text-current\")} />;\n}\n\n// Busy, not disabled: the button keeps its colour, so the light stays legible.\n<Button leadingIcon={pending ? ButtonSpinner : undefined} aria-busy={pending} onClick={() => !pending && publish()}>\n  {pending ? \"Publishing\" : \"Publish changes\"}\n</Button>"
+   }
+  ]
+ },
+ "files": [
+  {
+   "path": "components/base/spinner/spinner.tsx",
+   "type": "registry:component",
+   "target": "components/base/spinner/spinner.tsx",
+   "local": "spinner.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.boardui.com/r/spinner.json",
+  "sha256": "54ff1a77a890b65897e14e61b37c7325761f965f2b5296416807ac5bee328694"
+ }
+}

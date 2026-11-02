@@ -1,0 +1,16 @@
+{
+ "name": "liquid-gauge",
+ "type": "registry:component",
+ "files": [
+  {
+   "type": "registry:component",
+   "path": "/components/kokonutui/liquid-gauge.tsx",
+   "target": "components/kokonutui/liquid-gauge.tsx",
+   "local": "liquid-gauge.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://kokonutui.com/r/liquid-gauge.json",
+  "sha256": "db6b82f27142468ac1249788bb60d19750d6f8467b16a7d11deb0c5f3a8bc5f0"
+ }
+}

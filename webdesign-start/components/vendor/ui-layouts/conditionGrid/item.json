@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "conditionGrid",
+ "dependencies": [
+  "motion"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/grid/condition-grid.tsx",
+   "type": "registry:component",
+   "local": "condition-grid.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/conditionGrid.json",
+  "sha256": "dd3a0f510253941ff0deab4516ce1f9fe4241c62cb46f32d1ac22f257f75b551"
+ }
+}

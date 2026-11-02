@@ -1,0 +1,25 @@
+{
+ "name": "spotlight",
+ "type": "registry:ui",
+ "registryDependencies": [],
+ "dependencies": [
+  "motion"
+ ],
+ "devDependencies": [],
+ "tailwind": {},
+ "cssVars": {
+  "light": {},
+  "dark": {}
+ },
+ "files": [
+  {
+   "path": "spotlight.tsx",
+   "type": "registry:ui",
+   "local": "spotlight.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://motion-primitives.com/c/spotlight.json",
+  "sha256": "9d2c9f6b09e897485cb66ef7ea4a0fad22511fcd8cffc8553dadcd818a987cbd"
+ }
+}

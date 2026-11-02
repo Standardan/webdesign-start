@@ -1,0 +1,28 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-input-13",
+ "description": "Input with label and required indicator",
+ "registryDependencies": [
+  "@coss/input",
+  "@coss/label"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-64"
+ },
+ "categories": [
+  "input",
+  "label"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-input-13.tsx",
+   "type": "registry:block",
+   "local": "p-input-13.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-input-13.json",
+  "sha256": "5caf4fdeb10a5f0caff44427a13a87aec3f234967acd917d198c6d2bec8d5c21"
+ }
+}

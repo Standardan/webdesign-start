@@ -1,0 +1,20 @@
+{
+ "name": "slide-to-confirm",
+ "type": "registry:component",
+ "dependencies": [
+  "lucide-react",
+  "motion"
+ ],
+ "files": [
+  {
+   "type": "registry:component",
+   "path": "/components/kokonutui/slide-to-confirm.tsx",
+   "target": "components/kokonutui/slide-to-confirm.tsx",
+   "local": "slide-to-confirm.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://kokonutui.com/r/slide-to-confirm.json",
+  "sha256": "fe2d66bb3b13f7c7dbc66fad72324509a8ed3c2fb71b58c3873c273cf877d877"
+ }
+}

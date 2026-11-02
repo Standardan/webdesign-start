@@ -1,0 +1,29 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "lucide-react",
+  "motion"
+ ],
+ "description": "A Figma-style floating vector toolbar with tool selection, nested flyouts and a contextual properties bar.",
+ "devDependencies": [],
+ "name": "vector-editor-toolbar",
+ "registryDependencies": [
+  "https://smoothui.dev/r/tokens.json"
+ ],
+ "title": "Vector Editor Toolbar",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/vector-editor-toolbar/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/vector-editor-toolbar.json",
+  "sha256": "64c3cc71c774c5568c30f502f17a98c5c486c55c0f89ae8eb7da891f24d5e8e6"
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "apple-keyboard",
+ "type": "registry:ui",
+ "description": "Compact Apple-style keyboard with labeled keys and media row",
+ "dependencies": [
+  "@tabler/icons-react"
+ ],
+ "files": [
+  {
+   "path": "registry/default/ui/apple-keyboard.tsx",
+   "type": "registry:ui",
+   "local": "apple-keyboard.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/apple-keyboard.json",
+  "sha256": "52477c08410a6373eb270e8f73760afd54ee5f45cee59d0c5286144fa620740a"
+ }
+}

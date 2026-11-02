@@ -1,0 +1,67 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [],
+ "devDependencies": [],
+ "name": "data",
+ "registryDependencies": [
+  "https://smoothui.dev/r/morph-toggle.json"
+ ],
+ "title": "Data",
+ "type": "registry:lib",
+ "files": [
+  {
+   "path": "app-icons.ts",
+   "target": "lib/smoothui-data/app-icons.ts",
+   "type": "registry:lib",
+   "local": "app-icons.ts"
+  },
+  {
+   "path": "cast.ts",
+   "target": "lib/smoothui-data/cast.ts",
+   "type": "registry:lib",
+   "local": "cast.ts"
+  },
+  {
+   "path": "component-meta.ts",
+   "target": "lib/smoothui-data/component-meta.ts",
+   "type": "registry:lib",
+   "local": "component-meta.ts"
+  },
+  {
+   "path": "index.ts",
+   "target": "lib/smoothui-data/index.ts",
+   "type": "registry:lib",
+   "local": "index.ts"
+  },
+  {
+   "path": "people.ts",
+   "target": "lib/smoothui-data/people.ts",
+   "type": "registry:lib",
+   "local": "people.ts"
+  },
+  {
+   "path": "products.ts",
+   "target": "lib/smoothui-data/products.ts",
+   "type": "registry:lib",
+   "local": "products.ts"
+  },
+  {
+   "path": "scenes.ts",
+   "target": "lib/smoothui-data/scenes.ts",
+   "type": "registry:lib",
+   "local": "scenes.ts"
+  },
+  {
+   "path": "smoothui-schema.ts",
+   "target": "lib/smoothui-data/smoothui-schema.ts",
+   "type": "registry:lib",
+   "local": "smoothui-schema.ts"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/data.json",
+  "sha256": "118a0cf80776e85678db5534c41a0a9f91ba2c1643520d7cbf57e25dd1fef402"
+ }
+}

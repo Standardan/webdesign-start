@@ -1,0 +1,23 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-toggle-6",
+ "description": "Disabled toggle",
+ "registryDependencies": [
+  "@coss/toggle"
+ ],
+ "categories": [
+  "toggle"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-toggle-6.tsx",
+   "type": "registry:block",
+   "local": "p-toggle-6.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-toggle-6.json",
+  "sha256": "95f8318dd875b816a7998c7a44898c79690679862e5f32dea7504509846a6b5b"
+ }
+}

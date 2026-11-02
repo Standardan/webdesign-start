@@ -1,0 +1,29 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "dropzone",
+ "type": "registry:ui",
+ "title": "dropzone",
+ "description": "Allows users to drag-and-drop files into a container to upload or process them.",
+ "author": "Hayden Bleasel <hello@haydenbleasel.com>",
+ "dependencies": [
+  "lucide-react",
+  "react-dropzone"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [
+  "button"
+ ],
+ "css": {},
+ "files": [
+  {
+   "type": "registry:ui",
+   "path": "index.tsx",
+   "target": "components/kibo-ui/dropzone/index.tsx",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.kibo-ui.com/r/dropzone.json",
+  "sha256": "4bcd4ffadc9f8d88bf2d6168721ba108c26933656287cadf531d1aeef5b68fc5"
+ }
+}

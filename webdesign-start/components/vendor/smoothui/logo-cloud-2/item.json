@@ -1,0 +1,28 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "motion"
+ ],
+ "description": "Animated logo cloud block with infinite scroll",
+ "devDependencies": [],
+ "name": "logo-cloud-2",
+ "registryDependencies": [
+  "https://smoothui.dev/r/shared.json"
+ ],
+ "title": "Logo Cloud 2",
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/logo-cloud-2/index.tsx",
+   "type": "registry:block",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/logo-cloud-2.json",
+  "sha256": "38089225e86f5f8d5adb905aa6b0ce27b2e1879a5a33580e42f06301e889b2e4"
+ }
+}

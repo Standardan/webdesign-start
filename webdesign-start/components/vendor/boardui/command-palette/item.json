@@ -1,0 +1,44 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "command-palette",
+ "type": "registry:ui",
+ "title": "Command Palette",
+ "description": "⌘K palette of searchable commands with sections, icons and shortcuts, built-in or custom filtering, on React Aria's Autocomplete and Menu.",
+ "dependencies": [
+  "@remixicon/react@^4.9.0",
+  "react-aria-components@^1.17.0"
+ ],
+ "registryDependencies": [
+  "cx",
+  "direction",
+  "kbd",
+  "scroll-fade",
+  "template-copy"
+ ],
+ "meta": {
+  "docsUrl": "https://www.boardui.com/components/command-palette",
+  "example": "import { useState } from \"react\";\nimport { RiFileAddLine, RiHome5Line, RiSettings3Line, RiUserAddLine } from \"@remixicon/react\";\nimport { Button } from \"@/components/base/buttons/button\";\nimport { CommandPalette, CommandPaletteItem, CommandPaletteSection } from \"@/components/base/command-palette/command-palette\";\n\nexport function Example() {\n  const [open, setOpen] = useState(false);\n  return (\n    <>\n      <Button variant=\"secondary\" onClick={() => setOpen(true)}>Search or run a command</Button>\n      {/* ⌘K / Ctrl+K opens it from anywhere */}\n      <CommandPalette isOpen={open} onOpenChange={setOpen} onAction={(key) => run(key)}>\n        <CommandPaletteSection title=\"Suggestions\">\n          <CommandPaletteItem id=\"create\" icon={RiFileAddLine} shortcut=\"⌘N\">Create project</CommandPaletteItem>\n          <CommandPaletteItem id=\"invite\" icon={RiUserAddLine}>Invite teammates</CommandPaletteItem>\n        </CommandPaletteSection>\n        <CommandPaletteSection title=\"Navigation\">\n          <CommandPaletteItem id=\"dashboard\" icon={RiHome5Line} description=\"Go to\">Dashboard</CommandPaletteItem>\n          <CommandPaletteItem id=\"settings\" icon={RiSettings3Line} description=\"Go to\">Settings</CommandPaletteItem>\n        </CommandPaletteSection>\n      </CommandPalette>\n    </>\n  );\n}",
+  "snippets": [
+   {
+    "label": "custom",
+    "code": "const [query, setQuery] = useState(\"\");\nconst results = useMemo(() => rank(customers, query), [query]);\n\n<CommandPalette\n  isOpen={open}\n  onOpenChange={setOpen}\n  shortcut={false}\n  aria-label=\"Find a customer\"\n  placeholder=\"Search customers…\"\n  inputValue={query}\n  onInputChange={setQuery}\n  filter={null}            // the children are already filtered\n  emptyState=\"No customers match.\"\n>\n  {results.map((customer) => (\n    <CommandPaletteItem key={customer.id} id={customer.id} textValue={customer.name} description={customer.city}>\n      {customer.name}\n    </CommandPaletteItem>\n  ))}\n</CommandPalette>"
+   },
+   {
+    "label": "rtl",
+    "code": "import { DirectionProvider } from \"@/components/foundations/direction/direction\";\n\n<DirectionProvider locale=\"ar\">\n  <CommandPalette\n    isOpen={open}\n    onOpenChange={setOpen}\n    aria-label=\"لوحة الأوامر\"\n    placeholder=\"اكتب أمرًا أو ابحث…\"\n    emptyState=\"لا توجد نتائج\"\n    footer={<span>استخدم الأسهم للتنقل وEnter للتنفيذ</span>}\n  >\n    …\n  </CommandPalette>\n</DirectionProvider>"
+   }
+  ]
+ },
+ "files": [
+  {
+   "path": "components/base/command-palette/command-palette.tsx",
+   "type": "registry:component",
+   "target": "components/base/command-palette/command-palette.tsx",
+   "local": "command-palette.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.boardui.com/r/command-palette.json",
+  "sha256": "4e41d5cce8aad64d40021c2378f693afac5cf432a3e1e76515cf76d6f39e10ae"
+ }
+}

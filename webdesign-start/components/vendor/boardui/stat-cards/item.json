@@ -1,0 +1,43 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "stat-cards",
+ "type": "registry:block",
+ "title": "Stat Cards",
+ "description": "KPI stat card row with delta chips.",
+ "dependencies": [
+  "@remixicon/react@^4.9.0",
+  "react-aria-components@^1.17.0"
+ ],
+ "registryDependencies": [
+  "chip",
+  "cx",
+  "template-copy",
+  "tooltip"
+ ],
+ "meta": {
+  "docsUrl": "https://www.boardui.com/components/stat-cards",
+  "example": "import { StatCards } from \"@/components/application/dashboard/stat-cards\";\n\nexport function Example() {\n  // Four KPI cards with gradient icon tiles, info tooltips, and a\n  // footer band carrying the comparison caption and delta pill.\n  return <StatCards variant=\"footer\" />;\n}",
+  "snippets": [
+   {
+    "label": "variants",
+    "code": "<StatCards />                  {/* compact: icon, label, value, delta chip */}\n<StatCards variant=\"footer\" /> {/* icon tile + label, display value, footer band */}"
+   },
+   {
+    "label": "data",
+    "code": "import { RiCoinsFill, RiShoppingBasket2Fill } from \"@remixicon/react\";\nimport { StatCards, type Stat } from \"@/components/application/dashboard/stat-cards\";\n\nconst stats: Stat[] = [\n  {\n    icon: RiCoinsFill,\n    label: \"Total revenue\",\n    value: \"$152,313.92\",\n    delta: \"16%\",\n    deltaColor: \"lime\",              // lime | rose | neutral - picks the pill glyph too\n    tone: \"blue\",                    // icon tile tint (footer variant)\n    caption: \"From last month\",      // footer band caption (footer variant)\n    hint: \"Gross revenue across all channels.\",  // info tooltip (footer variant)\n  },\n  {\n    icon: RiShoppingBasket2Fill,\n    label: \"Total orders\",\n    value: \"25,162\",\n    delta: \"20%\",\n    deltaColor: \"lime\",\n    tone: \"orange\",\n  },\n];\n\n<StatCards variant=\"footer\" stats={stats} />"
+   }
+  ]
+ },
+ "files": [
+  {
+   "path": "components/application/dashboard/stat-cards.tsx",
+   "type": "registry:component",
+   "target": "components/application/dashboard/stat-cards.tsx",
+   "local": "stat-cards.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.boardui.com/r/stat-cards.json",
+  "sha256": "0ad75d8d51eb5d12cda31b1f929ea872882d82959e87d97a6f0df3662bd0b099"
+ }
+}

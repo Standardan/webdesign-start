@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "chart-line-interactive",
+ "registryDependencies": [
+  "card",
+  "chart"
+ ],
+ "categories": [
+  "charts",
+  "charts-line"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/new-york-v4/charts/chart-line-interactive.tsx",
+   "type": "registry:block",
+   "local": "chart-line-interactive.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://ui.shadcn.com/r/styles/new-york-v4/chart-line-interactive.json",
+  "sha256": "338003ceddf7a325cf86a9fd7975e3af9dc3701a79fa649b93fdae74b3ca7e35"
+ }
+}

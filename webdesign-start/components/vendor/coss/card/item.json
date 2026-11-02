@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "card",
+ "dependencies": [
+  "@base-ui/react"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/default/ui/card.tsx",
+   "type": "registry:ui",
+   "local": "card.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/card.json",
+  "sha256": "79fac2382b2163be07481e9ec2e42920ba7eedab69cebed903471695fe54c53d"
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "signup-01",
+ "description": "A simple signup form.",
+ "registryDependencies": [
+  "button",
+  "card",
+  "input",
+  "label"
+ ],
+ "categories": [
+  "authentication",
+  "signup"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/new-york-v4/blocks/signup-01/page.tsx",
+   "type": "registry:page",
+   "target": "app/signup/page.tsx",
+   "local": "page.tsx"
+  },
+  {
+   "path": "registry/new-york-v4/blocks/signup-01/components/signup-form.tsx",
+   "type": "registry:component",
+   "local": "signup-form.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://ui.shadcn.com/r/styles/new-york-v4/signup-01.json",
+  "sha256": "d2ea330ab2ee59c5991e28925caf3a748c1e1b8fb54ed6d68fb70fffd0617bdc"
+ }
+}

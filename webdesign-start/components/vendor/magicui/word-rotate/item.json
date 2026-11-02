@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "word-rotate",
+ "title": "Word Rotate",
+ "description": "A vertical rotation of words",
+ "dependencies": [
+  "motion"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/magicui/word-rotate.tsx",
+   "type": "registry:ui",
+   "local": "word-rotate.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://magicui.design/r/word-rotate.json",
+  "sha256": "73c1fc3cf75fa84a8d02524bb84c91143d245a4e61f5810f302b6af8645bdd38"
+ }
+}

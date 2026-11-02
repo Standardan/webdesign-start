@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-select-18",
+ "description": "Select with description in options only",
+ "registryDependencies": [
+  "@coss/select"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-64"
+ },
+ "categories": [
+  "select"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-select-18.tsx",
+   "type": "registry:block",
+   "local": "p-select-18.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-select-18.json",
+  "sha256": "f724e62c6bae312fbb83171b695fabc0620a68142425b1122319711511e6af20"
+ }
+}

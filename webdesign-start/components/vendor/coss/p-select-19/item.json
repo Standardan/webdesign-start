@@ -1,0 +1,28 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-select-19",
+ "description": "Select with avatars",
+ "registryDependencies": [
+  "@coss/avatar",
+  "@coss/select"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-64"
+ },
+ "categories": [
+  "select",
+  "avatar"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-select-19.tsx",
+   "type": "registry:block",
+   "local": "p-select-19.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-select-19.json",
+  "sha256": "f7916027b7a2f28f5191e9ef30e11b43edf028b4bf9a165a41719e7f3545af0d"
+ }
+}

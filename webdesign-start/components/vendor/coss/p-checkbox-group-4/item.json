@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-checkbox-group-4",
+ "description": "Nested checkbox group with parent",
+ "registryDependencies": [
+  "@coss/checkbox",
+  "@coss/checkbox-group",
+  "@coss/label"
+ ],
+ "categories": [
+  "checkbox",
+  "checkbox group"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-checkbox-group-4.tsx",
+   "type": "registry:block",
+   "local": "p-checkbox-group-4.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-checkbox-group-4.json",
+  "sha256": "5d9fe8d95dc38417bb1e7fc688da9d032ebb04b9779a95b27b34345dfcfc6340"
+ }
+}

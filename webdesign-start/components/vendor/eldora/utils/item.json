@@ -1,0 +1,20 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "utils",
+ "dependencies": [
+  "clsx",
+  "tailwind-merge"
+ ],
+ "type": "registry:lib",
+ "files": [
+  {
+   "path": "registry/lib/utils.ts",
+   "type": "registry:lib",
+   "local": "utils.ts"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.eldoraui.site/r/utils.json",
+  "sha256": "5283327ef97a3637f8068897ee3e6bc8825b7775797e7e8c6586a8fc064b4739"
+ }
+}

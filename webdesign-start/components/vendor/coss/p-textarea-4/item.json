@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-textarea-4",
+ "description": "Disabled textarea",
+ "registryDependencies": [
+  "@coss/textarea"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-64"
+ },
+ "categories": [
+  "textarea"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-textarea-4.tsx",
+   "type": "registry:block",
+   "local": "p-textarea-4.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-textarea-4.json",
+  "sha256": "283b8781175ee1d42b343f069e3dec2a4b0b997177c2a36b57ceda541d1de98d"
+ }
+}

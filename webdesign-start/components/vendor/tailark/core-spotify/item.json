@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "core-spotify",
+ "type": "registry:ui",
+ "title": "Spotify logo",
+ "description": "Tailark core spotify svg logo",
+ "files": [
+  {
+   "path": "core/ui/svgs/spotify.tsx",
+   "type": "registry:ui",
+   "target": "@ui/svgs/spotify.tsx",
+   "local": "spotify.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://tailark.com/r/core-spotify.json",
+  "sha256": "42aa7593010a94889b5f760170b9c5538d69a0795baf688453b282be8e8be3f5"
+ }
+}

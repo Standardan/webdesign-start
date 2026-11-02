@@ -1,0 +1,20 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "collab-avatar",
+ "type": "registry:ui",
+ "description": "Collaboration avatar with initials and color",
+ "dependencies": [
+  "motion"
+ ],
+ "files": [
+  {
+   "path": "registry/default/ui/collab-avatar.tsx",
+   "type": "registry:ui",
+   "local": "collab-avatar.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/collab-avatar.json",
+  "sha256": "62eef0e1199f135a4aca3b44e6e4b981af650671e9f251e72689238921f090ad"
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "name": "rain-glass-background",
+ "type": "registry:component",
+ "dependencies": [],
+ "files": [
+  {
+   "type": "registry:component",
+   "path": "/components/kokonutui/rain-glass-background.tsx",
+   "target": "components/kokonutui/rain-glass-background.tsx",
+   "local": "rain-glass-background.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://kokonutui.com/r/rain-glass-background.json",
+  "sha256": "db5c87dd6a069fea756042ef5be6c472ae31218b06e1fcf9807120f03a923fa1"
+ }
+}

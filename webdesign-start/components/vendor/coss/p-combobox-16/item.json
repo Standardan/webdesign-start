@@ -1,0 +1,28 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-combobox-16",
+ "description": "Timezone combobox",
+ "registryDependencies": [
+  "@coss/combobox"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-64"
+ },
+ "categories": [
+  "combobox",
+  "input",
+  "timezone"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-combobox-16.tsx",
+   "type": "registry:block",
+   "local": "p-combobox-16.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-combobox-16.json",
+  "sha256": "14adc80970710de95b0d20a84bf80923278eeafb64595f77c7f9e52676922f32"
+ }
+}

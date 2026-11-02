@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "button-active",
+ "dependencies": [],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/button/btn-active.tsx",
+   "type": "registry:component",
+   "local": "btn-active.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/button-active.json",
+  "sha256": "e637c4bbbe43a63d61df3f363bf9633d74871e2820312aabf63ec54fc7501200"
+ }
+}

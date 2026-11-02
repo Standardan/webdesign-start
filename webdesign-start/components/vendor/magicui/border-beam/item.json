@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "border-beam",
+ "title": "Border Beam",
+ "description": "An animated beam of light which travels along the border of its container.",
+ "dependencies": [
+  "motion"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/magicui/border-beam.tsx",
+   "type": "registry:ui",
+   "local": "border-beam.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://magicui.design/r/border-beam.json",
+  "sha256": "1e258b1bc81b391e5b25100a14d6ee4edf54834d13696de8b9e776d1fb97ac80"
+ }
+}

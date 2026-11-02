@@ -1,0 +1,20 @@
+{
+ "id": "coss",
+ "repo": "https://github.com/cosscom/ui",
+ "license": "MIT",
+ "license_path": "LICENSE",
+ "commit": "890a79a5368b3cdebbdd860aa1908f2843fd7ddc",
+ "fetched": "2026-11-01",
+ "registry_sha256": "bd79fee4e4f58f7ca0dbe7ddebbcc7ebb1efd1f789e83d7926ded392961fb192",
+ "items": 598,
+ "skipped": [
+  {
+   "name": "ui",
+   "error": "no inline source (likely paid or unpublished)"
+  },
+  {
+   "name": "fonts",
+   "error": "no inline source (likely paid or unpublished)"
+  }
+ ]
+}

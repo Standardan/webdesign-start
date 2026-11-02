@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-tooltip-1",
+ "description": "Basic tooltip",
+ "registryDependencies": [
+  "@coss/button",
+  "@coss/tooltip"
+ ],
+ "categories": [
+  "tooltip"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-tooltip-1.tsx",
+   "type": "registry:block",
+   "local": "p-tooltip-1.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-tooltip-1.json",
+  "sha256": "14c58635e628bfd0e7642f53fd0a0a2b7e50542522c64f629ead7d01787d29ba"
+ }
+}

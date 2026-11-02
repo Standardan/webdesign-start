@@ -1,0 +1,31 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "tree-code-viewer",
+ "dependencies": [
+  "shiki"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./components/ui/tree-view-code.tsx",
+   "type": "registry:component",
+   "local": "tree-view-code.tsx"
+  },
+  {
+   "path": "./components/website/code-components/client-pre-code.tsx",
+   "type": "registry:component",
+   "local": "client-pre-code.tsx"
+  },
+  {
+   "path": "./components/website/code-components/copy-button.tsx",
+   "type": "registry:component",
+   "local": "copy-button.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/tree-code-viewer.json",
+  "sha256": "9c3555c23316cbc10765f386c9020ab2a3522b2226eafebfc167074d5f43d8e6"
+ }
+}

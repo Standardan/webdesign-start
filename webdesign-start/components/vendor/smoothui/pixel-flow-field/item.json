@@ -1,0 +1,28 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "motion"
+ ],
+ "description": "A PixelFlowField background component for SmoothUI.",
+ "devDependencies": [],
+ "name": "pixel-flow-field",
+ "registryDependencies": [
+  "https://smoothui.dev/r/tokens.json"
+ ],
+ "title": "Pixel Flow Field",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/pixel-flow-field/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/pixel-flow-field.json",
+  "sha256": "37ac84110242e5ee0b7b56105a98de3a4f159cde16f4b63f964dbcce83b6d47c"
+ }
+}

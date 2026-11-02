@@ -1,0 +1,23 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-avatar-12",
+ "description": "Avatar with verified badge",
+ "registryDependencies": [
+  "@coss/avatar"
+ ],
+ "categories": [
+  "avatar"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-avatar-12.tsx",
+   "type": "registry:block",
+   "local": "p-avatar-12.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-avatar-12.json",
+  "sha256": "e213e1cf11ed2e5cb135cd25a514531bc43abab70eaea03af71dd5afb3dc2df4"
+ }
+}

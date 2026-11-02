@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-button-24",
+ "description": "Social login icon buttons",
+ "dependencies": [
+  "@remixicon/react"
+ ],
+ "registryDependencies": [
+  "@coss/button"
+ ],
+ "categories": [
+  "button"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-button-24.tsx",
+   "type": "registry:block",
+   "local": "p-button-24.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-button-24.json",
+  "sha256": "433498ddbd2b9c150b61fde89f9b6fb2a4a2156e333613b62cc636979b6c55b4"
+ }
+}

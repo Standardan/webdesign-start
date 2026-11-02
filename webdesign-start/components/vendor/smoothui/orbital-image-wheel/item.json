@@ -1,0 +1,28 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "motion"
+ ],
+ "description": "An OrbitalImageWheel component for SmoothUI.",
+ "devDependencies": [],
+ "name": "orbital-image-wheel",
+ "registryDependencies": [
+  "https://smoothui.dev/r/tokens.json"
+ ],
+ "title": "Orbital Image Wheel",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/orbital-image-wheel/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/orbital-image-wheel.json",
+  "sha256": "a09ce76993a690042fbb8a6bd5c29298313d4cc88d614b1060909220cad200a2"
+ }
+}

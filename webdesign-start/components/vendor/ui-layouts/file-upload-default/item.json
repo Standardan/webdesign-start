@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "file-upload-default",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/form/file-upload/index.tsx",
+   "type": "registry:component",
+   "local": "index.tsx"
+  },
+  {
+   "path": "./components/ui/file-upload.tsx",
+   "type": "registry:component",
+   "local": "file-upload.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/file-upload-default.json",
+  "sha256": "60840826e76bc51bd47f11c777b44cbaeb82974bb3901c1244f678aa5d3033b3"
+ }
+}

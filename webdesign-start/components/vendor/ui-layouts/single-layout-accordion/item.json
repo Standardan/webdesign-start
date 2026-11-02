@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "single-layout-accordion",
+ "dependencies": [],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/accordion/singlelayout.tsx",
+   "type": "registry:component",
+   "local": "singlelayout.tsx"
+  },
+  {
+   "path": "./components/ui/accordion.tsx",
+   "type": "registry:component",
+   "local": "accordion.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/single-layout-accordion.json",
+  "sha256": "8469f598ad4654a88a1410f7f1db4baaa7239772db196a3e725d8dc7486e6cba"
+ }
+}

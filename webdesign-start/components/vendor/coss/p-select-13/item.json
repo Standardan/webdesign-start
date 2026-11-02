@@ -1,0 +1,28 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-select-13",
+ "description": "Timezone select",
+ "registryDependencies": [
+  "@coss/select"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-64"
+ },
+ "categories": [
+  "select",
+  "time",
+  "timezone"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-select-13.tsx",
+   "type": "registry:block",
+   "local": "p-select-13.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-select-13.json",
+  "sha256": "a5e515503e157c6b688d01ddbfa24c2fa7f3ac759faa740603781d1b20f32b7b"
+ }
+}

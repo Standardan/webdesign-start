@@ -1,0 +1,20 @@
+{
+ "name": "menubar",
+ "type": "html",
+ "files": [
+  {
+   "path": "elements/menubar.html",
+   "local": "menubar.html",
+   "sha256": "67f0bbadfbe5d0c3e7fb9f16e4140a74096d90a754a4c8b1b12b6e04836f277c"
+  },
+  {
+   "path": "elements/menubar.json",
+   "local": "menubar.json",
+   "sha256": "efeae1099025d604b1e49965477db57d2583005d37df2eaa3f159e00d4a5ceb1"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/thedevdojo/pines/tree/58ef28be4c4e5793b809625887dc2d0b30d7310e/elements",
+  "sha256": "289b9d50fc5023d351c71a11f3a68a9e5b12cf6dad8b9605d2fe352b7e10db8a"
+ }
+}

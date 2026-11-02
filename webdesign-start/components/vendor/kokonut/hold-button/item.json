@@ -1,0 +1,22 @@
+{
+ "name": "hold-button",
+ "type": "registry:component",
+ "dependencies": [
+  "class-variance-authority",
+  "lucide-react",
+  "motion"
+ ],
+ "registryDependencies": [],
+ "files": [
+  {
+   "type": "registry:component",
+   "path": "/components/kokonutui/hold-button.tsx",
+   "target": "components/kokonutui/hold-button.tsx",
+   "local": "hold-button.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://kokonutui.com/r/hold-button.json",
+  "sha256": "dc4d71b60dca99518fb757e9aeff2b6c75e6730c5e4c9f7a32c5212617f5b32d"
+ }
+}

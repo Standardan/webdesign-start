@@ -1,0 +1,30 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-group-16",
+ "description": "Group with add button and input",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "@coss/button",
+  "@coss/group",
+  "@coss/input"
+ ],
+ "categories": [
+  "button",
+  "group",
+  "input"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-group-16.tsx",
+   "type": "registry:block",
+   "local": "p-group-16.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-group-16.json",
+  "sha256": "a3f3fbc18b57df59bc127cf58f726911a3138c125b65efa8b3c8a7c947740e9e"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "kinetic-text",
+ "title": "Kinetic Text",
+ "description": "A text component that animates font weight of characters on hover.",
+ "dependencies": [],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/magicui/kinetic-text.tsx",
+   "type": "registry:ui",
+   "local": "kinetic-text.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://magicui.design/r/kinetic-text.json",
+  "sha256": "b9d20987f97b2b0ef3d48fb8c07bfb811116fb331e54bfb87a5976b1581ff2f1"
+ }
+}

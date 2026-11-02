@@ -1,0 +1,20 @@
+{
+ "name": "neobrutalism-accordions-3",
+ "type": "html",
+ "files": [
+  {
+   "path": "public/examples/neobrutalism/accordions/3-dark.html",
+   "local": "3-dark.html",
+   "sha256": "2ab601ba6aee76bb93a421eeb7ea1494eb50ccdb0a0f3c7540cb9e1c43c051ff"
+  },
+  {
+   "path": "public/examples/neobrutalism/accordions/3.html",
+   "local": "3.html",
+   "sha256": "6bb42412604cd796d2de8571ffc0cb0151b8b1c63a48185c062e80b5ac348ca8"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/markmead/hyperui/tree/637323c8d3046645ac5f28edc2074d18f22a2b94/public/examples/neobrutalism/accordions",
+  "sha256": "b9e7c1d37a73f40e0588e264b788e80bfcedd5a98808039e6f53311abb0bd9ba"
+ }
+}

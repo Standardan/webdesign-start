@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-textarea-10",
+ "description": "Read-only textarea",
+ "registryDependencies": [
+  "@coss/textarea"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-64"
+ },
+ "categories": [
+  "textarea"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-textarea-10.tsx",
+   "type": "registry:block",
+   "local": "p-textarea-10.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-textarea-10.json",
+  "sha256": "56310a7ab780f3a3fda53c5dec4c0c7744198f92a370356f2d58d24e9b16372e"
+ }
+}

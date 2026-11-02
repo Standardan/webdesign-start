@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "animated-shiny-button",
+ "title": "animated-shiny-button",
+ "description": "An animated shiny button component.",
+ "dependencies": [
+  "react"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/eldoraui/animated-shiny-button.tsx",
+   "type": "registry:ui",
+   "local": "animated-shiny-button.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.eldoraui.site/r/animated-shiny-button.json",
+  "sha256": "1c122965ea6808c4f561cc0c8e322ca1cc3c4fa317a6bbf044d2e1caefc9775d"
+ }
+}

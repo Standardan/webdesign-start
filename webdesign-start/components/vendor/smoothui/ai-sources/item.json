@@ -1,0 +1,27 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "lucide-react",
+  "motion"
+ ],
+ "description": "Favicon stack that fans out on hover and expands into a source list, with each favicon morphing into its row.",
+ "devDependencies": [],
+ "name": "ai-sources",
+ "registryDependencies": [],
+ "title": "Ai Sources",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/ai-sources/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/ai-sources.json",
+  "sha256": "7a260334b35f1fddaf794e84d11bd890f0f010ebe52acdbba1d2f5673763db54"
+ }
+}

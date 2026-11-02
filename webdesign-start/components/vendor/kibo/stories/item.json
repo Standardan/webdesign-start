@@ -1,0 +1,27 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "stories",
+ "type": "registry:ui",
+ "title": "stories",
+ "description": "A composable Stories component - a carousel of individual video cards like you'd see on Facebook.",
+ "author": "Hayden Bleasel <hello@haydenbleasel.com>",
+ "dependencies": [],
+ "devDependencies": [],
+ "registryDependencies": [
+  "avatar",
+  "carousel"
+ ],
+ "css": {},
+ "files": [
+  {
+   "type": "registry:ui",
+   "path": "index.tsx",
+   "target": "components/kibo-ui/stories/index.tsx",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.kibo-ui.com/r/stories.json",
+  "sha256": "2736e18bf6be6da8934a8d4af1457a3ffcca97e7e5e84c8ed4c3f8e432130bc5"
+ }
+}

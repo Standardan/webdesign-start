@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "kbd",
+ "dependencies": [
+  "cn"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/new-york-v4/ui/kbd.tsx",
+   "type": "registry:ui",
+   "local": "kbd.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://ui.shadcn.com/r/styles/new-york-v4/kbd.json",
+  "sha256": "7e3ede01884e7ca5050d730b1fc2db92cc7350109ae50f776cebfb2c5a7e0fc3"
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "3d-marquee",
+ "dependencies": [],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/marquee/3d-marquee.tsx",
+   "type": "registry:component",
+   "local": "3d-marquee.tsx"
+  },
+  {
+   "path": "./components/ui/marquee.tsx",
+   "type": "registry:component",
+   "local": "marquee.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/3d-marquee.json",
+  "sha256": "8cf21d0e1c90533833321d659e320498976ee0a217a17ab8be94e5bfa7bcae57"
+ }
+}

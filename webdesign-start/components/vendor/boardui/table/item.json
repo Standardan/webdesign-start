@@ -1,0 +1,30 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "table",
+ "type": "registry:ui",
+ "title": "Table",
+ "description": "Static table primitives matching the dashboard tables.",
+ "dependencies": [
+  "react-aria-components@^1.17.0"
+ ],
+ "registryDependencies": [
+  "cx",
+  "globals"
+ ],
+ "meta": {
+  "docsUrl": "https://www.boardui.com/components/table",
+  "example": "import {\n  Table,\n  TableHeader,\n  TableColumn,\n  TableBody,\n  TableRow,\n  TableCell,\n} from \"@/components/base/table/table\";\n\nexport function Example() {\n  return (\n    <Table aria-label=\"Users\">\n      <TableHeader>\n        <TableColumn id=\"name\" isRowHeader>Name</TableColumn>\n        <TableColumn id=\"role\">Role</TableColumn>\n        <TableColumn id=\"status\">Status</TableColumn>\n      </TableHeader>\n      <TableBody>\n        <TableRow id=\"1\">\n          <TableCell id=\"name\">Olivia Rhye</TableCell>\n          <TableCell id=\"role\">Product Designer</TableCell>\n          <TableCell id=\"status\">Active</TableCell>\n        </TableRow>\n      </TableBody>\n    </Table>\n  );\n}"
+ },
+ "files": [
+  {
+   "path": "components/base/table/table.tsx",
+   "type": "registry:component",
+   "target": "components/base/table/table.tsx",
+   "local": "table.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.boardui.com/r/table.json",
+  "sha256": "fc12a8f2f4012d9e983e0b9bbb10f9fe3288d74046566d2623d60e7056c50d88"
+ }
+}

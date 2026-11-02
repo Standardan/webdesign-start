@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-toast-4",
+ "description": "Stacked toast with primary action (undo)",
+ "registryDependencies": [
+  "@coss/button",
+  "@coss/toast"
+ ],
+ "categories": [
+  "toast"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-toast-4.tsx",
+   "type": "registry:block",
+   "local": "p-toast-4.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-toast-4.json",
+  "sha256": "15c008399d2864faedc4cb5247524a7aa1794df6f3c4be787da52130d8ea017e"
+ }
+}

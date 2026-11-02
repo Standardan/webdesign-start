@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "core-claude",
+ "type": "registry:ui",
+ "title": "Claude logo",
+ "description": "Tailark core claude svg logo",
+ "files": [
+  {
+   "path": "core/ui/svgs/claude.tsx",
+   "type": "registry:ui",
+   "target": "@ui/svgs/claude.tsx",
+   "local": "claude.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://tailark.com/r/core-claude.json",
+  "sha256": "b4570753da486d607e68b89680207d6b2afea5fac375e49403ee0e3690099690"
+ }
+}

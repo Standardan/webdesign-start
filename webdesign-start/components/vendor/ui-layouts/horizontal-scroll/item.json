@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "horizontal-scroll",
+ "dependencies": [],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/external/horizontal-scroll.txt",
+   "type": "registry:component",
+   "local": "horizontal-scroll.txt"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/horizontal-scroll.json",
+  "sha256": "745f0012eccfbd78f86d7d3528487b79f29944937d13e3e1937b2b1e5aaf51c2"
+ }
+}

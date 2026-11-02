@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "image-mousetrail-small",
+ "dependencies": [],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./components/ui/mousetrail.tsx",
+   "type": "registry:component",
+   "local": "mousetrail.tsx"
+  },
+  {
+   "path": "./registry/components/mousetrail/small-images.tsx",
+   "type": "registry:component",
+   "local": "small-images.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/image-mousetrail-small.json",
+  "sha256": "fa4cb0b56169ea18f948881bfa9695d2fc1a4c345879098c86b7bec1a0f17f69"
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "chart-line-label-custom",
+ "registryDependencies": [
+  "card",
+  "chart"
+ ],
+ "categories": [
+  "charts",
+  "charts-line"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/new-york-v4/charts/chart-line-label-custom.tsx",
+   "type": "registry:block",
+   "local": "chart-line-label-custom.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://ui.shadcn.com/r/styles/new-york-v4/chart-line-label-custom.json",
+  "sha256": "467ec91412f7a9e33ce4ee4f92c67b84451070353176ab05e653f06197e01b80"
+ }
+}

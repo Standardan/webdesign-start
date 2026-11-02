@@ -1,0 +1,22 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "halo-notification",
+ "type": "registry:ui",
+ "description": "Polished notification surface for local AnimatePresence use with rim variants and glyph stagger",
+ "dependencies": [
+  "@base-ui/react",
+  "lucide-react",
+  "motion"
+ ],
+ "files": [
+  {
+   "path": "registry/default/ui/halo-notification.tsx",
+   "type": "registry:ui",
+   "local": "halo-notification.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/halo-notification.json",
+  "sha256": "417db55fa4ca701893d767bfcd351c2dba9794f9be58bc84cb87df1a72b7c42c"
+ }
+}

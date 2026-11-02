@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "faq-accordion",
+ "dependencies": [],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/accordion/faq.tsx",
+   "type": "registry:component",
+   "local": "faq.tsx"
+  },
+  {
+   "path": "./components/ui/accordion.tsx",
+   "type": "registry:component",
+   "local": "accordion.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/faq-accordion.json",
+  "sha256": "70e30b2bbdb3046bd2086587814f34fed11e0d83b2962882f00f1ac09b455ef9"
+ }
+}

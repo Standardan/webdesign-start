@@ -1,0 +1,17 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "cosmic-button",
+ "type": "registry:ui",
+ "description": "Animated button/link with cosmic gradient border effect, renders as anchor or button",
+ "files": [
+  {
+   "path": "registry/default/ui/cosmic-button.tsx",
+   "type": "registry:ui",
+   "local": "cosmic-button.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/cosmic-button.json",
+  "sha256": "d55983e2f47bdad13e6160055d7de8f1bc4ed890a1c31d4444acac1a74b2a10a"
+ }
+}

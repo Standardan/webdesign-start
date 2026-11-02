@@ -1,0 +1,20 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "kanban-board",
+ "type": "registry:ui",
+ "description": "Kanban board with drag-and-drop columns and cards",
+ "dependencies": [
+  "motion"
+ ],
+ "files": [
+  {
+   "path": "registry/default/ui/kanban-board.tsx",
+   "type": "registry:ui",
+   "local": "kanban-board.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/kanban-board.json",
+  "sha256": "5a2543717485fc4c4e3bb3f6142fdbf4148e84ff13c4ec9810ec112a86e95590"
+ }
+}

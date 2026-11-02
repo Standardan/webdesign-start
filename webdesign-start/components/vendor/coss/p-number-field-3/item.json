@@ -1,0 +1,27 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-number-field-3",
+ "description": "Large number field",
+ "registryDependencies": [
+  "@coss/number-field"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-64"
+ },
+ "categories": [
+  "number field",
+  "input"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-number-field-3.tsx",
+   "type": "registry:block",
+   "local": "p-number-field-3.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-number-field-3.json",
+  "sha256": "4ba5e91785f3a7eed0f049be583a47bc6599ffe57e85a4240b127729e9ad403b"
+ }
+}

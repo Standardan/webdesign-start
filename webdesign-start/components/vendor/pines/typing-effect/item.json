@@ -1,0 +1,20 @@
+{
+ "name": "typing-effect",
+ "type": "html",
+ "files": [
+  {
+   "path": "elements/typing-effect.html",
+   "local": "typing-effect.html",
+   "sha256": "d853b3fee103d4f4314ab99d8a5bf11b072913ebf685639d59d0a6d5c5cb9c1a"
+  },
+  {
+   "path": "elements/typing-effect.json",
+   "local": "typing-effect.json",
+   "sha256": "7b7d5ed761f2407c356f56af8006fe04a9d5be59d23b4928f45e41d552a26f4c"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/thedevdojo/pines/tree/58ef28be4c4e5793b809625887dc2d0b30d7310e/elements",
+  "sha256": "76a7d2e9f4f5bbc9e37ee5e929039f624dc636e443ae5e53c35aa4036f2ec2e7"
+ }
+}

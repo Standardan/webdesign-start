@@ -1,0 +1,20 @@
+{
+ "name": "card-stack",
+ "type": "registry:component",
+ "dependencies": [
+  "lucide-react",
+  "motion"
+ ],
+ "files": [
+  {
+   "type": "registry:component",
+   "path": "/components/kokonutui/card-stack.tsx",
+   "target": "components/kokonutui/card-stack.tsx",
+   "local": "card-stack.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://kokonutui.com/r/card-stack.json",
+  "sha256": "608d524940f4e6f200375bc7c18c82757d2e1238b1279bc392b928a417c4f603"
+ }
+}

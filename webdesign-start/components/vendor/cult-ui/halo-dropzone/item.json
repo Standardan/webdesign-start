@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "halo-dropzone",
+ "type": "registry:ui",
+ "description": "File dropzone with animated rim, frosted fill, moving border trail, and file-type glyphs",
+ "dependencies": [
+  "lucide-react",
+  "motion"
+ ],
+ "files": [
+  {
+   "path": "registry/default/ui/halo-dropzone.tsx",
+   "type": "registry:ui",
+   "local": "halo-dropzone.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/halo-dropzone.json",
+  "sha256": "a6a33b780f8090bfab16b50c2f4ecfd0949398adccd7489cdba23dfe7177bdf6"
+ }
+}

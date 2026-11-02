@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-otp-field-8",
+ "description": "Alphanumeric OTP field",
+ "registryDependencies": [
+  "@coss/otp-field",
+  "@coss/field"
+ ],
+ "categories": [
+  "otp field",
+  "input",
+  "field"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-otp-field-8.tsx",
+   "type": "registry:block",
+   "local": "p-otp-field-8.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-otp-field-8.json",
+  "sha256": "ea222c3b6501b57e5317c8cd4ba20f72fad873f5c2444acc9517e3c3f148eb30"
+ }
+}

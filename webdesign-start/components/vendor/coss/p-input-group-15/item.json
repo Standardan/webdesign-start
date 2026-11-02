@@ -1,0 +1,27 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-input-group-15",
+ "description": "Disabled input group",
+ "registryDependencies": [
+  "@coss/button",
+  "@coss/input-group"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-64"
+ },
+ "categories": [
+  "input group"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-input-group-15.tsx",
+   "type": "registry:block",
+   "local": "p-input-group-15.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-input-group-15.json",
+  "sha256": "e18ea4dd5f56f331d3a93aac8979db8813e19275f6722aa4ed95da9415ef594d"
+ }
+}

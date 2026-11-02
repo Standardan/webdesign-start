@@ -1,0 +1,20 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "text-animate",
+ "type": "registry:ui",
+ "description": "Animated text component with customizable reveal effects and timing",
+ "dependencies": [
+  "motion"
+ ],
+ "files": [
+  {
+   "path": "registry/default/ui/text-animate.tsx",
+   "type": "registry:ui",
+   "local": "text-animate.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/text-animate.json",
+  "sha256": "8f82c66012a06f3359cb4c77711390869fbe590fad82ef3a4025e485332e465d"
+ }
+}

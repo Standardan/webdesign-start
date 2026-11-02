@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-switch-1",
+ "description": "Basic switch",
+ "registryDependencies": [
+  "@coss/label",
+  "@coss/switch"
+ ],
+ "categories": [
+  "switch"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-switch-1.tsx",
+   "type": "registry:block",
+   "local": "p-switch-1.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-switch-1.json",
+  "sha256": "b75c42c7d4cd443400cd69d3d329b084cb2c834a28b932dfbb8ebb03a2c0cb53"
+ }
+}

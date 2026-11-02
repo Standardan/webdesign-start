@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "responsive-header-default",
+ "dependencies": [
+  "motion"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./components/ui/responsive-header.tsx",
+   "type": "registry:component",
+   "local": "x__components__ui__responsive-header.tsx"
+  },
+  {
+   "path": "./registry/components/drawer/responsive-header.tsx",
+   "type": "registry:component",
+   "local": "x__components__drawer__responsive-header.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/responsive-header-default.json",
+  "sha256": "99ebc6e7e17dfa70e1f942c320003c19ca0f510a944372cf0275531a832f26e3"
+ }
+}

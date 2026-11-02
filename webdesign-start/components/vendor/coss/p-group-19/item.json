@@ -1,0 +1,27 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-group-19",
+ "description": "Group with input and select",
+ "registryDependencies": [
+  "@coss/group",
+  "@coss/input",
+  "@coss/select"
+ ],
+ "categories": [
+  "group",
+  "input",
+  "select"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-group-19.tsx",
+   "type": "registry:block",
+   "local": "p-group-19.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-group-19.json",
+  "sha256": "ff532387fc29a9931ea0579a1450d7a3a3e70b922110c9d95db33b6e3f86c8ba"
+ }
+}

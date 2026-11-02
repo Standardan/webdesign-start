@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-breadcrumb-5",
+ "description": "Breadcrumb with icons before text",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "@coss/breadcrumb"
+ ],
+ "categories": [
+  "breadcrumb"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-breadcrumb-5.tsx",
+   "type": "registry:block",
+   "local": "p-breadcrumb-5.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-breadcrumb-5.json",
+  "sha256": "7d68ff08b5acaea10fe43016aa43322e75ecc3a961711822e3acb90831eda3f2"
+ }
+}

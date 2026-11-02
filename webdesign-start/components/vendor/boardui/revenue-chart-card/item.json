@@ -1,0 +1,42 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "revenue-chart-card",
+ "type": "registry:block",
+ "title": "Revenue Chart Card",
+ "description": "Free chart card: a year of monthly revenue as an area against the year before, with a count-up headline, delta chip and hover readout per month.",
+ "dependencies": [
+  "recharts@^3.9.2"
+ ],
+ "registryDependencies": [
+  "chip",
+  "cx",
+  "globals",
+  "use-count-up"
+ ],
+ "meta": {
+  "docsUrl": "https://www.boardui.com/components/revenue-chart-card",
+  "example": "import { RevenueChartCard } from \"@/components/application/dashboard/revenue-chart-card\";\n\nexport function Example() {\n  return <RevenueChartCard />;\n}",
+  "snippets": [
+   {
+    "label": "data",
+    "code": "import {\n  RevenueChartCard,\n  type RevenuePoint,\n} from \"@/components/application/dashboard/revenue-chart-card\";\n\n// Twelve points, one per month. `current` is this year, `previous` the same\n// month a year earlier; the headline and the delta are computed from them.\nconst revenue: RevenuePoint[] = [\n  { label: \"Jan\", current: 9840, previous: 8210 },\n  { label: \"Feb\", current: 10120, previous: 8460 },\n  // ...\n  { label: \"Dec\", current: 14703, previous: 11924 },\n];\n\n<RevenueChartCard data={revenue} title=\"Net revenue\" />"
+   },
+   {
+    "label": "layout",
+    "code": "{/* Fills a dashboard row beside another card; the default height is 344px */}\n<div className=\"flex flex-col gap-4 xl:flex-row\">\n  <RevenueChartCard />\n  <OrdersChartCard />\n</div>"
+   }
+  ]
+ },
+ "files": [
+  {
+   "path": "components/application/dashboard/revenue-chart-card.tsx",
+   "type": "registry:component",
+   "target": "components/application/dashboard/revenue-chart-card.tsx",
+   "local": "revenue-chart-card.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.boardui.com/r/revenue-chart-card.json",
+  "sha256": "249f57f817ed61381a895b8470cfd69ac24fca7c5c791d0d4697ef8357b80e5a"
+ }
+}

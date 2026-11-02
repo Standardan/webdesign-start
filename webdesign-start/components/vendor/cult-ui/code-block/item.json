@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "code-block",
+ "type": "registry:ui",
+ "description": "A beautiful code block component with tabs, copy functionality, and smooth animations",
+ "dependencies": [
+  "motion",
+  "lucide-react"
+ ],
+ "files": [
+  {
+   "path": "registry/default/ui/code-block.tsx",
+   "type": "registry:ui",
+   "local": "code-block.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/code-block.json",
+  "sha256": "bc0f1ab1fed1feae245bdda1e87191ce3eaef869382d48a3e355c70634354de2"
+ }
+}

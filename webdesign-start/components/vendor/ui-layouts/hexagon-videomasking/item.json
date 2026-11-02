@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "hexagon-videomasking",
+ "dependencies": [
+  "motion"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/clip-path/hexagon-video-masking.tsx",
+   "type": "registry:component",
+   "local": "hexagon-video-masking.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/hexagon-videomasking.json",
+  "sha256": "a2dd3e69c4be7b3e3ea180f15f1faf3b7d820ea10105fa68cdf20789d2cc1409"
+ }
+}

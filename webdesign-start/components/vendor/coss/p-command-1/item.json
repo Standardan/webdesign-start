@@ -1,0 +1,29 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-command-1",
+ "description": "Command palette with dialog",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "@coss/button",
+  "@coss/command",
+  "@coss/kbd"
+ ],
+ "categories": [
+  "command",
+  "dialog"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-command-1.tsx",
+   "type": "registry:block",
+   "local": "p-command-1.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-command-1.json",
+  "sha256": "9c7be797cf83baaea5cd96a63ccb8e5863ac0f77b1b60cca5e5d0a099480e85b"
+ }
+}

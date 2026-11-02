@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "side-panel",
+ "type": "registry:ui",
+ "description": "Sliding side panel component with customizable positioning and animations",
+ "dependencies": [
+  "motion",
+  "react-use-measure"
+ ],
+ "files": [
+  {
+   "path": "registry/default/ui/side-panel.tsx",
+   "type": "registry:ui",
+   "local": "side-panel.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/side-panel.json",
+  "sha256": "9fa2b19f5b111be5fabf2c8fc1799cc6b164ab5718774460c9a115796207203f"
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "combobox",
+ "dependencies": [
+  "cn",
+  "@base-ui/react"
+ ],
+ "registryDependencies": [
+  "button",
+  "input-group"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/new-york-v4/ui/combobox.tsx",
+   "type": "registry:ui",
+   "local": "combobox.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://ui.shadcn.com/r/styles/new-york-v4/combobox.json",
+  "sha256": "ecc152a123416631dd63058fdd92834a690947dd71b8b9746c6889b0aadb934b"
+ }
+}

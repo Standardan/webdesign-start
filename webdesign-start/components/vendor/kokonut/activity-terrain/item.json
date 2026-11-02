@@ -1,0 +1,16 @@
+{
+ "name": "activity-terrain",
+ "type": "registry:component",
+ "files": [
+  {
+   "type": "registry:component",
+   "path": "/components/kokonutui/activity-terrain.tsx",
+   "target": "components/kokonutui/activity-terrain.tsx",
+   "local": "activity-terrain.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://kokonutui.com/r/activity-terrain.json",
+  "sha256": "ee9d00e135b3d57e428d216842d427924b50a3f785dc00eea1948765b6722e66"
+ }
+}

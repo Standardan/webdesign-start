@@ -1,0 +1,18 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "terminal",
+ "title": "Terminal",
+ "description": "A terminal component",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/magicui/terminal.tsx",
+   "type": "registry:ui",
+   "local": "terminal.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://magicui.design/r/terminal.json",
+  "sha256": "56c3f4b210291e17b5002dd4fdefdf31da1792dae74518c9058edea99de7f1d2"
+ }
+}

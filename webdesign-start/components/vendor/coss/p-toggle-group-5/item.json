@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-toggle-group-5",
+ "description": "Vertical toggle group with outline",
+ "registryDependencies": [
+  "@coss/toggle-group"
+ ],
+ "categories": [
+  "toggle",
+  "toggle group"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-toggle-group-5.tsx",
+   "type": "registry:block",
+   "local": "p-toggle-group-5.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-toggle-group-5.json",
+  "sha256": "8ccf40e1ee6604cd23bb1b534b480d613251606e4327002ae19bda23b30eed38"
+ }
+}

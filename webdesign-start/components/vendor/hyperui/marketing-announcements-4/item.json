@@ -1,0 +1,20 @@
+{
+ "name": "marketing-announcements-4",
+ "type": "html",
+ "files": [
+  {
+   "path": "public/examples/marketing/announcements/4-dark.html",
+   "local": "4-dark.html",
+   "sha256": "e167c13965fadafc8a46d00895642e92e17a02c66ad56f9ec2a7eab5627b0f1e"
+  },
+  {
+   "path": "public/examples/marketing/announcements/4.html",
+   "local": "4.html",
+   "sha256": "b394b44472871db4cee29621454e1b5c1a8ccfd3b365414e41e3ec3e07c62985"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/markmead/hyperui/tree/637323c8d3046645ac5f28edc2074d18f22a2b94/public/examples/marketing/announcements",
+  "sha256": "d77289944041e1c0509e54b7d0c0801e10e31cf573f09b7504e43025a8fed1f4"
+ }
+}

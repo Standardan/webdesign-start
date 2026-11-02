@@ -1,0 +1,28 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "motion"
+ ],
+ "description": "A ScrollableCardStack component for SmoothUI.",
+ "devDependencies": [],
+ "name": "scrollable-card-stack",
+ "registryDependencies": [
+  "https://smoothui.dev/r/tokens.json"
+ ],
+ "title": "Scrollable Card Stack",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/scrollable-card-stack/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/scrollable-card-stack.json",
+  "sha256": "da37c4de9d38c26c19093766218ed93347e864585e55eba5e341bdd6e9e1c622"
+ }
+}

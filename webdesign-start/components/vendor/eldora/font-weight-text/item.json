@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "font-weight-text",
+ "title": "font-weight-text",
+ "description": "A font weight text component.",
+ "dependencies": [
+  "react"
+ ],
+ "registryDependencies": [
+  "utils"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/eldoraui/font-weight-text.tsx",
+   "type": "registry:ui",
+   "local": "font-weight-text.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.eldoraui.site/r/font-weight-text.json",
+  "sha256": "bde0c4f546f40f643e536002531936b38ae1c10982d076fcaf65fbe17c96d150"
+ }
+}

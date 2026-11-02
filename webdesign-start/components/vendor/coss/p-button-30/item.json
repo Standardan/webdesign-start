@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-button-30",
+ "description": "Button with animated arrow on hover",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "@coss/button"
+ ],
+ "categories": [
+  "button"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-button-30.tsx",
+   "type": "registry:block",
+   "local": "p-button-30.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-button-30.json",
+  "sha256": "b3e3efe69c4ea5bbb4c82392ca4db4c3aabe9d39c6babe95b11f1984f1399445"
+ }
+}

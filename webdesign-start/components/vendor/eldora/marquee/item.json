@@ -1,0 +1,45 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "marquee",
+ "title": "marquee",
+ "description": "A performant, customizable marquee (scrolling text/content) component.",
+ "registryDependencies": [
+  "utils"
+ ],
+ "cssVars": {
+  "theme": {
+   "animate-marquee": "marquee var(--duration) infinite linear",
+   "animate-marquee-vertical": "marquee-vertical var(--duration) linear infinite"
+  }
+ },
+ "css": {
+  "@keyframes marquee": {
+   "from": {
+    "transform": "translateX(0)"
+   },
+   "to": {
+    "transform": "translateX(calc(-100% - var(--gap)))"
+   }
+  },
+  "@keyframes marquee-vertical": {
+   "from": {
+    "transform": "translateY(0)"
+   },
+   "to": {
+    "transform": "translateY(calc(-100% - var(--gap)))"
+   }
+  }
+ },
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/eldoraui/marquee.tsx",
+   "type": "registry:ui",
+   "local": "marquee.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.eldoraui.site/r/marquee.json",
+  "sha256": "f528c49b509c4e6d0e51ff8c4f6a5d0ae312daaedf30018bcce3f8a9db8f4bfa"
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "name": "shadow-text",
+ "type": "registry:component",
+ "dependencies": [],
+ "files": [
+  {
+   "type": "registry:component",
+   "path": "/components/kokonutui/shadow-text.tsx",
+   "target": "components/kokonutui/shadow-text.tsx",
+   "local": "shadow-text.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://kokonutui.com/r/shadow-text.json",
+  "sha256": "ea1dd10d90c72ba6bc4ecd94342652c066be5a07a5dae13d1d0b196032db830a"
+ }
+}

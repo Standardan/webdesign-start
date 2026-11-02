@@ -1,0 +1,20 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "halo-tabs",
+ "type": "registry:ui",
+ "description": "Base UI tabs with gradient indicator: underline or pill variant aligned with Halo Card rim colors",
+ "dependencies": [
+  "@base-ui/react"
+ ],
+ "files": [
+  {
+   "path": "registry/default/ui/halo-tabs.tsx",
+   "type": "registry:ui",
+   "local": "halo-tabs.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/halo-tabs.json",
+  "sha256": "0551f25c79fc5384c3e5720fc919fb42b50a193825c842c8c67d74b46beb30bd"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "animated-circular-progress-bar",
+ "title": "Animated Circular Progress Bar",
+ "description": "Animated Circular Progress Bar is a component that displays a circular gauge with a percentage value.",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/magicui/animated-circular-progress-bar.tsx",
+   "type": "registry:ui",
+   "local": "animated-circular-progress-bar.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://magicui.design/r/animated-circular-progress-bar.json",
+  "sha256": "f80e754d0daed32859cc1e295eefff046fd4a63349fd59cc6353db11d336d662"
+ }
+}

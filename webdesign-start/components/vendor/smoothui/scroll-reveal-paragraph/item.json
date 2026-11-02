@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "motion"
+ ],
+ "description": "A ScrollRevealParagraph component for SmoothUI.",
+ "devDependencies": [],
+ "name": "scroll-reveal-paragraph",
+ "registryDependencies": [],
+ "title": "Scroll Reveal Paragraph",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/scroll-reveal-paragraph/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/scroll-reveal-paragraph.json",
+  "sha256": "f66517e6d795b651b18ab57f40352b9a89254c9dd42beb89b3cb4bb88044d653"
+ }
+}

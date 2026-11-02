@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-tabs-3",
+ "description": "Vertical tabs",
+ "registryDependencies": [
+  "@coss/tabs"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full sm:**:data-[slot=preview]:max-w-80"
+ },
+ "categories": [
+  "tabs"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-tabs-3.tsx",
+   "type": "registry:block",
+   "local": "p-tabs-3.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-tabs-3.json",
+  "sha256": "cc899d56401a04ab553e1547bc77efc36d22eb27a677b88f5fcd63e842d3151a"
+ }
+}

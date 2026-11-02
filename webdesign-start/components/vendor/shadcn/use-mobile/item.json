@@ -1,0 +1,16 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "use-mobile",
+ "type": "registry:hook",
+ "files": [
+  {
+   "path": "registry/new-york-v4/hooks/use-mobile.ts",
+   "type": "registry:hook",
+   "local": "use-mobile.ts"
+  }
+ ],
+ "_vendor": {
+  "url": "https://ui.shadcn.com/r/styles/new-york-v4/use-mobile.json",
+  "sha256": "4cd4736a08751c89e2ebc10f9d329c430ddb6194f46bf848e5ed470c0407bca1"
+ }
+}

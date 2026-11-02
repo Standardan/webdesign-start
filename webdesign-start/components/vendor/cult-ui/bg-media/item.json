@@ -1,0 +1,20 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "bg-media",
+ "type": "registry:ui",
+ "description": "Background media component with video/image support and overlay effects",
+ "dependencies": [
+  "class-variance-authority"
+ ],
+ "files": [
+  {
+   "path": "registry/default/ui/bg-media.tsx",
+   "type": "registry:ui",
+   "local": "bg-media.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/bg-media.json",
+  "sha256": "f9dbdf796404dee4922cedce948063a59613e2c9142fd6c74fe27447b29a5698"
+ }
+}

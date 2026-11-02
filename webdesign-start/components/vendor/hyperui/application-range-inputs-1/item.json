@@ -1,0 +1,15 @@
+{
+ "name": "application-range-inputs-1",
+ "type": "html",
+ "files": [
+  {
+   "path": "public/examples/application/range-inputs/1.html",
+   "local": "1.html",
+   "sha256": "05221c7a13b0ddf2c1789dfb96e141d2f730f986ec280912e9cbbb28dad71e24"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/markmead/hyperui/tree/637323c8d3046645ac5f28edc2074d18f22a2b94/public/examples/application/range-inputs",
+  "sha256": "9b21f88c9cc9ef4b0202c189dbdb3fd5ec75b7dce398aa5f6b06673f4850b697"
+ }
+}

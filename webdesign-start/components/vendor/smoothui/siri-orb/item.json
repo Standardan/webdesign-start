@@ -1,0 +1,28 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "motion"
+ ],
+ "description": "A beautiful animated orb component inspired by Siri's visual design.",
+ "devDependencies": [],
+ "name": "siri-orb",
+ "registryDependencies": [
+  "https://smoothui.dev/r/ai-core.json"
+ ],
+ "title": "Siri Orb",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/siri-orb/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/siri-orb.json",
+  "sha256": "75680d8f0e90665ada5751cbb7aa898d061b72076896eb33e152b26237dc0c66"
+ }
+}

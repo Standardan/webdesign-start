@@ -1,0 +1,20 @@
+{
+ "name": "marketing-stats-1",
+ "type": "html",
+ "files": [
+  {
+   "path": "public/examples/marketing/stats/1-dark.html",
+   "local": "1-dark.html",
+   "sha256": "d047e18d33b29eb770a57de5144db9702daf2623ce67776e460f6b9c6bea14a7"
+  },
+  {
+   "path": "public/examples/marketing/stats/1.html",
+   "local": "1.html",
+   "sha256": "868d6a47d4df147dbd0045da1921ffcce7496fba100a4ab837cdebf20a5a087d"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/markmead/hyperui/tree/637323c8d3046645ac5f28edc2074d18f22a2b94/public/examples/marketing/stats",
+  "sha256": "046233b6c4593601d3c75ecd14a1330c319843841c52046c3e2f30d88d2e8245"
+ }
+}

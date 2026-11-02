@@ -1,0 +1,43 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "phone-input",
+ "dependencies": [
+  "lucide-react",
+  "react-phone-number-input",
+  "zod"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./components/ui/phone-input.tsx",
+   "type": "registry:component",
+   "local": "phone-input.tsx"
+  },
+  {
+   "path": "./components/website/ui/button.tsx",
+   "type": "registry:component",
+   "local": "button.tsx"
+  },
+  {
+   "path": "./components/website/ui/command.tsx",
+   "type": "registry:component",
+   "local": "command.tsx"
+  },
+  {
+   "path": "./components/website/ui/popover.tsx",
+   "type": "registry:component",
+   "local": "popover.tsx"
+  },
+  {
+   "path": "./components/website/ui/scroll-area.tsx",
+   "type": "registry:component",
+   "local": "scroll-area.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/phone-input.json",
+  "sha256": "80b12d5f720d76adadeac699b1a22e1cea096fe156af0fb46e0ce4fbabe2342f"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "sticky-hero-section",
+ "dependencies": [],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/external/sticky-hero-section.txt",
+   "type": "registry:component",
+   "local": "sticky-hero-section.txt"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/sticky-hero-section.json",
+  "sha256": "aedc3e236cc5f01ce1e8710fc8c0a01238906d4db26dece65427a4bbb9104659"
+ }
+}

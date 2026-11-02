@@ -1,0 +1,25 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "scroll-area",
+ "type": "registry:ui",
+ "title": "Scroll Area",
+ "description": "Tailark Base UI Scroll Area component",
+ "dependencies": [
+  "@base-ui/react"
+ ],
+ "registryDependencies": [
+  "@tailark/core-utils"
+ ],
+ "files": [
+  {
+   "path": "ui/scroll-area.tsx",
+   "type": "registry:ui",
+   "target": "@ui/scroll-area.tsx",
+   "local": "scroll-area.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://tailark.com/r/scroll-area.json",
+  "sha256": "7e880589c11e0026f70d1b8f58129c63d3ff336e160d41550096a3e1f9e27522"
+ }
+}

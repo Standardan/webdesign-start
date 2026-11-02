@@ -1,0 +1,20 @@
+{
+ "name": "cart-button",
+ "type": "registry:component",
+ "dependencies": [
+  "lucide-react",
+  "motion"
+ ],
+ "files": [
+  {
+   "type": "registry:component",
+   "path": "/components/kokonutui/cart-button.tsx",
+   "target": "components/kokonutui/cart-button.tsx",
+   "local": "cart-button.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://kokonutui.com/r/cart-button.json",
+  "sha256": "bcab77e3ca4604c04f220d12fb37f645ff708377e700df5f3ff97c492371eb17"
+ }
+}

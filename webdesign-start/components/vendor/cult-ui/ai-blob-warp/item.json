@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "ai-blob-warp",
+ "type": "registry:ui",
+ "description": "Circular avatar with Paper Design Warp shader; motion-safe pulse, pauses off-screen and when reduced motion is preferred",
+ "dependencies": [
+  "@paper-design/shaders-react",
+  "motion"
+ ],
+ "files": [
+  {
+   "path": "registry/default/ui/ai-blob-warp.tsx",
+   "type": "registry:ui",
+   "local": "ai-blob-warp.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/ai-blob-warp.json",
+  "sha256": "15548585172d0bc20e6ace9c83137e517be4c82263a51d1344b13c29025fa8c3"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "core-openai",
+ "type": "registry:ui",
+ "title": "OpenAI logo",
+ "description": "Tailark core openai svg logo",
+ "files": [
+  {
+   "path": "core/ui/svgs/openai.tsx",
+   "type": "registry:ui",
+   "target": "@ui/svgs/openai.tsx",
+   "local": "openai.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://tailark.com/r/core-openai.json",
+  "sha256": "ed0ba98f568961798938029048aa0405b18e50df7582fd84b0b076ceff58e085"
+ }
+}

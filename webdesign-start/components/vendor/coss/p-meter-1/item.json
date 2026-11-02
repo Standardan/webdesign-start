@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-meter-1",
+ "description": "Basic meter",
+ "registryDependencies": [
+  "@coss/meter"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-64"
+ },
+ "categories": [
+  "meter"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-meter-1.tsx",
+   "type": "registry:block",
+   "local": "p-meter-1.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-meter-1.json",
+  "sha256": "be0669c10a7a21eef6c1455f0d06d33321aafddc54fadc8e0c513854dbd24091"
+ }
+}

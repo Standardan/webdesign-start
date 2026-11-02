@@ -1,0 +1,25 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-alert-dialog-1",
+ "description": "Alert dialog",
+ "registryDependencies": [
+  "@coss/alert-dialog",
+  "@coss/button"
+ ],
+ "categories": [
+  "alert dialog",
+  "dialog"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-alert-dialog-1.tsx",
+   "type": "registry:block",
+   "local": "p-alert-dialog-1.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-alert-dialog-1.json",
+  "sha256": "1214008f552557e6358eb48d2b3c08aef7371f5f51e348b9a353aaf2ab741dfa"
+ }
+}

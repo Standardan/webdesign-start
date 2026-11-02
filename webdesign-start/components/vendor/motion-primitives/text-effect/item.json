@@ -1,0 +1,25 @@
+{
+ "name": "text-effect",
+ "type": "registry:ui",
+ "registryDependencies": [],
+ "dependencies": [
+  "motion"
+ ],
+ "devDependencies": [],
+ "tailwind": {},
+ "cssVars": {
+  "light": {},
+  "dark": {}
+ },
+ "files": [
+  {
+   "path": "text-effect.tsx",
+   "type": "registry:ui",
+   "local": "text-effect.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://motion-primitives.com/c/text-effect.json",
+  "sha256": "51ce1832ee8ee211bb7f9baa44c2e6a143bdf6a7edbd29985dec6659a73308c8"
+ }
+}

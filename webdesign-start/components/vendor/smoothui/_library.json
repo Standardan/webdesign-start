@@ -1,0 +1,11 @@
+{
+ "id": "smoothui",
+ "repo": "https://github.com/educlopez/smoothui",
+ "license": "MIT",
+ "license_path": "LICENSE",
+ "commit": "bc49c8cf58607b94a4bb07c0cc54d613c3edacbd",
+ "fetched": "2026-11-01",
+ "registry_sha256": "1a6be7cee1ad211c4b6d96aa816498843ffc95b0951ae9c5e686821634710100",
+ "items": 274,
+ "skipped": []
+}

@@ -1,0 +1,23 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "scroll-fade",
+ "type": "registry:lib",
+ "title": "Scroll fade",
+ "description": "Progressive top blur and surface fade for internal scroll regions, easing in over the first 24px scrolled.",
+ "dependencies": [],
+ "registryDependencies": [
+  "cx"
+ ],
+ "files": [
+  {
+   "path": "components/foundations/scroll-fade/scroll-fade.tsx",
+   "type": "registry:component",
+   "target": "components/foundations/scroll-fade/scroll-fade.tsx",
+   "local": "scroll-fade.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.boardui.com/r/scroll-fade.json",
+  "sha256": "65a2ad2b5ff5030d2a4f178f2e7819416eac6af34466e448aad62d5a94fd3a1a"
+ }
+}

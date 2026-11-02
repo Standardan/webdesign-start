@@ -1,0 +1,28 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "@base-ui/react"
+ ],
+ "description": "Multi-line Textarea for SmoothUI matching Input / FieldControl styling. Base-only.",
+ "devDependencies": [],
+ "name": "textarea",
+ "registryDependencies": [
+  "https://smoothui.dev/r/tokens.json"
+ ],
+ "title": "Textarea",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/textarea/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/textarea.json",
+  "sha256": "dd7bc1d78c8e2bad5765bcaadfb957a482953547e193c6c1cf890a98ed1ce782"
+ }
+}

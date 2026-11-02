@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-input-group-3",
+ "description": "Input group with start text",
+ "registryDependencies": [
+  "@coss/input-group"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-64"
+ },
+ "categories": [
+  "input group"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-input-group-3.tsx",
+   "type": "registry:block",
+   "local": "p-input-group-3.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-input-group-3.json",
+  "sha256": "ea8486cbfba27978cae4490dd60c517654349486b391dce961b90371cdc61575"
+ }
+}

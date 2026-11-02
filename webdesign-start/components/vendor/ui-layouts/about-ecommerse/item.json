@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "about-ecommerse",
+ "dependencies": [
+  "motion"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "../../packages/blocks/src/about-section/about-ecommerse.tsx",
+   "type": "registry:block",
+   "local": "about-ecommerse.tsx"
+  },
+  {
+   "path": "./components/ui/timeline-animation.tsx",
+   "type": "registry:component",
+   "local": "timeline-animation.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/about-ecommerse.json",
+  "sha256": "52a4e78acbd0a3d5fcedf06dd4f0e07f7dd8087ac5a4451c85460b7fe6931c27"
+ }
+}

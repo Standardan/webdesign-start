@@ -1,0 +1,25 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "loading-carousel",
+ "type": "registry:ui",
+ "description": "Loading carousel component with smooth transitions and customizable content",
+ "dependencies": [
+  "embla-carousel-autoplay",
+  "lucide-react",
+  "motion"
+ ],
+ "registryDependencies": [
+  "carousel"
+ ],
+ "files": [
+  {
+   "path": "registry/default/ui/loading-carousel.tsx",
+   "type": "registry:ui",
+   "local": "loading-carousel.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/loading-carousel.json",
+  "sha256": "1ba3794594897b5b602c73c84c2d553570bcaf744bfeb6c85fb0de05721b3cbd"
+ }
+}

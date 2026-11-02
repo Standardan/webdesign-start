@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "motion"
+ ],
+ "description": "A FocusBlurResolve text animation component for SmoothUI.",
+ "devDependencies": [],
+ "name": "focus-blur-resolve",
+ "registryDependencies": [],
+ "title": "Focus Blur Resolve",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/focus-blur-resolve/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/focus-blur-resolve.json",
+  "sha256": "e9a6415ef9aa2c2337c939013a9e38fc3837670d4e049a273178a728e84f7417"
+ }
+}

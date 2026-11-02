@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "tabs",
+ "dependencies": [
+  "motion"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./components/ui/tab.tsx",
+   "type": "registry:component",
+   "local": "tab.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/tabs.json",
+  "sha256": "cfafc190e8a289693ad3267078ca53d45cb6df0920950845524f5603f7cbfc04"
+ }
+}

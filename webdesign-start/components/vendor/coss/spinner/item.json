@@ -1,0 +1,16 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "spinner",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/default/ui/spinner.tsx",
+   "type": "registry:ui",
+   "local": "spinner.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/spinner.json",
+  "sha256": "5ad5667bc3e317a97f8aba803211958c1045e954c86f1110fc7325a2bc61bfad"
+ }
+}

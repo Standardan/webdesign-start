@@ -1,0 +1,47 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "aurora-text",
+ "title": "Aurora Text",
+ "description": "A beautiful aurora text effect",
+ "cssVars": {
+  "theme": {
+   "animate-aurora": "aurora 8s ease-in-out infinite alternate"
+  }
+ },
+ "css": {
+  "@keyframes aurora": {
+   "0%": {
+    "background-position": "0% 50%",
+    "transform": "rotate(-5deg) scale(0.9)"
+   },
+   "25%": {
+    "background-position": "50% 100%",
+    "transform": "rotate(5deg) scale(1.1)"
+   },
+   "50%": {
+    "background-position": "100% 50%",
+    "transform": "rotate(-3deg) scale(0.95)"
+   },
+   "75%": {
+    "background-position": "50% 0%",
+    "transform": "rotate(3deg) scale(1.05)"
+   },
+   "100%": {
+    "background-position": "0% 50%",
+    "transform": "rotate(-5deg) scale(0.9)"
+   }
+  }
+ },
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/magicui/aurora-text.tsx",
+   "type": "registry:ui",
+   "local": "aurora-text.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://magicui.design/r/aurora-text.json",
+  "sha256": "de3a63f992dbca65e187bf285f4b521226e146ee51129b92f24aa9e918356f5d"
+ }
+}

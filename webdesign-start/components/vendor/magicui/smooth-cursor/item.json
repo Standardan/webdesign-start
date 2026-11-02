@@ -1,0 +1,20 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "smooth-cursor",
+ "description": "A customizable, physics-based smooth cursor animation component with spring animations and rotation effects",
+ "dependencies": [
+  "motion"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/magicui/smooth-cursor.tsx",
+   "type": "registry:ui",
+   "local": "smooth-cursor.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://magicui.design/r/smooth-cursor.json",
+  "sha256": "e82abb5d9a31e7046e147ce1345454a20fe688625003de473ec5531bd7ed2ae3"
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "normalGrid",
+ "dependencies": [
+  "motion"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/grid/normal-grid.tsx",
+   "type": "registry:component",
+   "local": "normal-grid.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/normalGrid.json",
+  "sha256": "07575e04c763ea79f2d3b02e7af996365d7e8d93b65ead00246595c591eab226"
+ }
+}

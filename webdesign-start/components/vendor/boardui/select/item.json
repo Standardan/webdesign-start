@@ -1,0 +1,48 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "select",
+ "type": "registry:ui",
+ "title": "Select",
+ "description": "React Aria select with styled trigger, non-modal popover, and free-form item content.",
+ "dependencies": [
+  "react-aria-components@^1.17.0"
+ ],
+ "registryDependencies": [
+  "chevrons",
+  "cx",
+  "input",
+  "use-dismiss-on-outside-press"
+ ],
+ "meta": {
+  "docsUrl": "https://www.boardui.com/components/select",
+  "example": "import { Select, SelectItem } from \"@/components/base/select/select\";\n\nexport function Example() {\n  return (\n    <Select aria-label=\"Filter by price\" defaultSelectedKey=\"all\">\n      <SelectItem id=\"all\" textValue=\"All prices\">All prices</SelectItem>\n      <SelectItem id=\"low\" textValue=\"Under $100\">Under $100</SelectItem>\n      <SelectItem id=\"high\" textValue=\"Over $100\">Over $100</SelectItem>\n    </Select>\n  );\n}",
+  "snippets": [
+   {
+    "label": "label",
+    "code": "{/* label names the select; placeholder shows until something is picked */}\n<Select label=\"Role\" placeholder=\"Select a role\" className=\"w-[240px]\">\n  <SelectItem id=\"admin\" textValue=\"Admin\">Admin</SelectItem>\n  <SelectItem id=\"editor\" textValue=\"Editor\">Editor</SelectItem>\n  <SelectItem id=\"viewer\" textValue=\"Viewer\">Viewer</SelectItem>\n</Select>"
+   },
+   {
+    "label": "status",
+    "code": "import { StatusDot } from \"@/components/base/badges/status-dot\";\n\n{/* Items take free-form content - dots, avatars, icons */}\n<Select aria-label=\"Purchase status\" defaultSelectedKey=\"completed\" className=\"w-[142px]\">\n  <SelectItem id=\"completed\" textValue=\"Completed\">\n    <StatusDot color=\"green\" />\n    Completed\n  </SelectItem>\n  <SelectItem id=\"waiting\" textValue=\"Waiting\">\n    <StatusDot color=\"yellow\" />\n    Waiting\n  </SelectItem>\n  <SelectItem id=\"processing\" textValue=\"Processing\">\n    <StatusDot color=\"indigo\" />\n    Processing\n  </SelectItem>\n</Select>"
+   }
+  ]
+ },
+ "files": [
+  {
+   "path": "components/base/dropdown/menu-styles.ts",
+   "type": "registry:component",
+   "target": "components/base/dropdown/menu-styles.ts",
+   "local": "menu-styles.ts"
+  },
+  {
+   "path": "components/base/select/select.tsx",
+   "type": "registry:component",
+   "target": "components/base/select/select.tsx",
+   "local": "select.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.boardui.com/r/select.json",
+  "sha256": "38e0265c84465f15c2a7418d30b555dd098cd8f4bc321568b019af90e2685574"
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "motion"
+ ],
+ "description": "An UnlockFaceId component for SmoothUI.",
+ "devDependencies": [],
+ "name": "unlock-face-id",
+ "registryDependencies": [
+  "https://smoothui.dev/r/tokens.json"
+ ],
+ "title": "Unlock Face Id",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/unlock-face-id/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/unlock-face-id.json",
+  "sha256": "2634c0d8f90f64e7200ee3fbef7ab1366082d105e8ef11a5542b18591ed47b52"
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "animated-list",
+ "title": "Animated List",
+ "description": "A list that animates each item in sequence with a delay. Used to showcase notifications or events on your landing page.",
+ "dependencies": [
+  "motion"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/magicui/animated-list.tsx",
+   "type": "registry:ui",
+   "local": "animated-list.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://magicui.design/r/animated-list.json",
+  "sha256": "745d41bd50c4a9cfb3f6baf0b9d89873b7916ede57128ec572966ca3f53b614c"
+ }
+}

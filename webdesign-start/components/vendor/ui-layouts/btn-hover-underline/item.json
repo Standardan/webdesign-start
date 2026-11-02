@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "btn-hover-underline",
+ "dependencies": [],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/button/btn-hover-underline.tsx",
+   "type": "registry:component",
+   "local": "btn-hover-underline.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/btn-hover-underline.json",
+  "sha256": "f1de7650e5b9626fc243d992479e68af27051eb016192a20d1efe3ab11b3c76a"
+ }
+}

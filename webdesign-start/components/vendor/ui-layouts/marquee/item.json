@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "marquee",
+ "dependencies": [],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./components/ui/marquee.tsx",
+   "type": "registry:component",
+   "local": "marquee.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/marquee.json",
+  "sha256": "112a264e799884943648575b68d963439760bdc7fa026628e3de854e625e4249"
+ }
+}

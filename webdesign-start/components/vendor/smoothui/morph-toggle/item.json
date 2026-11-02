@@ -1,0 +1,28 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "motion"
+ ],
+ "description": "Animated toggle switch with morph and icon variants",
+ "devDependencies": [],
+ "name": "morph-toggle",
+ "registryDependencies": [
+  "https://smoothui.dev/r/tokens.json"
+ ],
+ "title": "Morph Toggle",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/morph-toggle/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/morph-toggle.json",
+  "sha256": "1a03ba580d91a7ef5ce09f29dcd1b8a5a32a26caa63f0b1bd44557608dafc474"
+ }
+}

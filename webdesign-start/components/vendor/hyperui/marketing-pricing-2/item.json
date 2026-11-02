@@ -1,0 +1,15 @@
+{
+ "name": "marketing-pricing-2",
+ "type": "html",
+ "files": [
+  {
+   "path": "public/examples/marketing/pricing/2.html",
+   "local": "2.html",
+   "sha256": "8ac95760bebbd3dc141df1f34a57fae581d56e3cffc4d6e8b460304e3d687f4b"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/markmead/hyperui/tree/637323c8d3046645ac5f28edc2074d18f22a2b94/public/examples/marketing/pricing",
+  "sha256": "0e105239f5ca875d8db3c6893d8512b116062e65c62c1745dd994cb65af87101"
+ }
+}

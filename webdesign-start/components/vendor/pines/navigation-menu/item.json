@@ -1,0 +1,20 @@
+{
+ "name": "navigation-menu",
+ "type": "html",
+ "files": [
+  {
+   "path": "elements/navigation-menu.html",
+   "local": "navigation-menu.html",
+   "sha256": "6e117d7522737cbdfb9fc1cab888518491df4155ebf48d369003c1a6f7059b8d"
+  },
+  {
+   "path": "elements/navigation-menu.json",
+   "local": "navigation-menu.json",
+   "sha256": "9876661780451d0e9fd6ab5d854b2aa2dd56d6790bf60fbe5ad28f20ce667fb9"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/thedevdojo/pines/tree/58ef28be4c4e5793b809625887dc2d0b30d7310e/elements",
+  "sha256": "5e94edc93f16229d61790cf725f50d3576baecf7bebf92d0c1c2d3741a3bb28c"
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "hero-ai-infrastructure",
+ "dependencies": [
+  "motion"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "../../packages/blocks/src/hero-section/hero-ai-infrastructure.tsx",
+   "type": "registry:block",
+   "local": "hero-ai-infrastructure.tsx"
+  },
+  {
+   "path": "./components/ui/motion-drawer.tsx",
+   "type": "registry:component",
+   "local": "motion-drawer.tsx"
+  },
+  {
+   "path": "./components/ui/timeline-animation.tsx",
+   "type": "registry:component",
+   "local": "timeline-animation.tsx"
+  },
+  {
+   "path": "./hooks/use-media-query.tsx",
+   "type": "registry:component",
+   "local": "use-media-query.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/hero-ai-infrastructure.json",
+  "sha256": "bffe951e02f63f867c361d00b660617e377f2f98395c5695d86543dbceaaa6fc"
+ }
+}

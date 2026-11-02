@@ -1,0 +1,23 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "field",
+ "dependencies": [
+  "cn"
+ ],
+ "registryDependencies": [
+  "label",
+  "separator"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/new-york-v4/ui/field.tsx",
+   "type": "registry:ui",
+   "local": "field.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://ui.shadcn.com/r/styles/new-york-v4/field.json",
+  "sha256": "5524eca8a5aca35b2f02dac696144053ea8d3d02f722676942e4e92bb08efeb2"
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [],
+ "description": "Empty state layout for SmoothUI — title, description, and optional action.",
+ "devDependencies": [],
+ "name": "empty",
+ "registryDependencies": [],
+ "title": "Empty",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/empty/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/empty.json",
+  "sha256": "7a4d84f5eb2950fb40bf71fe98d7d523af66896f3009be084400a6e7d344e39a"
+ }
+}

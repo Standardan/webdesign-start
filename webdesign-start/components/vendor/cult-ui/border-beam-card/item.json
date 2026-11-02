@@ -1,0 +1,23 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "border-beam-card",
+ "type": "registry:ui",
+ "description": "border-beam around compound Card API with balanced title and description",
+ "dependencies": [
+  "border-beam"
+ ],
+ "registryDependencies": [
+  "card"
+ ],
+ "files": [
+  {
+   "path": "registry/default/ui/border-beam-card.tsx",
+   "type": "registry:ui",
+   "local": "border-beam-card.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/border-beam-card.json",
+  "sha256": "d1342c15532ff24e3bf15fefcc0575a5bd38d7b3fb0ea8f8975fb5bc22f5fd2a"
+ }
+}

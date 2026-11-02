@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-collapsible-1",
+ "description": "Basic collapsible",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "@coss/collapsible"
+ ],
+ "categories": [
+  "collapsible"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-collapsible-1.tsx",
+   "type": "registry:block",
+   "local": "p-collapsible-1.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-collapsible-1.json",
+  "sha256": "b358448a4fdc6f2e4fa8984bbf9ba9886838cc7f9e5167e77e496762e2b03df0"
+ }
+}

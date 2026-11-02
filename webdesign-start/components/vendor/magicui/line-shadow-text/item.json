@@ -1,0 +1,36 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "line-shadow-text",
+ "title": "Line Shadow Text",
+ "description": "A text component with a moving line shadow.",
+ "dependencies": [
+  "motion"
+ ],
+ "cssVars": {
+  "theme": {
+   "animate-line-shadow": "line-shadow 15s linear infinite"
+  }
+ },
+ "css": {
+  "@keyframes line-shadow": {
+   "0%": {
+    "background-position": "0 0"
+   },
+   "100%": {
+    "background-position": "100% -100%"
+   }
+  }
+ },
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/magicui/line-shadow-text.tsx",
+   "type": "registry:ui",
+   "local": "line-shadow-text.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://magicui.design/r/line-shadow-text.json",
+  "sha256": "478db2ddbd3f9237fb95c3410b307428acf803f3b70a6623652e2a97f26b725f"
+ }
+}

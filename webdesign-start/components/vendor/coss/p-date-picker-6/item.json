@@ -1,0 +1,35 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-date-picker-6",
+ "description": "Date picker that closes on select",
+ "dependencies": [
+  "date-fns",
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "@coss/calendar",
+  "@coss/popover",
+  "@coss/button"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-64"
+ },
+ "categories": [
+  "date picker",
+  "calendar",
+  "popover",
+  "button"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-date-picker-6.tsx",
+   "type": "registry:block",
+   "local": "p-date-picker-6.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-date-picker-6.json",
+  "sha256": "460d5005895135e344160c5b5721a03f732da6c9fccae1bd3f8f7c8e1e520956"
+ }
+}

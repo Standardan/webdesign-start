@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "motion-number-upvotes",
+ "dependencies": [],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/motion-number/motion-number-upvotes.tsx",
+   "type": "registry:component",
+   "local": "motion-number-upvotes.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/motion-number-upvotes.json",
+  "sha256": "3de929f08caca7cb775f8b99b8d770956e4db761a346860af49ffabc37c0d572"
+ }
+}

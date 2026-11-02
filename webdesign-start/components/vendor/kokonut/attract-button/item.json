@@ -1,0 +1,20 @@
+{
+ "name": "attract-button",
+ "type": "registry:component",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "registryDependencies": [],
+ "files": [
+  {
+   "type": "registry:component",
+   "path": "/components/kokonutui/attract-button.tsx",
+   "target": "components/kokonutui/attract-button.tsx",
+   "local": "attract-button.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://kokonutui.com/r/attract-button.json",
+  "sha256": "4686bdb7f55d98b2836035bd46c802c7f46714a0b747f031acbb4ccc5be1e8d0"
+ }
+}

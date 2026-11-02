@@ -1,0 +1,25 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "hover-video-player",
+ "type": "registry:ui",
+ "description": "Video player component that plays on hover with smooth animations",
+ "dependencies": [
+  "motion",
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "button",
+  "slider"
+ ],
+ "files": [
+  {
+   "path": "registry/default/ui/hover-video-player.tsx",
+   "type": "registry:ui",
+   "local": "hover-video-player.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/hover-video-player.json",
+  "sha256": "fc23d2a368601b8a87793ce1a7dfc6679225dfdcb8ff94edee23f164d90d823a"
+ }
+}

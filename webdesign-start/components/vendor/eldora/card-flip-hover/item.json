@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "card-flip-hover",
+ "title": "card-flip-hover",
+ "description": "A card flip hover component.",
+ "dependencies": [
+  "react"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/eldoraui/card-flip-hover.tsx",
+   "type": "registry:ui",
+   "local": "card-flip-hover.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.eldoraui.site/r/card-flip-hover.json",
+  "sha256": "ddb5510e06605b695dcf5e5d70c6e1f44f5b460fd4409eaa361309f2ceebb77b"
+ }
+}

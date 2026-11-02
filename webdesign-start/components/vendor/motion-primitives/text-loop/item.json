@@ -1,0 +1,25 @@
+{
+ "name": "text-loop",
+ "type": "registry:ui",
+ "registryDependencies": [],
+ "dependencies": [
+  "motion"
+ ],
+ "devDependencies": [],
+ "tailwind": {},
+ "cssVars": {
+  "light": {},
+  "dark": {}
+ },
+ "files": [
+  {
+   "path": "text-loop.tsx",
+   "type": "registry:ui",
+   "local": "text-loop.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://motion-primitives.com/c/text-loop.json",
+  "sha256": "78bec6e6b9f0e4fd6d83699f7004ebe301e4cb05b99245ec7bbf5a4807194bd3"
+ }
+}

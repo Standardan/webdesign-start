@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "tooltip",
+ "dependencies": [
+  "@base-ui/react"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/default/ui/tooltip.tsx",
+   "type": "registry:ui",
+   "local": "tooltip.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/tooltip.json",
+  "sha256": "e462c49b1b68fe0dcdfd3308418def8bf79a1403bd8712d2941e4761885aeadb"
+ }
+}

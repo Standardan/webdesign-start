@@ -1,0 +1,20 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "pixel-heading-character",
+ "type": "registry:ui",
+ "description": "Per-character pixel-font heading with four animation modes using Geist pixel fonts",
+ "dependencies": [
+  "geist"
+ ],
+ "files": [
+  {
+   "path": "registry/default/ui/pixel-heading-character.tsx",
+   "type": "registry:ui",
+   "local": "pixel-heading-character.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/pixel-heading-character.json",
+  "sha256": "25f87b0ba4fc6d6a232c289d7878e16edf8c1c7a565cee45e9cf5b3a4352f23b"
+ }
+}

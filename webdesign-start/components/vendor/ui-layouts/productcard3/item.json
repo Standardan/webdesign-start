@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "productcard3",
+ "dependencies": [
+  "motion"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/card/product-card3.tsx",
+   "type": "registry:component",
+   "local": "product-card3.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/productcard3.json",
+  "sha256": "07e980dd63f8dd8d42a20fd2b837cfcedef21cc66e0f4f7a3e4d46368ab5785d"
+ }
+}

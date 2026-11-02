@@ -1,0 +1,17 @@
+{
+ "name": "flow-field",
+ "type": "registry:component",
+ "dependencies": [],
+ "files": [
+  {
+   "type": "registry:component",
+   "path": "/components/kokonutui/flow-field.tsx",
+   "target": "components/kokonutui/flow-field.tsx",
+   "local": "flow-field.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://kokonutui.com/r/flow-field.json",
+  "sha256": "2b8e72f4592851513846c39d32b64d097c869c3740b9d443bf836fb2ffac3a0a"
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "skeleton",
+ "cssVars": {
+  "theme": {
+   "--animate-skeleton": "skeleton 2s -1s infinite linear"
+  }
+ },
+ "css": {
+  "@keyframes skeleton": {
+   "to": {
+    "background-position": "-200% 0"
+   }
+  }
+ },
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/default/ui/skeleton.tsx",
+   "type": "registry:ui",
+   "local": "skeleton.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/skeleton.json",
+  "sha256": "a44259c84ccddfeaa311aa4fb7d74217953f3dcc38702f56498566e7677de161"
+ }
+}

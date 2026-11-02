@@ -1,0 +1,46 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "toast",
+ "type": "registry:ui",
+ "title": "Toast",
+ "description": "toast() calls from anywhere and a Toaster region that stacks them as Notification cards, with actions, updates, limits and pause on hover.",
+ "dependencies": [],
+ "registryDependencies": [
+  "cx",
+  "notification"
+ ],
+ "meta": {
+  "docsUrl": "https://www.boardui.com/components/toast",
+  "example": "// Once, near the root of the app (layout.tsx)\nimport { Toaster } from \"@/components/base/toast/toast\";\n\n<Toaster />\n\n// Anywhere else\nimport { toast } from \"@/components/base/toast/toast\";\n\ntoast.success(\"Changes saved\", { description: \"Your workspace settings are up to date.\" });\n\ntoast.info(\"Project archived\", {\n  description: \"Acme Dashboard moved to the archive.\",\n  actions: [{ label: \"Undo\", onClick: () => restoreProject() }],\n});\n\ntoast.error(\"Upload failed\", { description: \"Q3-report.pdf is larger than 20MB.\" });",
+  "snippets": [
+   {
+    "label": "update",
+    "code": "const id = toast.info(\"Exporting customers\", {\n  description: \"Preparing 1,284 rows.\",\n  icon: RiDownload2Line,\n  duration: Infinity, // stays until updated or dismissed\n  dismissible: false,\n});\n\nawait exportCustomers();\n\ntoast.update(id, {\n  title: \"Export ready\",\n  description: \"customers.csv is in your downloads.\",\n  status: \"success\",\n  icon: undefined,\n  duration: 4000, // a new duration restarts the countdown\n  dismissible: true,\n});"
+   },
+   {
+    "label": "position",
+    "code": "<Toaster position=\"top-center\" />\n\n// \"top-start\" | \"top-center\" | \"top-end\"\n// \"bottom-start\" | \"bottom-center\" | \"bottom-end\" (the default)"
+   },
+   {
+    "label": "options",
+    "code": "<Toaster\n  limit={3}        // toasts on screen at once; the oldest leave first\n  duration={5000}  // default countdown in milliseconds\n/>\n\ntoast(\"Saved\", { duration: 2000 });          // per toast\ntoast(\"Syncing…\", { duration: Infinity });   // until dismissed\ntoast(\"Draft saved\", { id: \"draft\" });       // the same id replaces it\ntoast.dismiss(\"draft\");                      // dismiss one\ntoast.dismiss();                             // dismiss all"
+   },
+   {
+    "label": "rtl",
+    "code": "import { DirectionProvider } from \"@/components/foundations/direction/direction\";\n\n<DirectionProvider locale=\"ar\">\n  <Toaster position=\"bottom-end\" closeLabel=\"إغلاق الإشعار\" />\n</DirectionProvider>"
+   }
+  ]
+ },
+ "files": [
+  {
+   "path": "components/base/toast/toast.tsx",
+   "type": "registry:component",
+   "target": "components/base/toast/toast.tsx",
+   "local": "toast.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.boardui.com/r/toast.json",
+  "sha256": "d22f48a61e152751600e5e0383f3790bfcb9087ec3bc9b76f1e7b412a962c615"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "glyph-matrix",
+ "title": "Glyph Matrix",
+ "description": "An animated grid of subtly shifting glyphs with fade effect and theme support.",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/magicui/glyph-matrix.tsx",
+   "type": "registry:ui",
+   "local": "glyph-matrix.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://magicui.design/r/glyph-matrix.json",
+  "sha256": "b2a9fefb34872437eee380e75e4e0ab2198400536a88d734dfea09956a11a7d9"
+ }
+}

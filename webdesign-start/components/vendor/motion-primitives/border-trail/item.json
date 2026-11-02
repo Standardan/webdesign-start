@@ -1,0 +1,25 @@
+{
+ "name": "border-trail",
+ "type": "registry:ui",
+ "registryDependencies": [],
+ "dependencies": [
+  "motion"
+ ],
+ "devDependencies": [],
+ "tailwind": {},
+ "cssVars": {
+  "light": {},
+  "dark": {}
+ },
+ "files": [
+  {
+   "path": "border-trail.tsx",
+   "type": "registry:ui",
+   "local": "border-trail.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://motion-primitives.com/c/border-trail.json",
+  "sha256": "55c787602e16417726a4ae22f5bca082883014ca9ad15bc89e041f5cd9bd2c60"
+ }
+}

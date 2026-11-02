@@ -1,0 +1,41 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "file-upload",
+ "type": "registry:ui",
+ "title": "File Upload",
+ "description": "Drag-and-drop file upload with validation, animated progress, and a completion callback.",
+ "dependencies": [
+  "@remixicon/react@^4.9.0"
+ ],
+ "registryDependencies": [
+  "cx",
+  "globals",
+  "template-copy"
+ ],
+ "meta": {
+  "docsUrl": "https://www.boardui.com/components/file-upload",
+  "example": "import { FileUpload } from \"@/components/base/file-upload/file-upload\";\n\nexport function Example() {\n  return (\n    <FileUpload\n      onUploadComplete={(file) => {\n        console.log(\"Ready to persist:\", file);\n      }}\n    />\n  );\n}",
+  "snippets": [
+   {
+    "label": "validation",
+    "code": "<FileUpload\n  allowedExtensions={[\"pdf\", \"png\"]}\n  maxBytes={4 * 1024 * 1024}\n  onUploadComplete={saveFile}\n/>"
+   },
+   {
+    "label": "icon",
+    "code": "import { RiFileCloudLine } from \"@remixicon/react\";\n\n<FileUpload\n  renderFileIcon={() => (\n    <RiFileCloudLine\n      className=\"size-6 text-foreground-icon-secondary\"\n      aria-hidden\n    />\n  )}\n/>"
+   }
+  ]
+ },
+ "files": [
+  {
+   "path": "components/base/file-upload/file-upload.tsx",
+   "type": "registry:component",
+   "target": "components/base/file-upload/file-upload.tsx",
+   "local": "file-upload.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.boardui.com/r/file-upload.json",
+  "sha256": "95b8fbbc2340b2f8afa2307179159ea534031e4ee4b4c53e453f1514a1142f66"
+ }
+}

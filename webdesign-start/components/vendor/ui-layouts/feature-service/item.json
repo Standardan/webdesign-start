@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "feature-service",
+ "dependencies": [
+  "motion"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "../../packages/blocks/src/feature-section/feature-service.tsx",
+   "type": "registry:block",
+   "local": "feature-service.tsx"
+  },
+  {
+   "path": "./components/ui/timeline-animation.tsx",
+   "type": "registry:component",
+   "local": "timeline-animation.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/feature-service.json",
+  "sha256": "e2964207d96f7039204e8a0090d76d38b4a395241bd1a4e0a71b27d3e21f6f5b"
+ }
+}

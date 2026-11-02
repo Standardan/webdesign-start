@@ -1,0 +1,17 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "folded-card",
+ "type": "registry:ui",
+ "description": "Card with folded corner clip-path accent",
+ "files": [
+  {
+   "path": "registry/default/ui/folded-card.tsx",
+   "type": "registry:ui",
+   "local": "folded-card.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/folded-card.json",
+  "sha256": "43c72dca1e617ac8355fcee93dcc6c2647bb85f74541ae254973e14b3af388e6"
+ }
+}

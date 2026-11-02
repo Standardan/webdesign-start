@@ -1,0 +1,16 @@
+{
+ "name": "glitch-text",
+ "type": "registry:component",
+ "files": [
+  {
+   "type": "registry:component",
+   "path": "/components/kokonutui/glitch-text.tsx",
+   "target": "components/kokonutui/glitch-text.tsx",
+   "local": "glitch-text.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://kokonutui.com/r/glitch-text.json",
+  "sha256": "34c2b353094d7bf5ad9504daa49444f36523c78d082ca7b6281764cf90c3525d"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "progressive-blur",
+ "title": "Progressive Blur",
+ "description": "The Progressive Blur component adds a smooth blur gradient effect to scrollable content, indicating more content below or above.",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/magicui/progressive-blur.tsx",
+   "type": "registry:ui",
+   "local": "progressive-blur.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://magicui.design/r/progressive-blur.json",
+  "sha256": "b1bbaaaf4139cae7bd73d915c5505dba2219fdf3821f5ed4bee6e06bd00e66ee"
+ }
+}

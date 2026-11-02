@@ -1,0 +1,25 @@
+{
+ "name": "text-shimmer-wave",
+ "type": "registry:ui",
+ "registryDependencies": [],
+ "dependencies": [
+  "motion"
+ ],
+ "devDependencies": [],
+ "tailwind": {},
+ "cssVars": {
+  "light": {},
+  "dark": {}
+ },
+ "files": [
+  {
+   "path": "text-shimmer-wave.tsx",
+   "type": "registry:ui",
+   "local": "text-shimmer-wave.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://motion-primitives.com/c/text-shimmer-wave.json",
+  "sha256": "d8d42256c3096b54564fd20202ddd97d5ad4b6b701548c0c76981aea7a9db4c8"
+ }
+}

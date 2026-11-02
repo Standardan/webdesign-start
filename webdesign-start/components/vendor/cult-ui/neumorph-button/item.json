@@ -1,0 +1,22 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "neumorph-button",
+ "type": "registry:ui",
+ "description": "Neumorphic button component with soft shadows and tactile interaction effects",
+ "dependencies": [
+  "class-variance-authority",
+  "lucide-react",
+  "motion"
+ ],
+ "files": [
+  {
+   "path": "registry/default/ui/neumorph-button.tsx",
+   "type": "registry:ui",
+   "local": "neumorph-button.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/neumorph-button.json",
+  "sha256": "d5153c3189134f11161241250ec379fd92d080b6234f994f3897a02381e8c102"
+ }
+}

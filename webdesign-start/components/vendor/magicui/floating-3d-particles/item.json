@@ -1,0 +1,18 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "floating-3d-particles",
+ "title": "Floating 3D Particles",
+ "description": "A canvas-based pseudo-3D particle field with perspective projection, continuous rotation and buoyant drift.",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/magicui/floating-3d-particles.tsx",
+   "type": "registry:ui",
+   "local": "floating-3d-particles.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://magicui.design/r/floating-3d-particles.json",
+  "sha256": "da5e51bdadc9fe296bdcab6322f48c1e14a4b90bcf10f47dccaa2509cece0baa"
+ }
+}

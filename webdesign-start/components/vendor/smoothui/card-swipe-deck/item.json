@@ -1,0 +1,28 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "motion"
+ ],
+ "description": "A CardSwipeDeck component for SmoothUI.",
+ "devDependencies": [],
+ "name": "card-swipe-deck",
+ "registryDependencies": [
+  "https://smoothui.dev/r/tokens.json"
+ ],
+ "title": "Card Swipe Deck",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/card-swipe-deck/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/card-swipe-deck.json",
+  "sha256": "68177f0c23dcb834ba312983870bfaae87b284ab0c2f1a8671a27b7eacd32ff2"
+ }
+}

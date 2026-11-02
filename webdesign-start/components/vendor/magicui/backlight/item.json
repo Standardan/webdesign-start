@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "backlight",
+ "title": "Backlight",
+ "description": "A backlight glow effect for videos, images, and SVGs.",
+ "dependencies": [],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/magicui/backlight.tsx",
+   "type": "registry:ui",
+   "local": "backlight.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://magicui.design/r/backlight.json",
+  "sha256": "a71e5eebda7e77997eedd55794048198c83089e0c059d35a7851d81428de3096"
+ }
+}

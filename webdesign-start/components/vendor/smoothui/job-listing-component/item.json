@@ -1,0 +1,29 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "motion",
+  "usehooks-ts"
+ ],
+ "description": "A JobListingComponent component for SmoothUI.",
+ "devDependencies": [],
+ "name": "job-listing-component",
+ "registryDependencies": [
+  "https://smoothui.dev/r/tokens.json"
+ ],
+ "title": "Job Listing Component",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/job-listing-component/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/job-listing-component.json",
+  "sha256": "eeade7ea6cebba9a06d2aba0e85692a50bea0bc5a01a19d06f087f7f61a1cd7c"
+ }
+}

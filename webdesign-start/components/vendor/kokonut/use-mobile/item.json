@@ -1,0 +1,17 @@
+{
+ "name": "use-mobile",
+ "type": "registry:hook",
+ "description": "React hook that reports whether the viewport is below the 768px mobile breakpoint.",
+ "files": [
+  {
+   "type": "registry:hook",
+   "path": "/hooks/use-mobile.ts",
+   "target": "hooks/use-mobile.ts",
+   "local": "use-mobile.ts"
+  }
+ ],
+ "_vendor": {
+  "url": "https://kokonutui.com/r/use-mobile.json",
+  "sha256": "4b241968becab81c6b29329ac629f66323c959559ab293634e46026510072d99"
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "floating-panel",
+ "type": "registry:ui",
+ "description": "Floating panel component with backdrop blur and position-aware animations",
+ "dependencies": [
+  "motion",
+  "lucide-react"
+ ],
+ "files": [
+  {
+   "path": "registry/default/ui/floating-panel.tsx",
+   "type": "registry:ui",
+   "local": "floating-panel.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/floating-panel.json",
+  "sha256": "be78f801468041e69e5949ec8cae724a4317105b2419e8ac93fe0d334f3529e8"
+ }
+}

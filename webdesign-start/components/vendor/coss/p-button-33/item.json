@@ -1,0 +1,23 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-button-33",
+ "description": "Paired buttons (Cancel/Save)",
+ "registryDependencies": [
+  "@coss/button"
+ ],
+ "categories": [
+  "button"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-button-33.tsx",
+   "type": "registry:block",
+   "local": "p-button-33.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-button-33.json",
+  "sha256": "92d74e565c0e75f9ed4fafcf025d5120d6e8ea01cb6b9d298dfc4787be532ddc"
+ }
+}

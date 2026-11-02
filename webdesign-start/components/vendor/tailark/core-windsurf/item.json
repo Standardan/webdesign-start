@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "core-windsurf",
+ "type": "registry:ui",
+ "title": "Windsurf logo",
+ "description": "Tailark core windsurf svg logo",
+ "files": [
+  {
+   "path": "core/ui/svgs/windsurf.tsx",
+   "type": "registry:ui",
+   "target": "@ui/svgs/windsurf.tsx",
+   "local": "windsurf.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://tailark.com/r/core-windsurf.json",
+  "sha256": "8ab95ecfb87b9b976681f0d5a1c1a2382f79241dda4f968ad3c07ad9f111db57"
+ }
+}

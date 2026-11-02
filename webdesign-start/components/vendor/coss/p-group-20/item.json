@@ -1,0 +1,27 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-group-20",
+ "description": "Group with input and text button",
+ "registryDependencies": [
+  "@coss/button",
+  "@coss/group",
+  "@coss/input"
+ ],
+ "categories": [
+  "button",
+  "group",
+  "input"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-group-20.tsx",
+   "type": "registry:block",
+   "local": "p-group-20.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-group-20.json",
+  "sha256": "4c2610c7f3c318ff3468985bd379c0032b1eb745069a9d10660dcfd088b6fbca"
+ }
+}

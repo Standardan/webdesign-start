@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "feature-velocity",
+ "dependencies": [
+  "motion"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "../../packages/blocks/src/feature-section/feature-velocity.tsx",
+   "type": "registry:block",
+   "local": "feature-velocity.tsx"
+  },
+  {
+   "path": "./components/ui/timeline-animation.tsx",
+   "type": "registry:component",
+   "local": "timeline-animation.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/feature-velocity.json",
+  "sha256": "9aa1a60d18b1290360c46fcb03aa433edda4131c7ad4d45545e87e562f95e32c"
+ }
+}

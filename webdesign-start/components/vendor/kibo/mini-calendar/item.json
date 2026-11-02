@@ -1,0 +1,31 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "mini-calendar",
+ "type": "registry:ui",
+ "title": "mini-calendar",
+ "description": "A composable mini calendar component for picking dates close to today.",
+ "author": "Hayden Bleasel <hello@haydenbleasel.com>",
+ "dependencies": [
+  "@radix-ui/react-use-controllable-state",
+  "date-fns",
+  "lucide-react",
+  "radix-ui"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [
+  "button"
+ ],
+ "css": {},
+ "files": [
+  {
+   "type": "registry:ui",
+   "path": "index.tsx",
+   "target": "components/kibo-ui/mini-calendar/index.tsx",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.kibo-ui.com/r/mini-calendar.json",
+  "sha256": "d9ae2acf656aa6d7310d6b39e15e5b8180643bac5b7ddb53fbf3f23213526d9d"
+ }
+}

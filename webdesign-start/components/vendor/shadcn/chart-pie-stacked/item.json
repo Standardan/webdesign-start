@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "chart-pie-stacked",
+ "registryDependencies": [
+  "card",
+  "chart"
+ ],
+ "categories": [
+  "charts",
+  "charts-pie"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/new-york-v4/charts/chart-pie-stacked.tsx",
+   "type": "registry:block",
+   "local": "chart-pie-stacked.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://ui.shadcn.com/r/styles/new-york-v4/chart-pie-stacked.json",
+  "sha256": "c2ce2b1be7aa9978ff31c5150f427188abac1017e5edb3494b2a951775283b13"
+ }
+}

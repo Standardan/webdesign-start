@@ -1,0 +1,30 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "motion"
+ ],
+ "description": "Creative pricing block with two plans",
+ "devDependencies": [],
+ "name": "pricing-3",
+ "registryDependencies": [
+  "https://smoothui.dev/r/smooth-button.json",
+  "https://smoothui.dev/r/toggle-group.json",
+  "https://smoothui.dev/r/tokens.json"
+ ],
+ "title": "Pricing 3",
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/pricing-3/index.tsx",
+   "type": "registry:block",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/pricing-3.json",
+  "sha256": "7845fee00b40d0bbc5db848f50162ef3d8e1ac31ee689e18cebdfb922bacee4e"
+ }
+}

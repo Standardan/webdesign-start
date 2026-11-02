@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "input-group",
+ "dependencies": [
+  "cn"
+ ],
+ "registryDependencies": [
+  "button",
+  "input",
+  "textarea"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/new-york-v4/ui/input-group.tsx",
+   "type": "registry:ui",
+   "local": "input-group.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://ui.shadcn.com/r/styles/new-york-v4/input-group.json",
+  "sha256": "6f9d7df429c5916bb4a5ade1a12e912e51fc7e0cf1539edf2b296d1994967c70"
+ }
+}

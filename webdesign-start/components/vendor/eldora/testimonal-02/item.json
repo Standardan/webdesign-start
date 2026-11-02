@@ -1,0 +1,37 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "testimonal-02",
+ "description": "A testimonial marquee.",
+ "dependencies": [
+  "motion/react"
+ ],
+ "registryDependencies": [
+  "utils"
+ ],
+ "categories": [
+  "testimonials"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/blocks/testimonal-02/page.tsx",
+   "type": "registry:page",
+   "target": "app/testimonial/page.tsx",
+   "local": "page.tsx"
+  },
+  {
+   "path": "registry/blocks/testimonal-02/components/marquee.tsx",
+   "type": "registry:component",
+   "local": "marquee.tsx"
+  },
+  {
+   "path": "registry/blocks/testimonal-02/components/testimonals.tsx",
+   "type": "registry:component",
+   "local": "testimonals.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.eldoraui.site/r/testimonal-02.json",
+  "sha256": "5d278e4c4c2521f0b08c8f3b8d99525eafb28a0fb408572baa97799926a6830e"
+ }
+}

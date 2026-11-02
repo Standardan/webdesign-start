@@ -1,0 +1,20 @@
+{
+ "name": "application-empty-states-1",
+ "type": "html",
+ "files": [
+  {
+   "path": "public/examples/application/empty-states/1-dark.html",
+   "local": "1-dark.html",
+   "sha256": "0757a666b05557bed74810866608efb9d314aec4e46f7dfa15df8a7fd01bf0ec"
+  },
+  {
+   "path": "public/examples/application/empty-states/1.html",
+   "local": "1.html",
+   "sha256": "966538f5961aab71424be729208de897cf918de17d00ebfecd1e56bd1f846288"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/markmead/hyperui/tree/637323c8d3046645ac5f28edc2074d18f22a2b94/public/examples/application/empty-states",
+  "sha256": "8bd843547e92b39473c50e6411d027f20cbae3d9a409e21223b09733d28dd3ef"
+ }
+}

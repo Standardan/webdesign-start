@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [],
+ "description": "Deprecated alias for morph-surface. Kept for one release so existing installs keep resolving.",
+ "devDependencies": [],
+ "name": "ai-input",
+ "registryDependencies": [
+  "https://smoothui.dev/r/morph-surface.json"
+ ],
+ "title": "Ai Input",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/ai-input/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/ai-input.json",
+  "sha256": "0d99ae4c2bf33e88606d4fdb15800b21a5c71bd0a9385c5fd5dcb92b33d91dcd"
+ }
+}

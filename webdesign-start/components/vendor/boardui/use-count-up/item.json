@@ -1,0 +1,23 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "use-count-up",
+ "type": "registry:lib",
+ "title": "useCountUp hook",
+ "description": "Animated rolling number hook used by chart headline figures.",
+ "dependencies": [],
+ "registryDependencies": [
+  "globals"
+ ],
+ "files": [
+  {
+   "path": "hooks/use-count-up.ts",
+   "type": "registry:hook",
+   "target": "hooks/use-count-up.ts",
+   "local": "use-count-up.ts"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.boardui.com/r/use-count-up.json",
+  "sha256": "43cc7a61ec301bdb1e00fe3a8daad2b913f3f503667e43b724be8063f49d2da1"
+ }
+}

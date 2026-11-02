@@ -1,0 +1,25 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-menu-4",
+ "description": "Menu with radio group",
+ "registryDependencies": [
+  "@coss/button",
+  "@coss/menu"
+ ],
+ "categories": [
+  "dropdown",
+  "menu"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-menu-4.tsx",
+   "type": "registry:block",
+   "local": "p-menu-4.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-menu-4.json",
+  "sha256": "c29e9d9ff0ad47a4e15eeeef576dfa63896c52c5880327c792d393b521213d09"
+ }
+}

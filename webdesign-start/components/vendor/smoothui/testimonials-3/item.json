@@ -1,0 +1,30 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "lucide-react",
+  "motion"
+ ],
+ "description": "Star testimonials block with grid layout",
+ "devDependencies": [],
+ "name": "testimonials-3",
+ "registryDependencies": [
+  "https://smoothui.dev/r/avatar.json",
+  "https://smoothui.dev/r/data.json"
+ ],
+ "title": "Testimonials 3",
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/testimonials-3/index.tsx",
+   "type": "registry:block",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/testimonials-3.json",
+  "sha256": "6361f3f613f8ce1a7eba386a6a3ed46ccf91db3539d6e0f407716c5f7b6a4d49"
+ }
+}

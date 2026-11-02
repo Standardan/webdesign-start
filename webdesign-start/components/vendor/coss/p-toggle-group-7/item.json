@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-toggle-group-7",
+ "description": "Toggle group with disabled item",
+ "registryDependencies": [
+  "@coss/toggle-group"
+ ],
+ "categories": [
+  "toggle",
+  "toggle group"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-toggle-group-7.tsx",
+   "type": "registry:block",
+   "local": "p-toggle-group-7.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-toggle-group-7.json",
+  "sha256": "64eb46201f48fa0cfea3a7ece22fb380b15275ff97dc5f3210a3bcc4510f1d74"
+ }
+}

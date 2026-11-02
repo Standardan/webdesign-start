@@ -1,0 +1,17 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "texture-card",
+ "type": "registry:ui",
+ "description": "Card component with texture background and customizable styling options",
+ "files": [
+  {
+   "path": "registry/default/ui/texture-card.tsx",
+   "type": "registry:ui",
+   "local": "texture-card.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/texture-card.json",
+  "sha256": "44631c8acf375b4c88f4d5f2838d46994a1ba7d720f5535fa5b889ea32c9e295"
+ }
+}

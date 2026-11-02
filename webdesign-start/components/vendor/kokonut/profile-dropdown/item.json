@@ -1,0 +1,20 @@
+{
+ "name": "profile-dropdown",
+ "type": "registry:component",
+ "dependencies": [
+  "lucide-react",
+  "motion"
+ ],
+ "files": [
+  {
+   "type": "registry:component",
+   "path": "/components/kokonutui/profile-dropdown.tsx",
+   "target": "components/kokonutui/profile-dropdown.tsx",
+   "local": "profile-dropdown.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://kokonutui.com/r/profile-dropdown.json",
+  "sha256": "ce9b3d3ff5445552d560d2bf4125adb5f1e93c8c28bc24c1cd24987b83011bea"
+ }
+}

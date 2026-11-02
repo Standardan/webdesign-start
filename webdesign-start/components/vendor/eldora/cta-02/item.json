@@ -1,0 +1,40 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "cta-02",
+ "description": "CTA with heading, button, and orbiting app icons.",
+ "dependencies": [
+  "motion/react",
+  "next-themes"
+ ],
+ "registryDependencies": [
+  "button",
+  "grid",
+  "utils"
+ ],
+ "categories": [
+  "cta"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/blocks/cta-02/page.tsx",
+   "type": "registry:page",
+   "target": "app/cta/page.tsx",
+   "local": "page.tsx"
+  },
+  {
+   "path": "registry/blocks/cta-02/components/cta-02.tsx",
+   "type": "registry:component",
+   "local": "cta-02.tsx"
+  },
+  {
+   "path": "registry/blocks/cta-02/components/orbiting-circle.tsx",
+   "type": "registry:component",
+   "local": "orbiting-circle.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.eldoraui.site/r/cta-02.json",
+  "sha256": "b2a30f7ecd9919c6e098d14e83377553c2e2e7c1a0cf1c4604b8619457c4a84a"
+ }
+}

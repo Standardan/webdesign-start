@@ -1,0 +1,30 @@
+{
+ "name": "ai-input-search",
+ "type": "registry:component",
+ "dependencies": [
+  "lucide-react",
+  "motion"
+ ],
+ "registryDependencies": [
+  "textarea",
+  "dropdown-menu"
+ ],
+ "files": [
+  {
+   "type": "registry:component",
+   "path": "/components/kokonutui/ai-input-search.tsx",
+   "target": "components/kokonutui/ai-input-search.tsx",
+   "local": "ai-input-search.tsx"
+  },
+  {
+   "type": "registry:hook",
+   "path": "/hooks/use-auto-resize-textarea.ts",
+   "target": "hooks/use-auto-resize-textarea.ts",
+   "local": "use-auto-resize-textarea.ts"
+  }
+ ],
+ "_vendor": {
+  "url": "https://kokonutui.com/r/ai-input-search.json",
+  "sha256": "e82d9fe341d79163573d7e4f21c852b53e84866ed2fac904dbbed9a7846694f5"
+ }
+}

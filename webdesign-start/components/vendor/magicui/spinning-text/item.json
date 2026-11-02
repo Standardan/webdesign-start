@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "spinning-text",
+ "title": "Spinning Text",
+ "description": "The Spinning Text component animates text in a circular motion with customizable speed, direction, color, and transitions for dynamic and engaging effects.",
+ "dependencies": [
+  "motion"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/magicui/spinning-text.tsx",
+   "type": "registry:ui",
+   "local": "spinning-text.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://magicui.design/r/spinning-text.json",
+  "sha256": "60b92aeda36dd651f575bdec1019c641e8705eeae860973fb5d3dbb02d9f75a3"
+ }
+}

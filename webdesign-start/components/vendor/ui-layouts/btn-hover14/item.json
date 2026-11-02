@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "btn-hover14",
+ "dependencies": [],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/button/btn-hover14.tsx",
+   "type": "registry:component",
+   "local": "btn-hover14.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/btn-hover14.json",
+  "sha256": "95730421753d9fcbbafe5643f7e05c906479fb60f71c994d63fb4590be98b12e"
+ }
+}

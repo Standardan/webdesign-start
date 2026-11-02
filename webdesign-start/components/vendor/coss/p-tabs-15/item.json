@@ -1,0 +1,23 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-tabs-15",
+ "description": "Large segmented control built with tabs",
+ "registryDependencies": [
+  "@coss/tabs"
+ ],
+ "categories": [
+  "tabs"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-tabs-15.tsx",
+   "type": "registry:block",
+   "local": "p-tabs-15.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-tabs-15.json",
+  "sha256": "cc8be8fb2a22c8b9a5a467a340f7577fbceb4756b43576c3de9a50171501441b"
+ }
+}

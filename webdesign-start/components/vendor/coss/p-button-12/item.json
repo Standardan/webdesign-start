@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-button-12",
+ "description": "Disabled button",
+ "registryDependencies": [
+  "@coss/button"
+ ],
+ "categories": [
+  "button",
+  "disabled"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-button-12.tsx",
+   "type": "registry:block",
+   "local": "p-button-12.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-button-12.json",
+  "sha256": "c8c383264a5e7e9ffa5db7faa63a885355b91ad43964be965a32fbf6405911b4"
+ }
+}

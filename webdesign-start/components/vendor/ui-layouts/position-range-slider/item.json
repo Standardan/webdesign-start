@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "position-range-slider",
+ "dependencies": [],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/form/slider/position-range-slider.tsx",
+   "type": "registry:component",
+   "local": "position-range-slider.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/position-range-slider.json",
+  "sha256": "4d6d54ac2e84b6ee73cecfa4118beb82f8365667da654e357d2c9f0a04ab0a44"
+ }
+}

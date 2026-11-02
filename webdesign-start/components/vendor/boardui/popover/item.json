@@ -1,0 +1,50 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "popover",
+ "type": "registry:ui",
+ "title": "Popover",
+ "description": "Free-form content anchored to a trigger, with an optional arrow, smart positioning and the menu family's motion, built on React Aria.",
+ "dependencies": [
+  "react-aria-components@^1.17.0"
+ ],
+ "registryDependencies": [
+  "cx",
+  "direction",
+  "tooltip",
+  "use-dismiss-on-outside-press"
+ ],
+ "meta": {
+  "docsUrl": "https://www.boardui.com/components/popover",
+  "example": "import { RiFileCopyLine, RiLinkM, RiShareLine } from \"@remixicon/react\";\nimport { Button } from \"@/components/base/buttons/button\";\nimport { Input } from \"@/components/base/input/input\";\nimport { Popover, PopoverHeader, PopoverTrigger } from \"@/components/base/popover/popover\";\n\nexport function Example() {\n  const url = \"https://boardui.com/d/q3-revenue\";\n  return (\n    <PopoverTrigger>\n      <Button variant=\"secondary\" leadingIcon={RiShareLine}>Share</Button>\n      <Popover className=\"w-[360px]\">\n        <PopoverHeader title=\"Share dashboard\" description=\"Anyone in the Acme workspace with the link can view it.\" />\n        <div className=\"flex items-center gap-2\">\n          <Input aria-label=\"Dashboard link\" value={url} isReadOnly inputDir=\"ltr\" leadingIcon={RiLinkM} className=\"min-w-0 flex-1\" />\n          <Button variant=\"secondary\" leadingIcon={RiFileCopyLine} onClick={() => navigator.clipboard.writeText(url)}>\n            Copy\n          </Button>\n        </div>\n      </Popover>\n    </PopoverTrigger>\n  );\n}",
+  "snippets": [
+   {
+    "label": "info",
+    "code": "<span className=\"text-body-medium text-text-secondary\">Net revenue retention</span>\n<PopoverTrigger>\n  <IconButton icon={RiInformationLine} size=\"small\" aria-label=\"About net revenue retention\" />\n  <Popover showArrow placement=\"top\" className=\"w-72\">\n    <PopoverHeader\n      title=\"Net revenue retention\"\n      description=\"Revenue kept from existing customers over 12 months, upgrades included and churn taken out. Above 100% the base grows on its own.\"\n    />\n  </Popover>\n</PopoverTrigger>"
+   },
+   {
+    "label": "form",
+    "code": "const [isOpen, setIsOpen] = useState(false);\n\n<PopoverTrigger isOpen={isOpen} onOpenChange={setIsOpen}>\n  <Button variant=\"secondary\" leadingIcon={RiLinkM}>Add link</Button>\n  <Popover placement=\"bottom start\">\n    <form className=\"flex flex-col gap-3\" onSubmit={(event) => { event.preventDefault(); addLink(); setIsOpen(false); }}>\n      <PopoverHeader title=\"Add link\" />\n      <Input label=\"URL\" type=\"url\" placeholder=\"https://\" inputDir=\"ltr\" autoFocus isRequired />\n      <Input label=\"Text\" placeholder=\"Shown instead of the URL\" />\n      <PopoverFooter>\n        <Button variant=\"secondary\" size=\"small\" onClick={() => setIsOpen(false)}>Cancel</Button>\n        <Button type=\"submit\" size=\"small\">Add link</Button>\n      </PopoverFooter>\n    </form>\n  </Popover>\n</PopoverTrigger>"
+   },
+   {
+    "label": "placement",
+    "code": "<PopoverTrigger>\n  <Button variant=\"secondary\">Top</Button>\n  <Popover showArrow placement=\"top\" className=\"w-auto\">…</Popover>\n</PopoverTrigger>\n\n// Also: \"bottom\" (the default), \"start\", \"end\",\n// and aligned variants such as \"bottom start\" or \"top end\"."
+   },
+   {
+    "label": "rtl",
+    "code": "import { DirectionProvider } from \"@/components/foundations/direction/direction\";\n\n<DirectionProvider locale=\"ar\">\n  <PopoverTrigger>\n    <Button variant=\"secondary\">مشاركة</Button>\n    <Popover showArrow>\n      <PopoverHeader title=\"مشاركة لوحة المعلومات\" description=\"يمكن لأي شخص في مساحة العمل لديه الرابط عرضها.\" />\n      <Input aria-label=\"رابط لوحة المعلومات\" value={url} isReadOnly inputDir=\"ltr\" />\n    </Popover>\n  </PopoverTrigger>\n</DirectionProvider>"
+   }
+  ]
+ },
+ "files": [
+  {
+   "path": "components/base/popover/popover.tsx",
+   "type": "registry:component",
+   "target": "components/base/popover/popover.tsx",
+   "local": "popover.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.boardui.com/r/popover.json",
+  "sha256": "11324e8a55f71c593c4684101bbccda44888a09cc1011eb1b5f0894c27702090"
+ }
+}

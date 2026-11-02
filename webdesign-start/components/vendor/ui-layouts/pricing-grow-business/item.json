@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "pricing-grow-business",
+ "dependencies": [
+  "motion"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "../../packages/blocks/src/pricing-section/grow-business.tsx",
+   "type": "registry:block",
+   "local": "grow-business.tsx"
+  },
+  {
+   "path": "./components/ui/timeline-animation.tsx",
+   "type": "registry:component",
+   "local": "timeline-animation.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/pricing-grow-business.json",
+  "sha256": "6079b85289acc7e6dfc1dc76185eb513226085d7084595da279feac8c9f5f9bc"
+ }
+}

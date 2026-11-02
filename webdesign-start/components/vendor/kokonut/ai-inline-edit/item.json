@@ -1,0 +1,20 @@
+{
+ "name": "ai-inline-edit",
+ "type": "registry:component",
+ "dependencies": [
+  "lucide-react",
+  "motion"
+ ],
+ "files": [
+  {
+   "type": "registry:component",
+   "path": "/components/kokonutui/ai-inline-edit.tsx",
+   "target": "components/kokonutui/ai-inline-edit.tsx",
+   "local": "ai-inline-edit.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://kokonutui.com/r/ai-inline-edit.json",
+  "sha256": "dd7b444464e2909fb4dfb5e55b4363469a816fba7ef6438e7a4d2e91f1b302b1"
+ }
+}

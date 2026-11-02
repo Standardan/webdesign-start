@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "core-prime",
+ "type": "registry:ui",
+ "title": "Prime logo",
+ "description": "Tailark core prime svg logo",
+ "files": [
+  {
+   "path": "core/ui/svgs/prime.tsx",
+   "type": "registry:ui",
+   "target": "@ui/svgs/prime.tsx",
+   "local": "prime.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://tailark.com/r/core-prime.json",
+  "sha256": "c832073388d2f78dced490d49873378fe845edc91e79fda081f8f3cc0e3e94f1"
+ }
+}

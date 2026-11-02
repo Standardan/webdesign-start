@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "apple-watch-ultra",
+ "type": "registry:ui",
+ "description": "Watch Ultra–style case, complications, crown, and action button",
+ "dependencies": [
+  "lucide-react",
+  "motion"
+ ],
+ "files": [
+  {
+   "path": "registry/default/ui/apple-watch-ultra.tsx",
+   "type": "registry:ui",
+   "local": "apple-watch-ultra.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/apple-watch-ultra.json",
+  "sha256": "9d946ac35952feb7dd520791ef566f6db2049ac01a810909a878afefedb576f2"
+ }
+}

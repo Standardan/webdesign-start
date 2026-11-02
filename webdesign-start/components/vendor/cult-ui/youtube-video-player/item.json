@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "youtube-video-player",
+ "type": "registry:ui",
+ "description": "YouTube video player component with custom controls and smooth animations",
+ "dependencies": [
+  "motion",
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "button"
+ ],
+ "files": [
+  {
+   "path": "registry/default/ui/youtube-video-player.tsx",
+   "type": "registry:ui",
+   "local": "youtube-video-player.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/youtube-video-player.json",
+  "sha256": "12ce1ce4dd37ec9dfa3909c35c24fb24c556e1f0c705d2f29567b963011f0120"
+ }
+}

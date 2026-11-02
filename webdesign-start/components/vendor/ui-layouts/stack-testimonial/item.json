@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "stack-testimonial",
+ "dependencies": [
+  "motion"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "../../packages/blocks/src/testimonial-section/stack-testimonial.tsx",
+   "type": "registry:block",
+   "local": "stack-testimonial.tsx"
+  },
+  {
+   "path": "./components/ui/timeline-animation.tsx",
+   "type": "registry:component",
+   "local": "timeline-animation.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/stack-testimonial.json",
+  "sha256": "fee7f34bcf3b4f8879bf7dbaeaff6209f5b8c70b54f9f5eb9872648929f30bb0"
+ }
+}

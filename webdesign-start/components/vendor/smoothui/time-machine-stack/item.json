@@ -1,0 +1,28 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "motion"
+ ],
+ "description": "A TimeMachineStack component for SmoothUI.",
+ "devDependencies": [],
+ "name": "time-machine-stack",
+ "registryDependencies": [
+  "https://smoothui.dev/r/tokens.json"
+ ],
+ "title": "Time Machine Stack",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/time-machine-stack/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/time-machine-stack.json",
+  "sha256": "1599b973f7eb10eaf34b1cfd64c630a4ab8183ce81f5bafc9471cc416cf0b6e7"
+ }
+}

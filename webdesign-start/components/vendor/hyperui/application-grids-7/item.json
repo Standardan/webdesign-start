@@ -1,0 +1,15 @@
+{
+ "name": "application-grids-7",
+ "type": "html",
+ "files": [
+  {
+   "path": "public/examples/application/grids/7.html",
+   "local": "7.html",
+   "sha256": "62e9ba0d1a784924d09f76da1024109f0ba19602d189c4c4bc04cd24c6390b35"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/markmead/hyperui/tree/637323c8d3046645ac5f28edc2074d18f22a2b94/public/examples/application/grids",
+  "sha256": "7d972602202e348e9338a1e990d717d683de83d19a5068d086cc36d8ede1edab"
+ }
+}

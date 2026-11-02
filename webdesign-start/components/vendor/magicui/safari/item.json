@@ -1,0 +1,18 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "safari",
+ "title": "Safari",
+ "description": "A safari browser mockup to showcase your website.",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/magicui/safari.tsx",
+   "type": "registry:ui",
+   "local": "safari.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://magicui.design/r/safari.json",
+  "sha256": "3cdbffe912632abce53994316f6d5e873fdc7cb7d68c882b95ccab6730a2545c"
+ }
+}

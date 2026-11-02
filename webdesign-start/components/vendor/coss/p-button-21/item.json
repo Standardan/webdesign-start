@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-button-21",
+ "description": "Card-style button with heading and description",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "@coss/button"
+ ],
+ "categories": [
+  "button"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-button-21.tsx",
+   "type": "registry:block",
+   "local": "p-button-21.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-button-21.json",
+  "sha256": "72fbc7450f6194d42aace87b7a3a7f32b85d9a32fb28a227cc6a2fd9acdbc1df"
+ }
+}

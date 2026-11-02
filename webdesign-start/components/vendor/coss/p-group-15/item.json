@@ -1,0 +1,27 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-group-15",
+ "description": "Group with search",
+ "registryDependencies": [
+  "@coss/button",
+  "@coss/group",
+  "@coss/input",
+  "@coss/select"
+ ],
+ "categories": [
+  "group",
+  "search"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-group-15.tsx",
+   "type": "registry:block",
+   "local": "p-group-15.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-group-15.json",
+  "sha256": "1d12b8f39dd401e92325133da0ae0c0e5f6dc9d42400a4c969fe1ca3ed246e74"
+ }
+}

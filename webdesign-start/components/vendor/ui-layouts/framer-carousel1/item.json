@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "framer-carousel1",
+ "dependencies": [],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/carousel/framer-carousel1.tsx",
+   "type": "registry:component",
+   "local": "framer-carousel1.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/framer-carousel1.json",
+  "sha256": "4b58518b3fb9fa2d8ad866e37594da2812c740cac5da1aa83a7272a05341948b"
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-button-32",
+ "description": "Button with notification badge",
+ "registryDependencies": [
+  "@coss/badge",
+  "@coss/button"
+ ],
+ "categories": [
+  "button",
+  "badge"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-button-32.tsx",
+   "type": "registry:block",
+   "local": "p-button-32.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-button-32.json",
+  "sha256": "85dcd6faeed6bed59561ff2aea7ba4d1408b2e8a1aa57a566689dcc88adce3aa"
+ }
+}

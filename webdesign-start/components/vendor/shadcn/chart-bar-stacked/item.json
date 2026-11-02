@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "chart-bar-stacked",
+ "registryDependencies": [
+  "card",
+  "chart"
+ ],
+ "categories": [
+  "charts",
+  "charts-bar"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/new-york-v4/charts/chart-bar-stacked.tsx",
+   "type": "registry:block",
+   "local": "chart-bar-stacked.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://ui.shadcn.com/r/styles/new-york-v4/chart-bar-stacked.json",
+  "sha256": "046afa5cd0fad4e8d465689be8386a81eb72cfee594bad21c9e80fe5194a592d"
+ }
+}

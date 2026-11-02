@@ -1,0 +1,22 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "composer-editor",
+ "dependencies": [
+  "@base-ui/react"
+ ],
+ "registryDependencies": [
+  "@coss/use-composer-editor"
+ ],
+ "type": "registry:lib",
+ "files": [
+  {
+   "path": "registry/default/lib/composer-editor.ts",
+   "type": "registry:lib",
+   "local": "composer-editor.ts"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/composer-editor.json",
+  "sha256": "1f748219beda1eb0222767f2a539f794a0b8193cc85df6f7a6ffe1aa5432c1bf"
+ }
+}

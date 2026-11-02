@@ -1,0 +1,27 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-drawer-10",
+ "description": "Edit profile form with default and bare footer variants",
+ "registryDependencies": [
+  "@coss/button",
+  "@coss/drawer",
+  "@coss/field",
+  "@coss/form",
+  "@coss/input"
+ ],
+ "categories": [
+  "drawer"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-drawer-10.tsx",
+   "type": "registry:block",
+   "local": "p-drawer-10.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-drawer-10.json",
+  "sha256": "f9c4a581570c34882a6b7ade08db9cb5427a35135dea309ab5a0b2e5613996af"
+ }
+}

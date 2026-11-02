@@ -1,0 +1,32 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "pricing-02",
+ "description": "A pricing table with a dropdown menu.",
+ "dependencies": [
+  "motion/react"
+ ],
+ "registryDependencies": [
+  "utils"
+ ],
+ "categories": [
+  "pricing"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/blocks/pricing-02/page.tsx",
+   "type": "registry:page",
+   "target": "app/pricing/page.tsx",
+   "local": "page.tsx"
+  },
+  {
+   "path": "registry/blocks/pricing-02/components/pricing-table.tsx",
+   "type": "registry:component",
+   "local": "pricing-table.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.eldoraui.site/r/pricing-02.json",
+  "sha256": "fa6c8decad28d2b5e8a3bdbfd69a5b968c7105b3392fd979772a1a6f1930c6de"
+ }
+}

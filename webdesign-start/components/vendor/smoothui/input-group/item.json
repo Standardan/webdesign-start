@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [],
+ "description": "Input Group with leading/trailing addons for SmoothUI form controls.",
+ "devDependencies": [],
+ "name": "input-group",
+ "registryDependencies": [
+  "https://smoothui.dev/r/tokens.json"
+ ],
+ "title": "Input Group",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/input-group/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/input-group.json",
+  "sha256": "4267bc2d46fd88a7048094bdb6728077031b23ed6dbc2c78e8cd2335a7c51624"
+ }
+}

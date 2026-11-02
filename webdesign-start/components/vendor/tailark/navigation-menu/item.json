@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "navigation-menu",
+ "type": "registry:ui",
+ "title": "Navigation Menu",
+ "description": "Tailark Base UI Navigation Menu component",
+ "dependencies": [
+  "@base-ui/react",
+  "class-variance-authority"
+ ],
+ "registryDependencies": [
+  "@tailark/core-utils"
+ ],
+ "files": [
+  {
+   "path": "ui/navigation-menu.tsx",
+   "type": "registry:ui",
+   "target": "@ui/navigation-menu.tsx",
+   "local": "navigation-menu.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://tailark.com/r/navigation-menu.json",
+  "sha256": "a45f6536f433925922fd528d610e767df1cce9c282f076341c2119dcca3c9351"
+ }
+}

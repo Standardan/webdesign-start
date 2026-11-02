@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "utils",
+ "dependencies": [
+  "cn"
+ ],
+ "type": "registry:lib",
+ "files": [
+  {
+   "path": "registry/new-york-v4/lib/utils.ts",
+   "type": "registry:lib",
+   "local": "utils.ts"
+  }
+ ],
+ "_vendor": {
+  "url": "https://ui.shadcn.com/r/styles/new-york-v4/utils.json",
+  "sha256": "c22651d566e943525910eb81a31a84eed9ad8ae24c6cdfa3ec609cc0fb04b0d5"
+ }
+}

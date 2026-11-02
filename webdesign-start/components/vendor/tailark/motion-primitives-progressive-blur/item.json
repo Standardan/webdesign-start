@@ -1,0 +1,25 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "motion-primitives-progressive-blur",
+ "type": "registry:component",
+ "title": "Progressive Blur",
+ "description": "Tailark motion primitives progressive-blur component",
+ "dependencies": [
+  "motion"
+ ],
+ "registryDependencies": [
+  "@tailark/core-utils"
+ ],
+ "files": [
+  {
+   "path": "core/motion-primitives/progressive-blur.tsx",
+   "type": "registry:component",
+   "target": "@ui/motion-primitives/progressive-blur.tsx",
+   "local": "progressive-blur.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://tailark.com/r/motion-primitives-progressive-blur.json",
+  "sha256": "9d753f49fbfa73baac51b83252d5b92a3d263c3598a9d0d1de031c57d7528e54"
+ }
+}

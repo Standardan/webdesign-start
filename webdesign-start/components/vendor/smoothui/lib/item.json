@@ -1,0 +1,36 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [],
+ "description": "Shared animation constants (springs, easing curves, durations) for SmoothUI components",
+ "devDependencies": [],
+ "name": "lib",
+ "registryDependencies": [],
+ "title": "Lib",
+ "type": "registry:lib",
+ "files": [
+  {
+   "path": "animation.ts",
+   "target": "components/smoothui/lib/animation.ts",
+   "type": "registry:lib",
+   "local": "animation.ts"
+  },
+  {
+   "path": "springs.ts",
+   "target": "components/smoothui/lib/springs.ts",
+   "type": "registry:lib",
+   "local": "springs.ts"
+  },
+  {
+   "path": "use-fluid-hover.ts",
+   "target": "components/smoothui/lib/use-fluid-hover.ts",
+   "type": "registry:lib",
+   "local": "use-fluid-hover.ts"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/lib.json",
+  "sha256": "bec72665ab7d68d3855d72bf4de5e23a7decfac3717d108213bfbe63e520d7d3"
+ }
+}

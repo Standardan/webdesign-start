@@ -1,0 +1,31 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "pagination",
+ "type": "registry:ui",
+ "title": "Pagination",
+ "description": "Numbered pagination with prev/next and ellipsis collapsing.",
+ "dependencies": [
+  "@remixicon/react@^4.9.0"
+ ],
+ "registryDependencies": [
+  "button",
+  "cx",
+  "template-copy"
+ ],
+ "meta": {
+  "docsUrl": "https://www.boardui.com/components/pagination",
+  "example": "import { useState } from \"react\";\nimport { Pagination } from \"@/components/base/pagination/pagination\";\n\nexport function Example() {\n  const [page, setPage] = useState(1);\n\n  return (\n    <Pagination\n      page={page}\n      totalPages={10}\n      onChange={setPage}\n    />\n  );\n}"
+ },
+ "files": [
+  {
+   "path": "components/base/pagination/pagination.tsx",
+   "type": "registry:component",
+   "target": "components/base/pagination/pagination.tsx",
+   "local": "pagination.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.boardui.com/r/pagination.json",
+  "sha256": "5be028a8a84b8c5cd013690497b8da1d0f2a2e96297e26780bce177e9f36f614"
+ }
+}

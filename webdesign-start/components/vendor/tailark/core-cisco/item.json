@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "core-cisco",
+ "type": "registry:ui",
+ "title": "Cisco logo",
+ "description": "Tailark core cisco svg logo",
+ "files": [
+  {
+   "path": "core/ui/svgs/cisco.tsx",
+   "type": "registry:ui",
+   "target": "@ui/svgs/cisco.tsx",
+   "local": "cisco.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://tailark.com/r/core-cisco.json",
+  "sha256": "4f0d25b2dbab744386edbd624bf66ae0da94a475c66e2cea1a6ce5e69bb02579"
+ }
+}

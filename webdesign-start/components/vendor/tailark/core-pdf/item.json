@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "core-pdf",
+ "type": "registry:ui",
+ "title": "PDF logo",
+ "description": "Tailark core pdf svg logo",
+ "files": [
+  {
+   "path": "core/ui/svgs/pdf.tsx",
+   "type": "registry:ui",
+   "target": "@ui/svgs/pdf.tsx",
+   "local": "pdf.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://tailark.com/r/core-pdf.json",
+  "sha256": "83a385f08367593b09bf6e0db66a00cb568d8978d21f82f92d3e7cb75b3dde28"
+ }
+}

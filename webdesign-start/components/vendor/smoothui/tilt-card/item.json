@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "motion"
+ ],
+ "description": "A TiltCard component for SmoothUI.",
+ "devDependencies": [],
+ "name": "tilt-card",
+ "registryDependencies": [],
+ "title": "Tilt Card",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/tilt-card/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/tilt-card.json",
+  "sha256": "35a16b061b62df02e3aec8e6922923c4868210528688c047829096de55ae03d8"
+ }
+}

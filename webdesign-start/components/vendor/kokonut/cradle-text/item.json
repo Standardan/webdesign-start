@@ -1,0 +1,17 @@
+{
+ "name": "cradle-text",
+ "type": "registry:component",
+ "dependencies": [],
+ "files": [
+  {
+   "type": "registry:component",
+   "path": "/components/kokonutui/cradle-text.tsx",
+   "target": "components/kokonutui/cradle-text.tsx",
+   "local": "cradle-text.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://kokonutui.com/r/cradle-text.json",
+  "sha256": "e5834277c278830d2ceb69ec67b4c368cb639a672e754dd47e3d1fe33b23533f"
+ }
+}

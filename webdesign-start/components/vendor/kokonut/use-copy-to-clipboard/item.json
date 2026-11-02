@@ -1,0 +1,17 @@
+{
+ "name": "use-copy-to-clipboard",
+ "type": "registry:hook",
+ "description": "React hook that copies text to the clipboard and exposes a copied state with a reset timeout.",
+ "files": [
+  {
+   "type": "registry:hook",
+   "path": "/hooks/use-copy-to-clipboard.ts",
+   "target": "hooks/use-copy-to-clipboard.ts",
+   "local": "use-copy-to-clipboard.ts"
+  }
+ ],
+ "_vendor": {
+  "url": "https://kokonutui.com/r/use-copy-to-clipboard.json",
+  "sha256": "159a49e047b0efc8c97147c9ca23059c3efa051dfffe7b0d42efc1f74e4dcb8a"
+ }
+}

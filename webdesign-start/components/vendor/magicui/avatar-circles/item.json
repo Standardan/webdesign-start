@@ -1,0 +1,18 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "avatar-circles",
+ "title": "Avatar Circles",
+ "description": "Overlapping circles of avatars.",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/magicui/avatar-circles.tsx",
+   "type": "registry:ui",
+   "local": "avatar-circles.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://magicui.design/r/avatar-circles.json",
+  "sha256": "baf593875e742ab0877960868741f325aac07ae51f09a5ad2e70e06a934da139"
+ }
+}

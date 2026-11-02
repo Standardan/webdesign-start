@@ -1,0 +1,23 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-avatar-3",
+ "description": "Avatars with different sizes",
+ "registryDependencies": [
+  "@coss/avatar"
+ ],
+ "categories": [
+  "avatar"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-avatar-3.tsx",
+   "type": "registry:block",
+   "local": "p-avatar-3.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-avatar-3.json",
+  "sha256": "03a8156b4c2a3ae3fdbe879985789da5c279aa72e9c7c7e081b6b7a8d3bb49dd"
+ }
+}

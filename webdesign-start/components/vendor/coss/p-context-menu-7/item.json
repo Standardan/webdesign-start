@@ -1,0 +1,27 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-context-menu-7",
+ "description": "Context menu with radio group",
+ "registryDependencies": [
+  "@coss/context-menu"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-sm"
+ },
+ "categories": [
+  "context menu",
+  "menu"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-context-menu-7.tsx",
+   "type": "registry:block",
+   "local": "p-context-menu-7.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-context-menu-7.json",
+  "sha256": "3178420efbfe7728c6f5c7b5761a76ebb6f37ea9ea02d8ad7e2d41492720a34d"
+ }
+}

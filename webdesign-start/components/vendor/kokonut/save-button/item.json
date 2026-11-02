@@ -1,0 +1,20 @@
+{
+ "name": "save-button",
+ "type": "registry:component",
+ "dependencies": [
+  "lucide-react",
+  "motion"
+ ],
+ "files": [
+  {
+   "type": "registry:component",
+   "path": "/components/kokonutui/save-button.tsx",
+   "target": "components/kokonutui/save-button.tsx",
+   "local": "save-button.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://kokonutui.com/r/save-button.json",
+  "sha256": "37da67ecd2c87857619eed1b57e0592b0c5a4465e1f7e422670b14a10947589c"
+ }
+}

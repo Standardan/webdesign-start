@@ -1,0 +1,18 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "interactive-grid-pattern",
+ "title": "Interactive Grid Pattern",
+ "description": "A interactive background grid pattern made with SVGs, fully customizable using Tailwind CSS.",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/magicui/interactive-grid-pattern.tsx",
+   "type": "registry:ui",
+   "local": "interactive-grid-pattern.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://magicui.design/r/interactive-grid-pattern.json",
+  "sha256": "1ddca63ffbafd6bbd828766f68f57625029ecc848baba87a201f0fa4341eca8b"
+ }
+}

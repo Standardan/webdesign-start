@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-frame-3",
+ "description": "Frame with multiple separated panels",
+ "registryDependencies": [
+  "@coss/frame"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full"
+ },
+ "categories": [
+  "frame"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-frame-3.tsx",
+   "type": "registry:block",
+   "local": "p-frame-3.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-frame-3.json",
+  "sha256": "38d22429c3363d52c9484cb75031a60ef877bea44b9413159c740c94fb46fb6d"
+ }
+}

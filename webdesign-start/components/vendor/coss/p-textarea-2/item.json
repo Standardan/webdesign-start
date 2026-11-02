@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-textarea-2",
+ "description": "Small textarea",
+ "registryDependencies": [
+  "@coss/textarea"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-64"
+ },
+ "categories": [
+  "textarea"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-textarea-2.tsx",
+   "type": "registry:block",
+   "local": "p-textarea-2.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-textarea-2.json",
+  "sha256": "52d588c0b5ac66fbf74f8cc470a926955fe0a9e7cf5eb7995916bd7f4325472a"
+ }
+}

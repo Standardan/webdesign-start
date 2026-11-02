@@ -1,0 +1,30 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-alert-6",
+ "description": "Warning alert",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "@coss/alert"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full"
+ },
+ "categories": [
+  "alert",
+  "warning"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-alert-6.tsx",
+   "type": "registry:block",
+   "local": "p-alert-6.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-alert-6.json",
+  "sha256": "f2bd97bc8c8b9e975d42df582bf9efcce85a64df2ecad9c6e5838559e3d17cae"
+ }
+}

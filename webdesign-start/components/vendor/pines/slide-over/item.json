@@ -1,0 +1,25 @@
+{
+ "name": "slide-over",
+ "type": "html",
+ "files": [
+  {
+   "path": "elements/slide-over-examples/example-01.html",
+   "local": "slide-over-examples__example-01.html",
+   "sha256": "0d9bb8a42dfd574170ba2abbafeffc1cdc27efab158a042163b4cca53dc06d55"
+  },
+  {
+   "path": "elements/slide-over.html",
+   "local": "slide-over.html",
+   "sha256": "b9286a9f47f08d9ce430389d72fd27ba8680df66e2735005087dd5c63ff37b25"
+  },
+  {
+   "path": "elements/slide-over.json",
+   "local": "slide-over.json",
+   "sha256": "d47a84f2ece78424379edd80d157ef2df2b0045d42be3ce5b9efa2f63ef1d592"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/thedevdojo/pines/tree/58ef28be4c4e5793b809625887dc2d0b30d7310e/elements/slide-over-examples",
+  "sha256": "692ff9a10abd03c7d6eca9f6a56faabeaa49b11a51607802dd0b8b877d3cf041"
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-input-14",
+ "description": "Input with optional label",
+ "registryDependencies": [
+  "@coss/input",
+  "@coss/label"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-64"
+ },
+ "categories": [
+  "input",
+  "label"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-input-14.tsx",
+   "type": "registry:block",
+   "local": "p-input-14.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-input-14.json",
+  "sha256": "866ee86710d1b7da93110a19aafce0628d3a4a0143325a6f43d15f6730e30b5f"
+ }
+}

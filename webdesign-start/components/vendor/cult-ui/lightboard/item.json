@@ -1,0 +1,17 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "lightboard",
+ "type": "registry:ui",
+ "description": "Interactive lightboard component with customizable grid and lighting effects",
+ "files": [
+  {
+   "path": "registry/default/ui/lightboard.tsx",
+   "type": "registry:ui",
+   "local": "lightboard.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/lightboard.json",
+  "sha256": "e44c678bd12bae2b9440b876c46337b364728192298078e7162a7ce145609377"
+ }
+}

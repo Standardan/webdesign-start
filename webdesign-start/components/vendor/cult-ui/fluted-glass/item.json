@@ -1,0 +1,20 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "fluted-glass",
+ "type": "registry:ui",
+ "description": "Paper Design fluted-glass image shader with sensible defaults — ribbed, streaked distortions over a source image",
+ "dependencies": [
+  "@paper-design/shaders-react"
+ ],
+ "files": [
+  {
+   "path": "registry/default/ui/fluted-glass.tsx",
+   "type": "registry:ui",
+   "local": "fluted-glass.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/fluted-glass.json",
+  "sha256": "50b4388190b1439c97937b7a940a509e33eba0d0d0bf706d6613c03080bcc226"
+ }
+}

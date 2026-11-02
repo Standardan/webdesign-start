@@ -1,0 +1,45 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "color-picker",
+ "type": "registry:ui",
+ "title": "Color Picker",
+ "description": "Saturation field, hue and opacity rails, hex field and presets, inline or behind a swatch popover, on React Aria's color components.",
+ "dependencies": [
+  "react-aria-components@^1.17.0"
+ ],
+ "registryDependencies": [
+  "cx",
+  "popover",
+  "template-copy"
+ ],
+ "meta": {
+  "docsUrl": "https://www.boardui.com/components/color-picker",
+  "example": "import { useState } from \"react\";\nimport { parseColor } from \"react-aria-components\";\nimport { ColorPicker } from \"@/components/base/color-picker/color-picker\";\n\nexport function Example() {\n  const [color, setColor] = useState(parseColor(\"#6366f1\"));\n  return (\n    <ColorPicker\n      value={color}\n      onChange={setColor}\n      swatches={[\"#ef4444\", \"#f97316\", \"#eab308\", \"#22c55e\", \"#06b6d4\", \"#6366f1\", \"#d946ef\"]}\n    />\n  );\n}",
+  "snippets": [
+   {
+    "label": "well",
+    "code": "import { ColorWell } from \"@/components/base/color-picker/color-picker\";\n\n<ColorWell\n  aria-label=\"Bug color\"\n  value={color}\n  onChange={setColor}\n  swatches={presets}\n  wellClassName=\"size-6\"\n/>"
+   },
+   {
+    "label": "alpha",
+    "code": "const [color, setColor] = useState(parseColor(\"rgba(99, 102, 241, 0.6)\"));\n\n<ColorPicker value={color} onChange={setColor} showAlpha />"
+   },
+   {
+    "label": "rtl",
+    "code": "import { DirectionProvider } from \"@/components/foundations/direction/direction\";\n\n<DirectionProvider locale=\"ar\">\n  <ColorPicker defaultValue=\"#22c55e\" />\n  <ColorWell aria-label=\"لون العلامة\" defaultValue=\"#f97316\" />\n</DirectionProvider>"
+   }
+  ]
+ },
+ "files": [
+  {
+   "path": "components/base/color-picker/color-picker.tsx",
+   "type": "registry:component",
+   "target": "components/base/color-picker/color-picker.tsx",
+   "local": "color-picker.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.boardui.com/r/color-picker.json",
+  "sha256": "a444b3f7c28b2fb876234bc3efe8017447fdfb3fc3e715dda173583e39474eda"
+ }
+}

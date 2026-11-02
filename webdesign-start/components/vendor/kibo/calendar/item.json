@@ -1,0 +1,32 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "calendar",
+ "type": "registry:ui",
+ "title": "calendar",
+ "description": "The calendar view displays features on a grid calendar. Specifically it shows the end date of each feature, and groups features by day.",
+ "author": "Hayden Bleasel <hello@haydenbleasel.com>",
+ "dependencies": [
+  "date-fns",
+  "jotai",
+  "lucide-react"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [
+  "button",
+  "command",
+  "popover"
+ ],
+ "css": {},
+ "files": [
+  {
+   "type": "registry:ui",
+   "path": "index.tsx",
+   "target": "components/kibo-ui/calendar/index.tsx",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.kibo-ui.com/r/calendar.json",
+  "sha256": "69474d43a9435cf1280d2299dc4dfef166f8ef2b2b2037ee560586afdde84e1e"
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-autocomplete-3",
+ "description": "Small autocomplete",
+ "registryDependencies": [
+  "@coss/autocomplete"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-64"
+ },
+ "categories": [
+  "autocomplete",
+  "input"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-autocomplete-3.tsx",
+   "type": "registry:block",
+   "local": "p-autocomplete-3.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-autocomplete-3.json",
+  "sha256": "ae28f81c6047106788b39e782a8681c046997ca3790780cbfefb97b3b824277c"
+ }
+}

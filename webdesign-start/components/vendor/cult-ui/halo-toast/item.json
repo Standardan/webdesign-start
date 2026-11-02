@@ -1,0 +1,25 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "halo-toast",
+ "type": "registry:ui",
+ "description": "Sonner-backed polished toasts with rim variants; mount PolishedToaster once in the root layout",
+ "dependencies": [
+  "lucide-react",
+  "motion",
+  "sonner"
+ ],
+ "registryDependencies": [
+  "button"
+ ],
+ "files": [
+  {
+   "path": "registry/default/ui/halo-toast.tsx",
+   "type": "registry:ui",
+   "local": "halo-toast.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/halo-toast.json",
+  "sha256": "cfabd8db7b32ed0c2f5975cc897db8404099d3f225735e3dad4ea22fce4c8a94"
+ }
+}

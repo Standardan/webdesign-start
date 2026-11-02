@@ -1,0 +1,29 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "choicebox",
+ "type": "registry:ui",
+ "title": "choicebox",
+ "description": "Choiceboxes are a great way to show radio or checkbox options with a card style.",
+ "author": "Hayden Bleasel <hello@haydenbleasel.com>",
+ "dependencies": [
+  "lucide-react",
+  "radix-ui"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [
+  "field"
+ ],
+ "css": {},
+ "files": [
+  {
+   "type": "registry:ui",
+   "path": "index.tsx",
+   "target": "components/kibo-ui/choicebox/index.tsx",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.kibo-ui.com/r/choicebox.json",
+  "sha256": "a9b52c90774b2351b836c4a53214c12296349574bf14589c1087814bd2ead579"
+ }
+}

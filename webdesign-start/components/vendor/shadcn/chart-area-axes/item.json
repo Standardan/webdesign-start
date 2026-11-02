@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "chart-area-axes",
+ "registryDependencies": [
+  "card",
+  "chart"
+ ],
+ "categories": [
+  "charts",
+  "charts-area"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/new-york-v4/charts/chart-area-axes.tsx",
+   "type": "registry:block",
+   "local": "chart-area-axes.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://ui.shadcn.com/r/styles/new-york-v4/chart-area-axes.json",
+  "sha256": "8faa1b6a69be66f6fb5930471f6ac7bf0a092d67e59501604c6b67eb7e8d4e5b"
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "chart-bar-mixed",
+ "registryDependencies": [
+  "card",
+  "chart"
+ ],
+ "categories": [
+  "charts",
+  "charts-bar"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/new-york-v4/charts/chart-bar-mixed.tsx",
+   "type": "registry:block",
+   "local": "chart-bar-mixed.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://ui.shadcn.com/r/styles/new-york-v4/chart-bar-mixed.json",
+  "sha256": "5df3b7b9279f83b23c3ec5eb29c514bd89c39b6167bc2003df0d54a416b6b82a"
+ }
+}

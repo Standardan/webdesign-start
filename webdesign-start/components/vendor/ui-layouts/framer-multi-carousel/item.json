@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "framer-multi-carousel",
+ "dependencies": [
+  "motion"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/carousel/framer/framer-multi-carousel.tsx",
+   "type": "registry:component",
+   "local": "framer-multi-carousel.tsx"
+  },
+  {
+   "path": "./components/ui/carousel.tsx",
+   "type": "registry:component",
+   "local": "carousel.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/framer-multi-carousel.json",
+  "sha256": "28121168fdbc748cf0bb2eb1db3a2835ad2da3d44b5c7eb2b1c48e48c705aba8"
+ }
+}

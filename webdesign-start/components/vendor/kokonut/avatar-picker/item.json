@@ -1,0 +1,20 @@
+{
+ "name": "avatar-picker",
+ "type": "registry:component",
+ "dependencies": [
+  "lucide-react",
+  "motion"
+ ],
+ "files": [
+  {
+   "type": "registry:component",
+   "path": "/components/kokonutui/avatar-picker.tsx",
+   "target": "components/kokonutui/avatar-picker.tsx",
+   "local": "avatar-picker.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://kokonutui.com/r/avatar-picker.json",
+  "sha256": "2be1d768cc8b4eb8420e5fccd52e271e7a7f01d5cea67734ba636d19e62442ff"
+ }
+}

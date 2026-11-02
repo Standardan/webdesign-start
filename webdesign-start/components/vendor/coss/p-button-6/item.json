@@ -1,0 +1,23 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-button-6",
+ "description": "Ghost button",
+ "registryDependencies": [
+  "@coss/button"
+ ],
+ "categories": [
+  "button"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-button-6.tsx",
+   "type": "registry:block",
+   "local": "p-button-6.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-button-6.json",
+  "sha256": "57805c24acef05889b597d27e16de6891e8e0b1ae1e890975bab8433e6a9fcb3"
+ }
+}

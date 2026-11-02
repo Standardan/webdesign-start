@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "core-stripe",
+ "type": "registry:ui",
+ "title": "Stripe logo",
+ "description": "Tailark core stripe svg logo",
+ "files": [
+  {
+   "path": "core/ui/svgs/stripe.tsx",
+   "type": "registry:ui",
+   "target": "@ui/svgs/stripe.tsx",
+   "local": "stripe.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://tailark.com/r/core-stripe.json",
+  "sha256": "4662be9b910ea23a89e4a76543e1b57066c4603e4b25bf6ebd07c22b9e73aa55"
+ }
+}

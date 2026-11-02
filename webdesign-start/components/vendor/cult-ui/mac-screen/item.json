@@ -1,0 +1,17 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "mac-screen",
+ "type": "registry:ui",
+ "description": "Classic Mac frame with an image or GIF composited into the CRT",
+ "files": [
+  {
+   "path": "registry/default/ui/mac-screen.tsx",
+   "type": "registry:ui",
+   "local": "mac-screen.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/mac-screen.json",
+  "sha256": "d0f6c5ae5684df5282e46f27739e08cda260601ec8decb5b594f4e5caa7c8771"
+ }
+}

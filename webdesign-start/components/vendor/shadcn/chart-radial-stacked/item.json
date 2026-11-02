@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "chart-radial-stacked",
+ "registryDependencies": [
+  "card",
+  "chart"
+ ],
+ "categories": [
+  "charts",
+  "charts-radial"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/new-york-v4/charts/chart-radial-stacked.tsx",
+   "type": "registry:block",
+   "local": "chart-radial-stacked.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://ui.shadcn.com/r/styles/new-york-v4/chart-radial-stacked.json",
+  "sha256": "4a6bc8daf46c15030bc24d674656d71a434d79ca6c6f075413163a8ca23f21fc"
+ }
+}

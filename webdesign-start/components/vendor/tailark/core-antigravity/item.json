@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "core-antigravity",
+ "type": "registry:ui",
+ "title": "Antigravity logo",
+ "description": "Tailark core antigravity svg logo",
+ "files": [
+  {
+   "path": "core/ui/svgs/antigravity.tsx",
+   "type": "registry:ui",
+   "target": "@ui/svgs/antigravity.tsx",
+   "local": "antigravity.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://tailark.com/r/core-antigravity.json",
+  "sha256": "6b94c2ada0c5067184ea967d1c651fd332d4a154826bde2a42557cc19c1332fa"
+ }
+}

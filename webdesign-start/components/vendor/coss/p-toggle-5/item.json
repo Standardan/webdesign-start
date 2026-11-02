@@ -1,0 +1,23 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-toggle-5",
+ "description": "Large toggle",
+ "registryDependencies": [
+  "@coss/toggle"
+ ],
+ "categories": [
+  "toggle"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-toggle-5.tsx",
+   "type": "registry:block",
+   "local": "p-toggle-5.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-toggle-5.json",
+  "sha256": "cfe21ebcfff6834d61eb46292894204e8eedf74a8515c9ff093c592419edbc14"
+ }
+}

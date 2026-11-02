@@ -1,0 +1,25 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "halo-select",
+ "type": "registry:ui",
+ "description": "Composable animated select with gradient rim, frosted fill, and staggered label",
+ "dependencies": [
+  "@base-ui/react",
+  "lucide-react",
+  "motion"
+ ],
+ "registryDependencies": [
+  "https://cult-ui.com/r/base-select.json"
+ ],
+ "files": [
+  {
+   "path": "registry/default/ui/halo-select.tsx",
+   "type": "registry:ui",
+   "local": "halo-select.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/halo-select.json",
+  "sha256": "cdc8b599dbbe05538f0a2b32fecc1f023998e3ed7b9f37e84c975848e46be5fb"
+ }
+}

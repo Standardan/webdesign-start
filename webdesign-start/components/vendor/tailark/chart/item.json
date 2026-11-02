@@ -1,0 +1,25 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "chart",
+ "type": "registry:ui",
+ "title": "Chart",
+ "description": "Tailark Base UI Chart component",
+ "dependencies": [
+  "recharts"
+ ],
+ "registryDependencies": [
+  "@tailark/core-utils"
+ ],
+ "files": [
+  {
+   "path": "ui/chart.tsx",
+   "type": "registry:ui",
+   "target": "@ui/chart.tsx",
+   "local": "chart.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://tailark.com/r/chart.json",
+  "sha256": "33fb3b4cc3daed9b328c9d9aaa9e2cadc6889d993109e23b37b5652e2406c985"
+ }
+}

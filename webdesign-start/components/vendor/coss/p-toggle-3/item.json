@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-toggle-3",
+ "description": "Toggle with icon",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "@coss/toggle"
+ ],
+ "categories": [
+  "toggle"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-toggle-3.tsx",
+   "type": "registry:block",
+   "local": "p-toggle-3.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-toggle-3.json",
+  "sha256": "08b7aaf1fae455e5d27679e156455dd1a8580806e3e471402e0ea1983348e4fc"
+ }
+}

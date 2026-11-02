@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "scroll-based-velocity",
+ "title": "Scroll Based Velocity",
+ "description": "Scrolling text whose speed changes based on scroll speed",
+ "dependencies": [
+  "motion"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/magicui/scroll-based-velocity.tsx",
+   "type": "registry:ui",
+   "local": "scroll-based-velocity.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://magicui.design/r/scroll-based-velocity.json",
+  "sha256": "8df8190b57933c088ddbe5cf3daeda17e34341304c0acb4ce7e53f3cbce221d5"
+ }
+}

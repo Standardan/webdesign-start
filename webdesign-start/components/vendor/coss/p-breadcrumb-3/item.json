@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-breadcrumb-3",
+ "description": "Breadcrumb with home icon for home link only",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "@coss/breadcrumb"
+ ],
+ "categories": [
+  "breadcrumb"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-breadcrumb-3.tsx",
+   "type": "registry:block",
+   "local": "p-breadcrumb-3.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-breadcrumb-3.json",
+  "sha256": "33b494acb252039f24ce2204738a1b3674b0f3f87539d769482e12819b4ff31c"
+ }
+}

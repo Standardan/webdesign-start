@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "shiny-button",
+ "title": "Shiny Button",
+ "description": "A shiny button component with dynamic styles in the dark mode or light mode.",
+ "dependencies": [
+  "motion"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/magicui/shiny-button.tsx",
+   "type": "registry:ui",
+   "local": "shiny-button.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://magicui.design/r/shiny-button.json",
+  "sha256": "7297a972a06bd434e9c98654d6db074c3a0bdc76adef9c892c412f570ba4e4b2"
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "name": "neobrutalism-badges-2",
+ "type": "html",
+ "files": [
+  {
+   "path": "public/examples/neobrutalism/badges/2-dark.html",
+   "local": "2-dark.html",
+   "sha256": "c07ec9224c69aae629c9f2d9a37a1a00f6b43ce3b36e3413f594bf1ff2380d76"
+  },
+  {
+   "path": "public/examples/neobrutalism/badges/2.html",
+   "local": "2.html",
+   "sha256": "c60a0a72c21c4c9f2e38c27565c7bed51074f627a5e9fdee1f10b28b86880bea"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/markmead/hyperui/tree/637323c8d3046645ac5f28edc2074d18f22a2b94/public/examples/neobrutalism/badges",
+  "sha256": "0b1f1f8c455f1bc282614290b1bbae7f6edc44d946bd624bdb11da9a21768177"
+ }
+}

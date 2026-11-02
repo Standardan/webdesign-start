@@ -1,0 +1,15 @@
+{
+ "name": "marquee-additional",
+ "type": "html",
+ "files": [
+  {
+   "path": "elements/marquee-additional.html",
+   "local": "marquee-additional.html",
+   "sha256": "7ac1b97b2e6832fbd34d90ffc1fb87363196e2f3d79e0627a16bfb2d03783dae"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/thedevdojo/pines/tree/58ef28be4c4e5793b809625887dc2d0b30d7310e/elements",
+  "sha256": "7633b5d3057eda12e62eaa31da8f1f3fc893787660a7c6f2b0bb713677dcda76"
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "vote-tally",
+ "type": "registry:ui",
+ "description": "List of items with up-vote support, optional sorting by vote count, and controlled or uncontrolled state",
+ "dependencies": [
+  "@radix-ui/react-use-controllable-state"
+ ],
+ "files": [
+  {
+   "path": "registry/default/ui/vote-tally.tsx",
+   "type": "registry:ui",
+   "local": "vote-tally.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/vote-tally.json",
+  "sha256": "11e75227e253396a7a384c5d9b8f8805199d11bb7049ee1f171683394c229722"
+ }
+}

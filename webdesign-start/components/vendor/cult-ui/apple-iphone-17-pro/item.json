@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "apple-iphone-17-pro",
+ "type": "registry:ui",
+ "description": "iPhone-style device frame with Dynamic Island, status bar, and configurable frame colors",
+ "dependencies": [
+  "lucide-react",
+  "motion"
+ ],
+ "files": [
+  {
+   "path": "registry/default/ui/apple-iphone-17-pro.tsx",
+   "type": "registry:ui",
+   "local": "apple-iphone-17-pro.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/apple-iphone-17-pro.json",
+  "sha256": "708a0c18c45d6d129d0dab205604c08ab9bb7c5c03a9608ef2d2f11fd2e7d455"
+ }
+}

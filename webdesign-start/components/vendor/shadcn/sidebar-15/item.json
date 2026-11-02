@@ -1,0 +1,82 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "sidebar-15",
+ "description": "A left and right sidebar.",
+ "registryDependencies": [
+  "sidebar",
+  "breadcrumb",
+  "separator",
+  "popover",
+  "collapsible",
+  "dropdown-menu",
+  "calendar",
+  "avatar"
+ ],
+ "categories": [
+  "sidebar",
+  "dashboard"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/new-york-v4/blocks/sidebar-15/page.tsx",
+   "type": "registry:page",
+   "target": "app/dashboard/page.tsx",
+   "local": "page.tsx"
+  },
+  {
+   "path": "registry/new-york-v4/blocks/sidebar-15/components/calendars.tsx",
+   "type": "registry:component",
+   "local": "calendars.tsx"
+  },
+  {
+   "path": "registry/new-york-v4/blocks/sidebar-15/components/date-picker.tsx",
+   "type": "registry:component",
+   "local": "date-picker.tsx"
+  },
+  {
+   "path": "registry/new-york-v4/blocks/sidebar-15/components/nav-favorites.tsx",
+   "type": "registry:component",
+   "local": "nav-favorites.tsx"
+  },
+  {
+   "path": "registry/new-york-v4/blocks/sidebar-15/components/nav-main.tsx",
+   "type": "registry:component",
+   "local": "nav-main.tsx"
+  },
+  {
+   "path": "registry/new-york-v4/blocks/sidebar-15/components/nav-secondary.tsx",
+   "type": "registry:component",
+   "local": "nav-secondary.tsx"
+  },
+  {
+   "path": "registry/new-york-v4/blocks/sidebar-15/components/nav-user.tsx",
+   "type": "registry:component",
+   "local": "nav-user.tsx"
+  },
+  {
+   "path": "registry/new-york-v4/blocks/sidebar-15/components/nav-workspaces.tsx",
+   "type": "registry:component",
+   "local": "nav-workspaces.tsx"
+  },
+  {
+   "path": "registry/new-york-v4/blocks/sidebar-15/components/sidebar-left.tsx",
+   "type": "registry:component",
+   "local": "sidebar-left.tsx"
+  },
+  {
+   "path": "registry/new-york-v4/blocks/sidebar-15/components/sidebar-right.tsx",
+   "type": "registry:component",
+   "local": "sidebar-right.tsx"
+  },
+  {
+   "path": "registry/new-york-v4/blocks/sidebar-15/components/team-switcher.tsx",
+   "type": "registry:component",
+   "local": "team-switcher.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://ui.shadcn.com/r/styles/new-york-v4/sidebar-15.json",
+  "sha256": "68717201f1417f7b46ef3f173f38ba4ab6a4953d17e32f333352a57ce663b0a6"
+ }
+}

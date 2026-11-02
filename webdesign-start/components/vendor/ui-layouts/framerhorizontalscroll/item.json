@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "framerhorizontalscroll",
+ "dependencies": [],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/scroll-animation/framer-horizontal-scroll.tsx",
+   "type": "registry:component",
+   "local": "framer-horizontal-scroll.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/framerhorizontalscroll.json",
+  "sha256": "12f93c2c783f8c3e529d469ee6cf27660fea86dce8621138dd280db4753ba2ca"
+ }
+}

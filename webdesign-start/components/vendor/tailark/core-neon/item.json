@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "core-neon",
+ "type": "registry:ui",
+ "title": "Neon logo",
+ "description": "Tailark core neon svg logo",
+ "files": [
+  {
+   "path": "core/ui/svgs/neon.tsx",
+   "type": "registry:ui",
+   "target": "@ui/svgs/neon.tsx",
+   "local": "neon.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://tailark.com/r/core-neon.json",
+  "sha256": "e7a7ea71179153b667cd0d0deeeed251f55d8dc558669288a37779703f343670"
+ }
+}

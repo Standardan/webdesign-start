@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "apple-pro-display-xdr",
+ "type": "registry:ui",
+ "description": "Studio Display–style aluminum frame, screen modes, and interactive macOS dock",
+ "dependencies": [
+  "@tabler/icons-react",
+  "motion"
+ ],
+ "registryDependencies": [
+  "https://cult-ui.com/r/base-tooltip.json"
+ ],
+ "files": [
+  {
+   "path": "registry/default/ui/apple-pro-display-xdr.tsx",
+   "type": "registry:ui",
+   "local": "apple-pro-display-xdr.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/apple-pro-display-xdr.json",
+  "sha256": "caac40871b2f131e247ad5c9990ec5a805e7b53cd9cc7a89eb0c49c053f7bce1"
+ }
+}

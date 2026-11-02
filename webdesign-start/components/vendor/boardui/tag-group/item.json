@@ -1,0 +1,46 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "tag-group",
+ "type": "registry:ui",
+ "title": "Tag Group",
+ "description": "Selectable or removable tags in Chip's colours, with keyboard navigation and an empty state, on React Aria's TagGroup.",
+ "dependencies": [
+  "@remixicon/react@^4.9.0",
+  "react-aria-components@^1.17.0"
+ ],
+ "registryDependencies": [
+  "chip",
+  "cx",
+  "input"
+ ],
+ "meta": {
+  "docsUrl": "https://www.boardui.com/components/tag-group",
+  "example": "import { useState } from \"react\";\nimport type { Selection } from \"react-aria-components\";\nimport { Tag, TagGroup } from \"@/components/base/tag-group/tag-group\";\n\nexport function Example() {\n  const [selected, setSelected] = useState<Selection>(new Set([\"design\", \"engineering\"]));\n  return (\n    <TagGroup label=\"Topics\" selectionMode=\"multiple\" selectedKeys={selected} onSelectionChange={setSelected}>\n      <Tag id=\"design\">Design</Tag>\n      <Tag id=\"engineering\">Engineering</Tag>\n      <Tag id=\"marketing\">Marketing</Tag>\n      <Tag id=\"sales\">Sales</Tag>\n      <Tag id=\"support\">Support</Tag>\n      <Tag id=\"finance\">Finance</Tag>\n    </TagGroup>\n  );\n}",
+  "snippets": [
+   {
+    "label": "removable",
+    "code": "const [skills, setSkills] = useState([\n  { id: \"react\", name: \"React\" },\n  { id: \"typescript\", name: \"TypeScript\" },\n]);\n\n<TagGroup\n  label=\"Skills\"\n  items={skills}\n  onRemove={(keys) => setSkills(skills.filter((skill) => !keys.has(skill.id)))}\n  emptyState=\"No skills yet.\"\n>\n  {(skill) => <Tag>{skill.name}</Tag>}\n</TagGroup>"
+   },
+   {
+    "label": "colors",
+    "code": "<TagGroup label=\"Labels\">\n  <Tag id=\"bug\" color=\"rose\" icon={RiBugLine}>Bug</Tag>\n  <Tag id=\"feature\" color=\"lime\" icon={RiSparklingLine}>Feature</Tag>\n  <Tag id=\"docs\" color=\"cyan\" icon={RiBookOpenLine}>Docs</Tag>\n</TagGroup>\n\n<TagGroup label=\"Small\" size=\"small\" selectionMode=\"single\" defaultSelectedKeys={[\"week\"]} disallowEmptySelection>\n  <Tag id=\"day\">Today</Tag>\n  <Tag id=\"week\">This week</Tag>\n  <Tag id=\"month\">This month</Tag>\n</TagGroup>"
+   },
+   {
+    "label": "rtl",
+    "code": "import { DirectionProvider } from \"@/components/foundations/direction/direction\";\n\n<DirectionProvider locale=\"ar\">\n  <TagGroup label=\"المهارات\" items={skills} onRemove={remove}>\n    {(skill) => <Tag>{skill.name}</Tag>}\n  </TagGroup>\n</DirectionProvider>"
+   }
+  ]
+ },
+ "files": [
+  {
+   "path": "components/base/tag-group/tag-group.tsx",
+   "type": "registry:component",
+   "target": "components/base/tag-group/tag-group.tsx",
+   "local": "tag-group.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.boardui.com/r/tag-group.json",
+  "sha256": "d647aec32ca0fb3ea43316795fd0fb7cd88635b8e248c14bde3f269988af1e99"
+ }
+}

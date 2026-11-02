@@ -1,0 +1,28 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-popover-2",
+ "description": "Popover with close button",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "@coss/button",
+  "@coss/popover"
+ ],
+ "categories": [
+  "button",
+  "popover"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-popover-2.tsx",
+   "type": "registry:block",
+   "local": "p-popover-2.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-popover-2.json",
+  "sha256": "5c702497dd7233963e56aefa19e0342607d5ed51629183adcfbd74f11853e173"
+ }
+}

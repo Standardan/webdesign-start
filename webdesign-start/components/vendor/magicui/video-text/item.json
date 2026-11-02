@@ -1,0 +1,18 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "video-text",
+ "title": "Video Text",
+ "description": "A component that displays text with a video playing in the background.",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/magicui/video-text.tsx",
+   "type": "registry:ui",
+   "local": "video-text.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://magicui.design/r/video-text.json",
+  "sha256": "452c648684035c04a84c9846b992c21d1517b9e600eba7eedadee5549308f473"
+ }
+}

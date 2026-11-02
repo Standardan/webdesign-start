@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "animated-beam-unidirectional",
+ "dependencies": [],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/animated-beam/unidirectional.tsx",
+   "type": "registry:component",
+   "local": "unidirectional.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/animated-beam-unidirectional.json",
+  "sha256": "5d722899cb9472b37ef3cc4ebabe78f3c870256c13a21878e4ae811d627b9930"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "textarea",
+ "dependencies": [
+  "@base-ui/react"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/default/ui/textarea.tsx",
+   "type": "registry:ui",
+   "local": "textarea.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/textarea.json",
+  "sha256": "1b0ee601f72466c162209c94403ed2d2866e68431c99f18f5f72ce949278a017"
+ }
+}

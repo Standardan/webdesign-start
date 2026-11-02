@@ -1,0 +1,29 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-composer-3",
+ "description": "Composer pinned below scrollable drawer content",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "@coss/button",
+  "@coss/composer",
+  "@coss/drawer"
+ ],
+ "categories": [
+  "composer",
+  "drawer"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-composer-3.tsx",
+   "type": "registry:block",
+   "local": "p-composer-3.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-composer-3.json",
+  "sha256": "6e2efa18f83e766d461276eba3744955a7025d334bc46a6f0c6f065516dc2ab2"
+ }
+}

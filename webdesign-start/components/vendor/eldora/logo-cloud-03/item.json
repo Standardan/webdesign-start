@@ -1,0 +1,30 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "logo-cloud-03",
+ "description": "A logo cloud with marquee effect.",
+ "dependencies": [],
+ "registryDependencies": [
+  "marquee"
+ ],
+ "categories": [
+  "logo-cloud"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/blocks/logo-cloud-03/page.tsx",
+   "type": "registry:page",
+   "target": "app/logo-cloud/page.tsx",
+   "local": "page.tsx"
+  },
+  {
+   "path": "registry/blocks/logo-cloud-03/components/marquee.tsx",
+   "type": "registry:component",
+   "local": "marquee.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.eldoraui.site/r/logo-cloud-03.json",
+  "sha256": "e1138a21b8feaf12881af2142c6e668cf7172d945ef80f52243ed3a9baa6ce6e"
+ }
+}

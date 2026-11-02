@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "raws-color-picker",
+ "dependencies": [],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./components/ui/color-picker.tsx",
+   "type": "registry:component",
+   "local": "color-picker.tsx"
+  },
+  {
+   "path": "./registry/components/color-picker/raws-color-picker.tsx",
+   "type": "registry:component",
+   "local": "raws-color-picker.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/raws-color-picker.json",
+  "sha256": "4e0587cc013a0ca07a159a684663444bf632ed1d5015278d1b05900837d7abb7"
+ }
+}

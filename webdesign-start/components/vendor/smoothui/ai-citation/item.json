@@ -1,0 +1,27 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "lucide-react",
+  "motion"
+ ],
+ "description": "Inline citation pill that opens an origin-aware source card, anchored to the pill it came from.",
+ "devDependencies": [],
+ "name": "ai-citation",
+ "registryDependencies": [],
+ "title": "Ai Citation",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/ai-citation/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/ai-citation.json",
+  "sha256": "928abe014bb5bba63b0fa888a41c0105f51e160cb06459c6f618ea8a7720ff37"
+ }
+}

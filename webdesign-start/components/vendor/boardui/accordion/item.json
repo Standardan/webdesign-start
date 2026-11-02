@@ -1,0 +1,48 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "accordion",
+ "type": "registry:ui",
+ "title": "Accordion",
+ "description": "Sections that expand in place in divided, contained and separated styles, with a smooth height and blur transition, built on React Aria.",
+ "dependencies": [
+  "@remixicon/react@^4.9.0",
+  "react-aria-components@^1.17.0"
+ ],
+ "registryDependencies": [
+  "cx"
+ ],
+ "meta": {
+  "docsUrl": "https://www.boardui.com/components/accordion",
+  "example": "import { Accordion, AccordionItem } from \"@/components/base/accordion/accordion\";\n\nexport function Example() {\n  return (\n    <Accordion defaultExpandedKeys={[\"billing\"]} className=\"w-full max-w-[560px]\">\n      <AccordionItem id=\"billing\" title=\"How does billing work?\">\n        <p>Plans are billed at the start of each month for every active seat. Seats you add mid-month are prorated, and you can download every invoice from Settings.</p>\n      </AccordionItem>\n      <AccordionItem id=\"plans\" title=\"Can I change plans later?\">\n        <p>Yes. Upgrades apply right away, and downgrades take effect at the end of the current billing period, so you never lose access you have paid for.</p>\n      </AccordionItem>\n      <AccordionItem id=\"data\" title=\"What happens to my data if I cancel?\">\n        <p>Your workspace stays readable for 30 days, so you can export everything. After that it is deleted for good.</p>\n      </AccordionItem>\n    </Accordion>\n  );\n}",
+  "snippets": [
+   {
+    "label": "contained",
+    "code": "<Accordion variant=\"contained\" indicator=\"plus\" defaultExpandedKeys={[\"plans\"]}>\n  <AccordionItem id=\"billing\" title=\"How does billing work?\">…</AccordionItem>\n  <AccordionItem id=\"plans\" title=\"Can I change plans later?\">…</AccordionItem>\n  <AccordionItem id=\"data\" title=\"What happens to my data if I cancel?\">…</AccordionItem>\n</Accordion>"
+   },
+   {
+    "label": "separated",
+    "code": "import { RiBankCardLine, RiNotification3Line, RiShieldKeyholeLine } from \"@remixicon/react\";\n\n<Accordion variant=\"separated\" allowsMultipleExpanded defaultExpandedKeys={[\"notifications\"]}>\n  <AccordionItem id=\"notifications\" icon={RiNotification3Line} title=\"Notifications\" description=\"Email, push, and Slack\">\n    <Switch defaultSelected>Email me about mentions</Switch>\n    …\n  </AccordionItem>\n  <AccordionItem id=\"security\" icon={RiShieldKeyholeLine} title=\"Security\" description=\"Two-factor sign-in and sessions\">…</AccordionItem>\n  <AccordionItem id=\"billing\" icon={RiBankCardLine} title=\"Billing\" description=\"Managed by your workspace owner\" isDisabled>…</AccordionItem>\n</Accordion>"
+   },
+   {
+    "label": "controlled",
+    "code": "const [expanded, setExpanded] = useState<Set<Key>>(new Set([\"billing\"]));\n\n<Button variant=\"secondary\" size=\"small\" onClick={() => setExpanded(new Set(ids))}>Expand all</Button>\n<Button variant=\"secondary\" size=\"small\" onClick={() => setExpanded(new Set())}>Collapse all</Button>\n\n<Accordion allowsMultipleExpanded expandedKeys={expanded} onExpandedChange={setExpanded}>\n  {faq.map((item) => (\n    <AccordionItem key={item.id} id={item.id} title={item.question}>\n      <p>{item.answer}</p>\n    </AccordionItem>\n  ))}\n</Accordion>"
+   },
+   {
+    "label": "rtl",
+    "code": "import { DirectionProvider } from \"@/components/foundations/direction/direction\";\n\n<DirectionProvider locale=\"ar\">\n  <Accordion defaultExpandedKeys={[\"billing\"]}>\n    <AccordionItem id=\"billing\" title=\"كيف تعمل الفوترة؟\">…</AccordionItem>\n    <AccordionItem id=\"plans\" title=\"هل يمكنني تغيير الخطة لاحقًا؟\">…</AccordionItem>\n  </Accordion>\n</DirectionProvider>"
+   }
+  ]
+ },
+ "files": [
+  {
+   "path": "components/base/accordion/accordion.tsx",
+   "type": "registry:component",
+   "target": "components/base/accordion/accordion.tsx",
+   "local": "accordion.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.boardui.com/r/accordion.json",
+  "sha256": "0403352d05f58466b36ddb22b6e5c1a2d741540a523c854acc12efb529008121"
+ }
+}

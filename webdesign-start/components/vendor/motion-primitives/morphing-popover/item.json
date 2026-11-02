@@ -1,0 +1,30 @@
+{
+ "name": "morphing-popover",
+ "type": "registry:ui",
+ "registryDependencies": [],
+ "dependencies": [
+  "motion"
+ ],
+ "devDependencies": [],
+ "tailwind": {},
+ "cssVars": {
+  "light": {},
+  "dark": {}
+ },
+ "files": [
+  {
+   "path": "morphing-popover.tsx",
+   "type": "registry:ui",
+   "local": "morphing-popover.tsx"
+  },
+  {
+   "path": "hooks/useClickOutside.tsx",
+   "type": "registry:hook",
+   "local": "useClickOutside.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://motion-primitives.com/c/morphing-popover.json",
+  "sha256": "8292ff084c3d30e3f99826a16227571ad819f0b9fed9eef49c1fcbfcb0defc5f"
+ }
+}

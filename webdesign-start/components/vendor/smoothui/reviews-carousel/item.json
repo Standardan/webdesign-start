@@ -1,0 +1,30 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "motion",
+  "lucide-react"
+ ],
+ "description": "A ReviewsCarousel component for SmoothUI.",
+ "devDependencies": [],
+ "name": "reviews-carousel",
+ "registryDependencies": [
+  "https://smoothui.dev/r/smooth-button.json",
+  "https://smoothui.dev/r/tokens.json"
+ ],
+ "title": "Reviews Carousel",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/reviews-carousel/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/reviews-carousel.json",
+  "sha256": "339c2fdb56857b9f4d1aeba6fc608f6a322f3c3f41ea5aa8f0d916ec4cc8354e"
+ }
+}

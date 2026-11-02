@@ -1,0 +1,28 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-input-group-9",
+ "description": "Input group with button",
+ "registryDependencies": [
+  "@coss/button",
+  "@coss/input-group"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-64"
+ },
+ "categories": [
+  "button",
+  "input group"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-input-group-9.tsx",
+   "type": "registry:block",
+   "local": "p-input-group-9.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-input-group-9.json",
+  "sha256": "05bcb380c503cef637ad8f7952b1ba4f38391deec72ec1353f54d8c2b51c8392"
+ }
+}

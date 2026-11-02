@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "marquee",
+ "type": "registry:ui",
+ "title": "marquee",
+ "description": "Marquees are a great way to show a list of items in a horizontal scrolling motion.",
+ "author": "Hayden Bleasel <hello@haydenbleasel.com>",
+ "dependencies": [
+  "react-fast-marquee"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "css": {},
+ "files": [
+  {
+   "type": "registry:ui",
+   "path": "index.tsx",
+   "target": "components/kibo-ui/marquee/index.tsx",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.kibo-ui.com/r/marquee.json",
+  "sha256": "46ce53164eaae97526cb24fb4ca43ebd45e86b9be92af74fd5ee9f59b7aa35d3"
+ }
+}

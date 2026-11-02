@@ -1,0 +1,25 @@
+{
+ "name": "transition-panel",
+ "type": "registry:ui",
+ "registryDependencies": [],
+ "dependencies": [
+  "motion"
+ ],
+ "devDependencies": [],
+ "tailwind": {},
+ "cssVars": {
+  "light": {},
+  "dark": {}
+ },
+ "files": [
+  {
+   "path": "transition-panel.tsx",
+   "type": "registry:ui",
+   "local": "transition-panel.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://motion-primitives.com/c/transition-panel.json",
+  "sha256": "e051a3b411f94729873f4b92a43c8c1715a0881df3ffe5c3413f19ec6d3aa073"
+ }
+}

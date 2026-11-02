@@ -1,0 +1,22 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "textarea",
+ "type": "registry:ui",
+ "title": "Textarea",
+ "description": "Tailark Base UI Textarea component",
+ "registryDependencies": [
+  "@tailark/core-utils"
+ ],
+ "files": [
+  {
+   "path": "ui/textarea.tsx",
+   "type": "registry:ui",
+   "target": "@ui/textarea.tsx",
+   "local": "textarea.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://tailark.com/r/textarea.json",
+  "sha256": "c0fa1263729f5f59f944b378afa52ebf6987746044a4bd9a341cf5892e9edcb6"
+ }
+}

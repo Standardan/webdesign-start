@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "breadcrumb",
+ "dependencies": [
+  "@base-ui/react"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/default/ui/breadcrumb.tsx",
+   "type": "registry:ui",
+   "local": "breadcrumb.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/breadcrumb.json",
+  "sha256": "a2c013b0c4a59f82862bc9bc23038dc9f471dae6fefcdc55cac6dc8f21b062ca"
+ }
+}

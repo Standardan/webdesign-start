@@ -1,0 +1,37 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "cta-03",
+ "description": "CTA with heading, button, and ripple background.",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "utils"
+ ],
+ "categories": [
+  "cta"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/blocks/cta-03/page.tsx",
+   "type": "registry:page",
+   "target": "app/cta/page.tsx",
+   "local": "page.tsx"
+  },
+  {
+   "path": "registry/blocks/cta-03/components/cta-03.tsx",
+   "type": "registry:component",
+   "local": "cta-03.tsx"
+  },
+  {
+   "path": "registry/blocks/cta-03/components/ripple-bg.tsx",
+   "type": "registry:component",
+   "local": "ripple-bg.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.eldoraui.site/r/cta-03.json",
+  "sha256": "b7fdfcab1f7d43b54879e7e2164c16d9105a7627d72e6d128bc6c76d5b189bf9"
+ }
+}

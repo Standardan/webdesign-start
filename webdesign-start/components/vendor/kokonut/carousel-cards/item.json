@@ -1,0 +1,19 @@
+{
+ "name": "carousel-cards",
+ "type": "registry:component",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "files": [
+  {
+   "type": "registry:component",
+   "path": "/components/kokonutui/carousel-cards.tsx",
+   "target": "components/kokonutui/carousel-cards.tsx",
+   "local": "carousel-cards.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://kokonutui.com/r/carousel-cards.json",
+  "sha256": "ccdda3d97f7143ec452d53a2ddf7b59de2fcba2f4ec01ec4f56f917876337e5e"
+ }
+}

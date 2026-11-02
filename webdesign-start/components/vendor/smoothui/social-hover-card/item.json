@@ -1,0 +1,30 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "motion",
+  "lucide-react"
+ ],
+ "description": "A profile hover card: avatar/handle trigger that expands into a preview with stats, bio and a follow action.",
+ "devDependencies": [],
+ "name": "social-hover-card",
+ "registryDependencies": [
+  "https://smoothui.dev/r/smooth-button.json",
+  "https://smoothui.dev/r/tokens.json"
+ ],
+ "title": "Social Hover Card",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/social-hover-card/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/social-hover-card.json",
+  "sha256": "b4f4794a609ac60997a052acc41c9090cd00c3d25d3203f82ad7198f693a1eec"
+ }
+}

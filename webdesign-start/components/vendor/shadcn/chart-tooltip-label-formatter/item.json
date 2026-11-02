@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "chart-tooltip-label-formatter",
+ "registryDependencies": [
+  "card",
+  "chart"
+ ],
+ "categories": [
+  "charts",
+  "charts-tooltip"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/new-york-v4/charts/chart-tooltip-label-formatter.tsx",
+   "type": "registry:block",
+   "local": "chart-tooltip-label-formatter.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://ui.shadcn.com/r/styles/new-york-v4/chart-tooltip-label-formatter.json",
+  "sha256": "189b69df1a32b86a96b0025ba18a4c16413c5020200149bbf16deec883977b6e"
+ }
+}

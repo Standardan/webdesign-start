@@ -1,0 +1,20 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "file-icons",
+ "type": "registry:ui",
+ "description": "Icon set for file types and languages",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "files": [
+  {
+   "path": "registry/default/ui/file-icons.tsx",
+   "type": "registry:ui",
+   "local": "file-icons.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/file-icons.json",
+  "sha256": "adf638b45e892c2f4282637fb25f6373aea83cbbf053b07241dcc67ce9f4fd47"
+ }
+}

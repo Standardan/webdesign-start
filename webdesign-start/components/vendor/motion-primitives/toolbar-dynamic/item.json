@@ -1,0 +1,30 @@
+{
+ "name": "toolbar-dynamic",
+ "type": "registry:ui",
+ "registryDependencies": [],
+ "dependencies": [
+  "motion"
+ ],
+ "devDependencies": [],
+ "tailwind": {},
+ "cssVars": {
+  "light": {},
+  "dark": {}
+ },
+ "files": [
+  {
+   "path": "toolbar-dynamic.tsx",
+   "type": "registry:ui",
+   "local": "toolbar-dynamic.tsx"
+  },
+  {
+   "path": "hooks/useClickOutside.tsx",
+   "type": "registry:hook",
+   "local": "useClickOutside.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://motion-primitives.com/c/toolbar-dynamic.json",
+  "sha256": "297877312d6dd0f7681d2b666fd0d12b67f638e1f2b74d657e873afc104de44e"
+ }
+}

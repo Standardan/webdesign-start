@@ -1,0 +1,25 @@
+{
+ "name": "textarea-auto-resize",
+ "type": "html",
+ "files": [
+  {
+   "path": "elements/textarea-auto-resize-examples/example-01.html",
+   "local": "textarea-auto-resize-examples__example-01.html",
+   "sha256": "88580f1e63a430ae96e264c844dbbeac1c999f4b273e0be0d11c5ae5bfe371d6"
+  },
+  {
+   "path": "elements/textarea-auto-resize.html",
+   "local": "textarea-auto-resize.html",
+   "sha256": "f7a81d7f7c19a2fc6af439f9737e0373a9795a815d59cabe529c41af59952e95"
+  },
+  {
+   "path": "elements/textarea-auto-resize.json",
+   "local": "textarea-auto-resize.json",
+   "sha256": "c044e0195d7f89acbf49c53f825ee2645935605539177ff5f2f548b6c369ccdc"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/thedevdojo/pines/tree/58ef28be4c4e5793b809625887dc2d0b30d7310e/elements/textarea-auto-resize-examples",
+  "sha256": "3cc86952b789ef189d7ceaa04d45b0d0bf68e590ae4931e2427fc689625e4fdc"
+ }
+}

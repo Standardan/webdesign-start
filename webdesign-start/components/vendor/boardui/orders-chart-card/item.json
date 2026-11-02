@@ -1,0 +1,42 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "orders-chart-card",
+ "type": "registry:block",
+ "title": "Orders Chart Card",
+ "description": "Free chart card: a year of monthly orders as bars, this year beside last year for every month, with a count-up headline, delta chip and hover readout.",
+ "dependencies": [
+  "recharts@^3.9.2"
+ ],
+ "registryDependencies": [
+  "chip",
+  "cx",
+  "globals",
+  "use-count-up"
+ ],
+ "meta": {
+  "docsUrl": "https://www.boardui.com/components/orders-chart-card",
+  "example": "import { OrdersChartCard } from \"@/components/application/dashboard/orders-chart-card\";\n\nexport function Example() {\n  return <OrdersChartCard />;\n}",
+  "snippets": [
+   {
+    "label": "data",
+    "code": "import {\n  OrdersChartCard,\n  type OrdersPoint,\n} from \"@/components/application/dashboard/orders-chart-card\";\n\n// Twelve points, one per month. `current` is this year, `previous` the same\n// month a year earlier; the headline and the delta are computed from them.\nconst orders: OrdersPoint[] = [\n  { label: \"Jan\", current: 1680, previous: 1510 },\n  { label: \"Feb\", current: 1740, previous: 1480 },\n  // ...\n  { label: \"Dec\", current: 2342, previous: 1798 },\n];\n\n<OrdersChartCard data={orders} title=\"Paid orders\" />"
+   },
+   {
+    "label": "layout",
+    "code": "{/* Two free charts in a row; both are 344px tall by default */}\n<div className=\"flex flex-col gap-4 xl:flex-row\">\n  <RevenueChartCard />\n  <OrdersChartCard />\n</div>"
+   }
+  ]
+ },
+ "files": [
+  {
+   "path": "components/application/dashboard/orders-chart-card.tsx",
+   "type": "registry:component",
+   "target": "components/application/dashboard/orders-chart-card.tsx",
+   "local": "orders-chart-card.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.boardui.com/r/orders-chart-card.json",
+  "sha256": "24ffd0315accb8dd46cbd13422ba11357237ace958ba19d25a96043ef6e8be22"
+ }
+}

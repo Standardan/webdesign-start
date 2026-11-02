@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "chart-pie-legend",
+ "registryDependencies": [
+  "card",
+  "chart"
+ ],
+ "categories": [
+  "charts",
+  "charts-pie"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/new-york-v4/charts/chart-pie-legend.tsx",
+   "type": "registry:block",
+   "local": "chart-pie-legend.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://ui.shadcn.com/r/styles/new-york-v4/chart-pie-legend.json",
+  "sha256": "3a7f5204c9549238865e3d14abba2396c59d07a30a1ddf8286d52de317429118"
+ }
+}

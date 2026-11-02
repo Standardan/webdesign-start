@@ -1,0 +1,23 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-badge-12",
+ "description": "Badge with link",
+ "registryDependencies": [
+  "@coss/badge"
+ ],
+ "categories": [
+  "badge"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-badge-12.tsx",
+   "type": "registry:block",
+   "local": "p-badge-12.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-badge-12.json",
+  "sha256": "ed850a45d293a526eb12b508deb41cd2c9a8d07a36cfecf95c33c8cf7f0d596b"
+ }
+}

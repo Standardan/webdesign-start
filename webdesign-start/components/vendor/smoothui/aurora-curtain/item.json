@@ -1,0 +1,28 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "motion"
+ ],
+ "description": "An AuroraCurtain background component for SmoothUI.",
+ "devDependencies": [],
+ "name": "aurora-curtain",
+ "registryDependencies": [
+  "https://smoothui.dev/r/tokens.json"
+ ],
+ "title": "Aurora Curtain",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/aurora-curtain/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/aurora-curtain.json",
+  "sha256": "99f41f6808e0842de058cfb2144277a6a39b8eb03969d348f76119bde628ddd2"
+ }
+}

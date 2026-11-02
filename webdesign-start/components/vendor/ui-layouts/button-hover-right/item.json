@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "button-hover-right",
+ "dependencies": [],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/button/btn-hover-right.tsx",
+   "type": "registry:component",
+   "local": "btn-hover-right.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/button-hover-right.json",
+  "sha256": "4f134b554de3e3d9416aac8fec71aa9ae68ce70fbf03732f269d0900bc1a697d"
+ }
+}

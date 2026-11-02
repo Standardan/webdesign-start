@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-input-15",
+ "description": "Input with custom border and background",
+ "registryDependencies": [
+  "@coss/input"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-64"
+ },
+ "categories": [
+  "input"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-input-15.tsx",
+   "type": "registry:block",
+   "local": "p-input-15.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-input-15.json",
+  "sha256": "5a35094c615ae0ce8fd30e28308e4ffd60adabd868c7120554d0713564caa901"
+ }
+}

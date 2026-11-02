@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [],
+ "description": "Animated skeleton loading placeholders",
+ "devDependencies": [],
+ "name": "content-skeleton",
+ "registryDependencies": [],
+ "title": "Content Skeleton",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/content-skeleton/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/content-skeleton.json",
+  "sha256": "bb17ed9c342b7a41dfe8e538d8f7f91359a1df67c2df0550e7855178048fe531"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-badge-17",
+ "description": "Status badge - Pending",
+ "registryDependencies": [
+  "@coss/badge"
+ ],
+ "categories": [
+  "badge"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-badge-17.tsx",
+   "type": "registry:block",
+   "local": "p-badge-17.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-badge-17.json",
+  "sha256": "9f4f774c7f86709fc7059fa8ee805b563a168e79d86eabbfb47eb36fa788ed04"
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "kbd",
+ "type": "registry:ui",
+ "title": "Kbd",
+ "description": "Keyboard shortcut hint pill.",
+ "dependencies": [],
+ "registryDependencies": [
+  "cx"
+ ],
+ "meta": {
+  "docsUrl": "https://www.boardui.com/components/badge"
+ },
+ "files": [
+  {
+   "path": "components/base/kbd/kbd.tsx",
+   "type": "registry:component",
+   "target": "components/base/kbd/kbd.tsx",
+   "local": "kbd.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.boardui.com/r/kbd.json",
+  "sha256": "6a9e105249ff7e1e4abb38625b23d0195546158226b6a071a9965003651b188f"
+ }
+}

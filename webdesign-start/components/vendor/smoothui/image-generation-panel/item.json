@@ -1,0 +1,32 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "lucide-react",
+  "motion"
+ ],
+ "description": "A text-to-image generation console — prompt and settings up top, a full-width 2x2 batch resolving from low-res mosaic to sharp below.",
+ "devDependencies": [],
+ "name": "image-generation-panel",
+ "registryDependencies": [
+  "https://smoothui.dev/r/ai-core.json",
+  "https://smoothui.dev/r/ai-loader.json",
+  "https://smoothui.dev/r/ai-prompt-input.json",
+  "https://smoothui.dev/r/tokens.json"
+ ],
+ "title": "Image Generation Panel",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/image-generation-panel/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/image-generation-panel.json",
+  "sha256": "0df8bb7d2193f21282e20b61169a33ad17ddeca419892a417d6c3ec7ccfdd7d5"
+ }
+}

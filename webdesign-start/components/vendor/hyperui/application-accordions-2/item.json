@@ -1,0 +1,20 @@
+{
+ "name": "application-accordions-2",
+ "type": "html",
+ "files": [
+  {
+   "path": "public/examples/application/accordions/2-dark.html",
+   "local": "2-dark.html",
+   "sha256": "8895bcae04045be1d3d58c41ae97dbe4610379d9a81f9fefaf2b5c55310a9fca"
+  },
+  {
+   "path": "public/examples/application/accordions/2.html",
+   "local": "2.html",
+   "sha256": "a3dc819e6951a91b7cd39abbfad92074fa202b6e21f65936d7e46b2dbfec609e"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/markmead/hyperui/tree/637323c8d3046645ac5f28edc2074d18f22a2b94/public/examples/application/accordions",
+  "sha256": "66d29ef42df4859beccbc43f5e425ef9e3da9f2bb4ecbf1b8203e29c6d09ccd1"
+ }
+}

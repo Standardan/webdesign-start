@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "bg-animate-button",
+ "type": "registry:ui",
+ "description": "Button component with animated background effects and gradient transitions",
+ "dependencies": [
+  "@radix-ui/react-slot",
+  "class-variance-authority"
+ ],
+ "files": [
+  {
+   "path": "registry/default/ui/bg-animate-button.tsx",
+   "type": "registry:ui",
+   "local": "bg-animate-button.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/bg-animate-button.json",
+  "sha256": "04bffe8ef56b5d2aec531450b8ec58e0e21c35c640910ace37d7940418943126"
+ }
+}

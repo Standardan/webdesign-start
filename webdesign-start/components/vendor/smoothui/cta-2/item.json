@@ -1,0 +1,29 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "motion"
+ ],
+ "description": "Split layout CTA block with text and illustration",
+ "devDependencies": [],
+ "name": "cta-2",
+ "registryDependencies": [
+  "https://smoothui.dev/r/smooth-button.json",
+  "https://smoothui.dev/r/data.json"
+ ],
+ "title": "Cta 2",
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/cta-2/index.tsx",
+   "type": "registry:block",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/cta-2.json",
+  "sha256": "84fc09ba9fe1a87c493baeaa4bd061b165e2f32a8b8637bf5ca0ef3e74c9e7ce"
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "name": "spoiler-text",
+ "type": "registry:component",
+ "dependencies": [],
+ "files": [
+  {
+   "type": "registry:component",
+   "path": "/components/kokonutui/spoiler-text.tsx",
+   "target": "components/kokonutui/spoiler-text.tsx",
+   "local": "spoiler-text.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://kokonutui.com/r/spoiler-text.json",
+  "sha256": "d683b509cb7bcb79e955d32c0153d99e22fca3f80c2593747be675b98675c5ab"
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "dock",
+ "title": "Dock",
+ "description": "An implementation of the MacOS dock using react + tailwindcss + motion",
+ "dependencies": [
+  "motion"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/magicui/dock.tsx",
+   "type": "registry:ui",
+   "local": "dock.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://magicui.design/r/dock.json",
+  "sha256": "45eaf07918d3cfe70bf0be0a2f7a875c9e3b3987d0fc294dd50fbd1115c1dca3"
+ }
+}

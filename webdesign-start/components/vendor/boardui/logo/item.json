@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "logo",
+ "type": "registry:lib",
+ "title": "Logo",
+ "description": "BoardUI brand mark placeholder — swap with your own logo component.",
+ "dependencies": [],
+ "registryDependencies": [
+  "cx",
+  "globals"
+ ],
+ "files": [
+  {
+   "path": "components/foundations/brand/logo.tsx",
+   "type": "registry:component",
+   "target": "components/foundations/brand/logo.tsx",
+   "local": "logo.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.boardui.com/r/logo.json",
+  "sha256": "5a758d77fcf495b3ee29ffe0a1e2eb28a63e2cbbea2dd57dafadea813e5e94ed"
+ }
+}

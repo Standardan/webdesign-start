@@ -1,0 +1,15 @@
+{
+ "name": "marketing-sections-3",
+ "type": "html",
+ "files": [
+  {
+   "path": "public/examples/marketing/sections/3.html",
+   "local": "3.html",
+   "sha256": "8e946cb0600ee8569164de55c4ba07a645d7054ffe478fa0731265c2ea1e05e1"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/markmead/hyperui/tree/637323c8d3046645ac5f28edc2074d18f22a2b94/public/examples/marketing/sections",
+  "sha256": "9f8db3328b32668abef0b2ee01563fad6153a7e288c96b342465e0f7de5d9b1f"
+ }
+}

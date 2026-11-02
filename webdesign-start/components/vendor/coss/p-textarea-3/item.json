@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-textarea-3",
+ "description": "Large textarea",
+ "registryDependencies": [
+  "@coss/textarea"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-64"
+ },
+ "categories": [
+  "textarea"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-textarea-3.tsx",
+   "type": "registry:block",
+   "local": "p-textarea-3.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-textarea-3.json",
+  "sha256": "5fba9215bf584ee1dae71c0a8287df2317493c6ccc9d1b56ece02c4b085525c9"
+ }
+}

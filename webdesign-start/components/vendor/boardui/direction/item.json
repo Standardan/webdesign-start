@@ -1,0 +1,48 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "direction",
+ "type": "registry:lib",
+ "title": "Direction Provider",
+ "description": "Locale and layout direction for RTL and LTR regions, React Aria interactions, and portals.",
+ "dependencies": [
+  "react-aria-components@^1.17.0"
+ ],
+ "registryDependencies": [
+  "cx",
+  "globals"
+ ],
+ "meta": {
+  "docsUrl": "https://www.boardui.com/rtl#direction-provider",
+  "example": "import { DirectionProvider } from \"@/components/foundations/direction/direction\";\nimport { TemplateCopyProvider } from \"@/components/foundations/template-copy/template-copy\";\nimport { AuthCard } from \"@/components/application/auth/auth-card\";\n\n// Supply translate from your application's Arabic message catalog.\nexport function Example({ translate }: { translate: (text: string) => string }) {\n  return (\n    <DirectionProvider locale=\"ar\">\n      <TemplateCopyProvider translate={translate}>\n        <AuthCard\n          centered\n          headingLevel={2}\n          title=\"Sign in to BoardUI Pro\"\n          description=\"Your license unlocks every Pro component and template.\"\n          layout=\"grid\"\n          providers={[\"google\", \"github\", \"figma\"]}\n        />\n      </TemplateCopyProvider>\n    </DirectionProvider>\n  );\n}",
+  "snippets": [
+   {
+    "label": "root",
+    "code": "import { DirectionProvider } from \"@/components/foundations/direction/direction\";\nimport \"@/styles/globals.css\";\n\nexport default function RootLayout({ children }: { children: React.ReactNode }) {\n  return (\n    <html lang=\"ar\" dir=\"rtl\">\n      <body>\n        <DirectionProvider locale=\"ar\">{children}</DirectionProvider>\n      </body>\n    </html>\n  );\n}"
+   },
+   {
+    "label": "region",
+    "code": "// Works in Next.js, Vite, React Router, and other React apps.\n<DirectionProvider locale=\"he\">\n  <AccountSettings />\n</DirectionProvider>\n\n// Providers can be nested for a region in another language.\n<DirectionProvider locale=\"ar\">\n  <Dashboard />\n  <DirectionProvider locale=\"en-US\">\n    <EnglishSupportPanel />\n  </DirectionProvider>\n</DirectionProvider>"
+   },
+   {
+    "label": "mixed",
+    "code": "<Input label=\"البريد الإلكتروني\" type=\"email\" /> // value defaults to LTR\n<Input label=\"الاسم\" inputDir=\"auto\" />\n\n<p>تم إرسال رسالة إلى <bdi>sara@example.com</bdi></p>\n<pre dir=\"ltr\"><code>npm run build</code></pre>"
+   },
+   {
+    "label": "portal",
+    "code": "import { createPortal } from \"react-dom\";\nimport { useDirection } from \"@/components/foundations/direction/direction\";\n\nfunction CustomOverlay() {\n  const direction = useDirection();\n  return createPortal(<div dir={direction}>…</div>, document.body);\n}"
+   }
+  ]
+ },
+ "files": [
+  {
+   "path": "components/foundations/direction/direction.tsx",
+   "type": "registry:component",
+   "target": "components/foundations/direction/direction.tsx",
+   "local": "direction.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.boardui.com/r/direction.json",
+  "sha256": "94ff665ff5060ffbbbda89f395882c0236646db74f6b080ab987518fb5fa4592"
+ }
+}

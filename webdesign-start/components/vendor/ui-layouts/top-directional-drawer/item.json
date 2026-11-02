@@ -1,0 +1,27 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "top-directional-drawer",
+ "dependencies": [
+  "motion",
+  "lucide-react"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./components/ui/directional-drawer.tsx",
+   "type": "registry:component",
+   "local": "directional-drawer.tsx"
+  },
+  {
+   "path": "./registry/components/drawer/top-directional-drawer.tsx",
+   "type": "registry:component",
+   "local": "top-directional-drawer.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/top-directional-drawer.json",
+  "sha256": "8dd10c44ecb81d77c633a5492d3b4c8ac72247cf9a51335d7dc790e320f90b30"
+ }
+}

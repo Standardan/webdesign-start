@@ -1,0 +1,27 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-slider-2",
+ "description": "Slider with label and value",
+ "registryDependencies": [
+  "@coss/field",
+  "@coss/slider"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-64"
+ },
+ "categories": [
+  "slider"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-slider-2.tsx",
+   "type": "registry:block",
+   "local": "p-slider-2.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-slider-2.json",
+  "sha256": "f1814d007f885da8300c9943206c0729caac1d6c52e65a6befbddc15278a071d"
+ }
+}

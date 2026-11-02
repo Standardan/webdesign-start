@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "input",
+ "dependencies": [
+  "@base-ui/react"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/default/ui/input.tsx",
+   "type": "registry:ui",
+   "local": "input.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/input.json",
+  "sha256": "dd80584491e555f2ee4e81f4a30c996bc0a91858bca026d4f5fb459b54b87307"
+ }
+}

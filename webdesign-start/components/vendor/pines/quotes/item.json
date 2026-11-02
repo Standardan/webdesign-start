@@ -1,0 +1,15 @@
+{
+ "name": "quotes",
+ "type": "html",
+ "files": [
+  {
+   "path": "elements/quotes.html",
+   "local": "quotes.html",
+   "sha256": "7b23ca9654745f5cce525409ad000a34c27bba7cf534557c7b1e0a72002fccdc"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/thedevdojo/pines/tree/58ef28be4c4e5793b809625887dc2d0b30d7310e/elements",
+  "sha256": "ff5d7e1d23cd13f824c0caf2e8e09aa914b7935646ae8cba65311aec7aa873f0"
+ }
+}

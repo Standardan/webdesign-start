@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "separator",
+ "dependencies": [
+  "@base-ui/react"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/default/ui/separator.tsx",
+   "type": "registry:ui",
+   "local": "separator.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/separator.json",
+  "sha256": "f68094544658bde480990d4cbd2ba48aacfaf10df1449b149e9d174b1a6d52d1"
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "name": "morphing-dialog",
+ "type": "registry:ui",
+ "registryDependencies": [],
+ "dependencies": [
+  "motion"
+ ],
+ "devDependencies": [],
+ "tailwind": {},
+ "cssVars": {
+  "light": {},
+  "dark": {}
+ },
+ "files": [
+  {
+   "path": "morphing-dialog.tsx",
+   "type": "registry:ui",
+   "local": "morphing-dialog.tsx"
+  },
+  {
+   "path": "hooks/useClickOutside.tsx",
+   "type": "registry:hook",
+   "local": "useClickOutside.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://motion-primitives.com/c/morphing-dialog.json",
+  "sha256": "f59b635070c020114c68399f9d861e70ed72c29272d957c4f64b2bd3134b25fb"
+ }
+}

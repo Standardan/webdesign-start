@@ -1,0 +1,23 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "toggle-group",
+ "dependencies": [
+  "@base-ui/react"
+ ],
+ "registryDependencies": [
+  "@coss/separator",
+  "@coss/toggle"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/default/ui/toggle-group.tsx",
+   "type": "registry:ui",
+   "local": "toggle-group.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/toggle-group.json",
+  "sha256": "c0d7732a9e69e658e41d98ac681f59ceb1dced3eb0c3da1b7b37b26961ba1b15"
+ }
+}

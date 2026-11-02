@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "sticky-gallery",
+ "dependencies": [],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/external/sticky-gallery.txt",
+   "type": "registry:component",
+   "local": "sticky-gallery.txt"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/sticky-gallery.json",
+  "sha256": "feabcdb13a0377160ec54d8b50208398cdd2c9dd109b20afeaddfa02dafde1d2"
+ }
+}

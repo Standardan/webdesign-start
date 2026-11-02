@@ -1,0 +1,30 @@
+{
+ "name": "ai-prompt",
+ "type": "registry:component",
+ "dependencies": [
+  "lucide-react",
+  "motion"
+ ],
+ "registryDependencies": [
+  "textarea",
+  "dropdown-menu"
+ ],
+ "files": [
+  {
+   "type": "registry:component",
+   "path": "/components/kokonutui/ai-prompt.tsx",
+   "target": "components/kokonutui/ai-prompt.tsx",
+   "local": "ai-prompt.tsx"
+  },
+  {
+   "type": "registry:hook",
+   "path": "/hooks/use-auto-resize-textarea.ts",
+   "target": "hooks/use-auto-resize-textarea.ts",
+   "local": "use-auto-resize-textarea.ts"
+  }
+ ],
+ "_vendor": {
+  "url": "https://kokonutui.com/r/ai-prompt.json",
+  "sha256": "188168f0de2ea12a127b82739306f24422c7c3a495dcdf682ecd16c2d80ffffd"
+ }
+}

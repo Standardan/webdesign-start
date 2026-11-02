@@ -1,0 +1,36 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-table-6",
+ "description": "CardFrame with TanStack Table and checkboxes",
+ "dependencies": [
+  "@tanstack/react-table"
+ ],
+ "registryDependencies": [
+  "@coss/badge",
+  "@coss/card",
+  "@coss/checkbox",
+  "@coss/table"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full sm:**:data-[slot=preview]:max-w-4xl",
+  "colSpan": 2
+ },
+ "categories": [
+  "card",
+  "checkbox",
+  "table",
+  "tanstack"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-table-6.tsx",
+   "type": "registry:block",
+   "local": "p-table-6.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-table-6.json",
+  "sha256": "04cfdc5f7809531852ee619d46d4e0bdb40fa0f9564706a657eb3f4192485839"
+ }
+}

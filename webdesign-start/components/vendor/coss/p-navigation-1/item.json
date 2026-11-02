@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-navigation-1",
+ "description": "Segmented navigation built with links",
+ "registryDependencies": [
+  "@coss/segmented-control"
+ ],
+ "categories": [
+  "navigation",
+  "segmented control"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-navigation-1.tsx",
+   "type": "registry:block",
+   "local": "p-navigation-1.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-navigation-1.json",
+  "sha256": "3110193e8d5467a30f414649326a67767996bef3db25545d907e3cb2490824ce"
+ }
+}

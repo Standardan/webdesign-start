@@ -1,0 +1,29 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "snippet",
+ "type": "registry:ui",
+ "title": "snippet",
+ "description": "Snippet is a component that allows you to display and copy code in a tabbed interface.",
+ "author": "Hayden Bleasel <hello@haydenbleasel.com>",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [
+  "button",
+  "tabs"
+ ],
+ "css": {},
+ "files": [
+  {
+   "type": "registry:ui",
+   "path": "index.tsx",
+   "target": "components/kibo-ui/snippet/index.tsx",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.kibo-ui.com/r/snippet.json",
+  "sha256": "eb643de82639a64eac3b27d83933c0d54ecb544d35bede7bb99dfd4cf03c0706"
+ }
+}

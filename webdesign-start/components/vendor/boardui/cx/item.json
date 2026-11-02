@@ -1,0 +1,23 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "cx",
+ "type": "registry:lib",
+ "title": "cx utility",
+ "description": "tailwind-merge wrapper aware of BoardUI's composite text styles, plus the sortCx helper.",
+ "dependencies": [
+  "tailwind-merge@^3.6.0"
+ ],
+ "registryDependencies": [],
+ "files": [
+  {
+   "path": "utils/cx.ts",
+   "type": "registry:lib",
+   "target": "utils/cx.ts",
+   "local": "cx.ts"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.boardui.com/r/cx.json",
+  "sha256": "d118c2ace1454a92fbfb69ad0d03b2916fece06ef5102ae26dcedaa6da2e390c"
+ }
+}

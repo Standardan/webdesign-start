@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "toolbar",
+ "dependencies": [
+  "@base-ui/react"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/default/ui/toolbar.tsx",
+   "type": "registry:ui",
+   "local": "toolbar.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/toolbar.json",
+  "sha256": "67f0b09d23c42cd60275585628f11e9053ee53f065ea749aab69c41cbc64e57b"
+ }
+}

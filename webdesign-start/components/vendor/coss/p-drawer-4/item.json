@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-drawer-4",
+ "description": "Inset variant drawers for all four positions",
+ "registryDependencies": [
+  "@coss/button",
+  "@coss/drawer"
+ ],
+ "categories": [
+  "drawer"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-drawer-4.tsx",
+   "type": "registry:block",
+   "local": "p-drawer-4.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-drawer-4.json",
+  "sha256": "5f9699a4d7cccb3660e8620313945c831b104d00afe6977f831857524813a3a7"
+ }
+}

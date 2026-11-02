@@ -1,0 +1,30 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "pill",
+ "type": "registry:ui",
+ "title": "pill",
+ "description": "A flexible badge component designed for a variety of use cases.",
+ "author": "Hayden Bleasel <hello@haydenbleasel.com>",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [
+  "avatar",
+  "badge",
+  "button"
+ ],
+ "css": {},
+ "files": [
+  {
+   "type": "registry:ui",
+   "path": "index.tsx",
+   "target": "components/kibo-ui/pill/index.tsx",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.kibo-ui.com/r/pill.json",
+  "sha256": "c1dd3d46048b0d5f3b28b4b57f130772cc326b8a6cc8f3df9211221c8bb69765"
+ }
+}

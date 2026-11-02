@@ -1,0 +1,23 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "multi-direction-slide-text",
+ "title": "multi-direction-slide-text",
+ "description": "A multi direction slide text component.",
+ "dependencies": [
+  "motion",
+  "react",
+  "clsx"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/eldoraui/multi-direction-slide-text.tsx",
+   "type": "registry:ui",
+   "local": "multi-direction-slide-text.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.eldoraui.site/r/multi-direction-slide-text.json",
+  "sha256": "6d5e47065322ffd3034a8a43d9a6b79021b1280be3845b959e69cb4997ea7e78"
+ }
+}

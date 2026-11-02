@@ -1,0 +1,36 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "tabs",
+ "type": "registry:ui",
+ "title": "Tabs",
+ "description": "Underline and pill tab variants built on React Aria.",
+ "dependencies": [
+  "react-aria-components@^1.17.0"
+ ],
+ "registryDependencies": [
+  "cx",
+  "direction"
+ ],
+ "meta": {
+  "docsUrl": "https://www.boardui.com/components/tabs",
+  "example": "import { RiImage2Line, RiArticleLine } from \"@remixicon/react\";\nimport { Tab, TabList, TabPanel, Tabs } from \"@/components/base/tabs/tabs\";\n\nexport function Example() {\n  return (\n    <Tabs defaultSelectedKey=\"banners\">\n      <TabList aria-label=\"Content types\">\n        <Tab id=\"banners\" icon={RiImage2Line} count={152}>\n          Banners\n        </Tab>\n        <Tab id=\"posts\" icon={RiArticleLine} count={32}>\n          Posts\n        </Tab>\n        <Tab id=\"settings\">Settings</Tab>\n      </TabList>\n\n      <TabPanel id=\"banners\" />\n      <TabPanel id=\"posts\" />\n      <TabPanel id=\"settings\" />\n    </Tabs>\n  );\n}"
+ },
+ "files": [
+  {
+   "path": "components/base/tabs/pill-tab.tsx",
+   "type": "registry:component",
+   "target": "components/base/tabs/pill-tab.tsx",
+   "local": "pill-tab.tsx"
+  },
+  {
+   "path": "components/base/tabs/tabs.tsx",
+   "type": "registry:component",
+   "target": "components/base/tabs/tabs.tsx",
+   "local": "tabs.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.boardui.com/r/tabs.json",
+  "sha256": "7b89651220b86041aa0db74cf6be6b9b77de24045344bd7fc9627e62f1d98857"
+ }
+}

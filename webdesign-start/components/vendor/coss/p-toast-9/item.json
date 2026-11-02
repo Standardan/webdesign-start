@@ -1,0 +1,28 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-toast-9",
+ "description": "Long-running promise toast with cancel",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "@coss/button",
+  "@coss/toast"
+ ],
+ "categories": [
+  "toast",
+  "button"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-toast-9.tsx",
+   "type": "registry:block",
+   "local": "p-toast-9.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-toast-9.json",
+  "sha256": "5f84540b932b2b23199bfd5532795ca9c7c7385bcf9702fce7d501b29445a02d"
+ }
+}

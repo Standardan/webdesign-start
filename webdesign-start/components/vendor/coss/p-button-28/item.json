@@ -1,0 +1,25 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-button-28",
+ "description": "Button with avatar",
+ "registryDependencies": [
+  "@coss/avatar",
+  "@coss/button"
+ ],
+ "categories": [
+  "button",
+  "avatar"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-button-28.tsx",
+   "type": "registry:block",
+   "local": "p-button-28.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-button-28.json",
+  "sha256": "357e62d13145ef6e6de926e2b4ccd4e722801d168013f52af2e02e85d461dab3"
+ }
+}

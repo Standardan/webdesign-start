@@ -1,0 +1,25 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-menu-3",
+ "description": "Menu with checkbox",
+ "registryDependencies": [
+  "@coss/button",
+  "@coss/menu"
+ ],
+ "categories": [
+  "dropdown",
+  "menu"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-menu-3.tsx",
+   "type": "registry:block",
+   "local": "p-menu-3.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-menu-3.json",
+  "sha256": "c5789fa95e0b3350dbb19a9b05a98712d6a1ca1269872d6030daef01a6d5b984"
+ }
+}

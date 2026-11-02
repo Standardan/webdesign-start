@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "contribution-graph",
+ "type": "registry:ui",
+ "title": "contribution-graph",
+ "description": "A GitHub-style contribution graph component that displays activity levels over time.",
+ "author": "Hayden Bleasel <hello@haydenbleasel.com>",
+ "dependencies": [
+  "date-fns"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "css": {},
+ "files": [
+  {
+   "type": "registry:ui",
+   "path": "index.tsx",
+   "target": "components/kibo-ui/contribution-graph/index.tsx",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.kibo-ui.com/r/contribution-graph.json",
+  "sha256": "95402cab69895dc4db94be5d6fc5d63a9dc4b666421908edcd8a8ebd1fa5b353"
+ }
+}

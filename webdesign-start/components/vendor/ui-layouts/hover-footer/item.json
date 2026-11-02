@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "hover-footer",
+ "dependencies": [
+  "motion"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/footers/hover-footer.tsx",
+   "type": "registry:component",
+   "local": "hover-footer.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/hover-footer.json",
+  "sha256": "17c667cc9f876f9deb10a0ac6f02e88b5003120f61a9c9790ee93a23a5b9af86"
+ }
+}

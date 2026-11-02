@@ -1,0 +1,20 @@
+{
+ "name": "textarea",
+ "type": "html",
+ "files": [
+  {
+   "path": "elements/textarea-examples/example-01.html",
+   "local": "textarea-examples__example-01.html",
+   "sha256": "6374834d1a955cb1f4a854ba1dfb35f408357e3b782262952525cd303714165f"
+  },
+  {
+   "path": "elements/textarea.html",
+   "local": "textarea.html",
+   "sha256": "06256dc0c0f32046d04d34d741e421f6f95d94c087b92dfdd8b2ce3995cd568f"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/thedevdojo/pines/tree/58ef28be4c4e5793b809625887dc2d0b30d7310e/elements/textarea-examples",
+  "sha256": "6acdb0792fa036423f47191a16f1cc9744b3b751579fc948c220f9e4e679e247"
+ }
+}

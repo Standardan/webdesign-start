@@ -1,0 +1,25 @@
+{
+ "name": "spinning-text",
+ "type": "registry:ui",
+ "registryDependencies": [],
+ "dependencies": [
+  "motion"
+ ],
+ "devDependencies": [],
+ "tailwind": {},
+ "cssVars": {
+  "light": {},
+  "dark": {}
+ },
+ "files": [
+  {
+   "path": "spinning-text.tsx",
+   "type": "registry:ui",
+   "local": "spinning-text.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://motion-primitives.com/c/spinning-text.json",
+  "sha256": "ef1774c86f6ead1acbfeebeab8bab6f1a1e4c85f748e7a565b2b073a127289b6"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "image-reveal",
+ "dependencies": [],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/image-reveal/image-reveal.tsx",
+   "type": "registry:component",
+   "local": "image-reveal.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/image-reveal.json",
+  "sha256": "036fa105d5a075fe02d97eaa71409d9f0a050da32d0d4aabfd934366b87be672"
+ }
+}

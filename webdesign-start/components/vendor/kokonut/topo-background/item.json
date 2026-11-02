@@ -1,0 +1,17 @@
+{
+ "name": "topo-background",
+ "type": "registry:component",
+ "dependencies": [],
+ "files": [
+  {
+   "type": "registry:component",
+   "path": "/components/kokonutui/topo-background.tsx",
+   "target": "components/kokonutui/topo-background.tsx",
+   "local": "topo-background.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://kokonutui.com/r/topo-background.json",
+  "sha256": "8eca86e3cbd4169ee1b0b6be7f95a7a775ae6803c305b5e5244c42a58aed01fa"
+ }
+}

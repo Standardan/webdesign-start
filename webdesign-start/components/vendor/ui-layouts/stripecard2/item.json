@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "stripecard2",
+ "dependencies": [
+  "motion"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/card/stripe-card2.tsx",
+   "type": "registry:component",
+   "local": "stripe-card2.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/stripecard2.json",
+  "sha256": "199543d05037e015ee8e6ddf8d7176406a94d281a44a75d05be6df9679acc01b"
+ }
+}

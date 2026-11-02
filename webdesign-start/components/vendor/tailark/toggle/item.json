@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "toggle",
+ "type": "registry:ui",
+ "title": "Toggle",
+ "description": "Tailark Base UI Toggle component",
+ "dependencies": [
+  "@base-ui/react",
+  "class-variance-authority"
+ ],
+ "registryDependencies": [
+  "@tailark/core-utils"
+ ],
+ "files": [
+  {
+   "path": "ui/toggle.tsx",
+   "type": "registry:ui",
+   "target": "@ui/toggle.tsx",
+   "local": "toggle.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://tailark.com/r/toggle.json",
+  "sha256": "9ee9e967ce5a47a7c500b6d65e2e6ccbcef5086f7b98b2faa68de03650f280a3"
+ }
+}

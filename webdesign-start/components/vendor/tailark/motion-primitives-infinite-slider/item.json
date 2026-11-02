@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "motion-primitives-infinite-slider",
+ "type": "registry:component",
+ "title": "Infinite Slider",
+ "description": "Tailark motion primitives infinite-slider component",
+ "dependencies": [
+  "motion",
+  "react-use-measure"
+ ],
+ "registryDependencies": [
+  "@tailark/core-utils"
+ ],
+ "files": [
+  {
+   "path": "core/motion-primitives/infinite-slider.tsx",
+   "type": "registry:component",
+   "target": "@ui/motion-primitives/infinite-slider.tsx",
+   "local": "infinite-slider.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://tailark.com/r/motion-primitives-infinite-slider.json",
+  "sha256": "ac6a342e8f71e2186abdaf1326a82cda4ebb4c656ea3d1f148d61369081ae29e"
+ }
+}

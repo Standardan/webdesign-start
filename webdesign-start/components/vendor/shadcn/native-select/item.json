@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "native-select",
+ "dependencies": [
+  "cn"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/new-york-v4/ui/native-select.tsx",
+   "type": "registry:ui",
+   "local": "native-select.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://ui.shadcn.com/r/styles/new-york-v4/native-select.json",
+  "sha256": "950729a758bef332865adc55f25c16667f45347ef850ee7be20b741667f55d8b"
+ }
+}

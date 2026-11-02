@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "core-vs-codium",
+ "type": "registry:ui",
+ "title": "VSCodium logo",
+ "description": "Tailark core vs-codium svg logo",
+ "files": [
+  {
+   "path": "core/ui/svgs/vs-codium.tsx",
+   "type": "registry:ui",
+   "target": "@ui/svgs/vs-codium.tsx",
+   "local": "vs-codium.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://tailark.com/r/core-vs-codium.json",
+  "sha256": "4e4fdb82d7d6a7e5624389cc1fbc644e89dee6974e5a28ef9ca38623f5351d39"
+ }
+}

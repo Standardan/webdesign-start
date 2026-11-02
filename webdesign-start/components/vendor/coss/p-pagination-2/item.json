@@ -1,0 +1,27 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-pagination-2",
+ "description": "Pagination with previous and next buttons only",
+ "registryDependencies": [
+  "@coss/button",
+  "@coss/pagination"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full"
+ },
+ "categories": [
+  "pagination"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-pagination-2.tsx",
+   "type": "registry:block",
+   "local": "p-pagination-2.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-pagination-2.json",
+  "sha256": "040c97cb13c9e148055b8636cf1fb776d74d57d090ca36e1343e477859dd7265"
+ }
+}

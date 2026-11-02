@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "form",
+ "dependencies": [
+  "@base-ui/react"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/default/ui/form.tsx",
+   "type": "registry:ui",
+   "local": "form.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/form.json",
+  "sha256": "88cd07481e6f1682b9459c9522d650b2d291dc2338d1693290334a8d8e095ce8"
+ }
+}

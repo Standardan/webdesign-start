@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "code-block",
+ "dependencies": [
+  "shiki"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./components/ui/code-block.tsx",
+   "type": "registry:component",
+   "local": "code-block.tsx"
+  },
+  {
+   "path": "./components/website/code-components/copy-button.tsx",
+   "type": "registry:component",
+   "local": "copy-button.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/code-block.json",
+  "sha256": "0fe44e221f63c8cf3614c21aa746e1b2550a21cc380fe46f58fd47d913d2057b"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "code-block-comp",
+ "dependencies": [],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/code/code-block.tsx",
+   "type": "registry:component",
+   "local": "code-block.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/code-block-comp.json",
+  "sha256": "ebddf3f4016b8f38a5bc3d8dffc53ad7d76326b2b9b7e8c5062932b99af6a255"
+ }
+}

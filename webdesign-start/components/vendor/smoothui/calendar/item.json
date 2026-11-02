@@ -1,0 +1,29 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "lucide-react",
+  "react-day-picker"
+ ],
+ "description": "Calendar date picker grid for SmoothUI built on react-day-picker.",
+ "devDependencies": [],
+ "name": "calendar",
+ "registryDependencies": [
+  "https://smoothui.dev/r/smooth-button.json"
+ ],
+ "title": "Calendar",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/calendar/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/calendar.json",
+  "sha256": "4c5a85c2bad01d149f9089c143cc5be86c94519bb777d84eea053ae819f860d3"
+ }
+}

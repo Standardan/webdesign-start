@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "organic-card-small",
+ "type": "registry:ui",
+ "description": "Compact card with SVG silhouette, category and date, motion morph on hover, and optional link",
+ "dependencies": [
+  "lucide-react",
+  "motion"
+ ],
+ "files": [
+  {
+   "path": "registry/default/ui/organic-card-small.tsx",
+   "type": "registry:ui",
+   "local": "organic-card-small.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/organic-card-small.json",
+  "sha256": "0601829f98c8510bf7e67a8924bd840b7ff447beca41d6d54df48b68c440ff7b"
+ }
+}

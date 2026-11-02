@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "csp-provider",
+ "dependencies": [
+  "@base-ui/react"
+ ],
+ "type": "registry:lib",
+ "files": [
+  {
+   "path": "registry/default/base-ui/csp-provider.ts",
+   "type": "registry:lib",
+   "local": "csp-provider.ts"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/csp-provider.json",
+  "sha256": "54a05cf527e000d2800b795b44880989532147a5d30825d0f3d8371714b2c313"
+ }
+}

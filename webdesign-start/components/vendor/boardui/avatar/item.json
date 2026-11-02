@@ -1,0 +1,41 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "avatar",
+ "type": "registry:ui",
+ "title": "Avatar",
+ "description": "Image or initials avatar in multiple sizes and tints.",
+ "dependencies": [],
+ "registryDependencies": [
+  "cx"
+ ],
+ "meta": {
+  "docsUrl": "https://www.boardui.com/components/avatar",
+  "example": "import { Avatar } from \"@/components/base/avatar/avatar\";\n\nexport function Example() {\n  return (\n    <div className=\"flex items-center gap-4\">\n      <Avatar size=\"lg\" src=\"/avatars/livia-saris.webp\" alt=\"Livia Saris\" />\n      <Avatar size=\"lg\" color=\"blue\" initials=\"B\" />\n      <Avatar size=\"lg\" color=\"neutral\" initials=\"M\" />\n    </div>\n  );\n}",
+  "snippets": [
+   {
+    "label": "sizes",
+    "code": "<Avatar size=\"xs\" initials=\"M\" /> {/* 20px */}\n<Avatar size=\"sm\" initials=\"M\" /> {/* 24px */}\n<Avatar size=\"md\" initials=\"M\" /> {/* 32px */}\n<Avatar size=\"lg\" initials=\"M\" /> {/* 36px */}"
+   },
+   {
+    "label": "tints",
+    "code": "<Avatar color=\"neutral\" initials=\"M\" /> {/* neutral surface */}\n<Avatar color=\"blue\" initials=\"B\" />    {/* blue tint */}"
+   },
+   {
+    "label": "photo",
+    "code": "{/* Photo avatars take a src + alt; initials are the fallback */}\n<Avatar size=\"md\" src=\"/avatars/livia-saris.webp\" alt=\"Livia Saris\" />"
+   }
+  ]
+ },
+ "files": [
+  {
+   "path": "components/base/avatar/avatar.tsx",
+   "type": "registry:component",
+   "target": "components/base/avatar/avatar.tsx",
+   "local": "avatar.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.boardui.com/r/avatar.json",
+  "sha256": "614f2a384e2d44c0a15df8e3fc42c1648ccd7101f1c8be98911087641ab28aec"
+ }
+}

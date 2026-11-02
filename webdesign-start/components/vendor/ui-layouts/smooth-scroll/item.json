@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "smooth-scroll",
+ "dependencies": [],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/external/smooth-scroll.txt",
+   "type": "registry:component",
+   "local": "smooth-scroll.txt"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/smooth-scroll.json",
+  "sha256": "b5dbcb01160e8de404ebc6b9df4c827b85718d35dd7d31805e1285ba1742b013"
+ }
+}

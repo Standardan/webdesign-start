@@ -1,0 +1,27 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-autocomplete-15",
+ "description": "Pill-shaped autocomplete",
+ "registryDependencies": [
+  "@coss/autocomplete"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-64"
+ },
+ "categories": [
+  "autocomplete",
+  "input"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-autocomplete-15.tsx",
+   "type": "registry:block",
+   "local": "p-autocomplete-15.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-autocomplete-15.json",
+  "sha256": "8669aa031e560bd56f1460af9df0f2592cd10bcc8fdf59bbbc5b2ea4f9f0799f"
+ }
+}

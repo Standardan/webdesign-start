@@ -1,0 +1,23 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "item",
+ "dependencies": [
+  "cn",
+  "radix-ui"
+ ],
+ "registryDependencies": [
+  "separator"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/new-york-v4/ui/item.tsx",
+   "type": "registry:ui",
+   "local": "item.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://ui.shadcn.com/r/styles/new-york-v4/item.json",
+  "sha256": "b8ad17f300d4de1dcee9b2b07abd3e7a97829cb7fcaaa4f6a9abee97504217e9"
+ }
+}

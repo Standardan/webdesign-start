@@ -1,0 +1,27 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "lucide-react",
+  "motion"
+ ],
+ "description": "An interactive AI branch component for displaying conversation flows.",
+ "devDependencies": [],
+ "name": "ai-branch",
+ "registryDependencies": [],
+ "title": "Ai Branch",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/ai-branch/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/ai-branch.json",
+  "sha256": "716f474333befbc109b4de6c1b0855caca43dc0ce3a3ea8ef6113dec533ca948"
+ }
+}

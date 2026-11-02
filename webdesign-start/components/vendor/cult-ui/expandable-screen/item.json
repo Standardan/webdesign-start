@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "expandable-screen",
+ "type": "registry:ui",
+ "description": "A full-screen expandable component with morphing animations using shared layout IDs for smooth transitions",
+ "dependencies": [
+  "motion",
+  "lucide-react"
+ ],
+ "files": [
+  {
+   "path": "registry/default/ui/expandable-screen.tsx",
+   "type": "registry:ui",
+   "local": "expandable-screen.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/expandable-screen.json",
+  "sha256": "112458f377dbc2cd55396dc1d97f13de7ca23c5af27cccbe41879e64c0fe660b"
+ }
+}

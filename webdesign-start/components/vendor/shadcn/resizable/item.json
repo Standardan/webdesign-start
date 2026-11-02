@@ -1,0 +1,20 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "resizable",
+ "dependencies": [
+  "cn",
+  "react-resizable-panels@^4"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/new-york-v4/ui/resizable.tsx",
+   "type": "registry:ui",
+   "local": "resizable.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://ui.shadcn.com/r/styles/new-york-v4/resizable.json",
+  "sha256": "d6aa302ab794f451e9a38a68c746ded280eba15bcc4b9cf7a453624c4bcbafc6"
+ }
+}

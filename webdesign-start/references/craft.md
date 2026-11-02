@@ -99,25 +99,14 @@ Write each palette role with the signal it came from ("ground from the storefron
 
 ## 9. Typography
 
-Type carries much of a site's character. Choose a **treatment**, not just a family. Take the display voice from the signage lettering and the trade (signal 5 above): match its letter class and era to a family or system stack you have confirmed will actually render (`build-standards.md` first-pass check 1), and choose the text face for legibility at phone size.
+Type carries much of a site's character. Choose a **treatment**, not just a family. Take the display voice from the signage lettering and the trade (signal 5 above): match its letter class and era to a licensed web font you embed (`build-standards.md` first-pass check 1), and choose the text face for legibility at phone size.
 - **Scale with purpose.** Big display type is for the one thing that matters on a screen, set against a real text size and a real middle size. Small tracked caps are for genuine metadata (a time, a unit, a status, a legend), at most 3–4 per page; they are not a decoration to put above every heading. A tiny tracked label over a giant headline over a grey paragraph, repeated section after section, is the most common AI tell (`human-copy.md` §3). The same goes for structure: each section takes its form from the concept's objects (`layout-cadence.md`).
 - **Two or three voices at most:** a display voice, a text voice and, only when the content has real readings or metadata, a mono or small-caps label voice.
 - **Book-level details in text:** a 60–66 character measure, line-height 1.5–1.7, old-style numerals in prose, tabular numerals in data, small caps for labels, indented paragraphs or generous paragraph spacing, `text-wrap: balance` on headings, hanging punctuation for pull quotes, a drop cap when the genre has one.
 - **Draw the display type** as SVG when the look depends on a weight or shape system fonts can't guarantee (hairline numerals, stencil, Nouveau lettering, a wordmark). Keep the real text in the DOM for accessibility.
 - **Lettering traditions are more than a font with effects.** When the concept names a lettering tradition (sign-painting, gold leaf, neon, engraving, stencil, chalk), reproduce its specific marks. A system font with a gradient, bevel and drop shadow reads as WordArt. Sign-painter gold leaf, for example, has a dark keyline outline, an offset shade in a second colour, gilded highlights that follow each stroke, slightly casual stroke ends, and lettering that sits *on* the glass (reflections pass over it and the interior shows through the gaps). Draw the letterforms as SVG paths when a font can't carry the tradition. Every piece of text inside the art (door signs, labels, tags) uses the world's lettering, never plain system type.
-- **System stacks with character** (the offline single-file variant, or to avoid font loading):
-  - Book serif: `"Iowan Old Style", "Palatino Linotype", Palatino, "P052", "URW Palladio L", Georgia, serif`
-  - Didone display: `Didot, "Bodoni 72", "Bodoni MT", "Big Caslon", "C059", "Century Schoolbook L", serif`
-  - Heavy grotesk: `"Helvetica Neue", "Arial Nova", "Nimbus Sans", Arial, sans-serif` at 800–900 with negative tracking
-  - Geometric: `Futura, "Century Gothic", "URW Gothic", "Avenir Next", sans-serif`
-  - Humanist: `"Avenir Next", "Segoe UI", Seravek, Candara, "Gill Sans", sans-serif`
-  - Condensed poster: `"Bahnschrift Condensed", "Arial Narrow", "Roboto Condensed", Impact, sans-serif`
-  - Inscriptional: `Optima, Candara, "Trajan Pro", "URW Classico", serif`
-  - Soft display: `"Cooper Black", "Cooper Std", "Recoleta", Georgia, serif`
-  - Instrument mono: `ui-monospace, "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace`
-  - Rounded: `ui-rounded, "SF Pro Rounded", "Nunito", "Varela Round", system-ui, sans-serif`
-  Check how the stack falls back on Windows and Linux. If the fallback loses the character, draw the display type in SVG or load a web font.
-- **Web fonts**, licensed for their actual delivery, are welcome in both build modes; offline files may embed them and offline projects may bundle them (`build-standards.md`). Choose contemporary families for this concept, not for popularity or habit, and not the same favourites on every project.
+- **Web fonts are the default.** Choose licensed families (the OFL faces published as `@fontsource` packages cover almost every letter class) and install them in the starter, which inlines them at build, or embed `woff2` in a hand-written file. Name the exact family and weights in the direction. Choose contemporary families for this concept, not for popularity or habit, and not the same favourites on every project.
+- **A system stack is the rendered face on the visitor's machine, not the first name in it.** On Windows and Android, which many visitors use, `"Iowan Old Style", "Palatino Linotype", ... Georgia` renders as Palatino Linotype or Noto Serif, and `"Avenir Next", "Segoe UI", ...` as Segoe UI or Roboto. A 2026-11 cabin preview shipped in exactly that Palatino and Segoe UI and its owner called the font ugly. Use a system stack only when the user asks for no font files, and then judge the screenshot in the face that actually rendered.
 
 ## 10. Give each section a useful form
 

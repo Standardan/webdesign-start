@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "core-drive",
+ "type": "registry:ui",
+ "title": "Drive logo",
+ "description": "Tailark core drive svg logo",
+ "files": [
+  {
+   "path": "core/ui/svgs/drive.tsx",
+   "type": "registry:ui",
+   "target": "@ui/svgs/drive.tsx",
+   "local": "drive.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://tailark.com/r/core-drive.json",
+  "sha256": "0fe2bd9dae0fdee8ba6898a76e371733fa67977d8dbe6c0c5324ba8e0688e7b0"
+ }
+}

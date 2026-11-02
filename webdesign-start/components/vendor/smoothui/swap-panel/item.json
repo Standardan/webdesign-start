@@ -1,0 +1,30 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "motion",
+  "lucide-react"
+ ],
+ "description": "A SwapPanel component for SmoothUI.",
+ "devDependencies": [],
+ "name": "swap-panel",
+ "registryDependencies": [
+  "https://smoothui.dev/r/smooth-button.json",
+  "https://smoothui.dev/r/tokens.json"
+ ],
+ "title": "Swap Panel",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/swap-panel/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/swap-panel.json",
+  "sha256": "701cb8cbc754da88dd40920dc736009be6b2edce923ea885118b520829f9cf4d"
+ }
+}

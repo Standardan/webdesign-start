@@ -1,0 +1,23 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-button-7",
+ "description": "Link button",
+ "registryDependencies": [
+  "@coss/button"
+ ],
+ "categories": [
+  "button"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-button-7.tsx",
+   "type": "registry:block",
+   "local": "p-button-7.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-button-7.json",
+  "sha256": "0065c7cdcaa5511bc520857850aa44e8a1095312372991255dba7d5cd1805096"
+ }
+}

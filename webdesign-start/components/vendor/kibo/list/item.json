@@ -1,0 +1,27 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "list",
+ "type": "registry:ui",
+ "title": "list",
+ "description": "List views are a great way to show a list of tasks grouped by status and ranked by priority.",
+ "author": "Hayden Bleasel <hello@haydenbleasel.com>",
+ "dependencies": [
+  "@dnd-kit/core",
+  "@dnd-kit/modifiers"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "css": {},
+ "files": [
+  {
+   "type": "registry:ui",
+   "path": "index.tsx",
+   "target": "components/kibo-ui/list/index.tsx",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.kibo-ui.com/r/list.json",
+  "sha256": "bae839c1a7cb24b254685313a697b733a78318a007387b2e7f6231003dc087b6"
+ }
+}

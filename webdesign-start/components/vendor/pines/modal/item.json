@@ -1,0 +1,30 @@
+{
+ "name": "modal",
+ "type": "html",
+ "files": [
+  {
+   "path": "elements/modal-examples/example-01.html",
+   "local": "modal-examples__example-01.html",
+   "sha256": "f3b2c1ef3776f36700643767a38ecb6ace6fe5fea53ffac7cf5dc791a79a8aa5"
+  },
+  {
+   "path": "elements/modal-examples/example-02.html",
+   "local": "modal-examples__example-02.html",
+   "sha256": "2c09dda4d1224cbca5e48af33c7c5f98a2463a1bb4854aa6ed7478ca591b4e17"
+  },
+  {
+   "path": "elements/modal.html",
+   "local": "modal.html",
+   "sha256": "d609f3f755b95f9afab6099d35993640002e4dcbe570109dad7ecdf08fbafbba"
+  },
+  {
+   "path": "elements/modal.json",
+   "local": "modal.json",
+   "sha256": "7c291a3f13611da3643df6140b4e33e235a419f10729abeed1cf3b866b74eef5"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/thedevdojo/pines/tree/58ef28be4c4e5793b809625887dc2d0b30d7310e/elements/modal-examples",
+  "sha256": "f8d434e81d18e079e598e70481112e43034d845e251ad5cef978f4df50aed738"
+ }
+}

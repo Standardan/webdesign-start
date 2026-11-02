@@ -1,0 +1,17 @@
+{
+ "name": "drape-background",
+ "type": "registry:component",
+ "dependencies": [],
+ "files": [
+  {
+   "type": "registry:component",
+   "path": "/components/kokonutui/drape-background.tsx",
+   "target": "components/kokonutui/drape-background.tsx",
+   "local": "drape-background.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://kokonutui.com/r/drape-background.json",
+  "sha256": "0852669ff0379ecbe00c0ff5a8a21c85c55df9459f705825fe12a08cacd4bd2d"
+ }
+}

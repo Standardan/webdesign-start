@@ -1,0 +1,44 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "sidebar-01",
+ "description": "A simple sidebar with navigation grouped by section.",
+ "registryDependencies": [
+  "sidebar",
+  "breadcrumb",
+  "separator",
+  "label",
+  "dropdown-menu"
+ ],
+ "categories": [
+  "sidebar",
+  "dashboard"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/new-york-v4/blocks/sidebar-01/page.tsx",
+   "type": "registry:page",
+   "target": "app/dashboard/page.tsx",
+   "local": "page.tsx"
+  },
+  {
+   "path": "registry/new-york-v4/blocks/sidebar-01/components/app-sidebar.tsx",
+   "type": "registry:component",
+   "local": "app-sidebar.tsx"
+  },
+  {
+   "path": "registry/new-york-v4/blocks/sidebar-01/components/search-form.tsx",
+   "type": "registry:component",
+   "local": "search-form.tsx"
+  },
+  {
+   "path": "registry/new-york-v4/blocks/sidebar-01/components/version-switcher.tsx",
+   "type": "registry:component",
+   "local": "version-switcher.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://ui.shadcn.com/r/styles/new-york-v4/sidebar-01.json",
+  "sha256": "48a7ba15aa8f459864332ca218350e7af9c84a02e92fd472769940e2357fcaef"
+ }
+}

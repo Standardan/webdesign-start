@@ -1,0 +1,20 @@
+{
+ "name": "application-toasts-1",
+ "type": "html",
+ "files": [
+  {
+   "path": "public/examples/application/toasts/1-dark.html",
+   "local": "1-dark.html",
+   "sha256": "d62f661b599c7c8d0b5532946af42ec41f05ed7ccc2b16bfe26843b2ee039c85"
+  },
+  {
+   "path": "public/examples/application/toasts/1.html",
+   "local": "1.html",
+   "sha256": "c0379a12da0b487835697d6c419b3192bd81bdf90dbe72e6021b236fc3ca7327"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/markmead/hyperui/tree/637323c8d3046645ac5f28edc2074d18f22a2b94/public/examples/application/toasts",
+  "sha256": "27cbfdbcb5e1f2cfbf9d09f739ff1e40968720ca43bf21d3e927896c2479c95e"
+ }
+}

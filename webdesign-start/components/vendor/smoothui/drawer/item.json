@@ -1,0 +1,27 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "@base-ui/react",
+  "motion"
+ ],
+ "description": "An animated Drawer component for SmoothUI that slides from any side.",
+ "devDependencies": [],
+ "name": "drawer",
+ "registryDependencies": [],
+ "title": "Drawer",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/drawer/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/drawer.json",
+  "sha256": "5628ed5a853abda3343b15960f5d8f019d30403b883a05b11019599199f0cfd9"
+ }
+}

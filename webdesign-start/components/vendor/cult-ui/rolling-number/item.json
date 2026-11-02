@@ -1,0 +1,20 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "rolling-number",
+ "type": "registry:ui",
+ "description": "Number component with smooth counting animations and customizable formatting",
+ "dependencies": [
+  "motion"
+ ],
+ "files": [
+  {
+   "path": "registry/default/ui/rolling-number.tsx",
+   "type": "registry:ui",
+   "local": "rolling-number.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/rolling-number.json",
+  "sha256": "70bae2e41bd9900f084da821abc83795ee85f0350415b5cc0de85bbbc1bd0843"
+ }
+}

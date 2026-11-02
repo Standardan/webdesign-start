@@ -1,0 +1,22 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "choice-poll",
+ "type": "registry:ui",
+ "description": "Poll component with single or multiple selection, optional results, and keyboard navigation",
+ "dependencies": [
+  "@radix-ui/react-use-controllable-state",
+  "lucide-react",
+  "class-variance-authority"
+ ],
+ "files": [
+  {
+   "path": "registry/default/ui/choice-poll.tsx",
+   "type": "registry:ui",
+   "local": "choice-poll.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/choice-poll.json",
+  "sha256": "1777c2613da97dbbb86c3d453e46042ba2a801c2e497cccb0a9252d14d78f6b7"
+ }
+}

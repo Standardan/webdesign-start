@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-radio-group-2",
+ "description": "Disabled radio group",
+ "registryDependencies": [
+  "@coss/label",
+  "@coss/radio-group"
+ ],
+ "categories": [
+  "radio group"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-radio-group-2.tsx",
+   "type": "registry:block",
+   "local": "p-radio-group-2.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-radio-group-2.json",
+  "sha256": "2502ec4ed6ea6a53af298ff32130b0e50f7ff833e70da93accfd08ed2035388b"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "name": "morph-popover",
+ "type": "registry:component",
+ "dependencies": [
+  "motion"
+ ],
+ "files": [
+  {
+   "type": "registry:component",
+   "path": "/components/kokonutui/morph-popover.tsx",
+   "target": "components/kokonutui/morph-popover.tsx",
+   "local": "morph-popover.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://kokonutui.com/r/morph-popover.json",
+  "sha256": "0f37bb4a644749688052f5d2a4ce1d2352f220896593af88a0ca7d20f75d61f3"
+ }
+}

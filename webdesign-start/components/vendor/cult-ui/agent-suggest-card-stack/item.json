@@ -1,0 +1,17 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "agent-suggest-card-stack",
+ "type": "registry:ui",
+ "description": "Stack of suggestion cards for AI agent responses",
+ "files": [
+  {
+   "path": "registry/default/ui/agent-suggest-card-stack.tsx",
+   "type": "registry:ui",
+   "local": "agent-suggest-card-stack.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/agent-suggest-card-stack.json",
+  "sha256": "753d9d6d74a08135306c4f55309a17d9b21c92769ce2e2e4ee6c54457692eeb2"
+ }
+}

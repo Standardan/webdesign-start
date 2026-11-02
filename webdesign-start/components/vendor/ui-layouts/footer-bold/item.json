@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "footer-bold",
+ "dependencies": [
+  "motion"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "../../packages/blocks/src/footer-section/footer-bold.tsx",
+   "type": "registry:block",
+   "local": "footer-bold.tsx"
+  },
+  {
+   "path": "./components/ui/timeline-animation.tsx",
+   "type": "registry:component",
+   "local": "timeline-animation.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/footer-bold.json",
+  "sha256": "9f9d0d7cd804c76f6925d071086c19ebd6ca6c4a6e0c1dfdf0788b5fac927e20"
+ }
+}

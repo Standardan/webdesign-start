@@ -1,0 +1,50 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "editor",
+ "type": "registry:ui",
+ "title": "editor",
+ "description": "The Editor component is a powerful and flexible text editor that allows you to create and edit rich text content.",
+ "author": "Hayden Bleasel <hello@haydenbleasel.com>",
+ "dependencies": [
+  "@floating-ui/dom",
+  "@tiptap/core",
+  "@tiptap/extension-code-block-lowlight",
+  "@tiptap/extension-list",
+  "@tiptap/extension-subscript",
+  "@tiptap/extension-superscript",
+  "@tiptap/extension-table",
+  "@tiptap/extension-text-style",
+  "@tiptap/extension-typography",
+  "@tiptap/extensions",
+  "@tiptap/pm",
+  "@tiptap/react",
+  "@tiptap/starter-kit",
+  "@tiptap/suggestion",
+  "fuse.js",
+  "lowlight",
+  "lucide-react",
+  "tippy.js"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [
+  "button",
+  "command",
+  "dropdown-menu",
+  "popover",
+  "separator",
+  "tooltip"
+ ],
+ "css": {},
+ "files": [
+  {
+   "type": "registry:ui",
+   "path": "index.tsx",
+   "target": "components/kibo-ui/editor/index.tsx",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.kibo-ui.com/r/editor.json",
+  "sha256": "86c2aa383bf8807b172d689618d0ce11018c5782f2ad9306d8d180c4548e1798"
+ }
+}

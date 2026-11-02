@@ -1,0 +1,45 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "number-field",
+ "type": "registry:ui",
+ "title": "Number Field",
+ "description": "Number input with minus and plus steppers, locale-aware currency, percent and unit formatting, and limits, on React Aria's NumberField.",
+ "dependencies": [
+  "@remixicon/react@^4.9.0",
+  "react-aria-components@^1.17.0"
+ ],
+ "registryDependencies": [
+  "cx",
+  "input"
+ ],
+ "meta": {
+  "docsUrl": "https://www.boardui.com/components/number-field",
+  "example": "import { useState } from \"react\";\nimport { NumberField } from \"@/components/base/number-field/number-field\";\n\nexport function Example() {\n  const [seats, setSeats] = useState(5);\n  const [price, setPrice] = useState(12);\n  const [discount, setDiscount] = useState(0.1);\n  return (\n    <>\n      <NumberField label=\"Seats\" value={seats} onChange={setSeats} minValue={1} maxValue={50} hint=\"Between 1 and 50.\" />\n      <NumberField label=\"Price per seat\" value={price} onChange={setPrice} minValue={0}\n        formatOptions={{ style: \"currency\", currency: \"USD\" }} />\n      <NumberField label=\"Discount\" value={discount} onChange={setDiscount} minValue={0} maxValue={0.5} step={0.05}\n        formatOptions={{ style: \"percent\" }} />\n    </>\n  );\n}",
+  "snippets": [
+   {
+    "label": "formats",
+    "code": "<NumberField label=\"Package weight\" defaultValue={2.4} step={0.1}\n  formatOptions={{ style: \"unit\", unit: \"kilogram\" }} />\n<NumberField label=\"Storage\" defaultValue={250} step={50}\n  formatOptions={{ style: \"unit\", unit: \"gigabyte\" }} />\n<NumberField label=\"Conversion rate\" defaultValue={0.034} step={0.001}\n  formatOptions={{ style: \"percent\", minimumFractionDigits: 1 }} />\n<NumberField label=\"Budget\" defaultValue={1500} step={100}\n  formatOptions={{ style: \"currency\", currency: \"EUR\", maximumFractionDigits: 0 }} />"
+   },
+   {
+    "label": "limits",
+    "code": "<NumberField label=\"Quantity\" defaultValue={10} minValue={1} maxValue={10} hint=\"Up to 10 per order.\" />\n<NumberField label=\"Rating\" defaultValue={4.5} minValue={0} maxValue={5} step={0.5} />\n<NumberField label=\"Retries\" size=\"small\" defaultValue={3} minValue={0} maxValue={9} />\n<NumberField label=\"Seats\" size=\"small\" defaultValue={8} isDisabled hint=\"Managed by your admin.\" />"
+   },
+   {
+    "label": "rtl",
+    "code": "import { DirectionProvider } from \"@/components/foundations/direction/direction\";\n\n<DirectionProvider locale=\"ar\">\n  <NumberField label=\"عدد المقاعد\" defaultValue={5} minValue={1} maxValue={50} />\n  <NumberField label=\"سعر المقعد\" defaultValue={12} formatOptions={{ style: \"currency\", currency: \"USD\" }} />\n</DirectionProvider>"
+   }
+  ]
+ },
+ "files": [
+  {
+   "path": "components/base/number-field/number-field.tsx",
+   "type": "registry:component",
+   "target": "components/base/number-field/number-field.tsx",
+   "local": "number-field.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.boardui.com/r/number-field.json",
+  "sha256": "2af31a55b7cc069341551979c2f5f91c44da1ef90b97972a33bb48817fff0844"
+ }
+}

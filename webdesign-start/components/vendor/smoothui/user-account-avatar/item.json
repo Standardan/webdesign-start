@@ -1,0 +1,30 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "motion",
+  "lucide-react",
+  "@radix-ui/react-popover"
+ ],
+ "description": "A UserAccountAvatar component for SmoothUI.",
+ "devDependencies": [],
+ "name": "user-account-avatar",
+ "registryDependencies": [
+  "https://smoothui.dev/r/smooth-button.json"
+ ],
+ "title": "User Account Avatar",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/user-account-avatar/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/user-account-avatar.json",
+  "sha256": "3b62d7ba9c8d6a3445843727fda26172da07a53d8768f65a1cddfd371a07d2fe"
+ }
+}

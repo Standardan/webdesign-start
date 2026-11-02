@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "chart-bar-label",
+ "registryDependencies": [
+  "card",
+  "chart"
+ ],
+ "categories": [
+  "charts",
+  "charts-bar"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/new-york-v4/charts/chart-bar-label.tsx",
+   "type": "registry:block",
+   "local": "chart-bar-label.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://ui.shadcn.com/r/styles/new-york-v4/chart-bar-label.json",
+  "sha256": "2f8a85660faf8b472abaed2eb57b9035f4d55f0fc3577c9608622dc45ae315d1"
+ }
+}

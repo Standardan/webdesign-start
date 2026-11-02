@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "rules",
+ "type": "registry:lib",
+ "title": "Agent rules",
+ "description": "Always-on design rules for AI agents (semantic tokens, type scale, conventions), installed as a Cursor rule file.",
+ "dependencies": [],
+ "registryDependencies": [],
+ "files": [
+  {
+   "path": "docs/agent-rules.md",
+   "type": "registry:file",
+   "target": ".cursor/rules/boardui.mdc",
+   "local": "agent-rules.md"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.boardui.com/r/rules.json",
+  "sha256": "bc7ceee178066482448129030ed4f17b37506deb9f6a9d5d08b0f8a86f7c3b87"
+ }
+}

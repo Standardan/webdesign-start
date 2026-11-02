@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "chart-line-linear",
+ "registryDependencies": [
+  "card",
+  "chart"
+ ],
+ "categories": [
+  "charts",
+  "charts-line"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/new-york-v4/charts/chart-line-linear.tsx",
+   "type": "registry:block",
+   "local": "chart-line-linear.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://ui.shadcn.com/r/styles/new-york-v4/chart-line-linear.json",
+  "sha256": "89adee646b590ed549c6e1ddb72853017e9837662ac5afd50d5dd3fadabee964"
+ }
+}

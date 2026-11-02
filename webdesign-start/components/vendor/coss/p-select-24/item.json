@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-select-24",
+ "description": "Color palette select with three-color swatches",
+ "registryDependencies": [
+  "@coss/select"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-64"
+ },
+ "categories": [
+  "select"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-select-24.tsx",
+   "type": "registry:block",
+   "local": "p-select-24.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-select-24.json",
+  "sha256": "80cc7a56e244bcf7385aeeabfd2600acc24d9cb67c09715f34419ade00e533f5"
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "name": "text-scramble",
+ "type": "registry:ui",
+ "registryDependencies": [],
+ "dependencies": [
+  "motion"
+ ],
+ "devDependencies": [],
+ "tailwind": {},
+ "cssVars": {
+  "light": {},
+  "dark": {}
+ },
+ "files": [
+  {
+   "path": "text-scramble.tsx",
+   "type": "registry:ui",
+   "local": "text-scramble.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://motion-primitives.com/c/text-scramble.json",
+  "sha256": "14cd6bc4f892c5ce3896544dcb95c8e6894cf3cd10214e706b09490f8593ab57"
+ }
+}

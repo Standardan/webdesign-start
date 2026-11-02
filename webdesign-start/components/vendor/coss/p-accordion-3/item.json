@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-accordion-3",
+ "description": "Accordion allowing multiple panels open",
+ "registryDependencies": [
+  "@coss/accordion"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full sm:**:data-[slot=preview]:max-w-[80%]"
+ },
+ "categories": [
+  "accordion"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-accordion-3.tsx",
+   "type": "registry:block",
+   "local": "p-accordion-3.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-accordion-3.json",
+  "sha256": "0e8f1d80f80784838d0865ec55c899c53f341ee677cd9559919d541eec4b1ada"
+ }
+}

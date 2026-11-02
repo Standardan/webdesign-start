@@ -1,0 +1,51 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "progress",
+ "type": "registry:ui",
+ "title": "Progress",
+ "description": "Progress bar and ring, determinate or indeterminate, with an eased fill and a layered light sweep, built on React Aria.",
+ "dependencies": [
+  "react-aria-components@^1.17.0"
+ ],
+ "registryDependencies": [
+  "cx",
+  "direction",
+  "globals",
+  "input",
+  "spinner"
+ ],
+ "meta": {
+  "docsUrl": "https://www.boardui.com/components/progress",
+  "example": "import { ProgressBar } from \"@/components/base/progress/progress\";\n\nexport function Example() {\n  return (\n    <div className=\"flex w-full max-w-[400px] flex-col gap-6\">\n      <ProgressBar label=\"Uploading Q3-report.pdf\" value={64} description=\"12.4 MB, about 20 seconds left\" />\n      <ProgressBar label=\"Preparing export\" isIndeterminate />\n    </div>\n  );\n}",
+  "snippets": [
+   {
+    "label": "sizes",
+    "code": "<ProgressBar aria-label=\"Small\" size=\"sm\" value={30} />   // 4px\n<ProgressBar aria-label=\"Medium\" size=\"md\" value={55} />  // 6px, the default\n<ProgressBar aria-label=\"Large\" size=\"lg\" value={80} />   // 8px"
+   },
+   {
+    "label": "circle",
+    "code": "import { ProgressCircle } from \"@/components/base/progress/progress\";\n\n<ProgressCircle aria-label=\"Upload\" size=\"sm\" value={64} />  // 16px\n<ProgressCircle aria-label=\"Upload\" size=\"md\" value={64} />  // 24px, the default\n<ProgressCircle aria-label=\"Upload\" size=\"lg\" value={64} />  // 32px\n<ProgressCircle aria-label=\"Syncing\" size=\"lg\" isIndeterminate />"
+   },
+   {
+    "label": "value",
+    "code": "<ProgressBar label=\"Onboarding\" value={3} maxValue={5} valueLabel=\"3 of 5 steps\" />\n\n<ProgressBar\n  label=\"Monthly goal\"\n  value={8420}\n  maxValue={12000}\n  formatOptions={{ style: \"currency\", currency: \"EUR\", maximumFractionDigits: 0 }}\n/>"
+   },
+   {
+    "label": "rtl",
+    "code": "import { DirectionProvider } from \"@/components/foundations/direction/direction\";\n\n<DirectionProvider locale=\"ar\">\n  <ProgressBar label=\"جارٍ رفع التقرير\" value={64} />\n  <ProgressBar label=\"جارٍ تجهيز التصدير\" isIndeterminate />\n</DirectionProvider>"
+   }
+  ]
+ },
+ "files": [
+  {
+   "path": "components/base/progress/progress.tsx",
+   "type": "registry:component",
+   "target": "components/base/progress/progress.tsx",
+   "local": "progress.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.boardui.com/r/progress.json",
+  "sha256": "5e74c3211e7fcb67fd4c35ecda8f733d974e37eb901620941e3be8b25364de10"
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "name": "dock",
+ "type": "registry:ui",
+ "registryDependencies": [],
+ "dependencies": [
+  "motion"
+ ],
+ "devDependencies": [],
+ "tailwind": {},
+ "cssVars": {
+  "light": {},
+  "dark": {}
+ },
+ "files": [
+  {
+   "path": "dock.tsx",
+   "type": "registry:ui",
+   "local": "dock.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://motion-primitives.com/c/dock.json",
+  "sha256": "e60ec45b2bdd2ebaacbd537df973dc7de9b33c120e774fbc2bd4e672220873ad"
+ }
+}

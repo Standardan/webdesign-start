@@ -1,0 +1,19 @@
+{
+ "name": "wheel-picker",
+ "type": "registry:component",
+ "dependencies": [
+  "motion"
+ ],
+ "files": [
+  {
+   "type": "registry:component",
+   "path": "/components/kokonutui/wheel-picker.tsx",
+   "target": "components/kokonutui/wheel-picker.tsx",
+   "local": "wheel-picker.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://kokonutui.com/r/wheel-picker.json",
+  "sha256": "ed17f16ccf8fd4ae7a396a3d1987e2e1e070d0eeaca1162094cc84d1796c72b6"
+ }
+}

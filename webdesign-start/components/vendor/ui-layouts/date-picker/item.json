@@ -1,0 +1,47 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "date-picker",
+ "dependencies": [
+  "chrono-node@latest",
+  "react-day-picker@^8.9.1"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/form/datetime-picker/date-picker.tsx",
+   "type": "registry:component",
+   "local": "date-picker.tsx"
+  },
+  {
+   "path": "./components/ui/datetime-input.tsx",
+   "type": "registry:component",
+   "local": "datetime-input.tsx"
+  },
+  {
+   "path": "./components/website/ui/button.tsx",
+   "type": "registry:component",
+   "local": "button.tsx"
+  },
+  {
+   "path": "./components/website/ui/calendar.tsx",
+   "type": "registry:component",
+   "local": "calendar.tsx"
+  },
+  {
+   "path": "./components/website/ui/popover.tsx",
+   "type": "registry:component",
+   "local": "popover.tsx"
+  },
+  {
+   "path": "./components/website/ui/scroll-area.tsx",
+   "type": "registry:component",
+   "local": "scroll-area.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/date-picker.json",
+  "sha256": "1e68a1b5454866a9dd3fe15b72b2970341e59d08f845307c3791c329ffcb1842"
+ }
+}

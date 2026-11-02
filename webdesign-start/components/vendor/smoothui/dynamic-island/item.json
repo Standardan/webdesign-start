@@ -1,0 +1,27 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "motion",
+  "lucide-react"
+ ],
+ "description": "A DynamicIsland component for SmoothUI.",
+ "devDependencies": [],
+ "name": "dynamic-island",
+ "registryDependencies": [],
+ "title": "Dynamic Island",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/dynamic-island/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/dynamic-island.json",
+  "sha256": "3bd19835b9a3235f0ee62739271526647d33296d001dd7889b2eb4ea1917b4a3"
+ }
+}

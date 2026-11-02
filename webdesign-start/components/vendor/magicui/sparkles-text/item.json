@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "sparkles-text",
+ "title": "Sparkles Text",
+ "description": "A dynamic text that generates continuous sparkles with smooth transitions, perfect for highlighting text with animated stars.",
+ "dependencies": [
+  "motion"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/magicui/sparkles-text.tsx",
+   "type": "registry:ui",
+   "local": "sparkles-text.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://magicui.design/r/sparkles-text.json",
+  "sha256": "263637c9aa2100008a194683dcc3e6e198bf580ea1d65f5a60e23c4fdea3d38a"
+ }
+}

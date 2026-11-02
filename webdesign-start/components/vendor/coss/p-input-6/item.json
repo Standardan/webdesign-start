@@ -1,0 +1,28 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-input-6",
+ "description": "Input with label",
+ "registryDependencies": [
+  "@coss/input",
+  "@coss/label"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-64"
+ },
+ "categories": [
+  "input",
+  "label"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-input-6.tsx",
+   "type": "registry:block",
+   "local": "p-input-6.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-input-6.json",
+  "sha256": "a1ccee94a47553a08afba2533d8648526e85e7851cbb5161f0c61910d37b129e"
+ }
+}

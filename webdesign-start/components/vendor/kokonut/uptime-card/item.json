@@ -1,0 +1,19 @@
+{
+ "name": "uptime-card",
+ "type": "registry:component",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "files": [
+  {
+   "type": "registry:component",
+   "path": "/components/kokonutui/uptime-card.tsx",
+   "target": "components/kokonutui/uptime-card.tsx",
+   "local": "uptime-card.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://kokonutui.com/r/uptime-card.json",
+  "sha256": "3b3bbe707e9f58ebd0c19605ef7f18a79ae4f8534bb92021362ee9d2300c9f04"
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "relative-time",
+ "type": "registry:ui",
+ "title": "relative-time",
+ "description": "A component that displays time in various timezones.",
+ "author": "Hayden Bleasel <hello@haydenbleasel.com>",
+ "dependencies": [
+  "@radix-ui/react-use-controllable-state"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "css": {},
+ "files": [
+  {
+   "type": "registry:ui",
+   "path": "index.tsx",
+   "target": "components/kibo-ui/relative-time/index.tsx",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.kibo-ui.com/r/relative-time.json",
+  "sha256": "c149413e7cc0e65d808c5bd36cc655dd05008245a42c3bee9bddafb5dcea8b41"
+ }
+}

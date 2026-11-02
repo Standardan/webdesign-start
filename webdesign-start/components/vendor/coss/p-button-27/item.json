@@ -1,0 +1,28 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-button-27",
+ "description": "Button group with QR code icon and sign in",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "@coss/button",
+  "@coss/group"
+ ],
+ "categories": [
+  "button",
+  "group"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-button-27.tsx",
+   "type": "registry:block",
+   "local": "p-button-27.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-button-27.json",
+  "sha256": "b2a23063c316a0eba2f5af9c1d73dac03ed472a953188ab32e7a74e0a9d46282"
+ }
+}

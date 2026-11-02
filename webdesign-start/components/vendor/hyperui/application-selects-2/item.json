@@ -1,0 +1,20 @@
+{
+ "name": "application-selects-2",
+ "type": "html",
+ "files": [
+  {
+   "path": "public/examples/application/selects/2-dark.html",
+   "local": "2-dark.html",
+   "sha256": "b50bb67d278c31ccf9c702c1735be09e2f5da8409d48bf48d06c5ca01e34d6dd"
+  },
+  {
+   "path": "public/examples/application/selects/2.html",
+   "local": "2.html",
+   "sha256": "b4b14abca02c13fa15817b27772443856307edd15100cc84b40b5d34aad1c289"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/markmead/hyperui/tree/637323c8d3046645ac5f28edc2074d18f22a2b94/public/examples/application/selects",
+  "sha256": "2c8cbbce4c6416184f0bdca3248bfacdc364761daa7d24b3ad61e2240b126e8c"
+ }
+}

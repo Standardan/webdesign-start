@@ -1,0 +1,27 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-slider-3",
+ "description": "Disabled slider",
+ "registryDependencies": [
+  "@coss/slider"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-64"
+ },
+ "categories": [
+  "slider",
+  "disabled"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-slider-3.tsx",
+   "type": "registry:block",
+   "local": "p-slider-3.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-slider-3.json",
+  "sha256": "5a405220a1b1e079fb74a2c0216d93bd22536c56d921f19f3221f07c85d0cae7"
+ }
+}

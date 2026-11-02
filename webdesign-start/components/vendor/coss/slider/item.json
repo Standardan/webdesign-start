@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "slider",
+ "dependencies": [
+  "@base-ui/react"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/default/ui/slider.tsx",
+   "type": "registry:ui",
+   "local": "slider.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/slider.json",
+  "sha256": "5b88593c9044e49adf593532c9d385983930278f0f75e8b7ce3015eef3e52f95"
+ }
+}

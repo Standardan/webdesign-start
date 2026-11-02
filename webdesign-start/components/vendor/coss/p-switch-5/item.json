@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-switch-5",
+ "description": "Switch in form",
+ "registryDependencies": [
+  "@coss/button",
+  "@coss/field",
+  "@coss/form",
+  "@coss/switch"
+ ],
+ "categories": [
+  "switch"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-switch-5.tsx",
+   "type": "registry:block",
+   "local": "p-switch-5.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-switch-5.json",
+  "sha256": "5476cb2951ff83979687699a2d7afe033a797115ed7ce0e626bb66c5ff4b8754"
+ }
+}

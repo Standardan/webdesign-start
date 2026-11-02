@@ -1,0 +1,22 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "base-select",
+ "type": "registry:ui",
+ "description": "Base UI select primitives used by Halo Select",
+ "dependencies": [
+  "@base-ui/react",
+  "@hugeicons/react",
+  "@hugeicons/core-free-icons"
+ ],
+ "files": [
+  {
+   "path": "registry/default/ui/base-select.tsx",
+   "type": "registry:ui",
+   "local": "base-select.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/base-select.json",
+  "sha256": "2fc1de497645892418d505d16f0633d86c69ba8b50afca7c4f128adc066bd01b"
+ }
+}

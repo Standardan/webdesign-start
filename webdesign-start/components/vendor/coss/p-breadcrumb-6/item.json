@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-breadcrumb-6",
+ "description": "Breadcrumb with dot separators",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "@coss/breadcrumb"
+ ],
+ "categories": [
+  "breadcrumb"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-breadcrumb-6.tsx",
+   "type": "registry:block",
+   "local": "p-breadcrumb-6.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-breadcrumb-6.json",
+  "sha256": "6f00d12e62216599999568c7e0118868e73a0201a674394ba8ffe129f9ba65d1"
+ }
+}

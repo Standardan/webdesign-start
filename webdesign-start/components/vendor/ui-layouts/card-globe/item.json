@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "card-globe",
+ "dependencies": [
+  "cobe"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./components/ui/globe.tsx",
+   "type": "registry:component",
+   "local": "globe.tsx"
+  },
+  {
+   "path": "./registry/components/globe/card-globe-default.tsx",
+   "type": "registry:component",
+   "local": "card-globe-default.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/card-globe.json",
+  "sha256": "f7ead545b6bb9046326dccbde834117b5426f0760b16d905769ed097a5062591"
+ }
+}

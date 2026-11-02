@@ -1,0 +1,39 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "code-block",
+ "type": "registry:ui",
+ "title": "code-block",
+ "description": "Provides syntax highlighting, line numbers, and copy to clipboard functionality for code blocks.",
+ "author": "Hayden Bleasel <hello@haydenbleasel.com>",
+ "dependencies": [
+  "@radix-ui/react-use-controllable-state",
+  "@shikijs/transformers",
+  "lucide-react",
+  "react-icons",
+  "shiki"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [
+  "button",
+  "select"
+ ],
+ "css": {},
+ "files": [
+  {
+   "type": "registry:ui",
+   "path": "index.tsx",
+   "target": "components/kibo-ui/code-block/index.tsx",
+   "local": "index.tsx"
+  },
+  {
+   "type": "registry:ui",
+   "path": "server.tsx",
+   "target": "components/kibo-ui/code-block/server.tsx",
+   "local": "server.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.kibo-ui.com/r/code-block.json",
+  "sha256": "a02d345ba1d4ef5d9510369d07a6fc93e03eaf12d2ab7af6c631c76ce013618b"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-button-2",
+ "description": "Outline button",
+ "registryDependencies": [
+  "@coss/button"
+ ],
+ "categories": [
+  "button"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-button-2.tsx",
+   "type": "registry:block",
+   "local": "p-button-2.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-button-2.json",
+  "sha256": "3d012bc61279d8e9240f60e285018171d6d188fa74213650fc4924b08dbacc77"
+ }
+}

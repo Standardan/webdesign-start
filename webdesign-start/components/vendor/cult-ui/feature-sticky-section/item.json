@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "feature-sticky-section",
+ "type": "registry:ui",
+ "description": "Sticky section with controllable panels and scroll behavior",
+ "dependencies": [
+  "@radix-ui/react-slot",
+  "@radix-ui/react-use-controllable-state"
+ ],
+ "files": [
+  {
+   "path": "registry/default/ui/feature-sticky-section.tsx",
+   "type": "registry:ui",
+   "local": "feature-sticky-section.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/feature-sticky-section.json",
+  "sha256": "8787ceb6b9db1ed98afe42dd47e15e2e4caf299a05290e2ce745245f2db3bba1"
+ }
+}

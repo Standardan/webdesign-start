@@ -1,0 +1,22 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "group",
+ "dependencies": [
+  "@base-ui/react"
+ ],
+ "registryDependencies": [
+  "@coss/separator"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/default/ui/group.tsx",
+   "type": "registry:ui",
+   "local": "group.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/group.json",
+  "sha256": "dc941b38e3aa6726d1a9be933983747581be6b3e8caf7547659589302e454c98"
+ }
+}

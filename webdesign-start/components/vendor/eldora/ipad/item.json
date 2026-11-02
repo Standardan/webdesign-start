@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "ipad",
+ "title": "ipad",
+ "description": "An iPad SVG component.",
+ "dependencies": [
+  "react"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/eldoraui/ipad.tsx",
+   "type": "registry:ui",
+   "local": "ipad.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.eldoraui.site/r/ipad.json",
+  "sha256": "050adc818ae5bbbeba2a126ab416b852d651f5eb61c28f09877ee2bea26e4ec6"
+ }
+}

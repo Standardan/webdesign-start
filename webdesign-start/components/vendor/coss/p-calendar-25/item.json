@@ -1,0 +1,32 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-calendar-25",
+ "description": "Calendar with 24-hour autocomplete time input",
+ "dependencies": [
+  "date-fns",
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "@coss/calendar",
+  "@coss/autocomplete",
+  "@coss/field"
+ ],
+ "categories": [
+  "calendar",
+  "autocomplete",
+  "field",
+  "time"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-calendar-25.tsx",
+   "type": "registry:block",
+   "local": "p-calendar-25.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-calendar-25.json",
+  "sha256": "4acc404ee408191b3d4d3efe43e09b87be2374d79f65dcf696f243a1224afbb2"
+ }
+}

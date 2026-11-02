@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "core-intellij",
+ "type": "registry:ui",
+ "title": "Intellij logo",
+ "description": "Tailark core intellij svg logo",
+ "files": [
+  {
+   "path": "core/ui/svgs/intellij.tsx",
+   "type": "registry:ui",
+   "target": "@ui/svgs/intellij.tsx",
+   "local": "intellij.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://tailark.com/r/core-intellij.json",
+  "sha256": "8874a089c42021f0fe21bce7154b43b5fbd9d1acb15df2ffcc923e6c1db0417e"
+ }
+}

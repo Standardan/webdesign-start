@@ -1,0 +1,32 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "gantt",
+ "type": "registry:ui",
+ "title": "Gantt",
+ "description": "Tailark Base UI Gantt component",
+ "dependencies": [
+  "@dnd-kit/core",
+  "@dnd-kit/modifiers",
+  "@uidotdev/usehooks",
+  "date-fns",
+  "jotai",
+  "lodash.throttle"
+ ],
+ "registryDependencies": [
+  "@tailark/core-utils",
+  "@tailark/card",
+  "@tailark/context-menu"
+ ],
+ "files": [
+  {
+   "path": "components/ui/gantt.tsx",
+   "type": "registry:ui",
+   "target": "@ui/gantt.tsx",
+   "local": "gantt.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://tailark.com/r/gantt.json",
+  "sha256": "c8932511c289aa002ccde5fac0085c64ee483251116b5a2acf3d222cd19c10b3"
+ }
+}

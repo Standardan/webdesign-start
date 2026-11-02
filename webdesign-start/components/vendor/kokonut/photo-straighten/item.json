@@ -1,0 +1,20 @@
+{
+ "name": "photo-straighten",
+ "type": "registry:component",
+ "dependencies": [
+  "lucide-react",
+  "motion"
+ ],
+ "files": [
+  {
+   "type": "registry:component",
+   "path": "/components/kokonutui/photo-straighten.tsx",
+   "target": "components/kokonutui/photo-straighten.tsx",
+   "local": "photo-straighten.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://kokonutui.com/r/photo-straighten.json",
+  "sha256": "0052a1c1d1513345be2082fe932e771597b3d9cc673fe175390a342ae22d2ab7"
+ }
+}

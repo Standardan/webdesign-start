@@ -1,0 +1,20 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "bubble",
+ "dependencies": [
+  "cn",
+  "radix-ui"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/new-york-v4/ui/bubble.tsx",
+   "type": "registry:ui",
+   "local": "bubble.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://ui.shadcn.com/r/styles/new-york-v4/bubble.json",
+  "sha256": "b1a9d96c03a81a98e1f3a789892210dfeeee9d7b65cbd1708bd0bbca41f84c76"
+ }
+}

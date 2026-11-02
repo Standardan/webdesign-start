@@ -1,0 +1,28 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "@base-ui/react"
+ ],
+ "description": "OTP Field for SmoothUI with Base UI twin and Radix-parity twin for one-time codes.",
+ "devDependencies": [],
+ "name": "otp-field",
+ "registryDependencies": [
+  "https://smoothui.dev/r/tokens.json"
+ ],
+ "title": "Otp Field",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/otp-field/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/otp-field.json",
+  "sha256": "03761aa910fc898fe66d52bf4c3ac360e517fd2ec8309d73f2a09c9042f94058"
+ }
+}

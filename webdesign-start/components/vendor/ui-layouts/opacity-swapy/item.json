@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "opacity-swapy",
+ "dependencies": [
+  "swapy"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/swapy/swapy-opacity.tsx",
+   "type": "registry:component",
+   "local": "swapy-opacity.tsx"
+  },
+  {
+   "path": "./components/ui/swapy.tsx",
+   "type": "registry:component",
+   "local": "swapy.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/opacity-swapy.json",
+  "sha256": "635f043e1ccfe83b16d9e0112b6a6ac4767f99171449455f37cbef6424f29a49"
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "comparison",
+ "type": "registry:ui",
+ "title": "comparison",
+ "description": "A slider-based component for comparing two items in an overlay.",
+ "author": "Hayden Bleasel <hello@haydenbleasel.com>",
+ "dependencies": [
+  "lucide-react",
+  "motion"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "css": {},
+ "files": [
+  {
+   "type": "registry:ui",
+   "path": "index.tsx",
+   "target": "components/kibo-ui/comparison/index.tsx",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.kibo-ui.com/r/comparison.json",
+  "sha256": "bfb6ec7a396ed5cd3bb4688851825a050c396272a0f4a7887dd117e85bbefec7"
+ }
+}

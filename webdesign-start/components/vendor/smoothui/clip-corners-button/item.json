@@ -1,0 +1,28 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "motion"
+ ],
+ "description": "A ClipCornersButton component for SmoothUI.",
+ "devDependencies": [],
+ "name": "clip-corners-button",
+ "registryDependencies": [
+  "https://smoothui.dev/r/smooth-button.json"
+ ],
+ "title": "Clip Corners Button",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/clip-corners-button/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/clip-corners-button.json",
+  "sha256": "12bf278dcebbd70d9b99711375eebaf726100ccd114c8845b2a139b1c9e8b613"
+ }
+}

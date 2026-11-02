@@ -1,0 +1,33 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-autocomplete-16",
+ "description": "Address autocomplete with Google Maps Places API",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "@coss/autocomplete",
+  "@coss/spinner"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-64"
+ },
+ "categories": [
+  "autocomplete",
+  "input",
+  "async",
+  "search"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-autocomplete-16.tsx",
+   "type": "registry:block",
+   "local": "p-autocomplete-16.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-autocomplete-16.json",
+  "sha256": "7d2015a941d5d6b1cb3771c876af121c5488c3a7ad05dee79f60de6c4a700e4e"
+ }
+}

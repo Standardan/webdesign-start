@@ -1,0 +1,20 @@
+{
+ "name": "marketing-newsletter-signup-1",
+ "type": "html",
+ "files": [
+  {
+   "path": "public/examples/marketing/newsletter-signup/1-dark.html",
+   "local": "1-dark.html",
+   "sha256": "69105bf3e496999408b45d3925dbbeb8a22860c3ce967f58d2799369608872a8"
+  },
+  {
+   "path": "public/examples/marketing/newsletter-signup/1.html",
+   "local": "1.html",
+   "sha256": "4f3e2a297d7c4bc16bba21be43ecb7d22bfc747d20479659a3a1d699bc94912d"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/markmead/hyperui/tree/637323c8d3046645ac5f28edc2074d18f22a2b94/public/examples/marketing/newsletter-signup",
+  "sha256": "75846b0a5ce5e9c02305f5183a94ab67da8dc9b553d3fa5e508cf1aedbb1e908"
+ }
+}

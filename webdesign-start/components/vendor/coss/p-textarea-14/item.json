@@ -1,0 +1,28 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-textarea-14",
+ "description": "Textarea with button aligned right",
+ "registryDependencies": [
+  "@coss/button",
+  "@coss/textarea"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-64"
+ },
+ "categories": [
+  "button",
+  "textarea"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-textarea-14.tsx",
+   "type": "registry:block",
+   "local": "p-textarea-14.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-textarea-14.json",
+  "sha256": "f56cb55f5d523736e7e658992e56d36578594e3785e8b60f0738bc06321ed05d"
+ }
+}

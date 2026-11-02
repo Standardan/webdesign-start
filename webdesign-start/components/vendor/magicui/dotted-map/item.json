@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "dotted-map",
+ "title": "Dotted Map",
+ "description": "A component with a dotted map.",
+ "dependencies": [
+  "svg-dotted-map"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/magicui/dotted-map.tsx",
+   "type": "registry:ui",
+   "local": "dotted-map.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://magicui.design/r/dotted-map.json",
+  "sha256": "1b51a610d37494532a989ec432c765506fe4fe35c6061d5fa662f9ba022509fa"
+ }
+}

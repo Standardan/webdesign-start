@@ -1,0 +1,28 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "theme-switcher",
+ "type": "registry:ui",
+ "title": "theme-switcher",
+ "description": "A component to switch between light, dark and system theme.",
+ "author": "Hayden Bleasel <hello@haydenbleasel.com>",
+ "dependencies": [
+  "@radix-ui/react-use-controllable-state",
+  "lucide-react",
+  "motion"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "css": {},
+ "files": [
+  {
+   "type": "registry:ui",
+   "path": "index.tsx",
+   "target": "components/kibo-ui/theme-switcher/index.tsx",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.kibo-ui.com/r/theme-switcher.json",
+  "sha256": "2ee96fa512e9b785010d0c409a9965faf885407d35d6ff04401c715cc5669846"
+ }
+}

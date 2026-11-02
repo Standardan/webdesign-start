@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-avatar-10",
+ "description": "Avatar with notification badge",
+ "registryDependencies": [
+  "@coss/avatar",
+  "@coss/badge"
+ ],
+ "categories": [
+  "avatar"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-avatar-10.tsx",
+   "type": "registry:block",
+   "local": "p-avatar-10.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-avatar-10.json",
+  "sha256": "e203e489c4e60c232f879322b015ad57ce129d35ef00ab3dfd58ef02e4eef46f"
+ }
+}

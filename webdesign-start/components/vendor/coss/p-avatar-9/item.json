@@ -1,0 +1,23 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-avatar-9",
+ "description": "Rounded avatar with top-right emerald status",
+ "registryDependencies": [
+  "@coss/avatar"
+ ],
+ "categories": [
+  "avatar"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-avatar-9.tsx",
+   "type": "registry:block",
+   "local": "p-avatar-9.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-avatar-9.json",
+  "sha256": "61993bbf66114deee3a3e2a14108a95dc86561fcac8f4a918b49ad887db1db3e"
+ }
+}

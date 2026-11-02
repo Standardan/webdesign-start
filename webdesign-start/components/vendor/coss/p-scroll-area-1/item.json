@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-scroll-area-1",
+ "description": "Basic scroll area",
+ "registryDependencies": [
+  "@coss/scroll-area"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-64"
+ },
+ "categories": [
+  "scroll area"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-scroll-area-1.tsx",
+   "type": "registry:block",
+   "local": "p-scroll-area-1.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-scroll-area-1.json",
+  "sha256": "d09646a460d9933cc71940f283a6187d5a9e4d408bb89dcc85311bc82635fa2b"
+ }
+}

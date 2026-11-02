@@ -1,0 +1,29 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-field-12",
+ "description": "Field with checkbox",
+ "registryDependencies": [
+  "@coss/checkbox",
+  "@coss/field"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-64"
+ },
+ "categories": [
+  "checkbox",
+  "field",
+  "label"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-field-12.tsx",
+   "type": "registry:block",
+   "local": "p-field-12.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-field-12.json",
+  "sha256": "edf5a30c964faecad7ac8b7c27c44694eedda5eb1606d9e68de0f2be1e2dd757"
+ }
+}

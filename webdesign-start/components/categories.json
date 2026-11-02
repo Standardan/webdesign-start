@@ -1,0 +1,277 @@
+{
+  "about": "Our own taxonomy for the vendored components. tools/vendor_components.py matches 'utilities' rules against the whole item name only; for every other rule it splits each item name, title and upstream categories into words and gives it the category of the first matching rule; if nothing matches it tries the same rules on the description, then falls back to 'other'. Fix a wrong placement with an override ('library/name' or 'library/name-without-variant-number'), never by editing generated files.",
+  "categories": [
+    {
+      "id": "actions",
+      "title": "Buttons and actions",
+      "use": "Buttons, link buttons, button groups, animated and textured CTAs."
+    },
+    {
+      "id": "forms",
+      "title": "Forms and inputs",
+      "use": "Text fields, selects, checkboxes, radios, switches, sliders, OTP, uploads, search, ratings, quantity steppers, colour pickers."
+    },
+    {
+      "id": "booking-time",
+      "title": "Booking, dates and time",
+      "use": "Calendars, date and range pickers, time fields, schedulers, countdowns, timers. First stop for any appointment or reservation flow."
+    },
+    {
+      "id": "overlays",
+      "title": "Overlays and menus",
+      "use": "Dialogs, drawers, sheets, slide-overs, popovers, tooltips, dropdown and context menus, command palettes."
+    },
+    {
+      "id": "navigation",
+      "title": "Navigation",
+      "use": "Headers and navbars, sidebars, tabs, breadcrumbs, pagination, steppers, docks, footers, skip links."
+    },
+    {
+      "id": "feedback",
+      "title": "Feedback and status",
+      "use": "Toasts, alerts, notifications, progress, spinners and loaders, skeletons, badges, status dots, empty states."
+    },
+    {
+      "id": "data-display",
+      "title": "Data display",
+      "use": "Tables, data grids, lists, trees, cards, avatars, timelines, kanban, code blocks, description lists."
+    },
+    {
+      "id": "charts-dashboard",
+      "title": "Charts and dashboards",
+      "use": "Charts, stat and KPI cards, meters, dashboard shells and app templates."
+    },
+    {
+      "id": "media-gallery",
+      "title": "Media and galleries",
+      "use": "Carousels, image and video players, galleries, lightboxes, marquees, logo strips, device mockups, embedded posts."
+    },
+    {
+      "id": "marketing-sections",
+      "title": "Marketing sections",
+      "use": "Hero, features and bento, pricing, testimonials, calls to action, FAQ, contact, team, about, blog, newsletter, stats, logo clouds, full landing templates. Treat as structure to restyle, never as a page template to stack."
+    },
+    {
+      "id": "commerce",
+      "title": "Commerce",
+      "use": "Product cards and collections, carts, checkout, currency and payment pieces."
+    },
+    {
+      "id": "auth-account",
+      "title": "Sign-in and account",
+      "use": "Login and signup forms, social sign-in buttons, settings and profile panels."
+    },
+    {
+      "id": "text-effects",
+      "title": "Text effects",
+      "use": "Animated and typographic text, typewriters, scrambles, shimmers, number tickers and rolling numbers."
+    },
+    {
+      "id": "backgrounds-effects",
+      "title": "Backgrounds and visual effects",
+      "use": "Animated backgrounds, particles, dot and grid patterns, beams, globes, gradients, glows, borders, textures."
+    },
+    {
+      "id": "motion-interaction",
+      "title": "Motion and interaction",
+      "use": "Scroll reveals and progress, cursor and magnetic effects, tilt, drag and sortable lists, morphing containers, docks of motion."
+    },
+    {
+      "id": "layout",
+      "title": "Layout primitives",
+      "use": "Accordions, collapsibles, separators, resizable panels, scroll areas, aspect ratio, masonry."
+    },
+    {
+      "id": "ai-chat",
+      "title": "AI and chat interfaces",
+      "use": "Chat threads, prompt inputs and composers, AI messages, reasoning and tool-call displays, agent status."
+    },
+    {
+      "id": "utilities",
+      "title": "Utilities and hooks",
+      "use": "Helpers, hooks, theme tokens and global styles other components depend on. Installed as dependencies, rarely chosen directly."
+    },
+    {
+      "id": "other",
+      "title": "Other",
+      "use": "Items no rule placed. Review and add an override."
+    }
+  ],
+  "rules": [
+    [
+      "utilities",
+      "(utils|cx|theme|theme-[a-z]+|tokens|typography|globals|rules|direction|direction-provider|csp-provider|merge-props|template-copy|scroll-direction|directional-icon|chevrons|logo|use-[a-z-]+|shared|data|breakpoint-indicator|file-icons|core-(?!response-stream)[a-z0-9-]+)"
+    ],
+    [
+      "marketing-sections",
+      "\\bmarketing (stats|sections|announcements|banners|ctas|faqs|cards|blog cards|blog-cards|logo clouds|logo-clouds|newsletter signup|newsletter-signup)\\b"
+    ],
+    [
+      "navigation",
+      "\\b(side menu|side-menu|vertical menu|vertical-menu|navigation-menu|menubar|navbar|sidebar|floating-navbar)\\b"
+    ],
+    [
+      "backgrounds-effects",
+      "\\b(pattern|grid-pattern|dot-pattern|[a-z]+-pattern|flickering-grid|retro-grid|bg-animated-fractal-dot-grid|canvas-fractal-grid|grid-beam)\\b"
+    ],
+    [
+      "booking-time",
+      "\\b(slot-picker|stay-picker|duration-picker|timezone-planner|timezone|seat-map|boarding-pass|flipcountdown)\\b"
+    ],
+    [
+      "commerce",
+      "\\b(productcard\\d*|stripecard\\d*|special-offer|buyme-acoffee|receipt-printer|currency-transfer|amount-pad|spending-ring)\\b"
+    ],
+    [
+      "media-gallery",
+      "\\b(\\w+-imagemasking|\\w+-videomasking|\\w+-clippath|imagemasking|videomasking|framer-carousel\\d*|framer-thumnbails|framer-moveable-thumbnails|framerhorizontalscroll|imagemodals|phototab|terminal|terminal-ui|mac-terminal|cli|browser|ipad|macbook-pro|illustration|[a-z]+-illustration|icon-cloud|magnified-doc|clip-trimmer|synced-transcript|apple-invites)\\b"
+    ],
+    [
+      "text-effects",
+      "\\b(type-writer|type-writter|typing-effect|ransom-note|neumorph-eyebrow)\\b"
+    ],
+    [
+      "commerce",
+      "\\b(product|products|cart|carts|checkout|storefront|shop|ecommerce|collection|collections)\\b"
+    ],
+    [
+      "ai-chat",
+      "\\b(ai|agent|agents|chat|prompt|composer|llm|reasoning|thinking|copilot|assistant|conversation|tool-call|message|messages|suggestion|suggestions|artifact|citation|sources|orb)\\b"
+    ],
+    [
+      "charts-dashboard",
+      "\\b(chart|charts|graph|dashboard|dashboards|kpi|metric|metrics|analytics|sparkline|gauge|meter|gantt|revenue|orders|stat|stats|uptime|invoice|campaign)\\b"
+    ],
+    [
+      "auth-account",
+      "\\b(login|signup|sign-in|sign-up|signin|auth|password|settings|profile|account|social-button|social)\\b"
+    ],
+    [
+      "booking-time",
+      "\\b(calendar|calendars|date|dates|date-picker|datepicker|date-range-picker|time|time-field|time-picker|schedule|scheduler|meeting|booking|clock|countdown|timer|mini-calendar|relative-time)\\b"
+    ],
+    [
+      "marketing-sections",
+      "\\b(hero|heroes|feature|features|bento|pricing|price|testimonial|testimonials|testimonal|cta|ctas|call-to-action|faq|faqs|contact|contact-forms|team|team-sections|about|blog|blog-blocks|newsletter|newsletter-signup|logo-cloud|logo-clouds|integration|integrations|announcement|announcements|comparison|waitlist|portfolio|landing|saas-landing-page|content|sections|footer|footers|polls|community|stats-section|content-section)\\b"
+    ],
+    [
+      "forms",
+      "\\b(input|inputs|textarea|textareas|select|selects|selector|checkbox|checkboxes|checkbox-card|radio|radio-group|radio-groups|radio-card|switch|switch-card|toggle|toggles|toggle-group|slider|range|range-inputs|form|field|number-field|otp|input-otp|upload|uploader|file-uploaders|file-upload|dropzone|combobox|autocomplete|color-picker|colorpicker|rating|quantity|quantity-inputs|search|search-field|label|tag-group|tags|filters|fieldset|editor|signature|choicebox)\\b"
+    ],
+    [
+      "actions",
+      "\\b(button|buttons|btn|button-group|button-groups|link-button|icon-button|close-button|copy-button|copy-to-clipboard|fab)\\b"
+    ],
+    [
+      "overlays",
+      "\\b(dialog|modal|modals|drawer|sheet|popover|tooltip|dropdown|dropdown-menu|context-menu|command|command-palette|hover-card|alert-dialog|slide-over|menu|menus|menubar|marking-menu|lightbox|popup)\\b"
+    ],
+    [
+      "navigation",
+      "\\b(nav|navbar|navigation|navigation-menu|header|headers|sidebar|side-menu|vertical-menu|tabs|tab|breadcrumb|breadcrumbs|pagination|stepper|steps|dock|skip-links|skip-link|toc|table-of-contents|banner|banners|quick-links)\\b"
+    ],
+    [
+      "feedback",
+      "\\b(toast|toasts|toaster|sonner|alert|alerts|notification|notifications|notification-center|progress|progress-bars|spinner|loader|loaders|loading|skeleton|badge|badges|chip|status|status-dot|empty|empty-states|empty-content|kbd|announcement-bar)\\b"
+    ],
+    [
+      "text-effects",
+      "\\b(text|typewriter|heading|headline|word|words|letter|letters|ticker|number-ticker|counter|rolling-number|scramble|shimmer|typography|hyper-text|sparkles-text|number|numbers|number-flow|font|glitch|morphing-text|animated-text|text-animation|text-effect)\\b"
+    ],
+    [
+      "media-gallery",
+      "\\b(carousel|carousels|gallery|image|images|img|video|media|marquee|logos|tweet|mockup|iphone|safari|android|device|photo|photos|three-d-carousel|lens|zoom|infinite-slider|avatar-group|qr-code|video-player|pdf|document)\\b"
+    ],
+    [
+      "data-display",
+      "\\b(table|tables|data-table|data-grid|grid|grids|list|lists|tree|tree-view|avatar|avatars|card|cards|timeline|timelines|kanban|details|details-list|code|code-block|snippet|item|inbox|support-inbox|description|contribution|stack|deck|list-view)\\b"
+    ],
+    [
+      "layout",
+      "\\b(accordion|accordions|collapsible|separator|divider|dividers|resizable|scroll-area|aspect-ratio|container|masonry|splitter|frame|section|layout|group)\\b"
+    ],
+    [
+      "backgrounds-effects",
+      "\\b(background|backgrounds|bg|particles|pattern|grid-pattern|dot-pattern|beam|beams|globe|meteor|meteors|ripple|aurora|gradient|glow|border|border-beam|shine|spotlight|noise|halftone|flow-field|confetti|fractal|wave|waves|mesh|shader|lightboard|retro-grid|flickering|warp|neon|texture|sparkles|stars|orbit|orbiting|light|lights|rays|grain|field|topo|drape|shape|shapes|blob|smoke|fluid|liquid|magic-card|cool-mode)\\b"
+    ],
+    [
+      "motion-interaction",
+      "\\b(scroll|scroll-progress|reveal|cursor|pointer|magnetic|tilt|drag|draggable|sortable|parallax|animated|animate|animation|motion|hover|transition|dynamic-island|blur-fade|in-view|stagger|spring|morph|morphing|flip|card-flip|follow|sticky|expand|expandable|swipe|stack|reorder|inertia|elastic|physics|fade|shift|mouse)\\b"
+    ]
+  ],
+  "overrides": {
+    "shadcn/attachment": "ai-chat",
+    "shadcn/bubble": "ai-chat",
+    "shadcn/marker": "ai-chat",
+    "boardui/logo": "utilities",
+    "boardui/segmented-control": "forms",
+    "coss/segmented-control": "forms",
+    "coss/toolbar": "navigation",
+    "kokonut/toolbar": "navigation",
+    "smoothui/toolbar": "navigation",
+    "motion-primitives/toolbar-dynamic": "motion-interaction",
+    "cult-ui/collab-toolbar": "navigation",
+    "coss/use-render": "utilities",
+    "magicui/dotted-map": "backgrounds-effects",
+    "motion-primitives/disclosure": "layout",
+    "motion-primitives/progressive-blur": "backgrounds-effects",
+    "smoothui/progressive-blur": "backgrounds-effects",
+    "ui-layouts/blur-vignette": "backgrounds-effects",
+    "cult-ui/floating-panel": "overlays",
+    "cult-ui/side-panel": "overlays",
+    "smoothui/swap-panel": "motion-interaction",
+    "cult-ui/merging-bubbles": "motion-interaction",
+    "cult-ui/speech-bubble": "data-display",
+    "cult-ui/squiggle-arrow": "backgrounds-effects",
+    "cult-ui/security-checkpoint": "media-gallery",
+    "kokonut/activity-terrain": "charts-dashboard",
+    "kokonut/detent-dial": "forms",
+    "kokonut/wheel-picker": "forms",
+    "kokonut/focal-point-picker": "forms",
+    "kokonut/location-picker": "forms",
+    "kokonut/pull-cord": "motion-interaction",
+    "kokonut/slide-to-confirm": "actions",
+    "smoothui/power-off-slide": "actions",
+    "smoothui/country-picker": "forms",
+    "smoothui/unlock-face-id": "auth-account",
+    "eldora/github-inline-comments": "data-display",
+    "smoothui/figma-comment": "data-display",
+    "smoothui/job-listing-component": "data-display",
+    "smoothui/arcade-pixel": "backgrounds-effects",
+    "smoothui/ascii-render": "backgrounds-effects",
+    "smoothui/emboss-surface": "backgrounds-effects",
+    "smoothui/gooey-filter": "backgrounds-effects",
+    "smoothui/holographic-foil": "backgrounds-effects",
+    "smoothui/pixel-brush-canvas": "backgrounds-effects",
+    "smoothui/squircle": "layout",
+    "smoothui/page-preloader": "feedback",
+    "tailark/core-response-stream": "ai-chat",
+    "kibo/glimpse": "overlays",
+    "kibo/sandbox": "data-display",
+    "ui-layouts/boxgrid": "layout",
+    "ui-layouts/infintyband": "media-gallery",
+    "ui-layouts/mac-genie": "motion-interaction",
+    "ui-layouts/mousetrail": "motion-interaction",
+    "ui-layouts/swapy": "motion-interaction",
+    "ui-layouts/swapy-handle": "motion-interaction",
+    "ui-layouts/swapy-without-components": "motion-interaction",
+    "ui-layouts/default-swapy": "motion-interaction",
+    "ui-layouts/opacity-swapy": "motion-interaction",
+    "ui-layouts/hovercard": "overlays",
+    "ui-layouts/confirm-pass-check": "auth-account",
+    "ui-layouts/showhide-pass": "auth-account",
+    "ui-layouts/pass-strength-dotted-indicator": "auth-account",
+    "ui-layouts/pass-strength-inline-indicator": "auth-account",
+    "ui-layouts/pass-strengthindicator": "auth-account",
+    "ui-layouts/growth-plans": "marketing-sections",
+    "ui-layouts/startup-plans": "marketing-sections",
+    "ui-layouts/creative-experience": "marketing-sections",
+    "ui-layouts/customer-experience": "marketing-sections",
+    "ui-layouts/impact-experience": "marketing-sections",
+    "ui-layouts/work-experience": "marketing-sections",
+    "pines/quotes": "marketing-sections",
+    "smoothui/shared-axis-x": "motion-interaction",
+    "smoothui/shared-axis-y": "motion-interaction",
+    "smoothui/shared-axis-z": "motion-interaction"
+  }
+}

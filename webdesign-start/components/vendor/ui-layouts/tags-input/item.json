@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "tags-input",
+ "dependencies": [],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./components/ui/tags-input.tsx",
+   "type": "registry:component",
+   "local": "tags-input.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/tags-input.json",
+  "sha256": "18990c8b03cf176df6a88dd45a141e8e528ce95acbfe5f1a54809041d0aa4792"
+ }
+}

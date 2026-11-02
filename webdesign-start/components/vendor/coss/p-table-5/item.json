@@ -1,0 +1,28 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-table-5",
+ "description": "Card-style table variant",
+ "registryDependencies": [
+  "@coss/badge",
+  "@coss/table"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full sm:**:data-[slot=preview]:max-w-4xl",
+  "colSpan": 2
+ },
+ "categories": [
+  "table"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-table-5.tsx",
+   "type": "registry:block",
+   "local": "p-table-5.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-table-5.json",
+  "sha256": "2cfd2ea4d0ddcf098fd7b781fa4496fcb24e245418a7f49178c58ccf76d09f86"
+ }
+}

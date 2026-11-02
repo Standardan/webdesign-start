@@ -1,0 +1,22 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "testimonal-slider",
+ "title": "testimonal-slider",
+ "description": "A testimonial slider component.",
+ "dependencies": [
+  "react",
+  "@headlessui/react"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/eldoraui/testimonal-slider.tsx",
+   "type": "registry:ui",
+   "local": "testimonal-slider.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.eldoraui.site/r/testimonal-slider.json",
+  "sha256": "30a3817f1f111505ec4c81b65f65a253520c54cb88612943999d0ef89de52555"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-table-4",
+ "description": "Table with TanStack Table, sorting, and pagination",
+ "dependencies": [
+  "@tanstack/react-table",
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "@coss/badge",
+  "@coss/button",
+  "@coss/checkbox",
+  "@coss/frame",
+  "@coss/pagination",
+  "@coss/select",
+  "@coss/table"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full sm:**:data-[slot=preview]:max-w-4xl",
+  "colSpan": 2
+ },
+ "categories": [
+  "checkbox",
+  "pagination",
+  "select",
+  "table",
+  "tanstack"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-table-4.tsx",
+   "type": "registry:block",
+   "local": "p-table-4.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-table-4.json",
+  "sha256": "cfb2064309480fc550d39cbfc725107950f75e02eaaec6c15ecacd0fec653512"
+ }
+}

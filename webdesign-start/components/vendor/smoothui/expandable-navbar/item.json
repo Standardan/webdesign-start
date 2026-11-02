@@ -1,0 +1,28 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "motion"
+ ],
+ "description": "An ExpandableNavbar component for SmoothUI.",
+ "devDependencies": [],
+ "name": "expandable-navbar",
+ "registryDependencies": [
+  "https://smoothui.dev/r/smooth-button.json"
+ ],
+ "title": "Expandable Navbar",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/expandable-navbar/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/expandable-navbar.json",
+  "sha256": "3435396b8c3e898664b10810dc5c20012b52c1ef19d20ea7c2a9d05e2da3c83e"
+ }
+}

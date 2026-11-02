@@ -1,0 +1,28 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-tabs-12",
+ "description": "Tabs with icon only and count badge",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "@coss/badge",
+  "@coss/tabs"
+ ],
+ "categories": [
+  "tabs",
+  "badge"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-tabs-12.tsx",
+   "type": "registry:block",
+   "local": "p-tabs-12.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-tabs-12.json",
+  "sha256": "5b99bcf71658791e49f13c92a8c0786b71c0c87e5447fe790ca164de9cc7932a"
+ }
+}

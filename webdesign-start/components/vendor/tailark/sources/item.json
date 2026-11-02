@@ -1,0 +1,23 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "sources",
+ "type": "registry:ui",
+ "title": "Sources",
+ "description": "Tailark Base UI Sources component",
+ "registryDependencies": [
+  "@tailark/core-utils",
+  "@tailark/hover-card"
+ ],
+ "files": [
+  {
+   "path": "ui/sources.tsx",
+   "type": "registry:ui",
+   "target": "@ui/sources.tsx",
+   "local": "sources.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://tailark.com/r/sources.json",
+  "sha256": "ddece0888793bf369b093e54d8b35a310b1b3608fd2598c4c6ffed78bf62ff97"
+ }
+}

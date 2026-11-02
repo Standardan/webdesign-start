@@ -1,0 +1,17 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "marketing-hero-analytics",
+ "type": "registry:ui",
+ "description": "Analytics hero section for marketing pages",
+ "files": [
+  {
+   "path": "registry/default/ui/marketing-hero-analytics.tsx",
+   "type": "registry:ui",
+   "local": "marketing-hero-analytics.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/marketing-hero-analytics.json",
+  "sha256": "58e8aba455fc3278d94d844f519fe3f78abdd2660ebb57ef04dec169ea8258c6"
+ }
+}

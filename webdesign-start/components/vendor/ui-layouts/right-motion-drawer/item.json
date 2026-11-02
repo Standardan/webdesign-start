@@ -1,0 +1,27 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "right-motion-drawer",
+ "dependencies": [
+  "motion",
+  "lucide-react"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./components/ui/motion-drawer.tsx",
+   "type": "registry:component",
+   "local": "motion-drawer.tsx"
+  },
+  {
+   "path": "./registry/components/drawer/right-motion-drawer.tsx",
+   "type": "registry:component",
+   "local": "right-motion-drawer.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/right-motion-drawer.json",
+  "sha256": "e135e5025cd7c428b2e4ae24d4b61f32cbc50378ee5becea0bccbd0e4fa5409d"
+ }
+}

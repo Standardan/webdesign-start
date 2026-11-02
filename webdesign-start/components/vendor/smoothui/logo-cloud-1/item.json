@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [],
+ "description": "Simple logo cloud block with grid layout",
+ "devDependencies": [],
+ "name": "logo-cloud-1",
+ "registryDependencies": [
+  "https://smoothui.dev/r/shared.json"
+ ],
+ "title": "Logo Cloud 1",
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/logo-cloud-1/index.tsx",
+   "type": "registry:block",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/logo-cloud-1.json",
+  "sha256": "11795394c98023d12afd1ce501f1757cc462bc019ec2038bb0689821b0c5e7ef"
+ }
+}

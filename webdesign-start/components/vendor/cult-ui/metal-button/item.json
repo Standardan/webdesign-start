@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "metal-button",
+ "type": "registry:ui",
+ "description": "Shadcn Button wrapped in MetalFx: animated liquid metal ring with text and icon variants",
+ "dependencies": [
+  "metal-fx",
+  "class-variance-authority"
+ ],
+ "registryDependencies": [
+  "button"
+ ],
+ "files": [
+  {
+   "path": "registry/default/ui/metal-button.tsx",
+   "type": "registry:ui",
+   "local": "metal-button.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/metal-button.json",
+  "sha256": "12314377afc49f33dd56b28d3d10a1825e92250719e4b39fb892c909731f6cf7"
+ }
+}

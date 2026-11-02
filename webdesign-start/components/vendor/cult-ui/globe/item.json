@@ -1,0 +1,22 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "globe",
+ "type": "registry:ui",
+ "description": "COBE-powered 3D globe with showcase presets, markers, arcs, DOM overlays, and theme-aware styling",
+ "dependencies": [
+  "cobe",
+  "motion",
+  "next-themes"
+ ],
+ "files": [
+  {
+   "path": "registry/default/ui/globe.tsx",
+   "type": "registry:ui",
+   "local": "globe.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/globe.json",
+  "sha256": "d546d7f16b89b359f68e69b4bde3f54411eafb3f061396e00d3fd4aad77faa38"
+ }
+}

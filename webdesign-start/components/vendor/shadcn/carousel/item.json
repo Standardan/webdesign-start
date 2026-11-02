@@ -1,0 +1,23 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "carousel",
+ "dependencies": [
+  "cn",
+  "embla-carousel-react"
+ ],
+ "registryDependencies": [
+  "button"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/new-york-v4/ui/carousel.tsx",
+   "type": "registry:ui",
+   "local": "carousel.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://ui.shadcn.com/r/styles/new-york-v4/carousel.json",
+  "sha256": "85fb22d3ec3b4db46aa107bdc57747543e2819049c31f48e6d50a3a14a10268b"
+ }
+}

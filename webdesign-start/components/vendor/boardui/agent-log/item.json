@@ -1,0 +1,27 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "agent-log",
+ "type": "registry:block",
+ "title": "Agent Log",
+ "description": "Shared streaming-log machinery: the reveal ticker, the blur-in with its soft clipping edge, and the curved tree guide that draws itself. Behind Task List and Web Search.",
+ "dependencies": [
+  "motion@^12.42.2"
+ ],
+ "registryDependencies": [
+  "agent-thinking",
+  "cx",
+  "globals"
+ ],
+ "files": [
+  {
+   "path": "components/application/agent-log/agent-log.tsx",
+   "type": "registry:component",
+   "target": "components/application/agent-log/agent-log.tsx",
+   "local": "agent-log.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.boardui.com/r/agent-log.json",
+  "sha256": "be74e01e367f095d7ea4a479d8e4fc2e34513df5d2fbd8bbebea7b790a805de9"
+ }
+}

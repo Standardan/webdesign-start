@@ -1,0 +1,22 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "motion-primitives-text-scramble",
+ "type": "registry:component",
+ "title": "Text Scramble",
+ "description": "Tailark motion primitives text-scramble component",
+ "dependencies": [
+  "motion"
+ ],
+ "files": [
+  {
+   "path": "core/motion-primitives/text-scramble.tsx",
+   "type": "registry:component",
+   "target": "@ui/motion-primitives/text-scramble.tsx",
+   "local": "text-scramble.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://tailark.com/r/motion-primitives-text-scramble.json",
+  "sha256": "8c603e6ab0a08374d560b3c35bdb0c35b725f6cafdaa59de4f761de16959dc56"
+ }
+}

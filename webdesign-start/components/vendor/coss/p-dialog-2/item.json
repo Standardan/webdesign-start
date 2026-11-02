@@ -1,0 +1,27 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-dialog-2",
+ "description": "Dialog opened from menu",
+ "registryDependencies": [
+  "@coss/button",
+  "@coss/dialog",
+  "@coss/menu"
+ ],
+ "categories": [
+  "dialog",
+  "dropdown",
+  "menu"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-dialog-2.tsx",
+   "type": "registry:block",
+   "local": "p-dialog-2.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-dialog-2.json",
+  "sha256": "20b06f3173a2ca2b32c773b1208d26110fbbd77178ab55633c9b3305dc86d4c8"
+ }
+}

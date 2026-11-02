@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "expandable",
+ "type": "registry:ui",
+ "description": "Expandable component system with smooth animations and customizable presets",
+ "dependencies": [
+  "motion",
+  "react-use-measure"
+ ],
+ "files": [
+  {
+   "path": "registry/default/ui/expandable.tsx",
+   "type": "registry:ui",
+   "local": "expandable.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/expandable.json",
+  "sha256": "6fcc4af473541fd9e71e734915bbdcfeaeb072ae953510532ecd4c05f1e55f7e"
+ }
+}

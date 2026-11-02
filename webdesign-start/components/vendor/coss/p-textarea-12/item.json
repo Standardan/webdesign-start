@@ -1,0 +1,29 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-textarea-12",
+ "description": "Textarea field with required indicator",
+ "registryDependencies": [
+  "@coss/field",
+  "@coss/textarea"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-64"
+ },
+ "categories": [
+  "field",
+  "label",
+  "textarea"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-textarea-12.tsx",
+   "type": "registry:block",
+   "local": "p-textarea-12.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-textarea-12.json",
+  "sha256": "2e6bd4c86813914c3d75198c6d8b545f54e90df521071384c5f833fc908a92da"
+ }
+}

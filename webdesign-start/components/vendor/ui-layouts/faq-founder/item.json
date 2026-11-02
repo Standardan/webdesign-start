@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "faq-founder",
+ "dependencies": [
+  "motion"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "../../packages/blocks/src/faq-section/faq-founder.tsx",
+   "type": "registry:block",
+   "local": "faq-founder.tsx"
+  },
+  {
+   "path": "./components/ui/timeline-animation.tsx",
+   "type": "registry:component",
+   "local": "timeline-animation.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/faq-founder.json",
+  "sha256": "1218637eb2db35154e94bc5a68eb5f3a5e91a306ae506e30f45b64ea8cbc346d"
+ }
+}

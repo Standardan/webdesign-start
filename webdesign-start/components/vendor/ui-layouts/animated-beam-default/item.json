@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "animated-beam-default",
+ "dependencies": [],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/animated-beam/default.tsx",
+   "type": "registry:component",
+   "local": "default.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/animated-beam-default.json",
+  "sha256": "058d131ae3d100f77233912b269a3176b1a2895f37f57226cf817332a9998215"
+ }
+}

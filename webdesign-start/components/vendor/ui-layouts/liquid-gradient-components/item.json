@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "liquid-gradient-components",
+ "dependencies": [
+  "motion"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/liquid-gradient/index.tsx",
+   "type": "registry:component",
+   "local": "index.tsx"
+  },
+  {
+   "path": "./components/ui/liquid-gradient.tsx",
+   "type": "registry:component",
+   "local": "liquid-gradient.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/liquid-gradient-components.json",
+  "sha256": "2a10a8912fddc6d54306832385ec2450c42587517f25418d88f8387794a969f0"
+ }
+}

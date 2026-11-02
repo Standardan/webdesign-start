@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [],
+ "description": "Demo 8 adaptation: procedural noise push/pull displacement.",
+ "devDependencies": [],
+ "name": "shader-reveal-push-transition",
+ "registryDependencies": [
+  "https://smoothui.dev/r/shader-reveal-transition.json"
+ ],
+ "title": "Shader Reveal Push Transition",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/shader-reveal-push-transition/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/shader-reveal-push-transition.json",
+  "sha256": "8bcbbb71265a5ec613cd15c695f9ae5e991ab37e1fb4f9bb98420558a34ea85d"
+ }
+}

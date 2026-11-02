@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "product-packs",
+ "dependencies": [
+  "motion"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "../../packages/blocks/src/pricing-section/product-packs.tsx",
+   "type": "registry:block",
+   "local": "product-packs.tsx"
+  },
+  {
+   "path": "./components/ui/timeline-animation.tsx",
+   "type": "registry:component",
+   "local": "timeline-animation.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/product-packs.json",
+  "sha256": "38b55a27e67261ba36f2f2b9f0f6c3f7b33dd59c4c9b7b8ee19b64f28744f47b"
+ }
+}

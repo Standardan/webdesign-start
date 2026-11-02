@@ -1,0 +1,27 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "tree",
+ "type": "registry:ui",
+ "title": "tree",
+ "description": "A composable tree component with animated expand/collapse and customizable nodes.",
+ "author": "Hayden Bleasel <hello@haydenbleasel.com>",
+ "dependencies": [
+  "motion",
+  "lucide-react"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "css": {},
+ "files": [
+  {
+   "type": "registry:ui",
+   "path": "index.tsx",
+   "target": "components/kibo-ui/tree/index.tsx",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.kibo-ui.com/r/tree.json",
+  "sha256": "64697431855a7984dda827c4093bc311db90a22d0da947918acaedaccbb8fdd6"
+ }
+}

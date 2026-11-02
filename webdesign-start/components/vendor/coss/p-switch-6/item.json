@@ -1,0 +1,23 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-switch-6",
+ "description": "Custom size switch",
+ "registryDependencies": [
+  "@coss/switch"
+ ],
+ "categories": [
+  "switch"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-switch-6.tsx",
+   "type": "registry:block",
+   "local": "p-switch-6.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-switch-6.json",
+  "sha256": "53e6d65acb13f558db59834277c892d04836a7656caa82407ca89e0e28c33f4b"
+ }
+}

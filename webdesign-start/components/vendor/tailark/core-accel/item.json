@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "core-accel",
+ "type": "registry:ui",
+ "title": "Accel logo",
+ "description": "Tailark core accel svg logo",
+ "files": [
+  {
+   "path": "core/ui/svgs/accel.tsx",
+   "type": "registry:ui",
+   "target": "@ui/svgs/accel.tsx",
+   "local": "accel.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://tailark.com/r/core-accel.json",
+  "sha256": "9e5c22ad528c1d098bf914c9d78131c2d438f30fe7c2ab1d6c4d8b735c432470"
+ }
+}

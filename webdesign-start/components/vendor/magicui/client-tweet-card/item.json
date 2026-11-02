@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "client-tweet-card",
+ "title": "Client Tweet Card",
+ "description": "A client-side version of the tweet card that displays a tweet with the author's name, handle, and profile picture.",
+ "dependencies": [
+  "react-tweet"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/magicui/client-tweet-card.tsx",
+   "type": "registry:ui",
+   "local": "client-tweet-card.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://magicui.design/r/client-tweet-card.json",
+  "sha256": "55449fad21a7d53ba45942ab287c5b3740bfd000476a6b56966cdf94bc20332a"
+ }
+}

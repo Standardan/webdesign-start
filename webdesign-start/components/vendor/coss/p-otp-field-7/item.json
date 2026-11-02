@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-otp-field-7",
+ "description": "OTP field with auto validation",
+ "registryDependencies": [
+  "@coss/otp-field",
+  "@coss/field"
+ ],
+ "categories": [
+  "otp field",
+  "input",
+  "validation"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-otp-field-7.tsx",
+   "type": "registry:block",
+   "local": "p-otp-field-7.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-otp-field-7.json",
+  "sha256": "dc8ba42e852d3e1f336ba4eaba0dfcbbc9c6d2751cec840a008d87781d99d42b"
+ }
+}

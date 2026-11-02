@@ -1,0 +1,17 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "fluid-ai-workloads",
+ "type": "registry:ui",
+ "description": "Fluid visualization for AI workload states",
+ "files": [
+  {
+   "path": "registry/default/ui/fluid-ai-workloads.tsx",
+   "type": "registry:ui",
+   "local": "fluid-ai-workloads.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/fluid-ai-workloads.json",
+  "sha256": "6b91efb5352d9b63937823e152b26955369131c0397241d43926b5fd05a66a84"
+ }
+}

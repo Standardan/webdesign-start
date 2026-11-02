@@ -1,0 +1,27 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "menu",
+ "dependencies": [
+  "@base-ui/react"
+ ],
+ "cssVars": {
+  "light": {
+   "destructive-foreground": "var(--color-red-700)"
+  },
+  "dark": {
+   "destructive-foreground": "var(--color-red-400)"
+  }
+ },
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/default/ui/menu.tsx",
+   "type": "registry:ui",
+   "local": "menu.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/menu.json",
+  "sha256": "e8925fe70a6a5691dd4728292d0344a42bf95dd4436c84c55a1b1f0e3e74f907"
+ }
+}

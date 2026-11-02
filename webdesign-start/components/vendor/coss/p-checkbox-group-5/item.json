@@ -1,0 +1,30 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-checkbox-group-5",
+ "description": "Checkbox group form",
+ "registryDependencies": [
+  "@coss/button",
+  "@coss/checkbox",
+  "@coss/checkbox-group",
+  "@coss/field",
+  "@coss/fieldset",
+  "@coss/form"
+ ],
+ "categories": [
+  "checkbox",
+  "checkbox group",
+  "form"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-checkbox-group-5.tsx",
+   "type": "registry:block",
+   "local": "p-checkbox-group-5.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-checkbox-group-5.json",
+  "sha256": "176fbef778a1b39eef70df520eca67cbbc2040b9dc4a56b7f952942ab1265f03"
+ }
+}

@@ -1,0 +1,128 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "settings-modal",
+ "type": "registry:block",
+ "title": "Settings Modal",
+ "description": "Controlled multi-page settings dialog with General, Profile, Tools, and Storage views.",
+ "dependencies": [
+  "@internationalized/date@^3.12.1",
+  "@remixicon/react@^4.9.0",
+  "react-aria-components@^1.17.0"
+ ],
+ "registryDependencies": [
+  "button",
+  "checkbox",
+  "chevrons",
+  "chip",
+  "cx",
+  "date-picker",
+  "direction",
+  "dropdown",
+  "file-upload",
+  "globals",
+  "icon-button",
+  "input",
+  "pagination",
+  "select",
+  "switch",
+  "tabs",
+  "template-copy",
+  "tooltip"
+ ],
+ "assets": [
+  {
+   "url": "/templates/settings-plan-art.png",
+   "target": "public/templates/settings-plan-art.png"
+  }
+ ],
+ "meta": {
+  "docsUrl": "https://www.boardui.com/components/settings-modal",
+  "example": "\"use client\";\n\nimport { useState } from \"react\";\nimport { RiSettingsLine } from \"@remixicon/react\";\nimport { SettingsModal } from \"@/components/application/settings/settings-modal\";\nimport { Button } from \"@/components/base/buttons/button\";\n\nexport function SettingsTrigger() {\n  const [isOpen, setIsOpen] = useState(false);\n\n  return (\n    <>\n      <Button\n        variant=\"secondary\"\n        leadingIcon={RiSettingsLine}\n        onClick={() => setIsOpen(true)}\n      >\n        Open settings\n      </Button>\n      <SettingsModal\n        isOpen={isOpen}\n        onClose={() => setIsOpen(false)}\n      />\n    </>\n  );\n}",
+  "snippets": [
+   {
+    "label": "sidebar trigger",
+    "code": "const [settingsOpen, setSettingsOpen] = useState(false);\n\n<SidebarItem onPress={() => setSettingsOpen(true)}>\n  Settings\n</SidebarItem>\n\n<SettingsModal\n  isOpen={settingsOpen}\n  onClose={() => setSettingsOpen(false)}\n  defaultPage=\"profile\"\n/>"
+   },
+   {
+    "label": "pages",
+    "code": "<SettingsModal\n  isOpen={isOpen}\n  onClose={close}\n  defaultPage=\"storage\"\n/>"
+   },
+   {
+    "label": "artwork",
+    "code": "<SettingsModal\n  isOpen={isOpen}\n  onClose={close}\n  planArtSrc=\"/brand/your-plan-art.png\"\n/>;\n\n// Omit planArtSrc to use the built-in token-based abstract artwork."
+   }
+  ]
+ },
+ "files": [
+  {
+   "path": "components/application/settings/plan-art-flame.tsx",
+   "type": "registry:component",
+   "target": "components/application/settings/plan-art-flame.tsx",
+   "local": "plan-art-flame.tsx"
+  },
+  {
+   "path": "components/application/settings/settings-general.tsx",
+   "type": "registry:component",
+   "target": "components/application/settings/settings-general.tsx",
+   "local": "settings-general.tsx"
+  },
+  {
+   "path": "components/application/settings/settings-modal.tsx",
+   "type": "registry:component",
+   "target": "components/application/settings/settings-modal.tsx",
+   "local": "settings-modal.tsx"
+  },
+  {
+   "path": "components/application/settings/settings-profile.tsx",
+   "type": "registry:component",
+   "target": "components/application/settings/settings-profile.tsx",
+   "local": "settings-profile.tsx"
+  },
+  {
+   "path": "components/application/settings/settings-rows.tsx",
+   "type": "registry:component",
+   "target": "components/application/settings/settings-rows.tsx",
+   "local": "settings-rows.tsx"
+  },
+  {
+   "path": "components/application/settings/settings-storage.tsx",
+   "type": "registry:component",
+   "target": "components/application/settings/settings-storage.tsx",
+   "local": "settings-storage.tsx"
+  },
+  {
+   "path": "components/application/settings/settings-tools.tsx",
+   "type": "registry:component",
+   "target": "components/application/settings/settings-tools.tsx",
+   "local": "settings-tools.tsx"
+  },
+  {
+   "path": "public/ai-chat/plugin-documents-dark.svg",
+   "type": "registry:file",
+   "target": "public/ai-chat/plugin-documents-dark.svg",
+   "local": "plugin-documents-dark.svg"
+  },
+  {
+   "path": "public/ai-chat/plugin-documents.svg",
+   "type": "registry:file",
+   "target": "public/ai-chat/plugin-documents.svg",
+   "local": "plugin-documents.svg"
+  },
+  {
+   "path": "public/ai-chat/plugin-spreadsheets.svg",
+   "type": "registry:file",
+   "target": "public/ai-chat/plugin-spreadsheets.svg",
+   "local": "plugin-spreadsheets.svg"
+  },
+  {
+   "path": "public/ai-chat/plugin-videos.svg",
+   "type": "registry:file",
+   "target": "public/ai-chat/plugin-videos.svg",
+   "local": "plugin-videos.svg"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.boardui.com/r/settings-modal.json",
+  "sha256": "620866f68751335b9cbd7f5812850ed8f5e3ede04f88c3acb3e8a5fb36e9ecfe"
+ }
+}

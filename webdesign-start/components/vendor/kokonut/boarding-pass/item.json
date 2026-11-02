@@ -1,0 +1,20 @@
+{
+ "name": "boarding-pass",
+ "type": "registry:component",
+ "dependencies": [
+  "lucide-react",
+  "motion"
+ ],
+ "files": [
+  {
+   "type": "registry:component",
+   "path": "/components/kokonutui/boarding-pass.tsx",
+   "target": "components/kokonutui/boarding-pass.tsx",
+   "local": "boarding-pass.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://kokonutui.com/r/boarding-pass.json",
+  "sha256": "f8fa22ddaadf157ff0249f50259d111aed3226e0e3de5d3455c3979df69480e8"
+ }
+}

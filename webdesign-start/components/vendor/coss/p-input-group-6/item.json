@@ -1,0 +1,28 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-input-group-6",
+ "description": "Input group with number field",
+ "registryDependencies": [
+  "@coss/input-group",
+  "@coss/number-field"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-64"
+ },
+ "categories": [
+  "input group",
+  "number field"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-input-group-6.tsx",
+   "type": "registry:block",
+   "local": "p-input-group-6.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-input-group-6.json",
+  "sha256": "970c679e9f6b2cff28d97e552e1cbbfad85a25adceeccdf86dcbf47fd4863d43"
+ }
+}

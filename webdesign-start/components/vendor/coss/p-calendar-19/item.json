@@ -1,0 +1,32 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-calendar-19",
+ "description": "Calendar with time slots (appointment picker)",
+ "dependencies": [
+  "date-fns"
+ ],
+ "registryDependencies": [
+  "@coss/calendar",
+  "@coss/scroll-area",
+  "@coss/toggle",
+  "@coss/toggle-group"
+ ],
+ "categories": [
+  "calendar",
+  "toggle",
+  "toggle group",
+  "scroll area"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-calendar-19.tsx",
+   "type": "registry:block",
+   "local": "p-calendar-19.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-calendar-19.json",
+  "sha256": "c504fdbce904d2ec1c155c93a0e18a9c4456e293c997e9269fbeaac953fb6d2e"
+ }
+}

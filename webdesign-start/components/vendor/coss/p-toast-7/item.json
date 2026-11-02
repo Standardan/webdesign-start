@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-toast-7",
+ "description": "Anchored tooltip-style toast after copy",
+ "registryDependencies": [
+  "@coss/button",
+  "@coss/toast",
+  "@coss/tooltip",
+  "@coss/use-copy-to-clipboard"
+ ],
+ "categories": [
+  "toast"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-toast-7.tsx",
+   "type": "registry:block",
+   "local": "p-toast-7.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-toast-7.json",
+  "sha256": "06aff73911bb181bb9724bf0e4544fa6d15e7fed96b3e5aa8c55a69374779bb8"
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "slider",
+ "dependencies": [
+  "@number-flow/react",
+  "@radix-ui/react-slider"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./components/ui/slider.tsx",
+   "type": "registry:component",
+   "local": "slider.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/slider.json",
+  "sha256": "3ce34555cc153958d298c16713d4a607b9dc75b262bee7ed80205e7e98605e33"
+ }
+}

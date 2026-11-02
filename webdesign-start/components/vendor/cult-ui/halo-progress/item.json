@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "halo-progress",
+ "type": "registry:ui",
+ "description": "Progress bar with spring-driven determinate fill and indeterminate gradient strip",
+ "dependencies": [
+  "@base-ui/react",
+  "motion"
+ ],
+ "files": [
+  {
+   "path": "registry/default/ui/halo-progress.tsx",
+   "type": "registry:ui",
+   "local": "halo-progress.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/halo-progress.json",
+  "sha256": "a06a08c9b6e34fa5dbaf571884b3534dfd1abab64c6afb1f139056a576efa86d"
+ }
+}

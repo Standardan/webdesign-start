@@ -1,0 +1,15 @@
+{
+ "name": "templates-support-inbox-2",
+ "type": "html",
+ "files": [
+  {
+   "path": "public/examples/templates/support-inbox/2.html",
+   "local": "2.html",
+   "sha256": "c01fa3ee3047d278de2ced96e9feb50a5e98ee9743effaa2c7586a522f3a824a"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/markmead/hyperui/tree/637323c8d3046645ac5f28edc2074d18f22a2b94/public/examples/templates/support-inbox",
+  "sha256": "ae4cc50daa1781060f4608e09604ab63c43e7232bf61022c3f1c6f0d05e19d87"
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "switch-card",
+ "type": "registry:ui",
+ "title": "Switch Card",
+ "description": "Bordered settings row driven by a switch.",
+ "dependencies": [
+  "react-aria-components@^1.17.0"
+ ],
+ "registryDependencies": [
+  "cx",
+  "switch"
+ ],
+ "meta": {
+  "docsUrl": "https://www.boardui.com/components/switch"
+ },
+ "files": [
+  {
+   "path": "components/base/switch/switch-card.tsx",
+   "type": "registry:component",
+   "target": "components/base/switch/switch-card.tsx",
+   "local": "switch-card.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.boardui.com/r/switch-card.json",
+  "sha256": "dc4ce8685d5ea0993732b4b6e2ef3e3e63e90423bbae048eb869dd909bb5ab48"
+ }
+}

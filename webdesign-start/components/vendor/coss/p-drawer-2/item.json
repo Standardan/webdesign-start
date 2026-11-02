@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-drawer-2",
+ "description": "Bottom drawer without drag bar",
+ "registryDependencies": [
+  "@coss/button",
+  "@coss/drawer"
+ ],
+ "categories": [
+  "drawer"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-drawer-2.tsx",
+   "type": "registry:block",
+   "local": "p-drawer-2.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-drawer-2.json",
+  "sha256": "993ca9f0314d49da8205af211c5106cfa3806ddc92ec84e5c5b9583dcd8fd356"
+ }
+}

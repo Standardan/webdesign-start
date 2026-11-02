@@ -1,0 +1,25 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-calendar-14",
+ "description": "Calendar without arrow navigation (dropdown only)",
+ "registryDependencies": [
+  "@coss/calendar",
+  "@coss/select"
+ ],
+ "categories": [
+  "calendar",
+  "select"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-calendar-14.tsx",
+   "type": "registry:block",
+   "local": "p-calendar-14.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-calendar-14.json",
+  "sha256": "86f72510316a0c11aa6ba37a6933d202400c14eecdf3ab6725da1117b33f70e0"
+ }
+}

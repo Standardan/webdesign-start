@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "hovercard2",
+ "dependencies": [
+  "motion"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/card/hover-card2.tsx",
+   "type": "registry:component",
+   "local": "hover-card2.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/hovercard2.json",
+  "sha256": "bb9cb7487af41578b872b4e6eedcc917a01e40436bfcc0fb1530c39d0c6a1164"
+ }
+}

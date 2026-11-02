@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "number-ticker",
+ "title": "Number Ticker",
+ "description": "Animate numbers to count up or down to a target number",
+ "dependencies": [
+  "motion"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/magicui/number-ticker.tsx",
+   "type": "registry:ui",
+   "local": "number-ticker.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://magicui.design/r/number-ticker.json",
+  "sha256": "1eb3fe0e5031f9ff4f713efeb2eb3cc72043631632d4bd311ec49f9cd27fa95d"
+ }
+}

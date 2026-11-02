@@ -1,0 +1,25 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-otp-field-1",
+ "description": "Basic OTP field",
+ "registryDependencies": [
+  "@coss/otp-field",
+  "@coss/field"
+ ],
+ "categories": [
+  "otp field",
+  "input"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-otp-field-1.tsx",
+   "type": "registry:block",
+   "local": "p-otp-field-1.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-otp-field-1.json",
+  "sha256": "677ef3cb8220d0ca174cd870ccd1f89829b1485e290d02e6f196ceccfc4dc77b"
+ }
+}

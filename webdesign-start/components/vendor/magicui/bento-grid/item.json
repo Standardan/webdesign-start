@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "bento-grid",
+ "title": "Bento Grid",
+ "description": "Bento grid is a layout used to showcase the features of a product in a simple and elegant way.",
+ "dependencies": [
+  "@radix-ui/react-icons"
+ ],
+ "registryDependencies": [
+  "button"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/magicui/bento-grid.tsx",
+   "type": "registry:ui",
+   "local": "bento-grid.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://magicui.design/r/bento-grid.json",
+  "sha256": "2d115c229f9f543eee0c960a1a2f858176c5e6049610f26b30c97cf22f93275b"
+ }
+}

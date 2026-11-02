@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-slider-9",
+ "description": "Range slider with collision behavior none",
+ "registryDependencies": [
+  "@coss/slider"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-64"
+ },
+ "categories": [
+  "slider"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-slider-9.tsx",
+   "type": "registry:block",
+   "local": "p-slider-9.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-slider-9.json",
+  "sha256": "2c2ce9188c20d0f3c10afb2366defbce7384961922e1ec6a44d20a1be7dde843"
+ }
+}

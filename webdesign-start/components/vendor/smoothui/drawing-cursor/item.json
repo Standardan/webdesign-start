@@ -1,0 +1,28 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "motion"
+ ],
+ "description": "A DrawingCursor component for SmoothUI.",
+ "devDependencies": [],
+ "name": "drawing-cursor",
+ "registryDependencies": [
+  "https://smoothui.dev/r/tokens.json"
+ ],
+ "title": "Drawing Cursor",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/drawing-cursor/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/drawing-cursor.json",
+  "sha256": "20ce45e678ec3b8c271cdf167bd7b6c678b39a299fbd880f5b785349b9cf4c5f"
+ }
+}

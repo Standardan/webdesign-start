@@ -1,0 +1,30 @@
+{
+ "name": "card",
+ "type": "html",
+ "files": [
+  {
+   "path": "elements/card-examples/example-01.html",
+   "local": "card-examples__example-01.html",
+   "sha256": "3a52bf96cad19d267b7585dcde5192aa1cc6d2ba00e377ed8bb7cb58cc143a3c"
+  },
+  {
+   "path": "elements/card-examples/example-02.html",
+   "local": "card-examples__example-02.html",
+   "sha256": "9b2a8b5492f11942020728a160e538f5df94752a757cdfd6b9d30963f2a06e48"
+  },
+  {
+   "path": "elements/card-examples/example-03.html",
+   "local": "card-examples__example-03.html",
+   "sha256": "10cc266414330a1fbeb549f1f38b1e40895606cafd3a45f36f41ab65b1ac18c2"
+  },
+  {
+   "path": "elements/card.html",
+   "local": "card.html",
+   "sha256": "27a95c80a416af29a4d8dd534423ba4285667b8c2abbb7e084bcaef972249398"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/thedevdojo/pines/tree/58ef28be4c4e5793b809625887dc2d0b30d7310e/elements/card-examples",
+  "sha256": "f782e6585466dbea13885dcdb1e6db0943ddea6e625acd509efdd192129e8a7b"
+ }
+}

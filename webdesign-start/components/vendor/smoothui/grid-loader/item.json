@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "motion"
+ ],
+ "description": "3x3 grid-based loading animation with preset patterns",
+ "devDependencies": [],
+ "name": "grid-loader",
+ "registryDependencies": [],
+ "title": "Grid Loader",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/grid-loader/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/grid-loader.json",
+  "sha256": "3546b249dde2926f7bd79a33202062792491ac5991aad339b80459012a1af172"
+ }
+}

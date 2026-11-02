@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "creative-mask-clippath",
+ "dependencies": [
+  "motion"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/clip-path/clip-path-creative-mask.tsx",
+   "type": "registry:component",
+   "local": "clip-path-creative-mask.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/creative-mask-clippath.json",
+  "sha256": "91ffe5fb35bc0e63d7791a4837fbef4d6ef3449ae1dd5136ef257b86816e2b8a"
+ }
+}

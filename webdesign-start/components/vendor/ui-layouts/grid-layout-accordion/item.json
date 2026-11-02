@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "grid-layout-accordion",
+ "dependencies": [],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/accordion/gridlayout.tsx",
+   "type": "registry:component",
+   "local": "gridlayout.tsx"
+  },
+  {
+   "path": "./components/ui/accordion.tsx",
+   "type": "registry:component",
+   "local": "accordion.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/grid-layout-accordion.json",
+  "sha256": "eabcd5ea8fa2b972381dfab4cc6db6b5224c59859176f4224edfff7ec1509ebd"
+ }
+}

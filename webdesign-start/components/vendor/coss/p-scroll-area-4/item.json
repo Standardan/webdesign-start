@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-scroll-area-4",
+ "description": "Scroll area with fading edges",
+ "registryDependencies": [
+  "@coss/scroll-area"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-64"
+ },
+ "categories": [
+  "scroll area"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-scroll-area-4.tsx",
+   "type": "registry:block",
+   "local": "p-scroll-area-4.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-scroll-area-4.json",
+  "sha256": "f41180086e09ce590f032ec2ce6dda599496ca3658cdf83f05d56e162076da80"
+ }
+}

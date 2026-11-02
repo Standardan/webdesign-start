@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "testimonial-carousel",
+ "dependencies": [
+  "motion"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "../../packages/blocks/src/testimonial-section/testimonial-carousel.tsx",
+   "type": "registry:block",
+   "local": "testimonial-carousel.tsx"
+  },
+  {
+   "path": "./components/ui/timeline-animation.tsx",
+   "type": "registry:component",
+   "local": "timeline-animation.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/testimonial-carousel.json",
+  "sha256": "277bdd6e138a9efb0c18c3891352206078ba63dd5d31fa66de81d0c0c7652ba3"
+ }
+}

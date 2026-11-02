@@ -1,0 +1,17 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "illustration-comment-bubble",
+ "type": "registry:ui",
+ "description": "Comment bubble illustration for code or chat UI",
+ "files": [
+  {
+   "path": "registry/default/ui/illustration-comment-bubble.tsx",
+   "type": "registry:ui",
+   "local": "illustration-comment-bubble.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/illustration-comment-bubble.json",
+  "sha256": "8183ba2ab428b8adf642b8c0b1ab217ce9925b8c50f79164ae5781a687304c03"
+ }
+}

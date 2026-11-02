@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-radio-group-3",
+ "description": "Radio group with description",
+ "registryDependencies": [
+  "@coss/label",
+  "@coss/radio-group"
+ ],
+ "categories": [
+  "radio group"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-radio-group-3.tsx",
+   "type": "registry:block",
+   "local": "p-radio-group-3.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-radio-group-3.json",
+  "sha256": "baf4baed6c0772b6ab085e0a150b3b085f4534e3c89587ab41e5ce67fc0c413d"
+ }
+}

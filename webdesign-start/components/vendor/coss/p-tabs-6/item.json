@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-tabs-6",
+ "description": "Tabs with icon before name",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "@coss/tabs"
+ ],
+ "categories": [
+  "tabs"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-tabs-6.tsx",
+   "type": "registry:block",
+   "local": "p-tabs-6.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-tabs-6.json",
+  "sha256": "f8ec8e024acb2ad2a942a684072cc61e2b10bb9a430eb3759fab3122ef7b75bc"
+ }
+}

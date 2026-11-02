@@ -1,0 +1,20 @@
+{
+ "name": "application-button-groups-2",
+ "type": "html",
+ "files": [
+  {
+   "path": "public/examples/application/button-groups/2-dark.html",
+   "local": "2-dark.html",
+   "sha256": "2b93b322470d5ea82f32bf549c92ccf45884ee273d645de5caeafb8bdc6d530c"
+  },
+  {
+   "path": "public/examples/application/button-groups/2.html",
+   "local": "2.html",
+   "sha256": "20b700850b51b7760862db405b6538bad13c20a780d1a78d4c450d4954319ee8"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/markmead/hyperui/tree/637323c8d3046645ac5f28edc2074d18f22a2b94/public/examples/application/button-groups",
+  "sha256": "4c23774dcc72265fd02b3763030c37a2d42116c66347a93aa2d717e02cc98e7f"
+ }
+}

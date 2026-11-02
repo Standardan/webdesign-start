@@ -1,0 +1,22 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "card",
+ "type": "registry:ui",
+ "title": "Card",
+ "description": "Tailark Base UI Card component",
+ "registryDependencies": [
+  "@tailark/core-utils"
+ ],
+ "files": [
+  {
+   "path": "ui/card.tsx",
+   "type": "registry:ui",
+   "target": "@ui/card.tsx",
+   "local": "card.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://tailark.com/r/card.json",
+  "sha256": "25bd793cdbf32e4e8ee49e57f08f03a536453425557d2f55c83915524d389841"
+ }
+}

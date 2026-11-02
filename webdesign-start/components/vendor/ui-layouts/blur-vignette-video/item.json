@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "blur-vignette-video",
+ "dependencies": [],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/blurvignette/blurvignettevideo.tsx",
+   "type": "registry:component",
+   "local": "blurvignettevideo.tsx"
+  },
+  {
+   "path": "./components/ui/blur-vignette.tsx",
+   "type": "registry:component",
+   "local": "blur-vignette.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/blur-vignette-video.json",
+  "sha256": "53371224554c8f6fbbdb97dd418972f605a56c4b3d599e98538434b1bc8dcce2"
+ }
+}

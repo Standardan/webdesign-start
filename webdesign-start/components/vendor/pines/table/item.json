@@ -1,0 +1,25 @@
+{
+ "name": "table",
+ "type": "html",
+ "files": [
+  {
+   "path": "elements/table-examples/example-01.html",
+   "local": "table-examples__example-01.html",
+   "sha256": "1f744367d8704955f7e9377eb29d986b6c56a0591929c6949de113e215f45c79"
+  },
+  {
+   "path": "elements/table-examples/example-02.html",
+   "local": "table-examples__example-02.html",
+   "sha256": "5a5f724d97f533724711088ff597a33f7d7d834494ea97bf21b8b877fcb159b7"
+  },
+  {
+   "path": "elements/table.html",
+   "local": "table.html",
+   "sha256": "5007a7fc3f0e0e9b2c78032228f3f5c8546d52d3cec280bc86b60e53a56a0547"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/thedevdojo/pines/tree/58ef28be4c4e5793b809625887dc2d0b30d7310e/elements/table-examples",
+  "sha256": "0bc7c85b219f271edbd125cfadd87c8d30dffd7edd7758a17cd2d4ab39732c1a"
+ }
+}

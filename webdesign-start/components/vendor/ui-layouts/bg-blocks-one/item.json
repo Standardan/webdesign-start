@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "bg-blocks-one",
+ "dependencies": [],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/bg-blocks/blocksone.tsx",
+   "type": "registry:component",
+   "local": "blocksone.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/bg-blocks-one.json",
+  "sha256": "15982b98581f0195e5565952ace09dc7d0352f717ee718440cbdb035da3e93dd"
+ }
+}

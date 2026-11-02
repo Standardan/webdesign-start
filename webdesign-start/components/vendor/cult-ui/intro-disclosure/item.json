@@ -1,0 +1,30 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "intro-disclosure",
+ "type": "registry:ui",
+ "description": "Intro disclosure component with expandable content and smooth animations",
+ "dependencies": [
+  "motion",
+  "react-use-measure",
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "button",
+  "aspect-ratio",
+  "checkbox",
+  "dialog",
+  "drawer",
+  "progress"
+ ],
+ "files": [
+  {
+   "path": "registry/default/ui/intro-disclosure.tsx",
+   "type": "registry:ui",
+   "local": "intro-disclosure.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/intro-disclosure.json",
+  "sha256": "d940b4d497b571224cc1b1040568c256645d02d5350727c36a86c7d94348283f"
+ }
+}

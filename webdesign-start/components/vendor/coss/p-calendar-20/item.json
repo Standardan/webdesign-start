@@ -1,0 +1,28 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-calendar-20",
+ "description": "Calendar with date presets",
+ "dependencies": [
+  "date-fns"
+ ],
+ "registryDependencies": [
+  "@coss/calendar",
+  "@coss/button"
+ ],
+ "categories": [
+  "calendar",
+  "button"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-calendar-20.tsx",
+   "type": "registry:block",
+   "local": "p-calendar-20.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-calendar-20.json",
+  "sha256": "6efa2ecf3faad637120b2d6bd96cc045816de5b4d910317f34b8e740ec8525d6"
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "hero-static-radial-gradient",
+ "type": "registry:ui",
+ "description": "Split-layout hero section with responsive StaticRadialGradient shader visuals, CTA, and tech stack badges",
+ "dependencies": [
+  "@paper-design/shaders-react"
+ ],
+ "registryDependencies": [
+  "badge",
+  "button"
+ ],
+ "files": [
+  {
+   "path": "registry/default/ui/hero-static-radial-gradient.tsx",
+   "type": "registry:ui",
+   "local": "hero-static-radial-gradient.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/hero-static-radial-gradient.json",
+  "sha256": "28fb17e4ca4009f36c0a83dee3e6a5f22c894ca7871b11e19ee00b0ddf55e6d6"
+ }
+}

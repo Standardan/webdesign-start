@@ -1,0 +1,20 @@
+{
+ "name": "marketing-footers-2",
+ "type": "html",
+ "files": [
+  {
+   "path": "public/examples/marketing/footers/2-dark.html",
+   "local": "2-dark.html",
+   "sha256": "cae6f477717e3d3bab55b5bc3f19e04afbeab503d2fb7cb7235a4ed13105cc2d"
+  },
+  {
+   "path": "public/examples/marketing/footers/2.html",
+   "local": "2.html",
+   "sha256": "e471e2a88327c02143775b43fa0e6325d6104151f36243d81f408132f1c73362"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/markmead/hyperui/tree/637323c8d3046645ac5f28edc2074d18f22a2b94/public/examples/marketing/footers",
+  "sha256": "2cb18acf2a26860fb94e630ec557bc9c6f6e878d05e465a20b5282a36ceca6fa"
+ }
+}

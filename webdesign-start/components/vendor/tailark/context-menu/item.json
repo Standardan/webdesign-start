@@ -1,0 +1,25 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "context-menu",
+ "type": "registry:ui",
+ "title": "Context Menu",
+ "description": "Tailark Base UI Context Menu component",
+ "dependencies": [
+  "@radix-ui/react-context-menu"
+ ],
+ "registryDependencies": [
+  "@tailark/core-utils"
+ ],
+ "files": [
+  {
+   "path": "components/ui/context-menu.tsx",
+   "type": "registry:ui",
+   "target": "@ui/context-menu.tsx",
+   "local": "context-menu.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://tailark.com/r/context-menu.json",
+  "sha256": "99bbba6423d89feee52917f9389c818bcd57d914b0bdfa2d3b6a086fea1f9753"
+ }
+}

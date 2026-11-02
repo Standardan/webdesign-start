@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "motion"
+ ],
+ "description": "Persistent WebGL shader transition wrapper that swaps content behind a cinematic aperture bloom.",
+ "devDependencies": [],
+ "name": "aperture-blur-transition",
+ "registryDependencies": [],
+ "title": "Aperture Blur Transition",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/aperture-blur-transition/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/aperture-blur-transition.json",
+  "sha256": "11559594c7c86dfd8e7ae463ae0a1395781ff595b4b9f44641b3da35cd36a698"
+ }
+}

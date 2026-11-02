@@ -1,0 +1,28 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-radio-group-10",
+ "description": "Color palette radio cards in a four-column grid",
+ "registryDependencies": [
+  "@coss/radio-group",
+  "@coss/tooltip"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-96"
+ },
+ "categories": [
+  "radio group",
+  "tooltip"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-radio-group-10.tsx",
+   "type": "registry:block",
+   "local": "p-radio-group-10.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-radio-group-10.json",
+  "sha256": "72c7e8ed2c3dcc8e9752236436feaeb834df22f7b2af240d53012bfda1cd5d49"
+ }
+}

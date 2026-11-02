@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "terminal-animation",
+ "type": "registry:ui",
+ "description": "Composable terminal animation primitives with typed command playback, tabbed scenarios, and customizable output rendering",
+ "dependencies": [
+  "@radix-ui/react-slot",
+  "@radix-ui/react-use-controllable-state"
+ ],
+ "files": [
+  {
+   "path": "registry/default/ui/terminal-animation.tsx",
+   "type": "registry:ui",
+   "local": "terminal-animation.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/terminal-animation.json",
+  "sha256": "06009fe2976b50a88f0d05f4ee93b63638583c83c2c24784da140eb9325de6bf"
+ }
+}

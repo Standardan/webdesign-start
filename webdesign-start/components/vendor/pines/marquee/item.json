@@ -1,0 +1,25 @@
+{
+ "name": "marquee",
+ "type": "html",
+ "files": [
+  {
+   "path": "elements/marquee-examples/example-01.html",
+   "local": "marquee-examples__example-01.html",
+   "sha256": "a15f1bd398996059271c5eebb1067ce6ba5a0bf7f1b222897330d076cc666b5e"
+  },
+  {
+   "path": "elements/marquee.html",
+   "local": "marquee.html",
+   "sha256": "95c2171cdec7168590630db07ebfce420385429fc193bffad9734fb49a23d946"
+  },
+  {
+   "path": "elements/marquee.json",
+   "local": "marquee.json",
+   "sha256": "a68be404875f2e6ef5767cb8f7e0ec496e94a92e04d67212eeae9a35d3b65ac4"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/thedevdojo/pines/tree/58ef28be4c4e5793b809625887dc2d0b30d7310e/elements/marquee-examples",
+  "sha256": "1a4ece32667cab10766ce3e17a59c27f54ee5a14f50bb7229a94fdb2b4241b3c"
+ }
+}

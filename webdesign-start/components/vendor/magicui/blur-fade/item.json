@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "blur-fade",
+ "title": "Blur Fade",
+ "description": "Blur fade in and out animation. Used to smoothly fade in and out content.",
+ "dependencies": [
+  "motion"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/magicui/blur-fade.tsx",
+   "type": "registry:ui",
+   "local": "blur-fade.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://magicui.design/r/blur-fade.json",
+  "sha256": "e0718ad7f50521f6ec38c75c1bdad29342f80c9ac7bb669a3b3e0a5979f15982"
+ }
+}

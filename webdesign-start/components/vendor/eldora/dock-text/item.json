@@ -1,0 +1,22 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "dock-text",
+ "title": "dock-text",
+ "description": "A dock text component with interactive hover effects.",
+ "dependencies": [
+  "react",
+  "motion"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/eldoraui/dock-text.tsx",
+   "type": "registry:ui",
+   "local": "dock-text.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.eldoraui.site/r/dock-text.json",
+  "sha256": "12996c5a657ed0d598f119ef9bcb435e2050329400fa9762c021412addd22a68"
+ }
+}

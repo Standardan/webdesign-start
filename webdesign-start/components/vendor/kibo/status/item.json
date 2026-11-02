@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "status",
+ "type": "registry:ui",
+ "title": "status",
+ "description": "Status components are used to display the uptime of a service.",
+ "author": "Hayden Bleasel <hello@haydenbleasel.com>",
+ "dependencies": [],
+ "devDependencies": [],
+ "registryDependencies": [
+  "badge"
+ ],
+ "css": {},
+ "files": [
+  {
+   "type": "registry:ui",
+   "path": "index.tsx",
+   "target": "components/kibo-ui/status/index.tsx",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.kibo-ui.com/r/status.json",
+  "sha256": "4c67a33977963d5a5e6e42f3b337011810008fa84219ff617e61038584b56b7e"
+ }
+}

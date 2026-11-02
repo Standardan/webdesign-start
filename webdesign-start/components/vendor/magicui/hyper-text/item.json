@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "hyper-text",
+ "title": "Hyper Text",
+ "description": "A text animation that scrambles letters before revealing the final text.",
+ "dependencies": [
+  "motion"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/magicui/hyper-text.tsx",
+   "type": "registry:ui",
+   "local": "hyper-text.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://magicui.design/r/hyper-text.json",
+  "sha256": "581ba30b503e71036142b71799ae8212ac817659c5b71a0fc929a8f9a5e47c76"
+ }
+}

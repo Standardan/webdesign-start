@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "motion-number-slider",
+ "dependencies": [],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/motion-number/motion-number-slider.tsx",
+   "type": "registry:component",
+   "local": "motion-number-slider.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/motion-number-slider.json",
+  "sha256": "cc104bada1068734a8e82d39031d71a341e1e039f972fcf49732c0b29e0ae4b5"
+ }
+}

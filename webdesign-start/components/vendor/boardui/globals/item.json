@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "globals",
+ "type": "registry:lib",
+ "title": "Global styles",
+ "description": "Tailwind entry css: dark-mode variant, base resets, component animations, and table styling. Imports theme.css and typography.css.",
+ "dependencies": [],
+ "registryDependencies": [
+  "theme",
+  "typography"
+ ],
+ "files": [
+  {
+   "path": "styles/globals.css",
+   "type": "registry:style",
+   "target": "styles/globals.css",
+   "local": "globals.css"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.boardui.com/r/globals.json",
+  "sha256": "d4d5dc3e0594865eea393644d7702783566c31461bf506af648baf29aa6b2964"
+ }
+}

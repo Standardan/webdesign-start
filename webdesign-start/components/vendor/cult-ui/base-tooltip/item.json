@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "base-tooltip",
+ "type": "registry:ui",
+ "description": "Base UI tooltip primitives used by Apple Pro Display XDR",
+ "dependencies": [
+  "@base-ui/react",
+  "@radix-ui/react-slot"
+ ],
+ "files": [
+  {
+   "path": "registry/default/ui/base-tooltip.tsx",
+   "type": "registry:ui",
+   "local": "base-tooltip.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/base-tooltip.json",
+  "sha256": "98883f64c2c90670513106ac83006543ebb12af5b52e3039f4660be73083b8da"
+ }
+}

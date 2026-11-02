@@ -1,0 +1,17 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "distorted-glass",
+ "type": "registry:ui",
+ "description": "A glass morphism effect component using SVG filters with fractal noise to create visual transitions between sections",
+ "files": [
+  {
+   "path": "registry/default/ui/distorted-glass.tsx",
+   "type": "registry:ui",
+   "local": "distorted-glass.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/distorted-glass.json",
+  "sha256": "97674683888c209b8d4969e27c5798bfb4432a9deff130d43f08a859a5f933fd"
+ }
+}

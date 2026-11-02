@@ -1,0 +1,42 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "skeleton",
+ "type": "registry:ui",
+ "title": "Skeleton",
+ "description": "Content-shaped placeholders with a layered light sheen that size themselves to real content and blur it in once loaded.",
+ "dependencies": [],
+ "registryDependencies": [
+  "cx",
+  "globals"
+ ],
+ "meta": {
+  "docsUrl": "https://www.boardui.com/components/skeleton",
+  "example": "import { Skeleton, SkeletonText } from \"@/components/base/skeleton/skeleton\";\n\nexport function Example() {\n  return (\n    <div aria-busy className=\"flex w-full max-w-[360px] flex-col gap-4 rounded-3xl border border-border-button-default bg-background-primary-default p-5 shadow-xs\">\n      <div className=\"flex items-center gap-3\">\n        <Skeleton shape=\"circle\" className=\"size-10 shrink-0\" />\n        <div className=\"flex flex-1 flex-col gap-2\">\n          <Skeleton shape=\"text\" className=\"h-3.5 w-32\" />\n          <Skeleton shape=\"text\" className=\"h-3 w-20\" />\n        </div>\n      </div>\n      <SkeletonText lines={3} />\n      <Skeleton className=\"h-36 w-full\" />\n    </div>\n  );\n}",
+  "snippets": [
+   {
+    "label": "loaded",
+    "code": "<div aria-busy={!loaded}>\n  <Skeleton shape=\"circle\" isLoaded={loaded} className=\"size-10\">\n    <Avatar size=\"lg\" initials=\"MC\" color=\"blue\" className=\"size-10\" />\n  </Skeleton>\n  <Skeleton shape=\"text\" isLoaded={loaded} className=\"w-fit\">\n    <span className=\"text-body-medium text-text-primary\">Maya Chen</span>\n  </Skeleton>\n  <Skeleton shape=\"text\" isLoaded={loaded}>\n    <p className=\"text-body-regular text-text-secondary\">Shipped the new onboarding flow…</p>\n  </Skeleton>\n</div>"
+   },
+   {
+    "label": "shapes",
+    "code": "<Skeleton shape=\"circle\" className=\"size-12\" />  // avatars\n<Skeleton className=\"size-12\" />                  // rect: images, cards (radius 12)\n<Skeleton shape=\"text\" className=\"h-5 w-40\" />    // a line of text (radius 6)\n\n<SkeletonText lines={2} />                        // a paragraph, last line shorter\n<SkeletonText lines={4} lineClassName=\"h-3\" />    // smaller text"
+   },
+   {
+    "label": "rtl",
+    "code": "import { DirectionProvider } from \"@/components/foundations/direction/direction\";\n\n<DirectionProvider locale=\"ar\">\n  <Skeleton shape=\"circle\" className=\"size-10\" />\n  <SkeletonText lines={2} />\n</DirectionProvider>"
+   }
+  ]
+ },
+ "files": [
+  {
+   "path": "components/base/skeleton/skeleton.tsx",
+   "type": "registry:component",
+   "target": "components/base/skeleton/skeleton.tsx",
+   "local": "skeleton.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.boardui.com/r/skeleton.json",
+  "sha256": "3920a6776d27c7898f7afe12360f3b918cec1ce6b7bea10a58f793b032b2586d"
+ }
+}

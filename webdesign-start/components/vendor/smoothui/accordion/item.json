@@ -1,0 +1,28 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "@base-ui/react",
+  "lucide-react",
+  "motion"
+ ],
+ "description": "Animated Accordion primitive for SmoothUI with CSS height panel and chevron rotation.",
+ "devDependencies": [],
+ "name": "accordion",
+ "registryDependencies": [],
+ "title": "Accordion",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/accordion/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/accordion.json",
+  "sha256": "73be08f9995a80324baafda2aa9bfdf8abff46b2b64c3846b62e07b8106c965f"
+ }
+}

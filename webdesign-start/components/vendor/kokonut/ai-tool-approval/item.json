@@ -1,0 +1,20 @@
+{
+ "name": "ai-tool-approval",
+ "type": "registry:component",
+ "dependencies": [
+  "lucide-react",
+  "motion"
+ ],
+ "files": [
+  {
+   "type": "registry:component",
+   "path": "/components/kokonutui/ai-tool-approval.tsx",
+   "target": "components/kokonutui/ai-tool-approval.tsx",
+   "local": "ai-tool-approval.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://kokonutui.com/r/ai-tool-approval.json",
+  "sha256": "6158345db39bf5b0cf212dcdf404a8ca0d20cadef3ae6f5a34879ac59ff2b598"
+ }
+}

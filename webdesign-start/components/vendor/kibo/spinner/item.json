@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "spinner",
+ "type": "registry:ui",
+ "title": "spinner",
+ "description": "A spinner is a visual indicator that shows progress or activity.",
+ "author": "Hayden Bleasel <hello@haydenbleasel.com>",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "css": {},
+ "files": [
+  {
+   "type": "registry:ui",
+   "path": "index.tsx",
+   "target": "components/kibo-ui/spinner/index.tsx",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.kibo-ui.com/r/spinner.json",
+  "sha256": "1530fb401ca4f116df1b87645195cf8024623f53e2f2bf99ed60edb6cc4f715f"
+ }
+}

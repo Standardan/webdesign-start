@@ -1,0 +1,23 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-calendar-12",
+ "description": "Calendar with week numbers",
+ "registryDependencies": [
+  "@coss/calendar"
+ ],
+ "categories": [
+  "calendar"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-calendar-12.tsx",
+   "type": "registry:block",
+   "local": "p-calendar-12.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-calendar-12.json",
+  "sha256": "42b25253c1d092e0ae92f6f13e08d4a94bf1a44ec2e3bb34d9da724219cb0320"
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "name": "monaco-editor",
+ "type": "html",
+ "files": [
+  {
+   "path": "elements/monaco-editor.html",
+   "local": "monaco-editor.html",
+   "sha256": "fbcebb54d68121fbbeb9d993e8d5f50d0e06ea48773ba478a56fa35876411657"
+  },
+  {
+   "path": "elements/monaco-editor.json",
+   "local": "monaco-editor.json",
+   "sha256": "2ca276d8d78bf478c7208a8d47d8f4bb437e378ff26288f5b3e38913d7872274"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/thedevdojo/pines/tree/58ef28be4c4e5793b809625887dc2d0b30d7310e/elements",
+  "sha256": "3fe13324cf10fc1f16aa638528a641193e2bd494a05fffc38ddd6b0e5ed81ac7"
+ }
+}

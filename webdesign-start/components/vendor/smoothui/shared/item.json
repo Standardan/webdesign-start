@@ -1,0 +1,53 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "lucide-react",
+  "motion"
+ ],
+ "description": "Shared components for SmoothUI blocks",
+ "devDependencies": [],
+ "name": "shared",
+ "registryDependencies": [
+  "https://smoothui.dev/r/smooth-button.json"
+ ],
+ "title": "Shared",
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "animated-group.tsx",
+   "target": "components/smoothui/shared/animated-group.tsx",
+   "type": "registry:component",
+   "local": "animated-group.tsx"
+  },
+  {
+   "path": "animated-text.tsx",
+   "target": "components/smoothui/shared/animated-text.tsx",
+   "type": "registry:component",
+   "local": "animated-text.tsx"
+  },
+  {
+   "path": "hero-header.tsx",
+   "target": "components/smoothui/shared/hero-header.tsx",
+   "type": "registry:component",
+   "local": "hero-header.tsx"
+  },
+  {
+   "path": "index.ts",
+   "target": "components/smoothui/shared/index.ts",
+   "type": "registry:component",
+   "local": "index.ts"
+  },
+  {
+   "path": "logos.tsx",
+   "target": "components/smoothui/shared/logos.tsx",
+   "type": "registry:component",
+   "local": "logos.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/shared.json",
+  "sha256": "cdd2fbddf274ac3c9899930601bbac6e870bba4dc0075aceddacb9118f12a157"
+ }
+}

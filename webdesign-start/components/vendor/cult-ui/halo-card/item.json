@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "halo-card",
+ "type": "registry:ui",
+ "description": "Composable card with animated gradient rim, frosted fill, layered shadow, and Base UI button actions",
+ "dependencies": [
+  "@base-ui/react",
+  "motion"
+ ],
+ "files": [
+  {
+   "path": "registry/default/ui/halo-card.tsx",
+   "type": "registry:ui",
+   "local": "halo-card.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/halo-card.json",
+  "sha256": "76c522d818199aab7ca0ef999852f5c2d4edf71b0dad0203e5b98972a3d7e2b8"
+ }
+}

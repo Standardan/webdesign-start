@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-dialog-3",
+ "description": "Nested dialogs",
+ "registryDependencies": [
+  "@coss/button",
+  "@coss/dialog",
+  "@coss/field",
+  "@coss/input"
+ ],
+ "categories": [
+  "dialog"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-dialog-3.tsx",
+   "type": "registry:block",
+   "local": "p-dialog-3.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-dialog-3.json",
+  "sha256": "8bb8df4031c186379857c33ab554a18bbe514c1b8ae6593567442f07a672e703"
+ }
+}

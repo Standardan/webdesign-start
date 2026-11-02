@@ -1,0 +1,25 @@
+{
+ "name": "text-shimmer",
+ "type": "registry:ui",
+ "registryDependencies": [],
+ "dependencies": [
+  "motion"
+ ],
+ "devDependencies": [],
+ "tailwind": {},
+ "cssVars": {
+  "light": {},
+  "dark": {}
+ },
+ "files": [
+  {
+   "path": "text-shimmer.tsx",
+   "type": "registry:ui",
+   "local": "text-shimmer.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://motion-primitives.com/c/text-shimmer.json",
+  "sha256": "a8ea1ec4ef0c56a6b92c7fd773c95bdea23995684a4cdc2bd1761c50bd754016"
+ }
+}

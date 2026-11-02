@@ -1,0 +1,23 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "wavy-text",
+ "title": "wavy-text",
+ "description": "A wavy text component.",
+ "dependencies": [
+  "motion",
+  "react",
+  "clsx"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/eldoraui/wavy-text.tsx",
+   "type": "registry:ui",
+   "local": "wavy-text.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.eldoraui.site/r/wavy-text.json",
+  "sha256": "cc642615171038c151709283d1200c3ad8dac0338ce4180c7f387cf39e1d4ad6"
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-drawer-12",
+ "description": "Responsive edit profile: dialog on desktop, drawer on mobile",
+ "registryDependencies": [
+  "@coss/button",
+  "@coss/dialog",
+  "@coss/drawer",
+  "@coss/field",
+  "@coss/form",
+  "@coss/input",
+  "@coss/use-media-query"
+ ],
+ "categories": [
+  "drawer",
+  "dialog"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-drawer-12.tsx",
+   "type": "registry:block",
+   "local": "p-drawer-12.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-drawer-12.json",
+  "sha256": "0dfaa3788f7d60600761cac017768d5c881a43475fb3213baa3986ba416a6b7a"
+ }
+}

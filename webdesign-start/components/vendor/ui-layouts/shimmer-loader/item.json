@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "shimmer-loader",
+ "dependencies": [],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/shimmer-loader.tsx",
+   "type": "registry:component",
+   "local": "shimmer-loader.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/shimmer-loader.json",
+  "sha256": "29d839acf174cf259f31656fd09a05dfca3373252e311bc6d8329fd34d301ed9"
+ }
+}

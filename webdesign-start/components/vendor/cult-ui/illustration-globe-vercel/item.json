@@ -1,0 +1,17 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "illustration-globe-vercel",
+ "type": "registry:ui",
+ "description": "Globe deployment illustration",
+ "files": [
+  {
+   "path": "registry/default/ui/illustration-globe-vercel.tsx",
+   "type": "registry:ui",
+   "local": "illustration-globe-vercel.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/illustration-globe-vercel.json",
+  "sha256": "c4670d2232d4550024b81d62867931f967d92aee7ef004f8ad22f5ca140e82cf"
+ }
+}

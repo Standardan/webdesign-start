@@ -1,0 +1,15 @@
+{
+ "name": "application-progress-bars-3",
+ "type": "html",
+ "files": [
+  {
+   "path": "public/examples/application/progress-bars/3.html",
+   "local": "3.html",
+   "sha256": "0f9669db394449d24dcc11efc5c10eb4aac73c4cfa65a39b9c890dfae8af657b"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/markmead/hyperui/tree/637323c8d3046645ac5f28edc2074d18f22a2b94/public/examples/application/progress-bars",
+  "sha256": "c0618b5780af51b2666dd42e1569e6fdb0f0aecbdaaec26d57b084a8d57e4e9f"
+ }
+}

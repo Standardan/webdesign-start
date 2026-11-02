@@ -1,0 +1,16 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "use-copy-to-clipboard",
+ "type": "registry:hook",
+ "files": [
+  {
+   "path": "registry/default/hooks/use-copy-to-clipboard.ts",
+   "type": "registry:hook",
+   "local": "use-copy-to-clipboard.ts"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/use-copy-to-clipboard.json",
+  "sha256": "1da62820c6cc0d08aca94d77dd1dfcaa9155aa52025a70aa6a666989d570fad8"
+ }
+}

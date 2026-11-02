@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "merge-props",
+ "dependencies": [
+  "@base-ui/react"
+ ],
+ "type": "registry:lib",
+ "files": [
+  {
+   "path": "registry/default/base-ui/merge-props.ts",
+   "type": "registry:lib",
+   "local": "merge-props.ts"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/merge-props.json",
+  "sha256": "c4b4d45de3212c687acfce61f285a9bdf94d7c34203705d97824675eb0c9dd39"
+ }
+}

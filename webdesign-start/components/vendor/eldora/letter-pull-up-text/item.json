@@ -1,0 +1,23 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "letter-pull-up-text",
+ "title": "letter-pull-up-text",
+ "description": "A letter pull up text component.",
+ "dependencies": [
+  "motion",
+  "react",
+  "clsx"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/eldoraui/letter-pull-up-text.tsx",
+   "type": "registry:ui",
+   "local": "letter-pull-up-text.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.eldoraui.site/r/letter-pull-up-text.json",
+  "sha256": "752803dca2f00fe755e9acb617b50e661350e95fba87fe18187be9f16eb317ff"
+ }
+}

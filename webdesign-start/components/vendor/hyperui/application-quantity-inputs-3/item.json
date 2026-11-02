@@ -1,0 +1,20 @@
+{
+ "name": "application-quantity-inputs-3",
+ "type": "html",
+ "files": [
+  {
+   "path": "public/examples/application/quantity-inputs/3-dark.html",
+   "local": "3-dark.html",
+   "sha256": "13802d072e6e2621b03160d55569cbc586d0b45f02c40afeeb6050a5a25fbd0c"
+  },
+  {
+   "path": "public/examples/application/quantity-inputs/3.html",
+   "local": "3.html",
+   "sha256": "ff281b4baa1e88df56ec47bf842b6eef8809fd5c3dfbb721e947b838b088fd3e"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/markmead/hyperui/tree/637323c8d3046645ac5f28edc2074d18f22a2b94/public/examples/application/quantity-inputs",
+  "sha256": "f919d89cee58fb7bf3b8379325603089d6f2dd0ce2108b38d9237af8910ee648"
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "@radix-ui/react-slot",
+  "class-variance-authority",
+  "motion"
+ ],
+ "description": "Button that subtly follows the cursor with magnetic effect",
+ "devDependencies": [],
+ "name": "magnetic-button",
+ "registryDependencies": [],
+ "title": "Magnetic Button",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/magnetic-button/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/magnetic-button.json",
+  "sha256": "2f55fb14d8f90db4979233add84425b68af8230ce9c2f1669b0ac00a20eac0ef"
+ }
+}

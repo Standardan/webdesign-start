@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "spotlight-testimonial",
+ "dependencies": [
+  "motion"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "../../packages/blocks/src/testimonial-section/spotlight-testimonial.tsx",
+   "type": "registry:block",
+   "local": "spotlight-testimonial.tsx"
+  },
+  {
+   "path": "./components/ui/timeline-animation.tsx",
+   "type": "registry:component",
+   "local": "timeline-animation.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/spotlight-testimonial.json",
+  "sha256": "e708d49ba4e480c160b1716f85c6335f883cfa987081be8febc9ada0fa866c1c"
+ }
+}

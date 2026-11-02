@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "flipcountdown",
+ "dependencies": [],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/countdown/flipcountdown.tsx",
+   "type": "registry:component",
+   "local": "flipcountdown.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/flipcountdown.json",
+  "sha256": "65be66aa002fe5b08692f927b0e15888ffb870b24daba5a9c3edc58e451814d7"
+ }
+}

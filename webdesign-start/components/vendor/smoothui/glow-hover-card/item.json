@@ -1,0 +1,28 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "motion"
+ ],
+ "description": "A GlowHoverCards component for SmoothUI.",
+ "devDependencies": [],
+ "name": "glow-hover-card",
+ "registryDependencies": [
+  "https://smoothui.dev/r/tokens.json"
+ ],
+ "title": "Glow Hover Card",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/glow-hover-card/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/glow-hover-card.json",
+  "sha256": "91cce8668b7ede7f7336a52ce7e10b0f54f59069c7cd3fbcfc0c517e7089e209"
+ }
+}

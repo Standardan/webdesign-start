@@ -1,0 +1,20 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "dynamic-island",
+ "type": "registry:ui",
+ "description": "iOS-style dynamic island component with expandable content and smooth animations",
+ "dependencies": [
+  "motion"
+ ],
+ "files": [
+  {
+   "path": "registry/default/ui/dynamic-island.tsx",
+   "type": "registry:ui",
+   "local": "dynamic-island.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/dynamic-island.json",
+  "sha256": "00d46afcb5fc155cb245afa6ae8776663607c5359042580ea5ba0bf0700dfa7a"
+ }
+}

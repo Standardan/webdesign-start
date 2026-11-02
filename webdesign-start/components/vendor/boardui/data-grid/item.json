@@ -1,0 +1,53 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "data-grid",
+ "type": "registry:block",
+ "title": "Data Grid",
+ "description": "Virtualized spreadsheet with editable cells, range selection, filters, resizable columns, undo and redo, summaries, and CSV export.",
+ "dependencies": [
+  "@remixicon/react@^4.9.0",
+  "motion@^12.42.2",
+  "react-aria-components@^1.17.0"
+ ],
+ "registryDependencies": [
+  "button",
+  "checkbox",
+  "close-button",
+  "cx",
+  "direction",
+  "dropdown",
+  "globals",
+  "input",
+  "segmented-control",
+  "select",
+  "tooltip"
+ ],
+ "meta": {
+  "docsUrl": "https://www.boardui.com/components/data-grid",
+  "example": "\"use client\";\n\nimport { useState } from \"react\";\nimport { DataGrid } from \"@/components/application/data-grid/data-grid\";\nimport type { DataGridColumn } from \"@/components/application/data-grid/data-grid\";\n\ntype Account = { id: string; account: string; stage: string; seats: number; arr: number };\nconst getRowId = (row: Account) => row.id;\nconst columns: DataGridColumn<Account>[] = [\n  { key: \"account\", header: \"Account\", width: 220 },\n  { key: \"stage\", header: \"Stage\", type: \"select\",\n    options: [\"Discovery\", \"Proposal\", \"Closed won\"] },\n  { key: \"seats\", header: \"Seats\", type: \"number\", min: 0, summary: \"sum\" },\n  { key: \"arr\", header: \"ARR\", type: \"number\", min: 0, summary: \"sum\",\n    format: (value) => `$${Number(value).toLocaleString(\"en-US\")}` },\n];\n\nexport function Example() {\n  const [data, setData] = useState<Account[]>([\n    { id: \"northwind\", account: \"Northwind Freight\", stage: \"Closed won\", seats: 40, arr: 9600 },\n    { id: \"lumen\", account: \"Lumen Freight\", stage: \"Proposal\", seats: 105, arr: 37800 },\n  ]);\n\n  return <DataGrid aria-label=\"Renewals\" data={data} columns={columns}\n    getRowId={getRowId} onDataChange={setData} height={396} exportFileName=\"renewals.csv\" />;\n}",
+  "snippets": [
+   {
+    "label": "columns",
+    "code": "const columns: DataGridColumn<Account>[] = [\n  { key: \"account\", header: \"Account\", width: 220,\n    validate: (value) => String(value).trim() ? undefined : \"Account cannot be empty.\" },\n  { key: \"stage\", header: \"Stage\", type: \"select\",\n    options: [\"Discovery\", \"Proposal\", \"Closed won\"] },\n  { key: \"seats\", header: \"Seats\", type: \"number\", min: 0, summary: \"sum\" },\n  { key: \"arr\", header: \"ARR\", type: \"number\", min: 0, editable: false,\n    summary: \"sum\", formatSummary: (value) => `$${value.toLocaleString(\"en-US\")}` },\n];\n\n// Omit onDataChange to make every cell read-only.\n<DataGrid aria-label=\"Accounts\" data={data} columns={columns} getRowId={getRowId} />"
+   }
+  ]
+ },
+ "files": [
+  {
+   "path": "components/application/data-grid/data-grid-utils.ts",
+   "type": "registry:component",
+   "target": "components/application/data-grid/data-grid-utils.ts",
+   "local": "data-grid-utils.ts"
+  },
+  {
+   "path": "components/application/data-grid/data-grid.tsx",
+   "type": "registry:component",
+   "target": "components/application/data-grid/data-grid.tsx",
+   "local": "data-grid.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.boardui.com/r/data-grid.json",
+  "sha256": "8f2f0d1e254de85cd9a0e2c2e5002e8849dca613882e6a3fa7b76f94513d611b"
+ }
+}

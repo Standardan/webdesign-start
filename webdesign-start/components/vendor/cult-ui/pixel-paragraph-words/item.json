@@ -1,0 +1,20 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "pixel-paragraph-words",
+ "type": "registry:ui",
+ "description": "Paragraph where specific words render in an interactive pixel font that swaps or cycles on hover",
+ "dependencies": [
+  "geist"
+ ],
+ "files": [
+  {
+   "path": "registry/default/ui/pixel-paragraph-words.tsx",
+   "type": "registry:ui",
+   "local": "pixel-paragraph-words.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/pixel-paragraph-words.json",
+  "sha256": "aedbc8c9d3c6a7335b9bd686a698db6f927089dd6f4364ba9c4b3081c9fb75e7"
+ }
+}

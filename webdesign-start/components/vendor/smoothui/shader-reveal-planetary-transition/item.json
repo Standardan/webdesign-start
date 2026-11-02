@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [],
+ "description": "Demo 6 adaptation: rotated displacement vectors with a planetary swirl feel.",
+ "devDependencies": [],
+ "name": "shader-reveal-planetary-transition",
+ "registryDependencies": [
+  "https://smoothui.dev/r/shader-reveal-transition.json"
+ ],
+ "title": "Shader Reveal Planetary Transition",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/shader-reveal-planetary-transition/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/shader-reveal-planetary-transition.json",
+  "sha256": "582edc7dc0397e45c70b5881c6c803ba6ab7c350a09e4e1b405d7556bb456090"
+ }
+}

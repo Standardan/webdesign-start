@@ -1,0 +1,20 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "slider",
+ "dependencies": [
+  "cn",
+  "radix-ui"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/new-york-v4/ui/slider.tsx",
+   "type": "registry:ui",
+   "local": "slider.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://ui.shadcn.com/r/styles/new-york-v4/slider.json",
+  "sha256": "99f6044fa83df91dfda17d3cc57cf5297c3759d57fd483665e518e4961208e73"
+ }
+}

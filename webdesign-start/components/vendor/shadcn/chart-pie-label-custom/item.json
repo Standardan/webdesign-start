@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "chart-pie-label-custom",
+ "registryDependencies": [
+  "card",
+  "chart"
+ ],
+ "categories": [
+  "charts",
+  "charts-pie"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/new-york-v4/charts/chart-pie-label-custom.tsx",
+   "type": "registry:block",
+   "local": "chart-pie-label-custom.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://ui.shadcn.com/r/styles/new-york-v4/chart-pie-label-custom.json",
+  "sha256": "375d619b2e12c4965cc1306cccfa397558da23013b0f69e2b73f8d8b202c3441"
+ }
+}

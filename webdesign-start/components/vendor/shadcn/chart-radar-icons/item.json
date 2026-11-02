@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "chart-radar-icons",
+ "registryDependencies": [
+  "card",
+  "chart"
+ ],
+ "categories": [
+  "charts",
+  "charts-radar"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/new-york-v4/charts/chart-radar-icons.tsx",
+   "type": "registry:block",
+   "local": "chart-radar-icons.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://ui.shadcn.com/r/styles/new-york-v4/chart-radar-icons.json",
+  "sha256": "49509e2d1db05727492abaa6bf843bfb217c34e0a460771c3c7c5d3bcd8846c4"
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-field-2",
+ "description": "Field with required indicator",
+ "registryDependencies": [
+  "@coss/field",
+  "@coss/input"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-64"
+ },
+ "categories": [
+  "field",
+  "input",
+  "label"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-field-2.tsx",
+   "type": "registry:block",
+   "local": "p-field-2.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-field-2.json",
+  "sha256": "748ef1e90ae8028a4183a84506e32a488ba525f3160e24568569ffd9b096fcd0"
+ }
+}

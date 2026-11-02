@@ -1,0 +1,23 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "word-pull-up-text",
+ "title": "word-pull-up-text",
+ "description": "A word pull up text component.",
+ "dependencies": [
+  "motion",
+  "react",
+  "clsx"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/eldoraui/word-pull-up-text.tsx",
+   "type": "registry:ui",
+   "local": "word-pull-up-text.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.eldoraui.site/r/word-pull-up-text.json",
+  "sha256": "55c81437e803c35c065e325c8b7f75fe6fdabe478584cd76048cf420b7e09e23"
+ }
+}

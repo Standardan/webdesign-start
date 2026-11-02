@@ -1,0 +1,27 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-accordion-4",
+ "description": "Controlled accordion",
+ "registryDependencies": [
+  "@coss/accordion",
+  "@coss/button"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full sm:**:data-[slot=preview]:max-w-[80%]"
+ },
+ "categories": [
+  "accordion"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-accordion-4.tsx",
+   "type": "registry:block",
+   "local": "p-accordion-4.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-accordion-4.json",
+  "sha256": "695bd7ac674aefbb10dea996123ebbf7159fb0009546a5bdf1bed6640e0e347a"
+ }
+}

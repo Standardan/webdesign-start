@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "motion"
+ ],
+ "description": "A persistent WebGL prism sweep transition wrapper for route and state changes.",
+ "devDependencies": [],
+ "name": "prism-sweep-transition",
+ "registryDependencies": [],
+ "title": "Prism Sweep Transition",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/prism-sweep-transition/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/prism-sweep-transition.json",
+  "sha256": "1d8b45b3e5fae0f55a771b8545d178d39ede513f876402eb5c56052da4bd98f3"
+ }
+}

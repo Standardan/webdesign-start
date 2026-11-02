@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-input-5",
+ "description": "File input",
+ "registryDependencies": [
+  "@coss/input"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-64"
+ },
+ "categories": [
+  "input"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-input-5.tsx",
+   "type": "registry:block",
+   "local": "p-input-5.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-input-5.json",
+  "sha256": "41ede4164e508f3b1342e0342c47ea63a9b166c036501faf1e1b22a1747a7e17"
+ }
+}

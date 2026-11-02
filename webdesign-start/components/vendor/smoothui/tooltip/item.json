@@ -1,0 +1,27 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "@base-ui/react",
+  "motion"
+ ],
+ "description": "Animated Tooltip component for SmoothUI with Base UI / Radix twins and Motion fade/scale.",
+ "devDependencies": [],
+ "name": "tooltip",
+ "registryDependencies": [],
+ "title": "Tooltip",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/tooltip/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/tooltip.json",
+  "sha256": "69b815f5993b0e19d7f62bb3571c45667d895c5985af1446d950f5b6c9dc82ae"
+ }
+}

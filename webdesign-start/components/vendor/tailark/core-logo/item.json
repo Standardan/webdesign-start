@@ -1,0 +1,22 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "core-logo",
+ "type": "registry:ui",
+ "title": "Logo",
+ "description": "Tailark core logo component",
+ "registryDependencies": [
+  "@tailark/core-utils"
+ ],
+ "files": [
+  {
+   "path": "core/ui/logo.tsx",
+   "type": "registry:ui",
+   "target": "@ui/logo.tsx",
+   "local": "logo.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://tailark.com/r/core-logo.json",
+  "sha256": "2bfbf77152c4e27c66cb2c594d54d83839a12ebfb2ef92c8687b19d9c3d65468"
+ }
+}

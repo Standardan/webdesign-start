@@ -1,0 +1,19 @@
+{
+ "name": "type-writer",
+ "type": "registry:component",
+ "dependencies": [
+  "motion"
+ ],
+ "files": [
+  {
+   "type": "registry:component",
+   "path": "/components/kokonutui/type-writer.tsx",
+   "target": "components/kokonutui/type-writer.tsx",
+   "local": "type-writer.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://kokonutui.com/r/type-writer.json",
+  "sha256": "7586ebd8ef7e0d0b8e876f3eefcf391a3fd14ce5745c41ffaed9806d5db8c776"
+ }
+}

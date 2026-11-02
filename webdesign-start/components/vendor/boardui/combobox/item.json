@@ -1,0 +1,62 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "combobox",
+ "type": "registry:ui",
+ "title": "Combobox",
+ "description": "Text field that filters a list as you type, with sections, custom values and Input's field states, built on React Aria.",
+ "dependencies": [
+  "@remixicon/react@^4.9.0",
+  "react-aria-components@^1.17.0"
+ ],
+ "registryDependencies": [
+  "chevrons",
+  "cx",
+  "direction",
+  "input",
+  "scroll-fade"
+ ],
+ "meta": {
+  "docsUrl": "https://www.boardui.com/components/combobox",
+  "example": "import { RiSearchLine } from \"@remixicon/react\";\nimport { Avatar } from \"@/components/base/avatar/avatar\";\nimport { ComboBox, ComboBoxItem } from \"@/components/base/combobox/combobox\";\n\nconst people = [\n  { id: \"maya\", name: \"Maya Chen\", email: \"maya@acme.com\" },\n  { id: \"leo\", name: \"Leo Park\", email: \"leo@acme.com\" },\n  { id: \"sofia\", name: \"Sofia Rossi\", email: \"sofia@acme.com\" },\n];\n\nexport function Example() {\n  return (\n    <ComboBox\n      label=\"Assignee\"\n      placeholder=\"Search people\"\n      leadingIcon={RiSearchLine}\n      defaultItems={people}\n      defaultSelectedKey=\"maya\"\n      className=\"w-full max-w-[320px]\"\n    >\n      {(person) => (\n        <ComboBoxItem id={person.id} textValue={person.name}>\n          <Avatar size=\"sm\" initials={person.name[0]} />\n          <span className=\"truncate\">{person.name}</span>\n          <span className=\"truncate text-body-2-regular text-text-tertiary\">{person.email}</span>\n        </ComboBoxItem>\n      )}\n    </ComboBox>\n  );\n}",
+  "snippets": [
+   {
+    "label": "sections",
+    "code": "<ComboBox label=\"Timezone\" placeholder=\"Search cities\" leadingIcon={RiTimeLine} menuTrigger=\"focus\">\n  {timezones.map((group) => (\n    <ComboBoxSection key={group.title} id={group.title} title={group.title}>\n      {group.zones.map((zone) => (\n        <ComboBoxItem key={zone.id} id={zone.id} textValue={zone.label}>\n          <span className=\"flex-1 truncate\">{zone.label}</span>\n          <span className=\"text-body-2-regular text-text-tertiary\">{zone.offset}</span>\n        </ComboBoxItem>\n      ))}\n    </ComboBoxSection>\n  ))}\n</ComboBox>"
+   },
+   {
+    "label": "custom",
+    "code": "const [value, setValue] = useState(\"\");\n\n<ComboBox\n  label=\"Label\"\n  placeholder=\"Pick or type a label\"\n  allowsCustomValue\n  inputValue={value}\n  onInputChange={setValue}\n  hint=\"Press Enter to keep a label that is not in the list.\"\n>\n  {labels.map((label) => <ComboBoxItem key={label} id={label}>{label}</ComboBoxItem>)}\n</ComboBox>"
+   },
+   {
+    "label": "controlled",
+    "code": "const [selected, setSelected] = useState<Key | null>(\"leo\");\n\n<ComboBox\n  label=\"Reviewer\"\n  placeholder=\"Search people\"\n  defaultItems={people}\n  selectedKey={selected}\n  onSelectionChange={setSelected}\n>\n  {(person) => <ComboBoxItem id={person.id} textValue={person.name}>{person.name}</ComboBoxItem>}\n</ComboBox>"
+   },
+   {
+    "label": "states",
+    "code": "<ComboBox label=\"Small\" size=\"small\" placeholder=\"Search\" defaultItems={people}>…</ComboBox>\n<ComboBox label=\"Invalid\" isInvalid hint=\"Pick someone on the team.\" defaultItems={people}>…</ComboBox>\n<ComboBox label=\"Disabled\" isDisabled defaultItems={people}>…</ComboBox>\n\n// Shown when nothing matches\n<ComboBox emptyMessage=\"No one by that name\" …>…</ComboBox>"
+   },
+   {
+    "label": "rtl",
+    "code": "import { DirectionProvider } from \"@/components/foundations/direction/direction\";\n\n<DirectionProvider locale=\"ar\">\n  <ComboBox label=\"الدولة\" placeholder=\"ابحث عن دولة\" defaultItems={countries} emptyMessage=\"لا توجد نتائج\">\n    {(country) => <ComboBoxItem id={country.id} textValue={country.name}>{country.name}</ComboBoxItem>}\n  </ComboBox>\n</DirectionProvider>"
+   }
+  ]
+ },
+ "files": [
+  {
+   "path": "components/base/combobox/combobox.tsx",
+   "type": "registry:component",
+   "target": "components/base/combobox/combobox.tsx",
+   "local": "combobox.tsx"
+  },
+  {
+   "path": "components/base/dropdown/menu-styles.ts",
+   "type": "registry:component",
+   "target": "components/base/dropdown/menu-styles.ts",
+   "local": "menu-styles.ts"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.boardui.com/r/combobox.json",
+  "sha256": "76c0891e9dea852e370cc2a20624033a021c1e37e59585b2c12e6bc0cbd2f308"
+ }
+}

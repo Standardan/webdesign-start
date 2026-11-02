@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "chart-area-gradient",
+ "registryDependencies": [
+  "card",
+  "chart"
+ ],
+ "categories": [
+  "charts",
+  "charts-area"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/new-york-v4/charts/chart-area-gradient.tsx",
+   "type": "registry:block",
+   "local": "chart-area-gradient.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://ui.shadcn.com/r/styles/new-york-v4/chart-area-gradient.json",
+  "sha256": "644803e9e4b931729c94dbfe3d57f44417ca53b6b0538f657263693d423cb49d"
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-breadcrumb-4",
+ "description": "Breadcrumb with folders icon menu",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "@coss/breadcrumb",
+  "@coss/button",
+  "@coss/menu"
+ ],
+ "categories": [
+  "breadcrumb",
+  "dropdown",
+  "menu"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-breadcrumb-4.tsx",
+   "type": "registry:block",
+   "local": "p-breadcrumb-4.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-breadcrumb-4.json",
+  "sha256": "a8a24badfd3bf5a1c8657da840ca6e4281c2a540573ce75d984bffd24ca49d85"
+ }
+}

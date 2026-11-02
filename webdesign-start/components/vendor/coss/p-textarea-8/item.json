@@ -1,0 +1,28 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-textarea-8",
+ "description": "Textarea with optional label",
+ "registryDependencies": [
+  "@coss/label",
+  "@coss/textarea"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-64"
+ },
+ "categories": [
+  "label",
+  "textarea"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-textarea-8.tsx",
+   "type": "registry:block",
+   "local": "p-textarea-8.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-textarea-8.json",
+  "sha256": "187b23b198ad42edf59d125b3ed72f888faa00bcc848a5fdcb53db709a5ed9ef"
+ }
+}

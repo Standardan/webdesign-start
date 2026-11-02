@@ -1,0 +1,30 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-input-group-12",
+ "description": "Input group with inner label",
+ "registryDependencies": [
+  "@coss/button",
+  "@coss/input-group",
+  "@coss/label",
+  "@coss/popover"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-64"
+ },
+ "categories": [
+  "input group",
+  "label"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-input-group-12.tsx",
+   "type": "registry:block",
+   "local": "p-input-group-12.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-input-group-12.json",
+  "sha256": "a47f6d3b9b804b6cc7318f612693c6418e26854667b04a3176eaf640ba960628"
+ }
+}

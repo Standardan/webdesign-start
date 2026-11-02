@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "cursor",
+ "type": "registry:ui",
+ "title": "cursor",
+ "description": "A cursor component, great for realtime interactive applications.",
+ "author": "Hayden Bleasel <hello@haydenbleasel.com>",
+ "dependencies": [],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "css": {},
+ "files": [
+  {
+   "type": "registry:ui",
+   "path": "index.tsx",
+   "target": "components/kibo-ui/cursor/index.tsx",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.kibo-ui.com/r/cursor.json",
+  "sha256": "38b74f8c58436f1a9eb89aa04b65c8b113ac17fff0472319edd481adf7bb92e6"
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-menu-9",
+ "description": "Menu with checkbox items as switches",
+ "registryDependencies": [
+  "@coss/button",
+  "@coss/menu"
+ ],
+ "categories": [
+  "dropdown",
+  "menu",
+  "switch"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-menu-9.tsx",
+   "type": "registry:block",
+   "local": "p-menu-9.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-menu-9.json",
+  "sha256": "42f39e6d799c7b32df070ab5458a52289f7361734d152cb65bd909babbf73992"
+ }
+}

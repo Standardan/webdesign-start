@@ -1,0 +1,23 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-avatar-13",
+ "description": "Small overlapping avatar group",
+ "registryDependencies": [
+  "@coss/avatar"
+ ],
+ "categories": [
+  "avatar"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-avatar-13.tsx",
+   "type": "registry:block",
+   "local": "p-avatar-13.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-avatar-13.json",
+  "sha256": "5804558d7f325aa8b652ff987366eaa44457f7fc137774cd86a63630bfe8cf73"
+ }
+}

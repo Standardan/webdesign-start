@@ -1,0 +1,36 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "qr-code",
+ "type": "registry:ui",
+ "title": "qr-code",
+ "description": "QR Code is a component that generates a QR code from a string.",
+ "author": "Hayden Bleasel <hello@haydenbleasel.com>",
+ "dependencies": [
+  "culori",
+  "qrcode"
+ ],
+ "devDependencies": [
+  "@types/culori",
+  "@types/qrcode"
+ ],
+ "registryDependencies": [],
+ "css": {},
+ "files": [
+  {
+   "type": "registry:ui",
+   "path": "index.tsx",
+   "target": "components/kibo-ui/qr-code/index.tsx",
+   "local": "index.tsx"
+  },
+  {
+   "type": "registry:ui",
+   "path": "server.tsx",
+   "target": "components/kibo-ui/qr-code/server.tsx",
+   "local": "server.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.kibo-ui.com/r/qr-code.json",
+  "sha256": "b2e8c658e1d2042a851c246c2fd4b13c9685477c5ea23e1944767e7a453004da"
+ }
+}

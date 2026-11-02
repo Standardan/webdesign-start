@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "map",
+ "title": "map",
+ "description": "An animated map component with location markers.",
+ "dependencies": [
+  "motion"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/eldoraui/map.tsx",
+   "type": "registry:ui",
+   "local": "map.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.eldoraui.site/r/map.json",
+  "sha256": "fb51f8377805327be5159d838bb83edcd0a2273a8f8b7b478961c2b1e421ccea"
+ }
+}

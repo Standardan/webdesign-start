@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "buyme-acoffee",
+ "dependencies": [
+  "motion"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/buy-me-coffee.tsx",
+   "type": "registry:component",
+   "local": "buy-me-coffee.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/buyme-acoffee.json",
+  "sha256": "949b2f733d6e05ce8bb7bfd3e9c23503c50904ee4b38fb8bf6bce99162097231"
+ }
+}

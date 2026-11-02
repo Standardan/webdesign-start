@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "core-use-media",
+ "type": "registry:hook",
+ "title": "Use Media",
+ "description": "Tailark core use media hook",
+ "files": [
+  {
+   "path": "core/hooks/use-media.ts",
+   "type": "registry:hook",
+   "target": "@hooks/use-media.ts",
+   "local": "use-media.ts"
+  }
+ ],
+ "_vendor": {
+  "url": "https://tailark.com/r/core-use-media.json",
+  "sha256": "9757a0e27b7fdb7548e891bafc1a7fe85d97ee5ae9d3dcf6918d96412d2d208f"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "avatar",
+ "dependencies": [
+  "@base-ui/react"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/default/ui/avatar.tsx",
+   "type": "registry:ui",
+   "local": "avatar.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/avatar.json",
+  "sha256": "3b2999dce5254be0b62e5f2fd334664896ea0d998d2791f95496d5e501f09471"
+ }
+}

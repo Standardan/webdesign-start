@@ -1,0 +1,28 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-field-5",
+ "description": "Show field validity state",
+ "registryDependencies": [
+  "@coss/field",
+  "@coss/input"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-64"
+ },
+ "categories": [
+  "field",
+  "input"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-field-5.tsx",
+   "type": "registry:block",
+   "local": "p-field-5.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-field-5.json",
+  "sha256": "5b36f632a1efd8147919b549bfa96a5bfd958d283ccf0a67afd6e04adbe6374b"
+ }
+}

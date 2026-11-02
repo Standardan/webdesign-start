@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "halo-search",
+ "type": "registry:ui",
+ "description": "Search input with animated gradient border, staggered placeholder, blur deletion on clear, loading line, and Warp shader avatar",
+ "dependencies": [
+  "@paper-design/shaders-react",
+  "motion"
+ ],
+ "files": [
+  {
+   "path": "registry/default/ui/halo-search.tsx",
+   "type": "registry:ui",
+   "local": "halo-search.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/halo-search.json",
+  "sha256": "74ca1852ea0a62959a2696ea72e3e3780a9a4e148bc29bedb2e87eacda6f11d0"
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "btn-hover-outline",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/button/btn-hover-outline.tsx",
+   "type": "registry:component",
+   "local": "btn-hover-outline.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/btn-hover-outline.json",
+  "sha256": "8459cb39888d13f7c2e3c50accd885612d5ca4e83d1e7ba3d2da8571bff993c1"
+ }
+}

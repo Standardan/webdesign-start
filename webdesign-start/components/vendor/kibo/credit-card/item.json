@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "credit-card",
+ "type": "registry:ui",
+ "title": "credit-card",
+ "description": "Credit card components for displaying and validating credit card information.",
+ "author": "Hayden Bleasel <hello@haydenbleasel.com>",
+ "dependencies": [
+  "react-svg-credit-card-payment-icons"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "css": {},
+ "files": [
+  {
+   "type": "registry:ui",
+   "path": "index.tsx",
+   "target": "components/kibo-ui/credit-card/index.tsx",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.kibo-ui.com/r/credit-card.json",
+  "sha256": "a4648a82e101e63a9f3b2837c14e4008d8ef00a1428af78cb204c6d86f0fc412"
+ }
+}

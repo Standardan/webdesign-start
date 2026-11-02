@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "core-shopify",
+ "type": "registry:ui",
+ "title": "Shopify logo",
+ "description": "Tailark core shopify svg logo",
+ "files": [
+  {
+   "path": "core/ui/svgs/shopify.tsx",
+   "type": "registry:ui",
+   "target": "@ui/svgs/shopify.tsx",
+   "local": "shopify.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://tailark.com/r/core-shopify.json",
+  "sha256": "526c99980c478ac38f6921f9e87f2179f9f28c3ee3d579c67d4b1a87dc698384"
+ }
+}

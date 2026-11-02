@@ -1,0 +1,129 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "agent-chat",
+ "type": "registry:block",
+ "title": "Agent Chat",
+ "description": "A working chat app: app sidebar, streaming replies, thinking indicator, a composer pill with stop control, a chat-history rail with local thread switching, and a setup notice when no provider key is set.",
+ "dependencies": [
+  "@ai-sdk/react@^4.0.90",
+  "@remixicon/react@^4.9.0",
+  "ai@^7.0.87",
+  "motion@^12.42.2"
+ ],
+ "registryDependencies": [
+  "agent-runtime",
+  "agent-thinking",
+  "app-shell",
+  "avatar",
+  "button",
+  "chevrons",
+  "close-button",
+  "composer-loader",
+  "cx",
+  "dropdown",
+  "globals",
+  "icon-button",
+  "sidebar",
+  "template-copy",
+  "theme-toggle"
+ ],
+ "meta": {
+  "docsUrl": "https://www.boardui.com/components/chat-starter"
+ },
+ "files": [
+  {
+   "path": "components/application/agent-chat/agent-chat-actions.tsx",
+   "type": "registry:component",
+   "target": "components/application/agent-chat/agent-chat-actions.tsx",
+   "local": "agent-chat-actions.tsx"
+  },
+  {
+   "path": "components/application/agent-chat/agent-chat-history.tsx",
+   "type": "registry:component",
+   "target": "components/application/agent-chat/agent-chat-history.tsx",
+   "local": "agent-chat-history.tsx"
+  },
+  {
+   "path": "components/application/agent-chat/agent-chat-message.tsx",
+   "type": "registry:component",
+   "target": "components/application/agent-chat/agent-chat-message.tsx",
+   "local": "agent-chat-message.tsx"
+  },
+  {
+   "path": "components/application/agent-chat/agent-chat.tsx",
+   "type": "registry:component",
+   "target": "components/application/agent-chat/agent-chat.tsx",
+   "local": "agent-chat.tsx"
+  },
+  {
+   "path": "components/application/agent-chat/agent-composer.tsx",
+   "type": "registry:component",
+   "target": "components/application/agent-chat/agent-composer.tsx",
+   "local": "agent-composer.tsx"
+  },
+  {
+   "path": "components/application/agent-chat/demo-answers.ts",
+   "type": "registry:component",
+   "target": "components/application/agent-chat/demo-answers.ts",
+   "local": "demo-answers.ts"
+  },
+  {
+   "path": "components/application/agent-chat/demo-transport.ts",
+   "type": "registry:component",
+   "target": "components/application/agent-chat/demo-transport.ts",
+   "local": "demo-transport.ts"
+  },
+  {
+   "path": "components/application/app-shell/pro-offer-card.tsx",
+   "type": "registry:component",
+   "target": "components/application/app-shell/pro-offer-card.tsx",
+   "local": "pro-offer-card.tsx"
+  },
+  {
+   "path": "components/application/landing/hero-rays/hero-rays-config.ts",
+   "type": "registry:component",
+   "target": "components/application/landing/hero-rays/hero-rays-config.ts",
+   "local": "hero-rays-config.ts"
+  },
+  {
+   "path": "components/application/landing/hero-rays/hero-rays-shader.ts",
+   "type": "registry:component",
+   "target": "components/application/landing/hero-rays/hero-rays-shader.ts",
+   "local": "hero-rays-shader.ts"
+  },
+  {
+   "path": "components/application/landing/hero-rays/hero-rays.tsx",
+   "type": "registry:component",
+   "target": "components/application/landing/hero-rays/hero-rays.tsx",
+   "local": "hero-rays.tsx"
+  },
+  {
+   "path": "components/application/landing/pro-logo-mark.tsx",
+   "type": "registry:component",
+   "target": "components/application/landing/pro-logo-mark.tsx",
+   "local": "pro-logo-mark.tsx"
+  },
+  {
+   "path": "components/application/landing/tuning/tuning-types.ts",
+   "type": "registry:component",
+   "target": "components/application/landing/tuning/tuning-types.ts",
+   "local": "tuning-types.ts"
+  },
+  {
+   "path": "components/application/templates/pro-prompt-card.tsx",
+   "type": "registry:component",
+   "target": "components/application/templates/pro-prompt-card.tsx",
+   "local": "pro-prompt-card.tsx"
+  },
+  {
+   "path": "components/application/templates/pro-prompt-rays.ts",
+   "type": "registry:component",
+   "target": "components/application/templates/pro-prompt-rays.ts",
+   "local": "pro-prompt-rays.ts"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.boardui.com/r/agent-chat.json",
+  "sha256": "d6864ec1e03fb7f90b79be01cf9c43bf41c4a912456bbbd534fa48563be5bb1d"
+ }
+}

@@ -20,6 +20,9 @@ Use the researched brief to make the decisions the builder would otherwise avera
 - **Type and palette:** identify roles and intentional relationships appropriate to the business. Specify values and deployable stacks where they remove ambiguity. Monochrome, restrained or vivid designs are all eligible; there is no color count or mandatory font pairing.
 - **Page progression:** what the visitor learns or does, and how the governing idea persists below the hero. Repetition can clarify a collection, price comparison or process; variation must serve content rather than a device quota.
 - **Behavior and mobile:** concrete actions and visible results only where useful, with feasible data and controls. Static is valid. Explain mobile recomposition, reading order, and the treatment of any nonessential motion, not merely “responsive.”
+- **Components:** compose the direction from the vendored library (`component-sourcing.md` §1). Every interactive surface and at least one depth layer (background, text effect, motion or media) is a library item, named in the prompt by its catalog id with how it is configured and coloured. The idea decides how the parts are staged; it is not a reason to hand-build parts the library already has.
+
+- **Unknowns are designed, not left as holes.** A loose request supplies a name and a mood, so most of the page's facts are unknown. The gallery's pages look rich because their content is invented; ours cannot invent, so the direction decides how every section still looks finished. Show sample content in its real shape under one clear label per block ("Sample menu: drinks and prices are placeholders", 13px or larger), fill sections with what research makes true in general (the coastline, the ridges in winter, what a fork service involves), and fold the unknown contact facts into one compact line. A section made mostly of bracketed fields ("[street address to come]", "price soon" on every row) is an unfinished page, not an honest one.
 
 Keep alternatives as brief private reasoning only if a real ambiguity calls for them. Deliver one direction and build one preview. Missing facts do not license invented proof, prices, response times, booking systems or interactive data.
 
@@ -36,7 +39,7 @@ Read the draft as a skeptical builder. Record specific evidence for these questi
 - **Specificity:** after swapping the name, could this describe a different business without meaningful changes? Identify the decisions actually grounded in this brief; a name and hex codes alone are not specificity.
 - **Coherence:** do the first frame, later sections, imagery, type and behavior express one direction, rather than a collection of fashionable components?
 - **Reference transformation:** what did the references teach, and how was that lesson changed rather than copied?
-- **Feasibility:** can the selected assets, fonts, controls and data be delivered within the actual mode and budget? Are unknowns and fallbacks explicit? Does the handoff distinguish the current prompt author from the eventual builder, without contradictory build/render instructions?
+- **Feasibility:** can the selected assets, fonts, controls and data be delivered within the actual mode and budget? Are unknowns and fallbacks explicit? Does the handoff distinguish the current prompt author from the eventual builder, without contradictory build/render instructions? Are the interactive surfaces and the depth layer named library items rather than parts the builder would hand-build?
 - **Fact fidelity:** do all business claims trace to supplied or checked sources, with inferences separated?
 - **Mobile:** is the important composition and primary decision specified for a phone, not merely stacked or shrunk?
 
@@ -50,7 +53,7 @@ Hand a fresh builder context only:
 2. the Business Quality Contract below, unchanged;
 3. verified facts labelled as the only business facts available;
 4. one build line for the real stack and delivery mode, plus selected asset/disclosure notes and necessary unknowns/fallbacks;
-5. for preview/client builds, the exact short implementation appendix from `component-sourcing.md`: selected BoardUI source/usage/license paths or native rationale, dependency/theme wiring, compile command and output directory. Multi-file source with compiled static output is permitted. The build line explicitly selects project mode under clause 9 below; the fixed contract stays unchanged.
+5. for preview/client builds, the exact short implementation appendix from `component-sourcing.md`: the surfaces with their chosen library items or native reasons, source and licence paths, dependency/theme wiring, compile command and output directory. The default build line reads: "Build in `site/` (the scaffolded component starter) with the installed library components, set the tokens in `src/index.css`, and run `npm run build`; the deliverable is `site/dist/index.html`, one self-contained file (clause 9)." The fixed contract stays unchanged.
 
 Keep raw searches, reference text, discarded concepts and critique deliberation outside this bundle. Save the exact bundle to `.webdesign-start/bundle.md` and record whether a fresh context actually received it. If the environment cannot isolate the builder, use the same bundle but report `self`; do not claim fresh-context equivalence. Respect the receiving tool's size limit by removing repetition, never silently truncating the contract or necessary facts.
 
@@ -67,8 +70,9 @@ BUSINESS QUALITY CONTRACT (applies to every page of this site)
    as a clearly marked placeholder. No invented testimonials, logos, numbers or guarantees.
 2. First screen. At 390x844 and 1440x900 the first screen is finished: the business name, what it does
    and where, and the primary action, fully visible with nothing cut off.
-3. Fonts that load. Every font declared actually renders: a system stack, or a face embedded in the
-   file. Check document.fonts and drop any face that does not report loaded.
+3. Real fonts. Display and text faces are licensed web fonts embedded in the build (for example an
+   @fontsource package), so every visitor sees the same faces. A system stack only when the user asks
+   for no font files. Check document.fonts: every declared face reports loaded.
 4. No sideways scroll from 360px up (check 360, 390, 768, 1440). Never hide overflow on html or body.
 5. Legible. Body text at least 16px, nothing under 12px on a phone, WCAG AA contrast.
 6. Honest art. Every stand-in photo, illustration or placeholder is labelled in words beside it at

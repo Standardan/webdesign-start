@@ -1,0 +1,33 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "@clack/prompts",
+  "picocolors"
+ ],
+ "description": "CLI to install SmoothUI components - beautifully designed React components with smooth animations",
+ "devDependencies": [
+  "@types/node",
+  "tsup",
+  "tsx",
+  "ultracite",
+  "vitest"
+ ],
+ "name": "cli",
+ "registryDependencies": [],
+ "title": "Cli",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "package-isolation.test.ts",
+   "target": "components/smoothui/cli/package-isolation.test.ts",
+   "type": "registry:ui",
+   "local": "package-isolation.test.ts"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/cli.json",
+  "sha256": "4e8ec3a46aa853a22625b062c4935785da5ad111f805be067bf194bb7ff56a7f"
+ }
+}

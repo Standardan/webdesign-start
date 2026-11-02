@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [],
+ "description": "Infinite scrolling logo marquee",
+ "devDependencies": [],
+ "name": "logo-cloud-3",
+ "registryDependencies": [
+  "https://smoothui.dev/r/shared.json"
+ ],
+ "title": "Logo Cloud 3",
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/logo-cloud-3/index.tsx",
+   "type": "registry:block",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/logo-cloud-3.json",
+  "sha256": "6d9a62f02dbb08deb7b411c45cb0097bc31fa6afbffe36b6c591620b4634124a"
+ }
+}

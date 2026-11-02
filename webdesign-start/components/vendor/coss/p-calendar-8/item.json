@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-calendar-8",
+ "description": "Calendar with multiple date selection",
+ "dependencies": [
+  "date-fns"
+ ],
+ "registryDependencies": [
+  "@coss/calendar"
+ ],
+ "categories": [
+  "calendar"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-calendar-8.tsx",
+   "type": "registry:block",
+   "local": "p-calendar-8.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-calendar-8.json",
+  "sha256": "20c9892267a70100f735e513a8a1edad56cca63d71e0414cf7e1d531fd71c39d"
+ }
+}

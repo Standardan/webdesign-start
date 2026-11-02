@@ -1,0 +1,28 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "motion"
+ ],
+ "description": "Skeleton loading placeholders for SmoothUI with optional shimmer.",
+ "devDependencies": [],
+ "name": "skeleton",
+ "registryDependencies": [
+  "https://smoothui.dev/r/lib.json"
+ ],
+ "title": "Skeleton",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/skeleton/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/skeleton.json",
+  "sha256": "fdaeac6bcc1c78aea1d8d514e0021d4304abdf48ec61b8705cfe363e7f0a7808"
+ }
+}

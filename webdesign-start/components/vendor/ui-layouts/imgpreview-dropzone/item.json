@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "imgpreview-dropzone",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/form/file-upload/img-preview.tsx",
+   "type": "registry:component",
+   "local": "img-preview.tsx"
+  },
+  {
+   "path": "./components/ui/file-upload.tsx",
+   "type": "registry:component",
+   "local": "file-upload.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/imgpreview-dropzone.json",
+  "sha256": "bed2e0aed3ddafa342a407f830e85c3e543e2ecc75843318f10ab1907bb732c8"
+ }
+}

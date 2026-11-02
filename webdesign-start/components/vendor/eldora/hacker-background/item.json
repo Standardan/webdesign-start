@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "hacker-background",
+ "title": "hacker-background",
+ "description": "A hacker background component.",
+ "dependencies": [
+  "react"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/eldoraui/hacker-background.tsx",
+   "type": "registry:ui",
+   "local": "hacker-background.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.eldoraui.site/r/hacker-background.json",
+  "sha256": "63fd44942f062621ca079ba806b7195358cc866b0fd1d2d971101a4bb8bf0213"
+ }
+}

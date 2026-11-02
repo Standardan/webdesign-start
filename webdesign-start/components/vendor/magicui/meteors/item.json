@@ -1,0 +1,38 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "meteors",
+ "title": "Meteors",
+ "description": "A meteor shower effect.",
+ "cssVars": {
+  "theme": {
+   "animate-meteor": "meteor 5s linear infinite"
+  }
+ },
+ "css": {
+  "@keyframes meteor": {
+   "0%": {
+    "transform": "rotate(var(--angle)) translateX(0)",
+    "opacity": "1"
+   },
+   "70%": {
+    "opacity": "1"
+   },
+   "100%": {
+    "transform": "rotate(var(--angle)) translateX(-500px)",
+    "opacity": "0"
+   }
+  }
+ },
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/magicui/meteors.tsx",
+   "type": "registry:ui",
+   "local": "meteors.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://magicui.design/r/meteors.json",
+  "sha256": "05b32966cf3c7ed51b76affbd65dee82953c2bef3028a65e5a5a729faa6214d9"
+ }
+}

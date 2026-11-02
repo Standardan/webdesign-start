@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-calendar-10",
+ "description": "Calendar with rounded range selection style",
+ "dependencies": [
+  "date-fns"
+ ],
+ "registryDependencies": [
+  "@coss/calendar"
+ ],
+ "categories": [
+  "calendar"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-calendar-10.tsx",
+   "type": "registry:block",
+   "local": "p-calendar-10.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-calendar-10.json",
+  "sha256": "399322a0fcccc82f3a4e993251892a9349ca1d974c3d1fb917807ce88594a2b1"
+ }
+}

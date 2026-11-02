@@ -1,0 +1,36 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "hero-ai-ecommerce",
+ "dependencies": [
+  "motion"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "../../packages/blocks/src/hero-section/hero-ai-ecommerce.tsx",
+   "type": "registry:block",
+   "local": "hero-ai-ecommerce.tsx"
+  },
+  {
+   "path": "./components/ui/motion-drawer.tsx",
+   "type": "registry:component",
+   "local": "motion-drawer.tsx"
+  },
+  {
+   "path": "./components/ui/timeline-animation.tsx",
+   "type": "registry:component",
+   "local": "timeline-animation.tsx"
+  },
+  {
+   "path": "./hooks/use-media-query.tsx",
+   "type": "registry:component",
+   "local": "use-media-query.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/hero-ai-ecommerce.json",
+  "sha256": "37f845b56748ad7edfb12780c3a813436099f5b149dc32d81b350e0664dfbf95"
+ }
+}

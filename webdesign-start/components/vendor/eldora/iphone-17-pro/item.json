@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "iphone-17-pro",
+ "title": "iphone-17-pro",
+ "description": "An iPhone 17 Pro SVG component.",
+ "dependencies": [
+  "react"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/eldoraui/iphone-17-pro.tsx",
+   "type": "registry:ui",
+   "local": "iphone-17-pro.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.eldoraui.site/r/iphone-17-pro.json",
+  "sha256": "a8afd497ca606813da99d666fda2bb1d52be462e50842463aeb4c47179fdf098"
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "kbd",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/default/ui/kbd.tsx",
+   "type": "registry:ui",
+   "local": "kbd.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/kbd.json",
+  "sha256": "c8bac185ada7123916b9a2161a263c84c89654222c8a2fc6dcf8d0c36fdb3be2"
+ }
+}

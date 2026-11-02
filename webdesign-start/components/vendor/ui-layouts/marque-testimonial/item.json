@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "marque-testimonial",
+ "dependencies": [
+  "motion"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "../../packages/blocks/src/testimonial-section/marque-testimonial.tsx",
+   "type": "registry:block",
+   "local": "marque-testimonial.tsx"
+  },
+  {
+   "path": "./components/ui/timeline-animation.tsx",
+   "type": "registry:component",
+   "local": "timeline-animation.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/marque-testimonial.json",
+  "sha256": "e25bdafef165d0ea06e7faa282ade59f1c78d5eb84cc6d290be8cb50f04dbff6"
+ }
+}

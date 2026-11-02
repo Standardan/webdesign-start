@@ -1,0 +1,31 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "vertical-thumbnail-autostart-slider",
+ "dependencies": [
+  "embla-carousel",
+  "lucide-react",
+  "embla-carousel-class-names",
+  "embla-carousel-react",
+  "embla-carousel-autoplay",
+  "motion"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/carousel/verticalthumbs-autostart-slider.tsx",
+   "type": "registry:component",
+   "local": "verticalthumbs-autostart-slider.tsx"
+  },
+  {
+   "path": "./components/ui/carousel.tsx",
+   "type": "registry:component",
+   "local": "carousel.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/vertical-thumbnail-autostart-slider.json",
+  "sha256": "e64af51cb12057407532e0f51cdb9152453c7842a3ee1ed2231336ade74bb3b8"
+ }
+}

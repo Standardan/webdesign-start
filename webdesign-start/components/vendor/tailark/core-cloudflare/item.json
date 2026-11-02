@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "core-cloudflare",
+ "type": "registry:ui",
+ "title": "Cloudflare logo",
+ "description": "Tailark core cloudflare svg logo",
+ "files": [
+  {
+   "path": "core/ui/svgs/cloudflare.tsx",
+   "type": "registry:ui",
+   "target": "@ui/svgs/cloudflare.tsx",
+   "local": "cloudflare.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://tailark.com/r/core-cloudflare.json",
+  "sha256": "92fb2b50a85e4558d6fa6e32be14029de78ab4a2b7affb82eea9f6f0a3f33fb2"
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "blur-vignette-img",
+ "dependencies": [],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/blurvignette/blurvignetteimg.tsx",
+   "type": "registry:component",
+   "local": "blurvignetteimg.tsx"
+  },
+  {
+   "path": "./components/ui/blur-vignette.tsx",
+   "type": "registry:component",
+   "local": "blur-vignette.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/blur-vignette-img.json",
+  "sha256": "6e7cf68465ff63a4c3e423e6a37bd030b63d1d7b19ca87e6014c5274ed9ee11c"
+ }
+}

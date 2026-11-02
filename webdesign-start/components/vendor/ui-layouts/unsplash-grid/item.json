@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "unsplash-grid",
+ "dependencies": [],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/grid/unsplash-grid.tsx",
+   "type": "registry:component",
+   "local": "unsplash-grid.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/unsplash-grid.json",
+  "sha256": "7afa5186b1126f9fdf8787676fca861d258de654eea811c99106633e40de7a36"
+ }
+}

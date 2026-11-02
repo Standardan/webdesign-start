@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "motion"
+ ],
+ "description": "Reveals any children through a custom SVG shape mask that can morph on a loop, on scroll, or on hover.",
+ "devDependencies": [],
+ "name": "svg-clip-mask",
+ "registryDependencies": [],
+ "title": "Svg Clip Mask",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/svg-clip-mask/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/svg-clip-mask.json",
+  "sha256": "b29ecf8120f908304597b8136cdc31c5b5091a92225e52c367d846cc016208ec"
+ }
+}

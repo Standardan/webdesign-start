@@ -1,0 +1,17 @@
+{
+ "name": "ai-autocomplete",
+ "type": "registry:component",
+ "dependencies": [],
+ "files": [
+  {
+   "type": "registry:component",
+   "path": "/components/kokonutui/ai-autocomplete.tsx",
+   "target": "components/kokonutui/ai-autocomplete.tsx",
+   "local": "ai-autocomplete.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://kokonutui.com/r/ai-autocomplete.json",
+  "sha256": "b99f73ba1c156ce4ca6bac57fe39f46c3252cb4d82bd5c6dd7c333690b7a7c30"
+ }
+}

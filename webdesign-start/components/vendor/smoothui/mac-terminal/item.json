@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "motion"
+ ],
+ "description": "A MacTerminal component for SmoothUI.",
+ "devDependencies": [],
+ "name": "mac-terminal",
+ "registryDependencies": [],
+ "title": "Mac Terminal",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/mac-terminal/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/mac-terminal.json",
+  "sha256": "f3411a544ff161a198bc854d61d69e6f00f199c5cbc9ca5a7c3fb97bd2002814"
+ }
+}

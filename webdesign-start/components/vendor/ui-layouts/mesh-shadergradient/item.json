@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "mesh-shadergradient",
+ "dependencies": [
+  "@shadergradient/react"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/external/mesh-shader-gradient.txt",
+   "type": "registry:component",
+   "local": "mesh-shader-gradient.txt"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/mesh-shadergradient.json",
+  "sha256": "930187bd477ef81bd613210d329fbe11e9c14b9c549f8638b578da7c6b94e65d"
+ }
+}

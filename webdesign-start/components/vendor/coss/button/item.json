@@ -1,0 +1,30 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "button",
+ "dependencies": [
+  "@base-ui/react"
+ ],
+ "registryDependencies": [
+  "@coss/spinner"
+ ],
+ "cssVars": {
+  "light": {
+   "destructive-foreground": "var(--color-red-700)"
+  },
+  "dark": {
+   "destructive-foreground": "var(--color-red-400)"
+  }
+ },
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/default/ui/button.tsx",
+   "type": "registry:ui",
+   "local": "button.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/button.json",
+  "sha256": "ec0425ff3e8a3d1b74f8f7f98184fae522ad012a24593d99314148333571560c"
+ }
+}

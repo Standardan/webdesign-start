@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "core-tailwindcss",
+ "type": "registry:ui",
+ "title": "Tailwind CSS logo",
+ "description": "Tailark core tailwindcss svg logo",
+ "files": [
+  {
+   "path": "core/ui/svgs/tailwindcss.tsx",
+   "type": "registry:ui",
+   "target": "@ui/svgs/tailwindcss.tsx",
+   "local": "tailwindcss.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://tailark.com/r/core-tailwindcss.json",
+  "sha256": "ecb10264366037179e49c92709c58fafd24d2a14bd4de89df1011ffdb7cd2f17"
+ }
+}

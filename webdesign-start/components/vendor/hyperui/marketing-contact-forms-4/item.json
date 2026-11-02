@@ -1,0 +1,20 @@
+{
+ "name": "marketing-contact-forms-4",
+ "type": "html",
+ "files": [
+  {
+   "path": "public/examples/marketing/contact-forms/4-dark.html",
+   "local": "4-dark.html",
+   "sha256": "cc0f5d18a9fab0386f48e3c2174e11f9074fc4745ac8e660f82288b4b372cb63"
+  },
+  {
+   "path": "public/examples/marketing/contact-forms/4.html",
+   "local": "4.html",
+   "sha256": "535fb3b642c232ff574432a52f4e81bf24d01649115e269dd64925effbc8180a"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/markmead/hyperui/tree/637323c8d3046645ac5f28edc2074d18f22a2b94/public/examples/marketing/contact-forms",
+  "sha256": "ad452b766d0ff85467d8998fe3546cc1feb6e78e076742173015cdb372755323"
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-input-8",
+ "description": "Input with start text and end tooltip",
+ "registryDependencies": [
+  "@coss/button",
+  "@coss/input-group",
+  "@coss/popover"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-64"
+ },
+ "categories": [
+  "button",
+  "input",
+  "input group",
+  "popover"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-input-8.tsx",
+   "type": "registry:block",
+   "local": "p-input-8.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-input-8.json",
+  "sha256": "b8af33fafc63972b43a11606a0ec80fee824576cd408fa69a2c5235b84368ed8"
+ }
+}

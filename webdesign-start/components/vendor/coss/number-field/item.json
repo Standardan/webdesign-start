@@ -1,0 +1,22 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "number-field",
+ "dependencies": [
+  "@base-ui/react"
+ ],
+ "registryDependencies": [
+  "@coss/label"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/default/ui/number-field.tsx",
+   "type": "registry:ui",
+   "local": "number-field.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/number-field.json",
+  "sha256": "2de96e15c631e70017b715b2a2554a7e2f7cdbbe20f86592a517644a0ed8dc77"
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "utils",
+ "dependencies": [
+  "clsx",
+  "tailwind-merge"
+ ],
+ "type": "registry:lib",
+ "files": [
+  {
+   "path": "registry/default/lib/utils.ts",
+   "type": "registry:lib",
+   "local": "utils.ts"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/utils.json",
+  "sha256": "4e442a7d9ce0f8a9ca3099b4c17c318063fee99d1f2f5ccb238fc26f0059a4d3"
+ }
+}

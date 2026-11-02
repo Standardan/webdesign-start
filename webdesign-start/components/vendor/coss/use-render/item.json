@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "use-render",
+ "dependencies": [
+  "@base-ui/react"
+ ],
+ "type": "registry:lib",
+ "files": [
+  {
+   "path": "registry/default/base-ui/use-render.ts",
+   "type": "registry:lib",
+   "local": "use-render.ts"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/use-render.json",
+  "sha256": "7e5f92394c5527fb0c71327c83f75dd9db68c81bcd49f6998ec358994b6d68e7"
+ }
+}

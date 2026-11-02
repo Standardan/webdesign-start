@@ -1,0 +1,28 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-tabs-13",
+ "description": "Tabs with icon only and grouped tooltips",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "@coss/tabs",
+  "@coss/tooltip"
+ ],
+ "categories": [
+  "tabs",
+  "tooltip"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-tabs-13.tsx",
+   "type": "registry:block",
+   "local": "p-tabs-13.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-tabs-13.json",
+  "sha256": "ebc6e7490f34f6463e7993eeaaff3c500ce47f30099d7b234bc6391077ded3cb"
+ }
+}

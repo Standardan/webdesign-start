@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "chart-radar-grid-custom",
+ "registryDependencies": [
+  "card",
+  "chart"
+ ],
+ "categories": [
+  "charts",
+  "charts-radar"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/new-york-v4/charts/chart-radar-grid-custom.tsx",
+   "type": "registry:block",
+   "local": "chart-radar-grid-custom.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://ui.shadcn.com/r/styles/new-york-v4/chart-radar-grid-custom.json",
+  "sha256": "0c94258ce67c4744449dd343d2a2ee5c2bb5497ffb2c0269c0d8e83bca83ef41"
+ }
+}

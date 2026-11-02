@@ -1,0 +1,25 @@
+{
+ "name": "glow-effect",
+ "type": "registry:ui",
+ "registryDependencies": [],
+ "dependencies": [
+  "motion"
+ ],
+ "devDependencies": [],
+ "tailwind": {},
+ "cssVars": {
+  "light": {},
+  "dark": {}
+ },
+ "files": [
+  {
+   "path": "glow-effect.tsx",
+   "type": "registry:ui",
+   "local": "glow-effect.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://motion-primitives.com/c/glow-effect.json",
+  "sha256": "51aa6afe1d92d589c7e90ac250433183f8bd6dcb27a3b81c7872bb2711d5c3f5"
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "name": "marketing-banners-1",
+ "type": "html",
+ "files": [
+  {
+   "path": "public/examples/marketing/banners/1-dark.html",
+   "local": "1-dark.html",
+   "sha256": "509ad5ceb85a16c3e047e99ae52cd32400a8ec1530dbcee21776ae714ac3e640"
+  },
+  {
+   "path": "public/examples/marketing/banners/1.html",
+   "local": "1.html",
+   "sha256": "b06947903ff0abae7a45fe521ad06a6bfe4b09c8298a2dd90d92f969766eb352"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/markmead/hyperui/tree/637323c8d3046645ac5f28edc2074d18f22a2b94/public/examples/marketing/banners",
+  "sha256": "b923812f3dcc4927cde81599045eeeab2f760ff5560a6159a8353156eb106186"
+ }
+}

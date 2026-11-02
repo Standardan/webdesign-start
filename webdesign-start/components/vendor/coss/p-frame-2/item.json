@@ -1,0 +1,32 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-frame-2",
+ "description": "Frame with collapsible content and delete button",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "@coss/button",
+  "@coss/collapsible",
+  "@coss/frame"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full"
+ },
+ "categories": [
+  "collapsible",
+  "frame"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-frame-2.tsx",
+   "type": "registry:block",
+   "local": "p-frame-2.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-frame-2.json",
+  "sha256": "6e9963acbf8dc3dbc3055403b8348f8b5a52183f5816820cfbf0cbedcaee4c76"
+ }
+}

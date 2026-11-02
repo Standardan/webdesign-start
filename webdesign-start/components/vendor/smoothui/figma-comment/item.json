@@ -1,0 +1,35 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "motion"
+ ],
+ "description": "A FigmaComment component for SmoothUI.",
+ "devDependencies": [],
+ "name": "figma-comment",
+ "registryDependencies": [
+  "https://smoothui.dev/r/avatar.json",
+  "https://smoothui.dev/r/data.json"
+ ],
+ "title": "Figma Comment",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/figma-comment/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  },
+  {
+   "path": "use-click-outside.tsx",
+   "target": "components/smoothui/figma-comment/use-click-outside.tsx",
+   "type": "registry:ui",
+   "local": "use-click-outside.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/figma-comment.json",
+  "sha256": "350d97c98f0001167d5fda577bddd45ec0beacb98c64bb28ceeec62fa04f2e2c"
+ }
+}

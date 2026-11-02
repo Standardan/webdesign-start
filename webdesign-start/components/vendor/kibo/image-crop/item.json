@@ -1,0 +1,28 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "image-crop",
+ "type": "registry:ui",
+ "title": "image-crop",
+ "description": "Helps you crop images to a specific size or aspect ratio.",
+ "author": "Hayden Bleasel <hello@haydenbleasel.com>",
+ "dependencies": [
+  "lucide-react",
+  "radix-ui",
+  "react-image-crop"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "css": {},
+ "files": [
+  {
+   "type": "registry:ui",
+   "path": "index.tsx",
+   "target": "components/kibo-ui/image-crop/index.tsx",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.kibo-ui.com/r/image-crop.json",
+  "sha256": "28b5726a386350690d78544f66b697eee01fed240a042ed9302f0fee2cd89533"
+ }
+}

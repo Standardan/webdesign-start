@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [],
+ "description": "A GooeyFilter component for SmoothUI.",
+ "devDependencies": [],
+ "name": "gooey-filter",
+ "registryDependencies": [],
+ "title": "Gooey Filter",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/gooey-filter/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/gooey-filter.json",
+  "sha256": "db003f72c990af782a3755e0f193484761661cca4ec53b606043a83cdb3a7e1f"
+ }
+}

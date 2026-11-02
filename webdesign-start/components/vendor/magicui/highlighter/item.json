@@ -1,0 +1,22 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "highlighter",
+ "title": "Highlighter",
+ "description": "A text highlighter that mimics the effect of a human-drawn marker stroke.",
+ "dependencies": [
+  "motion",
+  "rough-notation"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/magicui/highlighter.tsx",
+   "type": "registry:ui",
+   "local": "highlighter.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://magicui.design/r/highlighter.json",
+  "sha256": "9772133924f4098c90d3152a336d6ffa2e8f13b6197b15fad6fc5878fa1e6861"
+ }
+}

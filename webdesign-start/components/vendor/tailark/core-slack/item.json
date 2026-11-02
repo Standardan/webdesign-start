@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "core-slack",
+ "type": "registry:ui",
+ "title": "Slack logo",
+ "description": "Tailark core slack svg logo",
+ "files": [
+  {
+   "path": "core/ui/svgs/slack.tsx",
+   "type": "registry:ui",
+   "target": "@ui/svgs/slack.tsx",
+   "local": "slack.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://tailark.com/r/core-slack.json",
+  "sha256": "c94faa1ad09a341fa9252b159e62790b2ce84e7ffac2ca81f56c21a650b48f0b"
+ }
+}

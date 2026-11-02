@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "segmented-control",
+ "dependencies": [
+  "@base-ui/react"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/default/ui/segmented-control.tsx",
+   "type": "registry:ui",
+   "local": "segmented-control.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/segmented-control.json",
+  "sha256": "090cd008b0003cb50b597fb0462d946f5d3b1d49b85b6c45962a1905dfc6b6db"
+ }
+}

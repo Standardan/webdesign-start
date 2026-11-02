@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "motion-number-input",
+ "dependencies": [],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/motion-number/motion-number-input.tsx",
+   "type": "registry:component",
+   "local": "motion-number-input.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/motion-number-input.json",
+  "sha256": "56a7d37e3f4edb9ac44f7eec8de37faca4d0202347625c302ea88bc58b71a893"
+ }
+}

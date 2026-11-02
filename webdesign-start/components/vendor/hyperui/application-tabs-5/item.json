@@ -1,0 +1,20 @@
+{
+ "name": "application-tabs-5",
+ "type": "html",
+ "files": [
+  {
+   "path": "public/examples/application/tabs/5-dark.html",
+   "local": "5-dark.html",
+   "sha256": "606f18402399c613e17762c4a16a4452c57ee746ffce17cc9216ee475e3261ec"
+  },
+  {
+   "path": "public/examples/application/tabs/5.html",
+   "local": "5.html",
+   "sha256": "8416081808f6e111f36b211387cc43bd719057b1db1cc078fe786aa0499f6d95"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/markmead/hyperui/tree/637323c8d3046645ac5f28edc2074d18f22a2b94/public/examples/application/tabs",
+  "sha256": "0dbad57992a0389e3312362294689562a8a3fcd7020fff7e90a123cd0d301e4a"
+ }
+}

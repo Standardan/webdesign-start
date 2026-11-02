@@ -1,0 +1,25 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-slider-19",
+ "description": "Vertical slider with input",
+ "registryDependencies": [
+  "@coss/number-field",
+  "@coss/slider"
+ ],
+ "categories": [
+  "slider",
+  "number field"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-slider-19.tsx",
+   "type": "registry:block",
+   "local": "p-slider-19.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-slider-19.json",
+  "sha256": "469d9b7850eb647c2e7664b2406cbfd25bf40ee214e5a337d1e6e5e724169f8c"
+ }
+}

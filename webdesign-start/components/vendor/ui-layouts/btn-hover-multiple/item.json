@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "btn-hover-multiple",
+ "dependencies": [],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/button/btn-hover-multiple.tsx",
+   "type": "registry:component",
+   "local": "btn-hover-multiple.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/btn-hover-multiple.json",
+  "sha256": "1deee656aae7673dbcf302bcc3612b18c8742adf13689a046074d1db78cd60f7"
+ }
+}

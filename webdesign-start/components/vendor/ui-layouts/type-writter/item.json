@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "type-writter",
+ "dependencies": [],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/type-writter.tsx",
+   "type": "registry:component",
+   "local": "type-writter.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/type-writter.json",
+  "sha256": "fb2cf4e29735d3a7f806e7f97b0ec454470f83b80e582ff00f4fe95136830740"
+ }
+}

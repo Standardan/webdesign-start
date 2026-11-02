@@ -1,0 +1,19 @@
+{
+ "name": "synced-transcript",
+ "type": "registry:component",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "files": [
+  {
+   "type": "registry:component",
+   "path": "/components/kokonutui/synced-transcript.tsx",
+   "target": "components/kokonutui/synced-transcript.tsx",
+   "local": "synced-transcript.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://kokonutui.com/r/synced-transcript.json",
+  "sha256": "71cec182bf04137ba20bb4ae343da2ee927baa9c7092ae02ad25316c3182a846"
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "reel",
+ "type": "registry:ui",
+ "title": "reel",
+ "description": "A composable Reel component that looks like Instagram Stories - a full-height, 9:16 aspect ratio container with video playback and progress indicators.",
+ "author": "Hayden Bleasel <hello@haydenbleasel.com>",
+ "dependencies": [
+  "@radix-ui/react-use-controllable-state",
+  "lucide-react",
+  "motion"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [
+  "button",
+  "progress"
+ ],
+ "css": {},
+ "files": [
+  {
+   "type": "registry:ui",
+   "path": "index.tsx",
+   "target": "components/kibo-ui/reel/index.tsx",
+   "local": "index.tsx"
+  },
+  {
+   "type": "registry:ui",
+   "path": "reel-controlled.tsx",
+   "target": "components/kibo-ui/reel/reel-controlled.tsx",
+   "local": "reel-controlled.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.kibo-ui.com/r/reel.json",
+  "sha256": "95ab0f0b96b3b4016d84142d44896f0af1e963fdbfb485a1371a265e402743b9"
+ }
+}

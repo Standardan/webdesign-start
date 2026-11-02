@@ -1,0 +1,30 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-toggle-8",
+ "description": "Bookmark toggle with tooltip and success toast",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "@coss/toggle",
+  "@coss/tooltip",
+  "@coss/toast"
+ ],
+ "categories": [
+  "toggle",
+  "tooltip",
+  "toast"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-toggle-8.tsx",
+   "type": "registry:block",
+   "local": "p-toggle-8.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-toggle-8.json",
+  "sha256": "5bcd1fcfe287d04f46d17960a633fcb556b644ed94afbba74404799c1c0e2650"
+ }
+}

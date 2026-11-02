@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-slider-4",
+ "description": "Slider with reference labels",
+ "registryDependencies": [
+  "@coss/slider"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-64"
+ },
+ "categories": [
+  "slider"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-slider-4.tsx",
+   "type": "registry:block",
+   "local": "p-slider-4.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-slider-4.json",
+  "sha256": "06ed5bade397f97b811f642de0f2eee757e2409dfc75f80593fdae46f64f5c09"
+ }
+}

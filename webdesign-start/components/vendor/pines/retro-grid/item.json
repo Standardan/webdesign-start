@@ -1,0 +1,25 @@
+{
+ "name": "retro-grid",
+ "type": "html",
+ "files": [
+  {
+   "path": "elements/retro-grid-examples/example-01.html",
+   "local": "retro-grid-examples__example-01.html",
+   "sha256": "a4942b7cffc90a3a28bda183c20327cb6143f42d5ee6c488be3f5ff59686258d"
+  },
+  {
+   "path": "elements/retro-grid.html",
+   "local": "retro-grid.html",
+   "sha256": "a5228779d12a58a3b3e437fb4de303e4e174bce832df22ad499d29ebf6b8da02"
+  },
+  {
+   "path": "elements/retro-grid.json",
+   "local": "retro-grid.json",
+   "sha256": "ecf1e679231a423b0c0ffcf0c229ae602a146908ae60b8a044113f180c72891f"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/thedevdojo/pines/tree/58ef28be4c4e5793b809625887dc2d0b30d7310e/elements/retro-grid-examples",
+  "sha256": "986e425ee2770456a4319c14665f12601e849dc48a2493e3292a995513af8419"
+ }
+}

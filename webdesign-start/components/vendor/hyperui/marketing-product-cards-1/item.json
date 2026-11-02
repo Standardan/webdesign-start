@@ -1,0 +1,15 @@
+{
+ "name": "marketing-product-cards-1",
+ "type": "html",
+ "files": [
+  {
+   "path": "public/examples/marketing/product-cards/1.html",
+   "local": "1.html",
+   "sha256": "be5819dbef9b28840cf2760b7789ea50bcd287527e7bdf61ca5ea56c06010420"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/markmead/hyperui/tree/637323c8d3046645ac5f28edc2074d18f22a2b94/public/examples/marketing/product-cards",
+  "sha256": "2e52246dfc4b63641dbfc4ce9415f48d51859e9d1a3ace28f51c55e58227bd52"
+ }
+}

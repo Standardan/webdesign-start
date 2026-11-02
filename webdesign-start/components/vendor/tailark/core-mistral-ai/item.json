@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "core-mistral-ai",
+ "type": "registry:ui",
+ "title": "Mistral AI logo",
+ "description": "Tailark core mistral-ai svg logo",
+ "files": [
+  {
+   "path": "core/ui/svgs/mistral-ai.tsx",
+   "type": "registry:ui",
+   "target": "@ui/svgs/mistral-ai.tsx",
+   "local": "mistral-ai.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://tailark.com/r/core-mistral-ai.json",
+  "sha256": "485bd8fc90849b2a06e0ab8fd6fd62b4c756a39a5e3aa87722c27d281c412577"
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-input-9",
+ "description": "Password input with toggle visibility",
+ "registryDependencies": [
+  "@coss/button",
+  "@coss/input-group",
+  "@coss/tooltip"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-64"
+ },
+ "categories": [
+  "button",
+  "input",
+  "input group",
+  "tooltip"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-input-9.tsx",
+   "type": "registry:block",
+   "local": "p-input-9.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-input-9.json",
+  "sha256": "d8d281699792503ae9b3af8db31a605e98fc9b1d2e0cee8a0fc999ff11c2994d"
+ }
+}

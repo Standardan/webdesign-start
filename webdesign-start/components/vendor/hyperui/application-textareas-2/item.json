@@ -1,0 +1,20 @@
+{
+ "name": "application-textareas-2",
+ "type": "html",
+ "files": [
+  {
+   "path": "public/examples/application/textareas/2-dark.html",
+   "local": "2-dark.html",
+   "sha256": "d0063eca834ed9fb88b844f7484d5208f0442e8cd8b7c4dc8e3d5bd799c759f9"
+  },
+  {
+   "path": "public/examples/application/textareas/2.html",
+   "local": "2.html",
+   "sha256": "fc8e11890eb69eb073ed5ce04e0b68ff9bfe7652833bbee5250af31d5aa0c328"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/markmead/hyperui/tree/637323c8d3046645ac5f28edc2074d18f22a2b94/public/examples/application/textareas",
+  "sha256": "0c9284ec91bfd81a081ca1652e4b6f89d5db00aff7447232938c96aafcf156e8"
+ }
+}

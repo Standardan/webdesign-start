@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "scroll-animation-default",
+ "dependencies": [
+  "motion"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/scroll-animation/scroll-element.tsx",
+   "type": "registry:component",
+   "local": "scroll-element.tsx"
+  },
+  {
+   "path": "./components/ui/scroll-animation.tsx",
+   "type": "registry:component",
+   "local": "scroll-animation.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/scroll-animation-default.json",
+  "sha256": "b020c13468268f9766793ae7c8093321c13da8726cde22a48ef3d92f1c18c5fe"
+ }
+}

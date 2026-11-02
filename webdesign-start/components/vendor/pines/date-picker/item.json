@@ -1,0 +1,25 @@
+{
+ "name": "date-picker",
+ "type": "html",
+ "files": [
+  {
+   "path": "elements/date-picker-examples/example-01.html",
+   "local": "date-picker-examples__example-01.html",
+   "sha256": "1f7a0d350e90e03f2481c61b10d2f6c1e7b8ad2244d83e7834d2ec9af98f63d2"
+  },
+  {
+   "path": "elements/date-picker.html",
+   "local": "date-picker.html",
+   "sha256": "93914b082f435bd5876463be97ebb09acddb3ed51f0dca147f5d966112b8fd64"
+  },
+  {
+   "path": "elements/date-picker.json",
+   "local": "date-picker.json",
+   "sha256": "a90cb1306be8d5b1b7a648c7c0f520bca95b1dab0e068ec25a79328c54bd2dae"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/thedevdojo/pines/tree/58ef28be4c4e5793b809625887dc2d0b30d7310e/elements/date-picker-examples",
+  "sha256": "c505875dc86635c7123d323318a3764293ff0dbbbb59ebc92c16de1fd241d5db"
+ }
+}

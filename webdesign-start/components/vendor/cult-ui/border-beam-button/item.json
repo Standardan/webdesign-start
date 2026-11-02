@@ -1,0 +1,23 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "border-beam-button",
+ "type": "registry:ui",
+ "description": "Shadcn Button wrapped in Border Beam: animated border glow with compact icon and text variants",
+ "dependencies": [
+  "border-beam"
+ ],
+ "registryDependencies": [
+  "button"
+ ],
+ "files": [
+  {
+   "path": "registry/default/ui/border-beam-button.tsx",
+   "type": "registry:ui",
+   "local": "border-beam-button.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/border-beam-button.json",
+  "sha256": "7748958012a1e3a500d87f2dbb088b7d0bb023efc920d1e87c40af08cab1799e"
+ }
+}

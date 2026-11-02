@@ -1,0 +1,27 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-breadcrumb-1",
+ "description": "Breadcrumb with menu example",
+ "registryDependencies": [
+  "@coss/breadcrumb",
+  "@coss/button",
+  "@coss/menu"
+ ],
+ "categories": [
+  "breadcrumb",
+  "dropdown",
+  "menu"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-breadcrumb-1.tsx",
+   "type": "registry:block",
+   "local": "p-breadcrumb-1.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-breadcrumb-1.json",
+  "sha256": "0ae582c49a71699183ff4fdfd8cd3fcd54a7c6376d138d7f34b5a263e589c119"
+ }
+}

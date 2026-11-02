@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "infintyband",
+ "dependencies": [],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/marquee/infinity-band-scroll.tsx",
+   "type": "registry:component",
+   "local": "infinity-band-scroll.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/infintyband.json",
+  "sha256": "f8aba0a27c8f43bcd98ba2a9395d8cd7a319049aee2f3ebfc71ee52414051808"
+ }
+}

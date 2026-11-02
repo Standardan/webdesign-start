@@ -1,0 +1,17 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "collab-toolbar",
+ "type": "registry:ui",
+ "description": "Toolbar component for collaborative editing UI",
+ "files": [
+  {
+   "path": "registry/default/ui/collab-toolbar.tsx",
+   "type": "registry:ui",
+   "local": "collab-toolbar.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/collab-toolbar.json",
+  "sha256": "4c04ac23ac9721b1adaf1e5cac2df3cc48680563224dac9ab7d70146220df75e"
+ }
+}

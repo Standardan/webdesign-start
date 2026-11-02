@@ -1,0 +1,25 @@
+{
+ "name": "text-roll",
+ "type": "registry:ui",
+ "registryDependencies": [],
+ "dependencies": [
+  "motion"
+ ],
+ "devDependencies": [],
+ "tailwind": {},
+ "cssVars": {
+  "light": {},
+  "dark": {}
+ },
+ "files": [
+  {
+   "path": "text-roll.tsx",
+   "type": "registry:ui",
+   "local": "text-roll.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://motion-primitives.com/c/text-roll.json",
+  "sha256": "e4fb608ec8b00f04233061d7c5b689a088752b60670d8b61c721f5d9029154c6"
+ }
+}

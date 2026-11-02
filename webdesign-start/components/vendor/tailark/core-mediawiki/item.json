@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "core-mediawiki",
+ "type": "registry:ui",
+ "title": "MediaWiki logo",
+ "description": "Tailark core mediawiki svg logo",
+ "files": [
+  {
+   "path": "core/ui/svgs/mediawiki.tsx",
+   "type": "registry:ui",
+   "target": "@ui/svgs/mediawiki.tsx",
+   "local": "mediawiki.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://tailark.com/r/core-mediawiki.json",
+  "sha256": "6132115b163745d8aaf3e47d67bd325e1edb64f294718813cd489542e8227b04"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "composer",
+ "dependencies": [
+  "@base-ui/react"
+ ],
+ "registryDependencies": [
+  "@coss/composer-editor",
+  "@coss/scroll-area"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/default/ui/composer.tsx",
+   "type": "registry:ui",
+   "local": "composer.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/composer.json",
+  "sha256": "708089db834042d4626e2c33df3673e698b0f8e2db79828bb86ef2cd759bdc7a"
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "use-media-query",
+ "type": "registry:hook",
+ "files": [
+  {
+   "path": "registry/default/hooks/use-media-query.ts",
+   "type": "registry:hook",
+   "local": "use-media-query.ts"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/use-media-query.json",
+  "sha256": "c4c16f3bc82635a4a69b700c041776d999482a751d50552d79721d72b74b05b5"
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "macbook-pro",
+ "title": "macbook-pro",
+ "description": "A MacBook Pro SVG component.",
+ "dependencies": [
+  "react"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/eldoraui/macbook-pro.tsx",
+   "type": "registry:ui",
+   "local": "macbook-pro.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.eldoraui.site/r/macbook-pro.json",
+  "sha256": "4a45ba6c78f9e1d5f4aad0dddcf29a74690197fbb6169b5ce5b64a410adcb9ad"
+ }
+}

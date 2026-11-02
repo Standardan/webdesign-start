@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "carousel",
+ "type": "registry:ui",
+ "title": "Carousel",
+ "description": "Tailark Base UI Carousel component",
+ "dependencies": [
+  "embla-carousel-react"
+ ],
+ "registryDependencies": [
+  "@tailark/core-utils",
+  "@tailark/button"
+ ],
+ "files": [
+  {
+   "path": "ui/carousel.tsx",
+   "type": "registry:ui",
+   "target": "@ui/carousel.tsx",
+   "local": "carousel.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://tailark.com/r/carousel.json",
+  "sha256": "8c81f816c0af0e710f432ac64385e0eaabde801dc569f71020b16bad82865b49"
+ }
+}

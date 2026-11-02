@@ -1,0 +1,22 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "directional-drawer",
+ "dependencies": [
+  "motion",
+  "lucide-react"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./components/ui/directional-drawer.tsx",
+   "type": "registry:component",
+   "local": "directional-drawer.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/directional-drawer.json",
+  "sha256": "b21ca61cc5b495bae4a68a496f6fa0127da8a30513f9fb5609b90b5cc0e2f348"
+ }
+}

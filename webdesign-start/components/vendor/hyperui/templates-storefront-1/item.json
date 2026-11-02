@@ -1,0 +1,15 @@
+{
+ "name": "templates-storefront-1",
+ "type": "html",
+ "files": [
+  {
+   "path": "public/examples/templates/storefront/1.html",
+   "local": "1.html",
+   "sha256": "1a1cf0bff132874b080b4c8ac7e266eed21587a0d2f7417e3bd579ac46e97a0f"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/markmead/hyperui/tree/637323c8d3046645ac5f28edc2074d18f22a2b94/public/examples/templates/storefront",
+  "sha256": "32bacc349e3661109dfde1043c52d0832f6e201e41306a9431953cc6ba4b3f0b"
+ }
+}

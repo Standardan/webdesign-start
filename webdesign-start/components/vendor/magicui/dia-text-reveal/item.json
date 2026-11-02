@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "dia-text-reveal",
+ "title": "Dia Text Reveal",
+ "description": "A horizontal color band sweeps across text, revealing a gradient shine before settling on the base color.",
+ "dependencies": [
+  "motion"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/magicui/dia-text-reveal.tsx",
+   "type": "registry:ui",
+   "local": "dia-text-reveal.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://magicui.design/r/dia-text-reveal.json",
+  "sha256": "16dee4f46af59ed5c88ec5e0640b12f1a692fc3da9577dd0c40983eb06292125"
+ }
+}

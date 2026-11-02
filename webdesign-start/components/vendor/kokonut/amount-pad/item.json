@@ -1,0 +1,20 @@
+{
+ "name": "amount-pad",
+ "type": "registry:component",
+ "dependencies": [
+  "lucide-react",
+  "motion"
+ ],
+ "files": [
+  {
+   "type": "registry:component",
+   "path": "/components/kokonutui/amount-pad.tsx",
+   "target": "components/kokonutui/amount-pad.tsx",
+   "local": "amount-pad.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://kokonutui.com/r/amount-pad.json",
+  "sha256": "2cf59bb959ef0c771626dad79d0c61223d071ca1780bb327358d23e604c48bbd"
+ }
+}

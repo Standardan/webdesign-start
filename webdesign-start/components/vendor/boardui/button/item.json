@@ -1,0 +1,43 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "button",
+ "type": "registry:ui",
+ "title": "Button",
+ "description": "Primary, secondary, ghost, and danger buttons in three sizes with icon support.",
+ "dependencies": [],
+ "registryDependencies": [
+  "cx",
+  "directional-icon",
+  "globals"
+ ],
+ "meta": {
+  "docsUrl": "https://www.boardui.com/components/button",
+  "example": "import { RiArrowRightLine } from \"@remixicon/react\";\nimport { Button } from \"@/components/base/buttons/button\";\n\nexport function Example() {\n  return (\n    <div className=\"flex items-center gap-3\">\n      <Button>Get started</Button>\n      <Button variant=\"secondary\" trailingIcon={RiArrowRightLine}>\n        Continue\n      </Button>\n      <Button variant=\"ghost\">Mark as done</Button>\n      <Button variant=\"danger\">Delete</Button>\n    </div>\n  );\n}",
+  "snippets": [
+   {
+    "label": "variants",
+    "code": "<Button variant=\"primary\">Primary</Button>     {/* blue gradient (default) */}\n<Button variant=\"secondary\">Secondary</Button> {/* white surface + hairline border */}\n<Button variant=\"ghost\">Ghost</Button>         {/* blue-100 semantic surface */}\n<Button variant=\"danger\">Danger</Button>       {/* red gradient */}"
+   },
+   {
+    "label": "sizes",
+    "code": "<Button size=\"medium\">Medium</Button> {/* 36px (default) */}\n<Button size=\"small\">Small</Button>   {/* 32px */}\n<Button size=\"xs\">Xs</Button>         {/* 24px */}"
+   },
+   {
+    "label": "icons",
+    "code": "import { RiAddLine, RiArrowRightLine } from \"@remixicon/react\";\n\n{/* Pass component references, not rendered elements */}\n<Button leadingIcon={RiAddLine}>New project</Button>\n<Button trailingIcon={RiArrowRightLine}>Continue</Button>\n\n{/* Icon-only requires an aria-label */}\n<Button iconOnly leadingIcon={RiAddLine} aria-label=\"Add\" />"
+   }
+  ]
+ },
+ "files": [
+  {
+   "path": "components/base/buttons/button.tsx",
+   "type": "registry:component",
+   "target": "components/base/buttons/button.tsx",
+   "local": "button.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.boardui.com/r/button.json",
+  "sha256": "6b7e4dc3c7050a0028d56a4c5b314a611273860d92a58b502dcfcb33e582ab85"
+ }
+}

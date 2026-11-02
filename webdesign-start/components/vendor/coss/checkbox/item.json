@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "checkbox",
+ "dependencies": [
+  "@base-ui/react"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/default/ui/checkbox.tsx",
+   "type": "registry:ui",
+   "local": "checkbox.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/checkbox.json",
+  "sha256": "1fe5b0cb7f79ef206b8a4bae042444aba5c66cd249128818deffdbc01b52bcae"
+ }
+}

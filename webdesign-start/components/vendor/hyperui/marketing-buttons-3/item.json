@@ -1,0 +1,20 @@
+{
+ "name": "marketing-buttons-3",
+ "type": "html",
+ "files": [
+  {
+   "path": "public/examples/marketing/buttons/3-dark.html",
+   "local": "3-dark.html",
+   "sha256": "c095b8bae4daf5004745ac4e1d0763e02c9014eea5ee96286ff7d0f84f5899c3"
+  },
+  {
+   "path": "public/examples/marketing/buttons/3.html",
+   "local": "3.html",
+   "sha256": "8ae59950335c82ca1f7c5b9982fcebd9dc484f924d51a59aeb55ce9251fc88ff"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/markmead/hyperui/tree/637323c8d3046645ac5f28edc2074d18f22a2b94/public/examples/marketing/buttons",
+  "sha256": "7b4c92f065330f5db7e44dc2e9ea8bca15243fc4491cb698d2a6e90e8ff2b971"
+ }
+}

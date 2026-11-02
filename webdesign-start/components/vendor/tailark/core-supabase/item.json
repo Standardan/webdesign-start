@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "core-supabase",
+ "type": "registry:ui",
+ "title": "Supabase logo",
+ "description": "Tailark core supabase svg logo",
+ "files": [
+  {
+   "path": "core/ui/svgs/supabase.tsx",
+   "type": "registry:ui",
+   "target": "@ui/svgs/supabase.tsx",
+   "local": "supabase.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://tailark.com/r/core-supabase.json",
+  "sha256": "3a2465f536ad9f86417678b1fcfdf294a544dde81e1dba2e716af9bdbc4aae2a"
+ }
+}

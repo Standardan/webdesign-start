@@ -1,0 +1,16 @@
+{
+ "name": "background-paths",
+ "type": "registry:component",
+ "files": [
+  {
+   "type": "registry:component",
+   "path": "/components/kokonutui/background-paths.tsx",
+   "target": "components/kokonutui/background-paths.tsx",
+   "local": "background-paths.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://kokonutui.com/r/background-paths.json",
+  "sha256": "5c21e0a889efa3eb9336cc7fb39f57c7fb6c84589b1f5737ea1da53956a016dd"
+ }
+}

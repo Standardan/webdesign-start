@@ -1,0 +1,11 @@
+{
+ "id": "eldora",
+ "repo": "https://github.com/karthikmudunuri/eldoraui",
+ "license": "MIT",
+ "license_path": "LICENSE.md",
+ "commit": "6bb8fd211ecbdfa983f5780bead27d9f3890f20a",
+ "fetched": "2026-11-01",
+ "registry_sha256": "f1ca0cc0e11765c8ae4e1085bd700cbcfcb7c1e793130589bff5c1a267b85ce1",
+ "items": 56,
+ "skipped": []
+}

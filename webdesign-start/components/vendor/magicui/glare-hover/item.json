@@ -1,0 +1,18 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "glare-hover",
+ "title": "Glare Hover",
+ "description": "A diagonal glare on hover using a ::before gradient and CSS variables (angle, size, duration, color).",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/magicui/glare-hover.tsx",
+   "type": "registry:ui",
+   "local": "glare-hover.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://magicui.design/r/glare-hover.json",
+  "sha256": "ab4abf3e3b020a79681741de3c4ebc3f0a5a903599bddd4eb636cac0d928a779"
+ }
+}

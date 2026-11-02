@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "image-mousetrail-default",
+ "dependencies": [],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./components/ui/mousetrail.tsx",
+   "type": "registry:component",
+   "local": "mousetrail.tsx"
+  },
+  {
+   "path": "./registry/components/mousetrail/default-mousetrail.tsx",
+   "type": "registry:component",
+   "local": "default-mousetrail.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/image-mousetrail-default.json",
+  "sha256": "64a6d3e99431de9fd550e8544bd40dab86d7bbc2cb830a434bd6c6381da4e520"
+ }
+}

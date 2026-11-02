@@ -1,0 +1,28 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-calendar-16",
+ "description": "Calendar with today button",
+ "dependencies": [
+  "date-fns"
+ ],
+ "registryDependencies": [
+  "@coss/calendar",
+  "@coss/button"
+ ],
+ "categories": [
+  "calendar",
+  "button"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-calendar-16.tsx",
+   "type": "registry:block",
+   "local": "p-calendar-16.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-calendar-16.json",
+  "sha256": "ad05255bd460f0a15f60a0869f1bf4bb04c3d77e37f9769f52fcc8fddd14821b"
+ }
+}

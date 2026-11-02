@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "copy-button",
+ "type": "registry:ui",
+ "description": "Button that copies content to clipboard with feedback",
+ "dependencies": [
+  "lucide-react",
+  "motion"
+ ],
+ "registryDependencies": [
+  "button"
+ ],
+ "files": [
+  {
+   "path": "registry/default/ui/copy-button.tsx",
+   "type": "registry:ui",
+   "local": "copy-button.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/copy-button.json",
+  "sha256": "b5506a4088517484a5a98c095ce70c2a9cfad879f718b8cdb019f61f8207d0cd"
+ }
+}

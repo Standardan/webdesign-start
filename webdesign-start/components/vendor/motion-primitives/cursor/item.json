@@ -1,0 +1,25 @@
+{
+ "name": "cursor",
+ "type": "registry:ui",
+ "registryDependencies": [],
+ "dependencies": [
+  "motion"
+ ],
+ "devDependencies": [],
+ "tailwind": {},
+ "cssVars": {
+  "light": {},
+  "dark": {}
+ },
+ "files": [
+  {
+   "path": "cursor.tsx",
+   "type": "registry:ui",
+   "local": "cursor.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://motion-primitives.com/c/cursor.json",
+  "sha256": "5668855430d8ab9d34ba84e02e96c950ef34542a6a39f35877712b8cb422f5dd"
+ }
+}

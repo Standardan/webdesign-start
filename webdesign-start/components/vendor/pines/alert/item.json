@@ -1,0 +1,25 @@
+{
+ "name": "alert",
+ "type": "html",
+ "files": [
+  {
+   "path": "elements/alert-examples/example-01.html",
+   "local": "alert-examples__example-01.html",
+   "sha256": "a0a3c4e4463578084c5fed0bdba8fc5e907bc241c88c96ac10329c410b63ad88"
+  },
+  {
+   "path": "elements/alert-examples/example-02.html",
+   "local": "alert-examples__example-02.html",
+   "sha256": "3d876336d960451893bedc50ec10c4d0936724ad8871629eee7f5b0c98fc49bb"
+  },
+  {
+   "path": "elements/alert.html",
+   "local": "alert.html",
+   "sha256": "64406a692e39d5520779cdfd16f7667e75e4179e0b18a6fee8386bee215d8f7e"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/thedevdojo/pines/tree/58ef28be4c4e5793b809625887dc2d0b30d7310e/elements/alert-examples",
+  "sha256": "da586dc599d71ab9e06ac319e32f5fb6c8b10716bf9fca8633c3f1e9c37464db"
+ }
+}

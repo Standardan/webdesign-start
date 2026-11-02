@@ -1,0 +1,25 @@
+{
+ "name": "breadcrumbs",
+ "type": "html",
+ "files": [
+  {
+   "path": "elements/breadcrumbs-examples/example-01.html",
+   "local": "breadcrumbs-examples__example-01.html",
+   "sha256": "d0b915b6de6f3b5fd660b5be4b865ee29f80258c0adbd10a4a4304596ec0b54e"
+  },
+  {
+   "path": "elements/breadcrumbs-examples/example-02.html",
+   "local": "breadcrumbs-examples__example-02.html",
+   "sha256": "90775ae5cad70306cd787fb525c639da696aac3ae858762948f9a1c06bb51316"
+  },
+  {
+   "path": "elements/breadcrumbs.html",
+   "local": "breadcrumbs.html",
+   "sha256": "70f10595bf020cb765b64c1dae1866e4715ab737cb54e99c262c087deecf2e76"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/thedevdojo/pines/tree/58ef28be4c4e5793b809625887dc2d0b30d7310e/elements/breadcrumbs-examples",
+  "sha256": "680aaac1e9371cff9df7a2aaaca2de1ed8d797c88ce44ad61c1efdc2adcdfd10"
+ }
+}

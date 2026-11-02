@@ -1,0 +1,49 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "img-ripple-effect",
+ "dependencies": [
+  "three",
+  "@types/three",
+  "@react-three/fiber",
+  "@react-three/drei"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/external/image-ripple-effect/index.txt",
+   "type": "registry:component",
+   "local": "index.txt"
+  },
+  {
+   "path": "./registry/components/external/image-ripple-effect/useDimension.txt",
+   "type": "registry:component",
+   "local": "useDimension.txt"
+  },
+  {
+   "path": "./registry/components/external/image-ripple-effect/useMouse.txt",
+   "type": "registry:component",
+   "local": "useMouse.txt"
+  },
+  {
+   "path": "./registry/components/external/image-ripple-effect/shaders.txt",
+   "type": "registry:component",
+   "local": "shaders.txt"
+  },
+  {
+   "path": "./registry/components/external/image-ripple-effect/model.txt",
+   "type": "registry:component",
+   "local": "model.txt"
+  },
+  {
+   "path": "./registry/components/external/image-ripple-effect/scene.txt",
+   "type": "registry:component",
+   "local": "scene.txt"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/img-ripple-effect.json",
+  "sha256": "c6d7607021f06fc9cbb4020e0d1ac5083e76a541fc4f164c6c6383915380273c"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-slider-20",
+ "description": "Equalizer with vertical sliders",
+ "registryDependencies": [
+  "@coss/slider"
+ ],
+ "categories": [
+  "slider"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-slider-20.tsx",
+   "type": "registry:block",
+   "local": "p-slider-20.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-slider-20.json",
+  "sha256": "16f5ef6af318b789d89e3913b5f0fe759125e1ae06f8a1493289bbb40b889a8c"
+ }
+}

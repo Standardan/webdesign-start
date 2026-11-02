@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "motion"
+ ],
+ "description": "A BlurOutUp text animation component for SmoothUI.",
+ "devDependencies": [],
+ "name": "blur-out-up",
+ "registryDependencies": [],
+ "title": "Blur Out Up",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/blur-out-up/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/blur-out-up.json",
+  "sha256": "a7b7df1b6f8980590559df6d4bd6eb12635a777dadeea1127f5e3183e877aeb9"
+ }
+}

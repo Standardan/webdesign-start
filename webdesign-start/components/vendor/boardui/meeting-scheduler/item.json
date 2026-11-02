@@ -1,0 +1,40 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "meeting-scheduler",
+ "type": "registry:ui",
+ "title": "Meeting Scheduler",
+ "description": "Date + time-slot scheduler popover.",
+ "dependencies": [
+  "@internationalized/date@^3.12.1",
+  "@remixicon/react@^4.9.0",
+  "react-aria-components@^1.17.0"
+ ],
+ "registryDependencies": [
+  "avatar",
+  "button",
+  "chevrons",
+  "cx",
+  "use-dismiss-on-outside-press"
+ ],
+ "meta": {
+  "docsUrl": "https://www.boardui.com/components/date-picker"
+ },
+ "files": [
+  {
+   "path": "components/base/date-picker/meeting-scheduler.tsx",
+   "type": "registry:component",
+   "target": "components/base/date-picker/meeting-scheduler.tsx",
+   "local": "meeting-scheduler.tsx"
+  },
+  {
+   "path": "components/base/date-picker/shared.tsx",
+   "type": "registry:component",
+   "target": "components/base/date-picker/shared.tsx",
+   "local": "shared.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.boardui.com/r/meeting-scheduler.json",
+  "sha256": "daf3373cf4e6a417b5baf4ccf05e390ace6cb1a314b1e847ea109bf745ec1213"
+ }
+}

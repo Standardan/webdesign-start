@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "label",
+ "dependencies": [
+  "@base-ui/react"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/default/ui/label.tsx",
+   "type": "registry:ui",
+   "local": "label.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/label.json",
+  "sha256": "88fb40fa51b80e2924882f35d5b144c95defd156921577e093342c211ab717aa"
+ }
+}

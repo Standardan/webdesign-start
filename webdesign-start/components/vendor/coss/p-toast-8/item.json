@@ -1,0 +1,25 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-toast-8",
+ "description": "Anchored error toast after async failure",
+ "registryDependencies": [
+  "@coss/button",
+  "@coss/spinner",
+  "@coss/toast"
+ ],
+ "categories": [
+  "toast"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-toast-8.tsx",
+   "type": "registry:block",
+   "local": "p-toast-8.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-toast-8.json",
+  "sha256": "4b28e48e7f6098e79e18446e1e00b820dc52c910c9a5e7752c24b6fe66d123e8"
+ }
+}

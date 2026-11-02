@@ -141,7 +141,7 @@ Recompose for the visitor's priorities: preserve useful content, legible imagery
 
 ## 4. Reference calibration
 
-All 100 examples remain eligible through `formats/index.md`; use only relevant traits, not a shortlist or copied design. A liked reference establishes a standard of care, not a template. Full client sites assess avoidable resemblance with a few existing screenshots (`better-every-time.md` §3); preview mode does no comparison.
+All 100 examples remain eligible through `formats/index.md`; use only relevant traits, not a shortlist or copied design. A liked reference establishes a standard of care, not a template. Full client sites assess avoidable resemblance with a few existing screenshots (`better-every-time.md` §3); preview mode compares only with the gallery pages it studied (`review.md`, reference parity).
 
 ## 5. The gate
 

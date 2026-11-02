@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "collapsible",
+ "dependencies": [
+  "@base-ui/react"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/default/ui/collapsible.tsx",
+   "type": "registry:ui",
+   "local": "collapsible.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/collapsible.json",
+  "sha256": "a9aee5a2882d2f88e1d9fc7de10a8065c9d62b270e79067d53f924fd90b985eb"
+ }
+}

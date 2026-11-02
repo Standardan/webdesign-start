@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "watersplash-clippath",
+ "dependencies": [
+  "motion"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/clip-path/clip-path-water-splash.tsx",
+   "type": "registry:component",
+   "local": "clip-path-water-splash.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/watersplash-clippath.json",
+  "sha256": "e7445450012e4116b9b13ef4cb02183fe2ef40ffd72cb5d05dc67845b65b48b4"
+ }
+}

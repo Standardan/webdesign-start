@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "chart-tooltip-default",
+ "registryDependencies": [
+  "card",
+  "chart"
+ ],
+ "categories": [
+  "charts",
+  "charts-tooltip"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/new-york-v4/charts/chart-tooltip-default.tsx",
+   "type": "registry:block",
+   "local": "chart-tooltip-default.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://ui.shadcn.com/r/styles/new-york-v4/chart-tooltip-default.json",
+  "sha256": "402526fa13685bd88ab13015b5ab8908c39aadde85f500102d803bcc8a02d8e1"
+ }
+}

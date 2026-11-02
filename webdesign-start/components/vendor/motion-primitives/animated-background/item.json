@@ -1,0 +1,25 @@
+{
+ "name": "animated-background",
+ "type": "registry:ui",
+ "registryDependencies": [],
+ "dependencies": [
+  "motion"
+ ],
+ "devDependencies": [],
+ "tailwind": {},
+ "cssVars": {
+  "light": {},
+  "dark": {}
+ },
+ "files": [
+  {
+   "path": "animated-background.tsx",
+   "type": "registry:ui",
+   "local": "animated-background.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://motion-primitives.com/c/animated-background.json",
+  "sha256": "c4f828b83a6180aa96e969823dce65a24da4ea6d07ac9f7658c3b4f361eb5ffc"
+ }
+}

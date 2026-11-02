@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "core-twilio",
+ "type": "registry:ui",
+ "title": "Twilio logo",
+ "description": "Tailark core twilio svg logo",
+ "files": [
+  {
+   "path": "core/ui/svgs/twilio.tsx",
+   "type": "registry:ui",
+   "target": "@ui/svgs/twilio.tsx",
+   "local": "twilio.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://tailark.com/r/core-twilio.json",
+  "sha256": "a2724efb362ab3238eeae08814010ff732baa6bf47f25d70f79e400406d260b2"
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "name": "card-field",
+ "type": "registry:component",
+ "dependencies": [
+  "lucide-react",
+  "motion"
+ ],
+ "files": [
+  {
+   "type": "registry:component",
+   "path": "/components/kokonutui/card-field.tsx",
+   "target": "components/kokonutui/card-field.tsx",
+   "local": "card-field.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://kokonutui.com/r/card-field.json",
+  "sha256": "83cc9b7fa44ed8383dafd118ebf05a351313af5c09756981991eaa38b15a1a63"
+ }
+}

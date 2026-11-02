@@ -1,0 +1,28 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-select-20",
+ "description": "Rich select with avatars and usernames",
+ "registryDependencies": [
+  "@coss/avatar",
+  "@coss/select"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-64"
+ },
+ "categories": [
+  "select",
+  "avatar"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-select-20.tsx",
+   "type": "registry:block",
+   "local": "p-select-20.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-select-20.json",
+  "sha256": "596fe729295fbbf7f4d2fd672e8a2f51d72ac8def24f19af8c6d0a92c5edb5df"
+ }
+}

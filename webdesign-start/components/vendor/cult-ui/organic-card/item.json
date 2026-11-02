@@ -1,0 +1,20 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "organic-card",
+ "type": "registry:ui",
+ "description": "Composable marketing card with optional link root, image slot, eyebrow/title/body, accent band, and footer CTA",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "files": [
+  {
+   "path": "registry/default/ui/organic-card.tsx",
+   "type": "registry:ui",
+   "local": "organic-card.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/organic-card.json",
+  "sha256": "4efaafbc6478990362eaded647eb436378ac0194416e21fd5a0d5d31357f7fea"
+ }
+}

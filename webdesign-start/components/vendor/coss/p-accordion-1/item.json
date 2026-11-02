@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-accordion-1",
+ "description": "Basic accordion",
+ "registryDependencies": [
+  "@coss/accordion"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full sm:**:data-[slot=preview]:max-w-[80%]"
+ },
+ "categories": [
+  "accordion"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-accordion-1.tsx",
+   "type": "registry:block",
+   "local": "p-accordion-1.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-accordion-1.json",
+  "sha256": "6a820a81e305a388d35feabfdaed6c7ec34abc4c33e40f10945ebb401db06cc2"
+ }
+}

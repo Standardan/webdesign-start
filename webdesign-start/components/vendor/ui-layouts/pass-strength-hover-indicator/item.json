@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "pass-strength-hover-indicator",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/form/password/pass-strength-hover-indicator.tsx",
+   "type": "registry:component",
+   "local": "pass-strength-hover-indicator.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/pass-strength-hover-indicator.json",
+  "sha256": "aea0738079616e5ec45fda6d6c1046c3ef1cee33b896205bcd69e771b0dfb099"
+ }
+}

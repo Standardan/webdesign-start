@@ -1,0 +1,41 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "date-range-picker",
+ "type": "registry:ui",
+ "title": "Date Range Picker",
+ "description": "Two-month range picker sharing the date-picker chrome.",
+ "dependencies": [
+  "@internationalized/date@^3.12.1",
+  "@remixicon/react@^4.9.0",
+  "motion@^12.42.2",
+  "react-aria-components@^1.17.0"
+ ],
+ "registryDependencies": [
+  "button",
+  "cx",
+  "template-copy",
+  "use-dismiss-on-outside-press"
+ ],
+ "meta": {
+  "docsUrl": "https://www.boardui.com/components/date-picker",
+  "example": "import { DateRangePicker } from \"@/components/base/date-picker/date-range-picker\";\n\nexport function Example() {\n  return <DateRangePicker aria-label=\"Trip dates\" />;\n}"
+ },
+ "files": [
+  {
+   "path": "components/base/date-picker/date-range-picker.tsx",
+   "type": "registry:component",
+   "target": "components/base/date-picker/date-range-picker.tsx",
+   "local": "date-range-picker.tsx"
+  },
+  {
+   "path": "components/base/date-picker/shared.tsx",
+   "type": "registry:component",
+   "target": "components/base/date-picker/shared.tsx",
+   "local": "shared.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.boardui.com/r/date-range-picker.json",
+  "sha256": "e6b6150953115d55bf34cda45d29f16660d8362abe0acfc25e1282f5e9098e7a"
+ }
+}

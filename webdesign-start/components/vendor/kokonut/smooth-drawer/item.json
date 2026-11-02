@@ -1,0 +1,24 @@
+{
+ "name": "smooth-drawer",
+ "type": "registry:component",
+ "dependencies": [
+  "lucide-react",
+  "motion"
+ ],
+ "registryDependencies": [
+  "drawer",
+  "button"
+ ],
+ "files": [
+  {
+   "type": "registry:component",
+   "path": "/components/kokonutui/smooth-drawer.tsx",
+   "target": "components/kokonutui/smooth-drawer.tsx",
+   "local": "smooth-drawer.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://kokonutui.com/r/smooth-drawer.json",
+  "sha256": "692d7ba25eae0431b9cfe9b4e65cf083ec16f3d3baac2a154605141fd3af4d1f"
+ }
+}

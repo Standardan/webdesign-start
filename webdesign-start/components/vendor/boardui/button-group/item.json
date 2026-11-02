@@ -1,0 +1,38 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "button-group",
+ "type": "registry:ui",
+ "title": "Button Group",
+ "description": "Row of secondary-style buttons fused into one bordered control with hairline dividers and selectable items.",
+ "dependencies": [],
+ "registryDependencies": [
+  "cx",
+  "directional-icon"
+ ],
+ "meta": {
+  "docsUrl": "https://www.boardui.com/components/button-group",
+  "example": "import { ButtonGroup, ButtonGroupItem } from \"@/components/base/buttons/button-group\";\n\nexport function Example() {\n  return (\n    <ButtonGroup aria-label=\"Time range\">\n      <ButtonGroupItem>Day</ButtonGroupItem>\n      <ButtonGroupItem>Week</ButtonGroupItem>\n      <ButtonGroupItem>Month</ButtonGroupItem>\n      <ButtonGroupItem>Year</ButtonGroupItem>\n    </ButtonGroup>\n  );\n}",
+  "snippets": [
+   {
+    "label": "selected",
+    "code": "const [view, setView] = useState(\"list\");\n\n<ButtonGroup aria-label=\"View\">\n  {views.map(({ id, label, icon }) => (\n    <ButtonGroupItem\n      key={id}\n      leadingIcon={icon}\n      selected={view === id}\n      onClick={() => setView(id)}\n    >\n      {label}\n    </ButtonGroupItem>\n  ))}\n</ButtonGroup>"
+   },
+   {
+    "label": "icon only",
+    "code": "{/* Icon-only items are square - aria-label each one */}\n<ButtonGroup size=\"small\" aria-label=\"Formatting\">\n  <ButtonGroupItem iconOnly leadingIcon={RiBold} aria-label=\"Bold\" />\n  <ButtonGroupItem iconOnly leadingIcon={RiItalic} aria-label=\"Italic\" />\n  <ButtonGroupItem iconOnly leadingIcon={RiUnderline} aria-label=\"Underline\" />\n</ButtonGroup>"
+   }
+  ]
+ },
+ "files": [
+  {
+   "path": "components/base/buttons/button-group.tsx",
+   "type": "registry:component",
+   "target": "components/base/buttons/button-group.tsx",
+   "local": "button-group.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.boardui.com/r/button-group.json",
+  "sha256": "445d1080cfad51dbf0cbfa78ca5cf7de6da4895f72fc10743cf4667cff8d75e7"
+ }
+}

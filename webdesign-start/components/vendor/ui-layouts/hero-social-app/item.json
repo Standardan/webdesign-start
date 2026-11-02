@@ -1,0 +1,36 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "hero-social-app",
+ "dependencies": [
+  "motion"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "../../packages/blocks/src/hero-section/hero-social-app.tsx",
+   "type": "registry:block",
+   "local": "hero-social-app.tsx"
+  },
+  {
+   "path": "./components/ui/motion-drawer.tsx",
+   "type": "registry:component",
+   "local": "motion-drawer.tsx"
+  },
+  {
+   "path": "./components/ui/timeline-animation.tsx",
+   "type": "registry:component",
+   "local": "timeline-animation.tsx"
+  },
+  {
+   "path": "./hooks/use-media-query.tsx",
+   "type": "registry:component",
+   "local": "use-media-query.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/hero-social-app.json",
+  "sha256": "88aafd30cfde78684ec6dc8101db5da0dc67fd4e8b3ceb678efe24d7dad764ad"
+ }
+}

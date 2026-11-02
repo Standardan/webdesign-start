@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "motion"
+ ],
+ "description": "A LineByLineSlide text animation component for SmoothUI.",
+ "devDependencies": [],
+ "name": "line-by-line-slide",
+ "registryDependencies": [],
+ "title": "Line By Line Slide",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/line-by-line-slide/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/line-by-line-slide.json",
+  "sha256": "13def7a8e763046f01d447d53eb5892864fc0093e80128118d10572d0e533844"
+ }
+}

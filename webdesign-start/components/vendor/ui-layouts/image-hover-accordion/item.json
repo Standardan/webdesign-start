@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "image-hover-accordion",
+ "dependencies": [],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/accordion/image-hover.tsx",
+   "type": "registry:component",
+   "local": "image-hover.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/image-hover-accordion.json",
+  "sha256": "618b9a61113debb72e2d8a990dcebf5e1c467cd2ca0f91b5033b320d8f6c853a"
+ }
+}

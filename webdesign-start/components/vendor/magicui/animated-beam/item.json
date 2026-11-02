@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "animated-beam",
+ "title": "Animated Beam",
+ "description": "An animated beam of light which travels along a path. Useful for showcasing the integration features of a website.",
+ "dependencies": [
+  "motion"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/magicui/animated-beam.tsx",
+   "type": "registry:ui",
+   "local": "animated-beam.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://magicui.design/r/animated-beam.json",
+  "sha256": "bda294bfb95224129cfa565400c1700bdb3b5d423dc47d6743055c7be6afadfa"
+ }
+}

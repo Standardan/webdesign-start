@@ -1,0 +1,23 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-button-11",
+ "description": "Extra-large button",
+ "registryDependencies": [
+  "@coss/button"
+ ],
+ "categories": [
+  "button"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-button-11.tsx",
+   "type": "registry:block",
+   "local": "p-button-11.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-button-11.json",
+  "sha256": "6d721b4bc2ee18fcc32e3f768424ab8aa2ad582276571b2b0a40c738aabdb0d0"
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "motion"
+ ],
+ "description": "A ScaleDownFade text animation component for SmoothUI.",
+ "devDependencies": [],
+ "name": "scale-down-fade",
+ "registryDependencies": [],
+ "title": "Scale Down Fade",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/scale-down-fade/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/scale-down-fade.json",
+  "sha256": "49026855161ddff80dbe84d80554ae2826ef7439f4bd4c4039c55520d9c9b8ab"
+ }
+}

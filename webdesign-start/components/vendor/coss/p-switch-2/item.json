@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-switch-2",
+ "description": "Disabled switch",
+ "registryDependencies": [
+  "@coss/label",
+  "@coss/switch"
+ ],
+ "categories": [
+  "switch"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-switch-2.tsx",
+   "type": "registry:block",
+   "local": "p-switch-2.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-switch-2.json",
+  "sha256": "35cb3ca4b82f5e9edc8d8d1c50b3762246d2573e424d7311a0eb98e6a09e0744"
+ }
+}

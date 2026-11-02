@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-toast-11",
+ "description": "Deduplicated error toast",
+ "registryDependencies": [
+  "@coss/button",
+  "@coss/toast"
+ ],
+ "categories": [
+  "toast",
+  "button",
+  "error"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-toast-11.tsx",
+   "type": "registry:block",
+   "local": "p-toast-11.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-toast-11.json",
+  "sha256": "5f10d6a99289cef5f592bf084ca0029f1b1e2fa43be84f517d4015daf0fada2e"
+ }
+}

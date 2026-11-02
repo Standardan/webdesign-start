@@ -1,0 +1,20 @@
+{
+ "name": "ai-voice",
+ "type": "registry:component",
+ "dependencies": [
+  "lucide-react",
+  "motion"
+ ],
+ "files": [
+  {
+   "type": "registry:component",
+   "path": "/components/kokonutui/ai-voice.tsx",
+   "target": "components/kokonutui/ai-voice.tsx",
+   "local": "ai-voice.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://kokonutui.com/r/ai-voice.json",
+  "sha256": "1e38967ca9586f838363b1437636da6ff24dc372ffa5c830ce10279a92722ff3"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "file-upload",
+ "dependencies": [
+  "react-dropzone",
+  "sonner",
+  "lucide-react"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./components/ui/file-upload.tsx",
+   "type": "registry:component",
+   "local": "file-upload.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/file-upload.json",
+  "sha256": "5f127cfbacb06166ae2b268376c54613601506e0bbc95c1f89a286d8a5f481e5"
+ }
+}

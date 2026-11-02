@@ -1,0 +1,23 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "gradual-spacing-text",
+ "title": "gradual-spacing-text",
+ "description": "A gradual spacing text component.",
+ "dependencies": [
+  "motion",
+  "react",
+  "clsx"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/eldoraui/gradual-spacing-text.tsx",
+   "type": "registry:ui",
+   "local": "gradual-spacing-text.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.eldoraui.site/r/gradual-spacing-text.json",
+  "sha256": "49b3f287b06da0a1ccb15789ab769fcd77c72779a3e99bcab064830fa519e24e"
+ }
+}

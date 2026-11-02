@@ -1,0 +1,20 @@
+{
+ "name": "action-search-bar",
+ "type": "registry:component",
+ "dependencies": [
+  "lucide-react",
+  "motion"
+ ],
+ "files": [
+  {
+   "type": "registry:component",
+   "path": "/components/kokonutui/action-search-bar.tsx",
+   "target": "components/kokonutui/action-search-bar.tsx",
+   "local": "action-search-bar.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://kokonutui.com/r/action-search-bar.json",
+  "sha256": "203114b9808550eb1c8f4864b7780a5d669c4d0956d02f81ca8d829e897ea4b5"
+ }
+}

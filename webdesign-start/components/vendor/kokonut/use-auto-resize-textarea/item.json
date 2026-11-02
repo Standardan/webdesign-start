@@ -1,0 +1,17 @@
+{
+ "name": "use-auto-resize-textarea",
+ "type": "registry:hook",
+ "description": "React hook that auto-resizes a textarea to fit its content between a min and max height.",
+ "files": [
+  {
+   "type": "registry:hook",
+   "path": "/hooks/use-auto-resize-textarea.ts",
+   "target": "hooks/use-auto-resize-textarea.ts",
+   "local": "use-auto-resize-textarea.ts"
+  }
+ ],
+ "_vendor": {
+  "url": "https://kokonutui.com/r/use-auto-resize-textarea.json",
+  "sha256": "39623e07a0fc8f6c426c2266b3d6ad466d8b8725b61e12c5729ed39aebc93433"
+ }
+}

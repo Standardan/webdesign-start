@@ -1,0 +1,43 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "theme-toggle",
+ "type": "registry:block",
+ "title": "Theme Toggle",
+ "description": "Manual light/dark control with a click-origin reveal, local persistence, and no system-theme dependency.",
+ "dependencies": [
+  "@remixicon/react@^4.9.0",
+  "react-aria-components@^1.17.0"
+ ],
+ "registryDependencies": [
+  "cx",
+  "globals",
+  "switch",
+  "template-copy"
+ ],
+ "meta": {
+  "docsUrl": "https://www.boardui.com/components/theme-toggle",
+  "example": "import { ThemeToggle } from \"@/components/application/theme/theme-toggle\";\n\nexport function SidebarFooter() {\n  return <ThemeToggle />;\n}",
+  "snippets": [
+   {
+    "label": "collapsed",
+    "code": "<ThemeToggle collapsed />"
+   },
+   {
+    "label": "project setup",
+    "code": "// app/layout.tsx\nimport Script from \"next/script\";\nimport \"@/styles/globals.css\";\n\nconst themeScript =\n  '(function(){try{var dark=localStorage.getItem(\"boardui:theme\")===\"dark\";document.documentElement.classList.toggle(\"dark\",dark)}catch(e){document.documentElement.classList.remove(\"dark\")}})();';\n\nexport default function RootLayout({ children }: { children: React.ReactNode }) {\n  return (\n    <html lang=\"en\" suppressHydrationWarning>\n      <body>\n        <Script id=\"boardui-theme\" strategy=\"beforeInteractive\">\n          {themeScript}\n        </Script>\n        {children}\n      </body>\n    </html>\n  );\n}"
+   }
+  ]
+ },
+ "files": [
+  {
+   "path": "components/application/theme/theme-toggle.tsx",
+   "type": "registry:component",
+   "target": "components/application/theme/theme-toggle.tsx",
+   "local": "theme-toggle.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.boardui.com/r/theme-toggle.json",
+  "sha256": "9946bdc5d1ed9a26899a7dc60194319460c81781c4159ae8b3115f1d6d4a9c4a"
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "chart",
+ "dependencies": [
+  "cn",
+  "recharts@3.8.0",
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "card"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/new-york-v4/ui/chart.tsx",
+   "type": "registry:ui",
+   "local": "chart.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://ui.shadcn.com/r/styles/new-york-v4/chart.json",
+  "sha256": "2ea906f5c8e304dfb81c84e7b2172d13c03a302e183b7195cac24c101dee72e5"
+ }
+}

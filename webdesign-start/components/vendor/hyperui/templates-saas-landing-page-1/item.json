@@ -1,0 +1,15 @@
+{
+ "name": "templates-saas-landing-page-1",
+ "type": "html",
+ "files": [
+  {
+   "path": "public/examples/templates/saas-landing-page/1.html",
+   "local": "1.html",
+   "sha256": "7aa0c7605047f90f6e06f4e604fa8d95379d2575737efb01a8cb8d4fe9590198"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/markmead/hyperui/tree/637323c8d3046645ac5f28edc2074d18f22a2b94/public/examples/templates/saas-landing-page",
+  "sha256": "dc10561f7c04b62c804a5d198affb2c2345827bf9878c38d16a32c2ac8d2d183"
+ }
+}

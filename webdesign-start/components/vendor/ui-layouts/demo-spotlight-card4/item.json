@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "demo-spotlight-card4",
+ "dependencies": [],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/spotlight-cards/demo-spotlight-card4.tsx",
+   "type": "registry:component",
+   "local": "demo-spotlight-card4.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/demo-spotlight-card4.json",
+  "sha256": "6c6d2ae77bcdc85ab584c93022de8fd8629a20eabc9f3a48a8cc8fb227767144"
+ }
+}

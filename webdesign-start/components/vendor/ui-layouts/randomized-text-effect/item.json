@@ -1,0 +1,22 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "randomized-text-effect",
+ "dependencies": [
+  "motion",
+  "@motionone/utils"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./components/ui/text-randomized.tsx",
+   "type": "registry:component",
+   "local": "text-randomized.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/randomized-text-effect.json",
+  "sha256": "479b1fa019df898fcdc5be647536e65cc5b01e0e3a0a30ba6a565bb3a23150b6"
+ }
+}

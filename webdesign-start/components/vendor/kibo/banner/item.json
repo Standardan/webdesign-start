@@ -1,0 +1,29 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "banner",
+ "type": "registry:ui",
+ "title": "banner",
+ "description": "A banner is a full-width component that can be used to show a message and action to the user.",
+ "author": "Hayden Bleasel <hello@haydenbleasel.com>",
+ "dependencies": [
+  "@radix-ui/react-use-controllable-state",
+  "lucide-react"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [
+  "button"
+ ],
+ "css": {},
+ "files": [
+  {
+   "type": "registry:ui",
+   "path": "index.tsx",
+   "target": "components/kibo-ui/banner/index.tsx",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.kibo-ui.com/r/banner.json",
+  "sha256": "77b8679e257a671211bd96b7ec39944e42e6f0fe8965e98ec8aeee26c33ddeab"
+ }
+}

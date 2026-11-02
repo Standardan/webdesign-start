@@ -1,0 +1,17 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "svg-shapes",
+ "type": "registry:ui",
+ "description": "Wide-aspect SVG shape and panel components for backgrounds and hero decorations",
+ "files": [
+  {
+   "path": "registry/default/ui/svg-shapes.tsx",
+   "type": "registry:ui",
+   "local": "svg-shapes.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/svg-shapes.json",
+  "sha256": "1ea46fc166e09780de3c57e3bf189610fa409445ca9073a077f1458486e9cb52"
+ }
+}

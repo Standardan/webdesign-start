@@ -1,0 +1,44 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "notification-center",
+ "type": "registry:block",
+ "title": "Notification Center",
+ "description": "Tabbed activity inbox with grouped notifications, unread state, avatars, status icons, and inline actions.",
+ "dependencies": [
+  "@remixicon/react@^4.9.0"
+ ],
+ "registryDependencies": [
+  "avatar",
+  "button",
+  "cx",
+  "globals",
+  "segmented-control",
+  "template-copy"
+ ],
+ "meta": {
+  "docsUrl": "https://www.boardui.com/components/notification-center",
+  "example": "\"use client\";\n\nimport { NotificationCenter } from \"@/components/application/notification-center/notification-center\";\n\nconst notifications = [\n  {\n    id: \"mention-notes\",\n    category: \"mentions\",\n    group: \"Today\",\n    title: \"Livia mentioned you\",\n    description: \"Can you review the new empty state before we ship?\",\n    timestamp: \"2m\",\n    unread: true,\n    avatar: { src: \"/avatars/livia-saris.webp\", alt: \"Livia Saris\" },\n    actions: [\n      { id: \"reply\", label: \"Reply\", variant: \"primary\" },\n      { id: \"view\", label: \"View thread\", variant: \"secondary\" },\n    ],\n  },\n  {\n    id: \"backup-ready\",\n    category: \"system\",\n    group: \"Today\",\n    title: \"Workspace backup is ready\",\n    description: \"The latest backup finished successfully.\",\n    timestamp: \"18m\",\n    unread: true,\n    status: \"success\",\n  },\n];\n\nexport function Example() {\n  return (\n    <NotificationCenter\n      notifications={notifications}\n      onAction={(notificationId, actionId) => {\n        console.log(notificationId, actionId);\n      }}\n    />\n  );\n}",
+  "snippets": [
+   {
+    "label": "filtering",
+    "code": "<NotificationCenter\n  notifications={notifications}\n  defaultTab=\"mentions\"\n/>\n\n{/* Controlled filtering */}\n<NotificationCenter\n  notifications={notifications}\n  tab={activeTab}\n  onTabChange={setActiveTab}\n/>"
+   },
+   {
+    "label": "data",
+    "code": "const notification = {\n  id: \"deploy-failed\",\n  category: \"system\", // mentions | system | activity\n  group: \"Earlier this week\",\n  title: \"Preview deployment failed\",\n  description: \"The build stopped while validating routes.\",\n  timestamp: \"Sat\",\n  unread: true,\n  status: \"error\", // neutral | information | success | error\n  actions: [\n    { id: \"retry\", label: \"Retry\", variant: \"primary\" },\n    { id: \"logs\", label: \"View logs\", variant: \"secondary\" },\n  ],\n};"
+   }
+  ]
+ },
+ "files": [
+  {
+   "path": "components/application/notification-center/notification-center.tsx",
+   "type": "registry:component",
+   "target": "components/application/notification-center/notification-center.tsx",
+   "local": "notification-center.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.boardui.com/r/notification-center.json",
+  "sha256": "bcf1125ceda15772f1a8e9e313e7e52391e286d0655e04bf73bdd4477cb94f9e"
+ }
+}

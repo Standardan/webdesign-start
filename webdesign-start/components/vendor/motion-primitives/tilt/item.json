@@ -1,0 +1,25 @@
+{
+ "name": "tilt",
+ "type": "registry:ui",
+ "registryDependencies": [],
+ "dependencies": [
+  "motion"
+ ],
+ "devDependencies": [],
+ "tailwind": {},
+ "cssVars": {
+  "light": {},
+  "dark": {}
+ },
+ "files": [
+  {
+   "path": "tilt.tsx",
+   "type": "registry:ui",
+   "local": "tilt.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://motion-primitives.com/c/tilt.json",
+  "sha256": "033fc16042abfce6b03ef5f1bae522a1b75bfc72f71f7b0a14b2ded71c420c08"
+ }
+}

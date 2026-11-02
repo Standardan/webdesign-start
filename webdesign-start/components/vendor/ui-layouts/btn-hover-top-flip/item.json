@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "btn-hover-top-flip",
+ "dependencies": [],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/button/btn-hover-top-flip.tsx",
+   "type": "registry:component",
+   "local": "btn-hover-top-flip.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/btn-hover-top-flip.json",
+  "sha256": "878345f1ef244eacb230b01f38c7243b466238149a7db7b4b3a9210aca744b7b"
+ }
+}

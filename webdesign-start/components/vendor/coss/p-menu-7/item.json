@@ -1,0 +1,25 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-menu-7",
+ "description": "Nested menu",
+ "registryDependencies": [
+  "@coss/button",
+  "@coss/menu"
+ ],
+ "categories": [
+  "dropdown",
+  "menu"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-menu-7.tsx",
+   "type": "registry:block",
+   "local": "p-menu-7.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-menu-7.json",
+  "sha256": "4ba23d13f8f78b4260db4ef45ce66b252f000151d0471e317cb607dbf544dcfd"
+ }
+}

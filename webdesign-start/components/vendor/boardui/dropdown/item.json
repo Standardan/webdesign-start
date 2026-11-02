@@ -1,0 +1,50 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "dropdown",
+ "type": "registry:ui",
+ "title": "Dropdown",
+ "description": "Composable popover menu (trigger, panel, groups, rows, dividers) built on React Aria — the recipe behind the sidebar team/account menus.",
+ "dependencies": [
+  "react-aria-components@^1.17.0"
+ ],
+ "registryDependencies": [
+  "cx",
+  "use-dismiss-on-outside-press"
+ ],
+ "meta": {
+  "docsUrl": "https://www.boardui.com/components/dropdown",
+  "example": "import { useState } from \"react\";\nimport { RiAddLine, RiAttachment2, RiFocus3Line, RiListCheck3 } from \"@remixicon/react\";\nimport {\n  Dropdown,\n  DropdownGroup,\n  DropdownItem,\n  DropdownPopover,\n  DropdownTrigger,\n} from \"@/components/base/dropdown/dropdown\";\nimport { cx } from \"@/utils/cx\";\n\nconst ROWS = [\n  { icon: RiAttachment2, label: \"Files and folders\" },\n  { icon: RiFocus3Line, label: \"Goal\", description: \"Set a goal for faster results\" },\n  { icon: RiListCheck3, label: \"Plan mode\", description: \"Manage complex tasks\" },\n];\n\nexport function Example() {\n  const [isOpen, setIsOpen] = useState(false);\n\n  return (\n    <Dropdown isOpen={isOpen} onOpenChange={setIsOpen}>\n      <DropdownTrigger\n        aria-label=\"Add to chat\"\n        className=\"flex size-9 items-center justify-center rounded-full bg-background-secondary-default p-2 transition-colors hover:bg-background-secondary-hover\"\n      >\n        <RiAddLine\n          className={cx(\n            \"size-5 text-foreground-icon-secondary transition-transform duration-200\",\n            isOpen && \"rotate-45\",\n          )}\n          aria-hidden\n        />\n      </DropdownTrigger>\n\n      <DropdownPopover aria-label=\"Add to chat\" className=\"w-[361px] p-2\" dialogClassName=\"gap-2\">\n        <DropdownGroup label=\"Add\">\n          {ROWS.map(({ icon: Icon, label, description }) => (\n            <DropdownItem key={label} onSelect={() => setIsOpen(false)} className=\"px-2 py-1.5\">\n              <Icon className=\"size-5 shrink-0 text-foreground-icon-secondary\" aria-hidden />\n              <span className=\"truncate text-body-medium whitespace-nowrap\">\n                <span className=\"text-text-primary\">{label}</span>\n                {description && <span className=\"ml-1.5 text-text-secondary\">{description}</span>}\n              </span>\n            </DropdownItem>\n          ))}\n        </DropdownGroup>\n      </DropdownPopover>\n    </Dropdown>\n  );\n}",
+  "snippets": [
+   {
+    "label": "model",
+    "code": "{/* Radio-group rows: selected state on the row + a radio glyph at the end */}\nconst [model, setModel] = useState(\"Fable 5\");\n\n<Dropdown isOpen={isOpen} onOpenChange={setIsOpen}>\n  <DropdownTrigger className=\"…pill trigger with the current model + chevron…\">\n    {model}\n    <ChevronDownSmall className={cx(\"size-4\", isOpen && \"rotate-180\")} />\n  </DropdownTrigger>\n\n  <DropdownPopover aria-label=\"Models\" placement=\"bottom start\">\n    <DropdownGroup label=\"Models\">\n      <div role=\"radiogroup\" aria-label=\"Model\" className=\"flex w-full flex-col gap-1\">\n        {MODELS.map((name) => (\n          <DropdownItem\n            key={name}\n            selected={name === model}\n            onSelect={() => {\n              setModel(name);\n              setIsOpen(false);\n            }}\n            className=\"justify-between gap-2.5\"\n          >\n            <span className=\"truncate text-body-medium text-text-primary\">{name}</span>\n            <RadioDot selected={name === model} />\n          </DropdownItem>\n        ))}\n      </div>\n    </DropdownGroup>\n  </DropdownPopover>\n</Dropdown>"
+   },
+   {
+    "label": "team",
+    "code": "{/* Header, grouped rows with badges, and a footer in one panel */}\n<Dropdown isOpen={isOpen} onOpenChange={setIsOpen}>\n  <DropdownTrigger aria-label=\"Board team\" className=\"…team card styles…\">\n    <Avatar size=\"md\" color=\"blue\" src=\"/logo.png\" alt=\"Board team\" />\n    …name, email, chevron…\n  </DropdownTrigger>\n\n  <DropdownPopover aria-label=\"Board team menu\" className=\"w-[265px]\" dialogClassName=\"gap-[7px]\">\n    <div className=\"flex items-center gap-2 px-2 pt-1\">\n      <Avatar size=\"md\" color=\"blue\" src=\"/logo.png\" alt=\"Board team\" />\n      …name + email…\n    </div>\n\n    <DropdownGroup>\n      <DropdownItem onSelect={close}>\n        <span className=\"flex min-w-0 flex-1 items-center gap-2\">\n          <RiMessage2Line className=\"size-5 text-foreground-icon-secondary\" aria-hidden />\n          <span className=\"truncate text-body-medium text-text-primary\">Messages</span>\n        </span>\n        <Badge color=\"neutral\" className=\"bg-team-menu-count-background text-team-menu-count-foreground\">94</Badge>\n      </DropdownItem>\n    </DropdownGroup>\n\n    <DropdownDivider />\n\n    <DropdownGroup label=\"Company\">…</DropdownGroup>\n  </DropdownPopover>\n</Dropdown>"
+   },
+   {
+    "label": "account",
+    "code": "{/* Row content is free-form: avatars, then buttons below a divider */}\n<DropdownPopover aria-label=\"Account menu\" className=\"w-[265px]\">\n  <DropdownGroup label=\"Users with access\">\n    {users.map((user) => (\n      <DropdownItem key={user.name} onSelect={close} className=\"px-2 py-1.5\">\n        <Avatar size=\"xs\" color={user.color} initials={user.initials} />\n        <span className=\"truncate text-body-medium text-text-primary\">{user.name}</span>\n      </DropdownItem>\n    ))}\n  </DropdownGroup>\n\n  <DropdownDivider className=\"my-3.5\" />\n\n  <div className=\"flex items-center gap-3 px-2 pb-2\">\n    <Button variant=\"secondary\" size=\"small\" leadingIcon={RiAddFill} className=\"flex-1\">\n      Add user\n    </Button>\n    <Button variant=\"secondary\" size=\"small\" leadingIcon={RiEqualizer3Line} className=\"flex-1\">\n      Manage\n    </Button>\n  </div>\n</DropdownPopover>"
+   }
+  ]
+ },
+ "files": [
+  {
+   "path": "components/base/dropdown/dropdown.tsx",
+   "type": "registry:component",
+   "target": "components/base/dropdown/dropdown.tsx",
+   "local": "dropdown.tsx"
+  },
+  {
+   "path": "components/base/dropdown/menu-styles.ts",
+   "type": "registry:component",
+   "target": "components/base/dropdown/menu-styles.ts",
+   "local": "menu-styles.ts"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.boardui.com/r/dropdown.json",
+  "sha256": "9055fbf2c0796b7800e90a8c97c7d36749cf606b63b3b63a5f56e545ef7f0a37"
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-group-14",
+ "description": "Group with select",
+ "registryDependencies": [
+  "@coss/button",
+  "@coss/group",
+  "@coss/number-field",
+  "@coss/select"
+ ],
+ "categories": [
+  "group",
+  "select",
+  "number field"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-group-14.tsx",
+   "type": "registry:block",
+   "local": "p-group-14.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-group-14.json",
+  "sha256": "217c320c4c19492306a0cbe290cf6d4816f746ccc0634490604264d64950f9be"
+ }
+}

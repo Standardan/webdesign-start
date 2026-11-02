@@ -1,0 +1,22 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "globe",
+ "title": "Globe",
+ "description": "An autorotating, interactive, and highly performant globe made using WebGL.",
+ "dependencies": [
+  "cobe@^0.6.4",
+  "motion"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/magicui/globe.tsx",
+   "type": "registry:ui",
+   "local": "globe.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://magicui.design/r/globe.json",
+  "sha256": "bff10635f433ea4781c478450420949cbb3a1f5db1df6b4aed7b1baffdb425ca"
+ }
+}

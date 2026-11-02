@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "use-dismiss-on-outside-press",
+ "type": "registry:lib",
+ "title": "useDismissOnOutsidePress hook",
+ "description": "Closes React Aria popovers on outside press without swallowing the outside click.",
+ "dependencies": [],
+ "registryDependencies": [],
+ "files": [
+  {
+   "path": "utils/use-dismiss-on-outside-press.ts",
+   "type": "registry:lib",
+   "target": "utils/use-dismiss-on-outside-press.ts",
+   "local": "use-dismiss-on-outside-press.ts"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.boardui.com/r/use-dismiss-on-outside-press.json",
+  "sha256": "854569e5d2188146c1ebb41ceccc9eaaddb3d4a31b623946e7dd72be650636b1"
+ }
+}

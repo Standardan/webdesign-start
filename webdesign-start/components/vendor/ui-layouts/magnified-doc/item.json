@@ -1,0 +1,22 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "magnified-doc",
+ "dependencies": [
+  "motion",
+  "@radix-ui/react-tooltip"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./components/ui/magnified-doc.tsx",
+   "type": "registry:component",
+   "local": "magnified-doc.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/magnified-doc.json",
+  "sha256": "c6ef16b6601018bf0371b884239cffd7cbb0fbdd75ef17ba451c31ed23f301e9"
+ }
+}

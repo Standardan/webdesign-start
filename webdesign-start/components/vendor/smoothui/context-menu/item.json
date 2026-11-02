@@ -1,0 +1,30 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "lucide-react",
+  "radix-ui",
+  "motion"
+ ],
+ "description": "An animated Context Menu component for SmoothUI with spring animations, nested submenus, and keyboard navigation.",
+ "devDependencies": [],
+ "name": "context-menu",
+ "registryDependencies": [
+  "https://smoothui.dev/r/lib.json"
+ ],
+ "title": "Context Menu",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/context-menu/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/context-menu.json",
+  "sha256": "a23f26a3d86039720c35907bc7e5112f289c9f5298c7766caa512c3ffbd52acd"
+ }
+}

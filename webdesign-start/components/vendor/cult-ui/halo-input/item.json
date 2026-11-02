@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "halo-input",
+ "type": "registry:ui",
+ "description": "Single-line and multiline inputs with frosted fill and gradient rim for generic forms",
+ "dependencies": [
+  "@base-ui/react",
+  "motion"
+ ],
+ "files": [
+  {
+   "path": "registry/default/ui/halo-input.tsx",
+   "type": "registry:ui",
+   "local": "halo-input.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/halo-input.json",
+  "sha256": "4d398bdc765d131474125e1d81b219723e7fc762c3c275705ab1fe07cb6808c4"
+ }
+}

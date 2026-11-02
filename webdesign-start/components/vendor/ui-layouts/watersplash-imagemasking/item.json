@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "watersplash-imagemasking",
+ "dependencies": [
+  "motion"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/clip-path/water-splash-image-masking.tsx",
+   "type": "registry:component",
+   "local": "water-splash-image-masking.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/watersplash-imagemasking.json",
+  "sha256": "aaa0307bf72ac1cec063f870ee9e9d8114b16b11ed846904180701d91b65ecb7"
+ }
+}

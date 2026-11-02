@@ -1,0 +1,11 @@
+{
+ "id": "kokonut",
+ "repo": "https://github.com/kokonut-labs/kokonutui",
+ "license": "MIT",
+ "license_path": "LICENSE",
+ "commit": "4d497b7b03f02ffd07225e638c0b9ace3f892dbb",
+ "fetched": "2026-11-01",
+ "registry_sha256": "fe55755d8dfda7f11d76fa566bf28ad176bda8d5a3f85ce1d7590dbe659b9f83",
+ "items": 107,
+ "skipped": []
+}

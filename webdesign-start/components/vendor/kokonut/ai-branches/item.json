@@ -1,0 +1,20 @@
+{
+ "name": "ai-branches",
+ "type": "registry:component",
+ "dependencies": [
+  "lucide-react",
+  "motion"
+ ],
+ "files": [
+  {
+   "type": "registry:component",
+   "path": "/components/kokonutui/ai-branches.tsx",
+   "target": "components/kokonutui/ai-branches.tsx",
+   "local": "ai-branches.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://kokonutui.com/r/ai-branches.json",
+  "sha256": "c1f7313f69df64212205afdf92e80a011942478cffa039ccefc51d4d5bd944fd"
+ }
+}

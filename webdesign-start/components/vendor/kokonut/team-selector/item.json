@@ -1,0 +1,20 @@
+{
+ "name": "team-selector",
+ "type": "registry:component",
+ "dependencies": [
+  "motion",
+  "lucide-react"
+ ],
+ "files": [
+  {
+   "type": "registry:component",
+   "path": "/components/kokonutui/team-selector.tsx",
+   "target": "components/kokonutui/team-selector.tsx",
+   "local": "team-selector.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://kokonutui.com/r/team-selector.json",
+  "sha256": "9b12b2bc72f1a8b8c183684dc7a21aa133e8ab059d21cdc4566af1b77e87b233"
+ }
+}

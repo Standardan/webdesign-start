@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-select-6",
+ "description": "Select with groups",
+ "registryDependencies": [
+  "@coss/select"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-64"
+ },
+ "categories": [
+  "select"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-select-6.tsx",
+   "type": "registry:block",
+   "local": "p-select-6.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-select-6.json",
+  "sha256": "883a720f8eff3a5aa0163b194080deadf6ce0045568c5923b3e3c8e45c7d0cc4"
+ }
+}

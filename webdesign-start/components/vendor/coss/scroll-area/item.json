@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "scroll-area",
+ "dependencies": [
+  "@base-ui/react"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/default/ui/scroll-area.tsx",
+   "type": "registry:ui",
+   "local": "scroll-area.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/scroll-area.json",
+  "sha256": "ee3098b8c7e9161e59b053f4532a32c3236fc5517e1b40a80a488a9fe7a7e607"
+ }
+}

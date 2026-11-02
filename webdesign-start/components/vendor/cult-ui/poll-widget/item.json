@@ -1,0 +1,28 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "poll-widget",
+ "type": "registry:ui",
+ "description": "Poll widget with inline, popover, and dialog modes, optional results, and animations",
+ "dependencies": [
+  "@radix-ui/react-use-controllable-state",
+  "class-variance-authority",
+  "lucide-react",
+  "motion"
+ ],
+ "registryDependencies": [
+  "button",
+  "dialog",
+  "popover"
+ ],
+ "files": [
+  {
+   "path": "registry/default/ui/poll-widget.tsx",
+   "type": "registry:ui",
+   "local": "poll-widget.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/poll-widget.json",
+  "sha256": "94af5b8cab7df35fc0499e49c05af16b1443f91f38b773afd7f14909cac06130"
+ }
+}

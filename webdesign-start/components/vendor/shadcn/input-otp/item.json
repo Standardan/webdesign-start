@@ -1,0 +1,20 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "input-otp",
+ "dependencies": [
+  "cn",
+  "input-otp"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/new-york-v4/ui/input-otp.tsx",
+   "type": "registry:ui",
+   "local": "input-otp.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://ui.shadcn.com/r/styles/new-york-v4/input-otp.json",
+  "sha256": "4700e3d241168a63ef104531a643c7949b170b47351e6b005137f99d0b6b4a41"
+ }
+}

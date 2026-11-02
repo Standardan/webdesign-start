@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "border-beam-input",
+ "type": "registry:ui",
+ "description": "border-beam on Base UI input and input-group primitives with line or full border glow",
+ "dependencies": [
+  "@base-ui/react",
+  "border-beam"
+ ],
+ "registryDependencies": [
+  "input-group"
+ ],
+ "files": [
+  {
+   "path": "registry/default/ui/border-beam-input.tsx",
+   "type": "registry:ui",
+   "local": "border-beam-input.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/border-beam-input.json",
+  "sha256": "f5b08eac5177fedb35cf455692dde7d8f7a6435689b780f58c3749e3f0f291ed"
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "motion"
+ ],
+ "description": "An AsciiRender component for SmoothUI.",
+ "devDependencies": [],
+ "name": "ascii-render",
+ "registryDependencies": [],
+ "title": "Ascii Render",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/ascii-render/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/ascii-render.json",
+  "sha256": "f93df058e1dfb7851bdf2cbfd318deed02949361d72a8903d588f9ecd2b37a96"
+ }
+}

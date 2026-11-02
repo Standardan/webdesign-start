@@ -1,0 +1,29 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "motion"
+ ],
+ "description": "Simple testimonials block with auto-rotating cards",
+ "devDependencies": [],
+ "name": "testimonials-1",
+ "registryDependencies": [
+  "https://smoothui.dev/r/data.json",
+  "https://smoothui.dev/r/tokens.json"
+ ],
+ "title": "Testimonials 1",
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/testimonials-1/index.tsx",
+   "type": "registry:block",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/testimonials-1.json",
+  "sha256": "48d05e92ec8702f08d7e4e859018785253f292e66bf3f8175bb1747ab33c2484"
+ }
+}

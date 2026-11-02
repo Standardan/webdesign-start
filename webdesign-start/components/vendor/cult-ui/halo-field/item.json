@@ -1,0 +1,20 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "halo-field",
+ "type": "registry:ui",
+ "description": "Form field layout (label, description, error) for HaloInput and HaloTextarea",
+ "registryDependencies": [
+  "field"
+ ],
+ "files": [
+  {
+   "path": "registry/default/ui/halo-field.tsx",
+   "type": "registry:ui",
+   "local": "halo-field.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/halo-field.json",
+  "sha256": "e3c4586affe06546c49100a759caca49a7fd6272fd9032f1d61fe6951adbc7b8"
+ }
+}

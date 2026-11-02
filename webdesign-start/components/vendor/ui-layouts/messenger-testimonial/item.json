@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "messenger-testimonial",
+ "dependencies": [
+  "motion"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "../../packages/blocks/src/testimonial-section/messenger-testimonial.tsx",
+   "type": "registry:block",
+   "local": "messenger-testimonial.tsx"
+  },
+  {
+   "path": "./components/ui/timeline-animation.tsx",
+   "type": "registry:component",
+   "local": "timeline-animation.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/messenger-testimonial.json",
+  "sha256": "236984ec14ccce9d4adb7c2e2a377a9eec3771b38b29992835ca8e1e9944cbb6"
+ }
+}

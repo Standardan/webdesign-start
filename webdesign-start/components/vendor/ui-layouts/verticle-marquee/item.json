@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "verticle-marquee",
+ "dependencies": [],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/marquee/verticle-marquee.tsx",
+   "type": "registry:component",
+   "local": "verticle-marquee.tsx"
+  },
+  {
+   "path": "./components/ui/marquee.tsx",
+   "type": "registry:component",
+   "local": "marquee.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/verticle-marquee.json",
+  "sha256": "49be28712ca998e33e2d17c3a0b838ea4c61a33b7700c0464e00a97434eaf254"
+ }
+}

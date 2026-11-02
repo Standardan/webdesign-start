@@ -1,0 +1,17 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "squiggle-arrow",
+ "type": "registry:ui",
+ "description": "A playful, hand-drawn squiggly arrow component with customizable variants, directions, and sizes",
+ "files": [
+  {
+   "path": "registry/default/ui/squiggle-arrow.tsx",
+   "type": "registry:ui",
+   "local": "squiggle-arrow.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/squiggle-arrow.json",
+  "sha256": "42a7353cd70c6abdbba1252a388b49de5528a8c7d2f560d65922ae00384f9c89"
+ }
+}

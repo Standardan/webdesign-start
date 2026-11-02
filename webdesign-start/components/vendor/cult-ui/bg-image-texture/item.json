@@ -1,0 +1,17 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "bg-image-texture",
+ "type": "registry:ui",
+ "description": "Background texture component with multiple texture variants and customizable opacity",
+ "files": [
+  {
+   "path": "registry/default/ui/bg-image-texture.tsx",
+   "type": "registry:ui",
+   "local": "bg-image-texture.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/bg-image-texture.json",
+  "sha256": "d340b69b4dc7547e868b3a3081b20c77bc782080d2082877cf6434a25a956b6d"
+ }
+}

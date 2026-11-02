@@ -1,0 +1,17 @@
+{
+ "name": "plucked-text",
+ "type": "registry:component",
+ "dependencies": [],
+ "files": [
+  {
+   "type": "registry:component",
+   "path": "/components/kokonutui/plucked-text.tsx",
+   "target": "components/kokonutui/plucked-text.tsx",
+   "local": "plucked-text.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://kokonutui.com/r/plucked-text.json",
+  "sha256": "d368f58cd8f67833320e6ccd019f9a9672a259eed1428a3aa8e93232361ea9bc"
+ }
+}

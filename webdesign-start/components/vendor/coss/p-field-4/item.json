@@ -1,0 +1,30 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-field-4",
+ "description": "Field showing validation error",
+ "registryDependencies": [
+  "@coss/field",
+  "@coss/input"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-64"
+ },
+ "categories": [
+  "error",
+  "field",
+  "input",
+  "label"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-field-4.tsx",
+   "type": "registry:block",
+   "local": "p-field-4.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-field-4.json",
+  "sha256": "c810b25d0da94c848fa3f88c693b42e3ca7fcc1b7a83c737c19b718aadd98ca0"
+ }
+}

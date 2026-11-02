@@ -1,0 +1,35 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-command-2",
+ "description": "Command palette with AI assistant",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "@coss/autocomplete",
+  "@coss/button",
+  "@coss/command",
+  "@coss/empty",
+  "@coss/input",
+  "@coss/kbd",
+  "@coss/scroll-area",
+  "@coss/skeleton",
+  "@coss/spinner"
+ ],
+ "categories": [
+  "command",
+  "dialog"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-command-2.tsx",
+   "type": "registry:block",
+   "local": "p-command-2.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-command-2.json",
+  "sha256": "c57aa8fb32836953ba293ce5325145e33f67a365e3109388029d487319daae88"
+ }
+}

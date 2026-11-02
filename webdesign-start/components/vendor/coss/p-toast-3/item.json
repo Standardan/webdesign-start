@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-toast-3",
+ "description": "Loading-state stacked toast",
+ "registryDependencies": [
+  "@coss/button",
+  "@coss/toast"
+ ],
+ "categories": [
+  "toast"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-toast-3.tsx",
+   "type": "registry:block",
+   "local": "p-toast-3.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-toast-3.json",
+  "sha256": "5deff78f0ddfe7f2ce41508963ebd69c68768215b813629669ca11215b27e8a4"
+ }
+}

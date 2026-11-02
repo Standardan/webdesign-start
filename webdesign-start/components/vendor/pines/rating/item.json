@@ -1,0 +1,30 @@
+{
+ "name": "rating",
+ "type": "html",
+ "files": [
+  {
+   "path": "elements/rating-examples/example-01.html",
+   "local": "rating-examples__example-01.html",
+   "sha256": "3fc3f3394905ed4998b458ab978472df952294a6241e1e851714f5323f5bc87a"
+  },
+  {
+   "path": "elements/rating-examples/example-02.html",
+   "local": "rating-examples__example-02.html",
+   "sha256": "f42c20754237bf97b592858e01147c53ef0d75779f3684ee042f1fbd8d6145b3"
+  },
+  {
+   "path": "elements/rating.html",
+   "local": "rating.html",
+   "sha256": "41c94ab1394ac722ee3e31ce3a9672857ec68b45e21d089eca8ad6fa5253b7b1"
+  },
+  {
+   "path": "elements/rating.json",
+   "local": "rating.json",
+   "sha256": "d059c355f8f31be2ffe957b94227912e9b6bd1c3a08b6102d4932833c355b3eb"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/thedevdojo/pines/tree/58ef28be4c4e5793b809625887dc2d0b30d7310e/elements/rating-examples",
+  "sha256": "e35275f9cc09af3cedb6769ed246456fb19c822661030a5a5eb4e42b118517db"
+ }
+}

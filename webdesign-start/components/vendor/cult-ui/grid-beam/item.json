@@ -1,0 +1,17 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "grid-beam",
+ "type": "registry:ui",
+ "description": "Canvas grid beam animation with palette presets, SVG dividers, and composable headless pieces via useGridBeam",
+ "files": [
+  {
+   "path": "registry/default/ui/grid-beam.tsx",
+   "type": "registry:ui",
+   "local": "grid-beam.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/grid-beam.json",
+  "sha256": "33837f9e07bb292fa3bace431d5608fc15ba569b95b3113c491fdc4425a42cd2"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "core-cohere",
+ "type": "registry:ui",
+ "title": "Cohere logo",
+ "description": "Tailark core cohere svg logo",
+ "files": [
+  {
+   "path": "core/ui/svgs/cohere.tsx",
+   "type": "registry:ui",
+   "target": "@ui/svgs/cohere.tsx",
+   "local": "cohere.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://tailark.com/r/core-cohere.json",
+  "sha256": "6dfbfd13b27acd66e06ac5caf5cee15302dc1057a5ab683b73a124207b9b9645"
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "lucide-react",
+  "motion"
+ ],
+ "description": "Full ChatGPT-style chat surface — sidebar, transcript and composer — wired to a simulated agent so every AI component is on screen.",
+ "devDependencies": [],
+ "name": "chat-template",
+ "registryDependencies": [
+  "https://smoothui.dev/r/ai-approval.json",
+  "https://smoothui.dev/r/ai-artifact.json",
+  "https://smoothui.dev/r/ai-context-meter.json",
+  "https://smoothui.dev/r/ai-conversation.json",
+  "https://smoothui.dev/r/ai-core.json",
+  "https://smoothui.dev/r/ai-diff.json",
+  "https://smoothui.dev/r/ai-loader.json",
+  "https://smoothui.dev/r/ai-message.json",
+  "https://smoothui.dev/r/ai-prompt-input.json",
+  "https://smoothui.dev/r/ai-reasoning.json",
+  "https://smoothui.dev/r/ai-response.json",
+  "https://smoothui.dev/r/ai-sources.json",
+  "https://smoothui.dev/r/ai-suggestions.json",
+  "https://smoothui.dev/r/ai-task-list.json",
+  "https://smoothui.dev/r/ai-tool-call.json",
+  "https://smoothui.dev/r/siri-orb.json",
+  "https://smoothui.dev/r/smooth-button.json",
+  "https://smoothui.dev/r/data.json"
+ ],
+ "title": "Chat Template",
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "chat-data.ts",
+   "target": "components/smoothui/chat-template/chat-data.ts",
+   "type": "registry:block",
+   "local": "chat-data.ts"
+  },
+  {
+   "path": "chat-sidebar.tsx",
+   "target": "components/smoothui/chat-template/chat-sidebar.tsx",
+   "type": "registry:block",
+   "local": "chat-sidebar.tsx"
+  },
+  {
+   "path": "chat-thread.tsx",
+   "target": "components/smoothui/chat-template/chat-thread.tsx",
+   "type": "registry:block",
+   "local": "chat-thread.tsx"
+  },
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/chat-template/index.tsx",
+   "type": "registry:block",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/chat-template.json",
+  "sha256": "4f031634a0d12f449267904a67bee89f0319d294f2c86084a5f09d5e492e5bde"
+ }
+}

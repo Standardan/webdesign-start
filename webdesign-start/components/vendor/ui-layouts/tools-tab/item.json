@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "tools-tab",
+ "dependencies": [],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/tabs/tools-tab.tsx",
+   "type": "registry:component",
+   "local": "tools-tab.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/tools-tab.json",
+  "sha256": "4d6924563c99744ab618ecd83726ca06e631415e2b3fd22e36a9bd168c013486"
+ }
+}

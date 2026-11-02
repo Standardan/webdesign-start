@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-select-4",
+ "description": "Disabled select",
+ "registryDependencies": [
+  "@coss/select"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-64"
+ },
+ "categories": [
+  "select"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-select-4.tsx",
+   "type": "registry:block",
+   "local": "p-select-4.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-select-4.json",
+  "sha256": "7c9641efabb4f434789b9a1a6e7f706bcc3efbef0c4cc100c1bd2f3764b29057"
+ }
+}

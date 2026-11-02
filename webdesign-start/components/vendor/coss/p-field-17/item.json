@@ -1,0 +1,30 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-field-17",
+ "description": "Field with number field",
+ "registryDependencies": [
+  "@coss/field",
+  "@coss/number-field"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-64"
+ },
+ "categories": [
+  "field",
+  "input",
+  "label",
+  "number field"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-field-17.tsx",
+   "type": "registry:block",
+   "local": "p-field-17.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-field-17.json",
+  "sha256": "241cf502c16db8490d64724608b92b0a41dbf07a9af4e0bb84bd394ada2e6bd0"
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "name": "text-morph",
+ "type": "registry:ui",
+ "registryDependencies": [],
+ "dependencies": [
+  "motion"
+ ],
+ "devDependencies": [],
+ "tailwind": {},
+ "cssVars": {
+  "light": {},
+  "dark": {}
+ },
+ "files": [
+  {
+   "path": "text-morph.tsx",
+   "type": "registry:ui",
+   "local": "text-morph.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://motion-primitives.com/c/text-morph.json",
+  "sha256": "b1b22f1a9cc96842e63d359955f0942b632b60e109a667f3885a6ce3cec90752"
+ }
+}

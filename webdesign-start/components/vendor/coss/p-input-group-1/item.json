@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-input-group-1",
+ "description": "Basic input group",
+ "registryDependencies": [
+  "@coss/input-group"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-64"
+ },
+ "categories": [
+  "input group"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-input-group-1.tsx",
+   "type": "registry:block",
+   "local": "p-input-group-1.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-input-group-1.json",
+  "sha256": "19ad469316905cdda35a4e55c20ca3d2bdb901632afd80a5914770ab993f4001"
+ }
+}

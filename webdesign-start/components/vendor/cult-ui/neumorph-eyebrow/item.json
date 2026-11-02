@@ -1,0 +1,20 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "neumorph-eyebrow",
+ "type": "registry:ui",
+ "description": "Neumorphic eyebrow component with soft shadow effects and modern styling",
+ "dependencies": [
+  "class-variance-authority"
+ ],
+ "files": [
+  {
+   "path": "registry/default/ui/neumorph-eyebrow.tsx",
+   "type": "registry:ui",
+   "local": "neumorph-eyebrow.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/neumorph-eyebrow.json",
+  "sha256": "cec5bba9c17b30ba1c70556c5aeca3718b5f9e8a02f940249382bef59c95105e"
+ }
+}

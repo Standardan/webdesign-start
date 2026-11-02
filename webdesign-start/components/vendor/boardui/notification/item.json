@@ -1,0 +1,56 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "notification",
+ "type": "registry:ui",
+ "title": "Notification",
+ "description": "Dismissible notification with status icons, avatars, action buttons, and timed countdown.",
+ "dependencies": [
+  "@remixicon/react@^4.9.0",
+  "motion@^12.42.2"
+ ],
+ "registryDependencies": [
+  "avatar",
+  "button",
+  "close-button",
+  "cx",
+  "direction"
+ ],
+ "meta": {
+  "docsUrl": "https://www.boardui.com/components/notification",
+  "example": "import { Notification } from \"@/components/base/notification/notification\";\n\nexport function Example() {\n  return (\n    <Notification\n      avatar={{\n        src: \"/avatars/katherine-moss.webp\",\n        alt: \"Katherine Moss\",\n        presence: \"online\",\n      }}\n      title=\"Katherine Moss\"\n      timestamp=\"2 mins ago\"\n      description=\"I've finished adding my notes. Happy for us to review whenever you're ready!\"\n      actions={[\n        { label: \"Dismiss\", variant: \"secondary\" },\n        { label: \"View changelog\", variant: \"primary\" },\n      ]}\n    />\n  );\n}",
+  "snippets": [
+   {
+    "label": "states",
+    "code": "<Notification\n  status=\"information\"\n  title=\"New version available\"\n  description=\"Refresh to start using the latest dashboard updates.\"\n/>\n\n<Notification\n  status=\"success\"\n  title=\"Changes saved\"\n  description=\"Your workspace settings have been updated.\"\n/>\n\n<Notification\n  status=\"error\"\n  title=\"Upload failed\"\n  description=\"Check the file size and try again.\"\n/>"
+   },
+   {
+    "label": "visuals",
+    "code": "import { RiSparklingFill } from \"@remixicon/react\";\n\n{/* Custom icon */}\n<Notification\n  icon={RiSparklingFill}\n  title=\"Custom icon\"\n  description=\"Use any Remix icon.\"\n/>\n\n{/* Avatar with presence */}\n<Notification\n  avatar={{\n    src: \"/avatars/livia-saris.webp\",\n    alt: \"Livia Saris\",\n    presence: \"busy\",\n  }}\n  title=\"Livia Saris\"\n  timestamp=\"just now\"\n  description=\"Mentioned you in the launch checklist.\"\n/>"
+   },
+   {
+    "label": "actions",
+    "code": "<Notification\n  status=\"information\"\n  title=\"Backup ready\"\n  description=\"Your latest workspace backup is ready to download.\"\n  actions={[\n    { label: \"Not now\", variant: \"secondary\", onClick: dismiss },\n    { label: \"Download\", variant: \"primary\", onClick: download },\n  ]}\n/>"
+   },
+   {
+    "label": "position",
+    "code": "import {\n  Notification,\n  NotificationViewport,\n} from \"@/components/base/notification/notification\";\n\n<NotificationViewport position=\"top-center\">\n  <Notification\n    status=\"information\"\n    title=\"New version available\"\n    description=\"Refresh to start using the latest dashboard updates.\"\n  />\n</NotificationViewport>\n\n{/* Available positions:\n    top-left, top-center, top-right,\n    bottom-left, bottom-center, bottom-right */}"
+   },
+   {
+    "label": "countdown",
+    "code": "const [notifications, setNotifications] = useState([]);\n\nfunction showNotification(variant) {\n  setNotifications((current) => [\n    ...current,\n    { id: crypto.randomUUID(), variant },\n  ]);\n}\n\n<Button onClick={() => showNotification(\"success\")}>Replay notification</Button>\n<Button onClick={() => showNotification(\"information\")}>Information</Button>\n<Button onClick={() => showNotification(\"error\")}>Error</Button>\n<Button onClick={() => showNotification(\"avatar\")}>With avatar</Button>\n<Button onClick={() => showNotification(\"actions\")}>With buttons</Button>\n\n<NotificationViewport>\n  {notifications.map((notification) => (\n    <Notification\n      {...variants[notification.variant]}\n      key={notification.id}\n      autoDismissDuration={2500}\n      introDelay={0}\n      onDismiss={() =>\n        setNotifications((current) =>\n          current.filter((item) => item.id !== notification.id)\n        )\n      }\n    />\n  ))}\n</NotificationViewport>"
+   }
+  ]
+ },
+ "files": [
+  {
+   "path": "components/base/notification/notification.tsx",
+   "type": "registry:component",
+   "target": "components/base/notification/notification.tsx",
+   "local": "notification.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.boardui.com/r/notification.json",
+  "sha256": "489a5d231f34bf467b1b1f0769e562b41b82972ea311a29f54ed2c1677c3ced9"
+ }
+}

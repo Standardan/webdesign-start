@@ -1,0 +1,20 @@
+{
+ "name": "hover-card",
+ "type": "html",
+ "files": [
+  {
+   "path": "elements/hover-card.html",
+   "local": "hover-card.html",
+   "sha256": "9e90865b262ac897d8fed73e2fbd0fc844910b34a6e4a7353ece549fb9a5eded"
+  },
+  {
+   "path": "elements/hover-card.json",
+   "local": "hover-card.json",
+   "sha256": "8a2e3ef0928c3fd2803d3fb56947da62466056ac07b1be77ba42238cb635148f"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/thedevdojo/pines/tree/58ef28be4c4e5793b809625887dc2d0b30d7310e/elements",
+  "sha256": "9afa3a1f6f1f25f98d1bc850309f934a5cdc270749a704e264461fd83d86da8e"
+ }
+}

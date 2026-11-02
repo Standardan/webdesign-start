@@ -1,0 +1,30 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "motion",
+  "lucide-react"
+ ],
+ "description": "A AppDownloadStack component for SmoothUI.",
+ "devDependencies": [],
+ "name": "app-download-stack",
+ "registryDependencies": [
+  "https://smoothui.dev/r/smooth-button.json",
+  "https://smoothui.dev/r/data.json"
+ ],
+ "title": "App Download Stack",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/app-download-stack/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/app-download-stack.json",
+  "sha256": "d86be0f10ae4922dfcc6c843a7a8bf62e9c5049681cb28111086cf78f60d1908"
+ }
+}

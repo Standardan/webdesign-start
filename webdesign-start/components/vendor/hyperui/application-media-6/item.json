@@ -1,0 +1,15 @@
+{
+ "name": "application-media-6",
+ "type": "html",
+ "files": [
+  {
+   "path": "public/examples/application/media/6.html",
+   "local": "6.html",
+   "sha256": "7e8befaf674227984d562d3c354149ec9f3b97cd5bc6bca7d17037692dfe987e"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/markmead/hyperui/tree/637323c8d3046645ac5f28edc2074d18f22a2b94/public/examples/application/media",
+  "sha256": "b9c327708de67ae3ddd17e6bf0392ea7f933095d1c0d5cbfac35c4e5b9641901"
+ }
+}

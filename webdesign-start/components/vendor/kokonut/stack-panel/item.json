@@ -1,0 +1,20 @@
+{
+ "name": "stack-panel",
+ "type": "registry:component",
+ "dependencies": [
+  "lucide-react",
+  "motion"
+ ],
+ "files": [
+  {
+   "type": "registry:component",
+   "path": "/components/kokonutui/stack-panel.tsx",
+   "target": "components/kokonutui/stack-panel.tsx",
+   "local": "stack-panel.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://kokonutui.com/r/stack-panel.json",
+  "sha256": "5b4387f1fd62f5febc5be8da1ab9962d1821301a69262ea8704bb64edf29eabe"
+ }
+}

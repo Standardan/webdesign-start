@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "accordion",
+ "dependencies": [
+  "@base-ui/react"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/default/ui/accordion.tsx",
+   "type": "registry:ui",
+   "local": "accordion.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/accordion.json",
+  "sha256": "302fc6eacf0cffffd2d3f0cd1d1063d7aceaff36f8022a063df2bf579933a55a"
+ }
+}

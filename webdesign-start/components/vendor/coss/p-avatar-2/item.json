@@ -1,0 +1,23 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-avatar-2",
+ "description": "Fallback-only avatar",
+ "registryDependencies": [
+  "@coss/avatar"
+ ],
+ "categories": [
+  "avatar"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-avatar-2.tsx",
+   "type": "registry:block",
+   "local": "p-avatar-2.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-avatar-2.json",
+  "sha256": "25e593d050f3763211afe0b470157032deca1854303a29a628555b53a757fb96"
+ }
+}

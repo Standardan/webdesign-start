@@ -1,0 +1,23 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-calendar-4",
+ "description": "Calendar with month/year dropdown navigation",
+ "registryDependencies": [
+  "@coss/calendar"
+ ],
+ "categories": [
+  "calendar"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-calendar-4.tsx",
+   "type": "registry:block",
+   "local": "p-calendar-4.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-calendar-4.json",
+  "sha256": "e68eae357cec680c6dd92e8c7241a81b8af9c0d5d44d8505963f151026f84d0a"
+ }
+}

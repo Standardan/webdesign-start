@@ -1,0 +1,22 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "scroll-text-marquee",
+ "dependencies": [
+  "motion",
+  "@motionone/utils"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./components/ui/scroll-text-marque.tsx",
+   "type": "registry:component",
+   "local": "scroll-text-marque.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/scroll-text-marquee.json",
+  "sha256": "41b54c3354ffc92a3738e41175246dbfb1f13e1aad28de8b68b78e49d542d97a"
+ }
+}

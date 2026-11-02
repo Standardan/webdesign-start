@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-badge-7",
+ "description": "Warning badge",
+ "registryDependencies": [
+  "@coss/badge"
+ ],
+ "categories": [
+  "badge",
+  "warning"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-badge-7.tsx",
+   "type": "registry:block",
+   "local": "p-badge-7.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-badge-7.json",
+  "sha256": "fa47d6f422601fa823564838885c06581d126be4817a7f84cf67f49d1dbce93d"
+ }
+}

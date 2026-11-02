@@ -1,0 +1,20 @@
+{
+ "name": "application-badges-5",
+ "type": "html",
+ "files": [
+  {
+   "path": "public/examples/application/badges/5-dark.html",
+   "local": "5-dark.html",
+   "sha256": "767fb87073ef2ab8d5ac17ce95b4aac89188f0cc368217eb5fa88dbcce342365"
+  },
+  {
+   "path": "public/examples/application/badges/5.html",
+   "local": "5.html",
+   "sha256": "a98c2c74b32b3bc4e78ea4f85f74a42b3d7e640b9502cfd4d725ef1ffe1328f6"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/markmead/hyperui/tree/637323c8d3046645ac5f28edc2074d18f22a2b94/public/examples/application/badges",
+  "sha256": "59debe8f42ec6f4c6641b7868393bc4b40306c0109a31325f0591e1ef71f7325"
+ }
+}

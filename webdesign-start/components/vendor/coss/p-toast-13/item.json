@@ -1,0 +1,30 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-toast-13",
+ "description": "Anchored deduplicated error toast",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "@coss/button",
+  "@coss/toast",
+  "@coss/tooltip"
+ ],
+ "categories": [
+  "toast",
+  "button",
+  "error"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-toast-13.tsx",
+   "type": "registry:block",
+   "local": "p-toast-13.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-toast-13.json",
+  "sha256": "d7cf6d1251719e29b03e1de548792e35c6fa06b45a9c4a20aa8657d56f6a1705"
+ }
+}

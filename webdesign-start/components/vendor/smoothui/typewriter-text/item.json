@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [],
+ "description": "A TypewriterText component for SmoothUI.",
+ "devDependencies": [],
+ "name": "typewriter-text",
+ "registryDependencies": [],
+ "title": "Typewriter Text",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/typewriter-text/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/typewriter-text.json",
+  "sha256": "df0576d304086945bb050c324936a0cb3ba79d4cdd0cf91ec9a495a7eb26515b"
+ }
+}

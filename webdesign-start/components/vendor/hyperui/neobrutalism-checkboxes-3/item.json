@@ -1,0 +1,20 @@
+{
+ "name": "neobrutalism-checkboxes-3",
+ "type": "html",
+ "files": [
+  {
+   "path": "public/examples/neobrutalism/checkboxes/3-dark.html",
+   "local": "3-dark.html",
+   "sha256": "63c72e77e10d97e81afe8ef1974ee3e9e5770f828b84fb402829600f1640d4bc"
+  },
+  {
+   "path": "public/examples/neobrutalism/checkboxes/3.html",
+   "local": "3.html",
+   "sha256": "ad93fff5274f970a72a8c7fb3c0c60471714f2ff51a8ff4e6e73d7e32da9b0db"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/markmead/hyperui/tree/637323c8d3046645ac5f28edc2074d18f22a2b94/public/examples/neobrutalism/checkboxes",
+  "sha256": "46d4a7c3e2cb8d08b10fc451b51d6a73bd6e7dbb75c5b5b85166b21f272955fe"
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-group-9",
+ "description": "Vertical group",
+ "registryDependencies": [
+  "@coss/button",
+  "@coss/group"
+ ],
+ "categories": [
+  "group"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-group-9.tsx",
+   "type": "registry:block",
+   "local": "p-group-9.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-group-9.json",
+  "sha256": "6d95d26d28ad3d3b063de9ddaf34a87c2f7ded13daa1042b04f22b5a51fe58f2"
+ }
+}

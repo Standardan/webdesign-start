@@ -1,0 +1,27 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "motion",
+  "lucide-react"
+ ],
+ "description": "A light/dark/system theme switch with sun-moon, pill, switch and orb visual treatments.",
+ "devDependencies": [],
+ "name": "theme-toggle",
+ "registryDependencies": [],
+ "title": "Theme Toggle",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/theme-toggle/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/theme-toggle.json",
+  "sha256": "ee9071fdeb0057ad812474d072a6a1eb3990cd36521ffab082e6e09686f7e3f0"
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "faq-tabbed-explorer",
+ "dependencies": [
+  "motion"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "../../packages/blocks/src/faq-section/faq-tabbed-explorer.tsx",
+   "type": "registry:block",
+   "local": "faq-tabbed-explorer.tsx"
+  },
+  {
+   "path": "./components/ui/timeline-animation.tsx",
+   "type": "registry:component",
+   "local": "timeline-animation.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/faq-tabbed-explorer.json",
+  "sha256": "b8d7486dbbde4ae3357fa43a2fc6c6e3be843f62697b6a645e97d60269a3747d"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-button-3",
+ "description": "Secondary button",
+ "registryDependencies": [
+  "@coss/button"
+ ],
+ "categories": [
+  "button"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-button-3.tsx",
+   "type": "registry:block",
+   "local": "p-button-3.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-button-3.json",
+  "sha256": "8852f564d2a1835dcaf71ec7ee2efbd50e6f7e94810a495f2a1fcc193ea40072"
+ }
+}

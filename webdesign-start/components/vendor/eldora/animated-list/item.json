@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "animated-list",
+ "title": "animated-list",
+ "description": "An animated list component.",
+ "dependencies": [
+  "react"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/eldoraui/animated-list.tsx",
+   "type": "registry:ui",
+   "local": "animated-list.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.eldoraui.site/r/animated-list.json",
+  "sha256": "4ab1bc1f52be5960158e68303c2ec5edf1a242ff1bd7c83880f388ae3992ff79"
+ }
+}

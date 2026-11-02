@@ -1,0 +1,20 @@
+{
+ "name": "marketing-carts-3",
+ "type": "html",
+ "files": [
+  {
+   "path": "public/examples/marketing/carts/3-dark.html",
+   "local": "3-dark.html",
+   "sha256": "3bc7fd72293a14d640bfb2cd49d88d6604a2d1a01216698972add43a1885d4d8"
+  },
+  {
+   "path": "public/examples/marketing/carts/3.html",
+   "local": "3.html",
+   "sha256": "7998c1f620691b8f1c6bbe38c0b9b681587367c526b67723b4e2215ed8bc6478"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/markmead/hyperui/tree/637323c8d3046645ac5f28edc2074d18f22a2b94/public/examples/marketing/carts",
+  "sha256": "69d097bb05e7309d21a6375155584e7c7c673af7a0621f48df47a96c0e154685"
+ }
+}

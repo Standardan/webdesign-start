@@ -1,0 +1,20 @@
+{
+ "name": "marketing-empty-content-1",
+ "type": "html",
+ "files": [
+  {
+   "path": "public/examples/marketing/empty-content/1-dark.html",
+   "local": "1-dark.html",
+   "sha256": "a9193e1b37b975f4db8272d15efd4e04359f140524231aa79169c85b97eaa215"
+  },
+  {
+   "path": "public/examples/marketing/empty-content/1.html",
+   "local": "1.html",
+   "sha256": "4385b7f6af67e56b627d2799dffb83c9085ba20dee0fc579338db85698a2f167"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/markmead/hyperui/tree/637323c8d3046645ac5f28edc2074d18f22a2b94/public/examples/marketing/empty-content",
+  "sha256": "deb4683f48f69ef75fd844b1141603c6c8b1b8528422f7306c76c502181f911c"
+ }
+}

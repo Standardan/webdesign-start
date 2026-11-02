@@ -1,0 +1,31 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-popover-1",
+ "description": "Popover with a form",
+ "registryDependencies": [
+  "@coss/button",
+  "@coss/field",
+  "@coss/form",
+  "@coss/popover",
+  "@coss/textarea"
+ ],
+ "categories": [
+  "button",
+  "field",
+  "form",
+  "popover",
+  "textarea"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-popover-1.tsx",
+   "type": "registry:block",
+   "local": "p-popover-1.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-popover-1.json",
+  "sha256": "8196b4ee68cffb1f5cf6ca5caff7cccba3d515912eb3340fbbefb09d02ebcea3"
+ }
+}

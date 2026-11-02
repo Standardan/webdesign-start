@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "animated-grid-pattern",
+ "title": "Animated Grid Pattern",
+ "description": "A animated background grid pattern made with SVGs, fully customizable using Tailwind CSS.",
+ "dependencies": [
+  "motion"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/magicui/animated-grid-pattern.tsx",
+   "type": "registry:ui",
+   "local": "animated-grid-pattern.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://magicui.design/r/animated-grid-pattern.json",
+  "sha256": "a401b16f65ceeb6e5b94da19d29743f9fbdf72ef1379d63390d7370377228679"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "core-figma",
+ "type": "registry:ui",
+ "title": "Figma logo",
+ "description": "Tailark core figma svg logo",
+ "files": [
+  {
+   "path": "core/ui/svgs/figma.tsx",
+   "type": "registry:ui",
+   "target": "@ui/svgs/figma.tsx",
+   "local": "figma.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://tailark.com/r/core-figma.json",
+  "sha256": "cdc8cfffcaee9bca2cd9765a36797d99e98dffc13494ef0caa9d888bf363cfad"
+ }
+}

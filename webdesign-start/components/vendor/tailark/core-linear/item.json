@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "core-linear",
+ "type": "registry:ui",
+ "title": "Linear logo",
+ "description": "Tailark core linear svg logo",
+ "files": [
+  {
+   "path": "core/ui/svgs/linear.tsx",
+   "type": "registry:ui",
+   "target": "@ui/svgs/linear.tsx",
+   "local": "linear.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://tailark.com/r/core-linear.json",
+  "sha256": "0fe3f3183011e522225c50b746a34499d25067e0a1195bb608914a279d455379"
+ }
+}

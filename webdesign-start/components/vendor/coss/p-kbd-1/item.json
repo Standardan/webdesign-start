@@ -1,0 +1,23 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-kbd-1",
+ "description": "Keyboard shortcuts display",
+ "registryDependencies": [
+  "@coss/kbd"
+ ],
+ "categories": [
+  "kbd"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-kbd-1.tsx",
+   "type": "registry:block",
+   "local": "p-kbd-1.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-kbd-1.json",
+  "sha256": "7a7c1109a37b4140096b25bea5208edb5b1124fac42d0967541ba1d10f6cf8e3"
+ }
+}

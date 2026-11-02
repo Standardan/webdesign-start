@@ -1,6 +1,6 @@
 # webdesign-start — A Guided Web Design Skill for AI Coding Assistants
 
-**The problem this solves:** a model given one specific paragraph can build a distinct, finished site, as the [Claude Opus 5.5 · 100 HTML Files](https://miaai-lab.github.io/Claude-Opus-5.5-100-HTML-Files/) gallery shows: 100 pages, each made from one dense prompt and no skill. Given a loose request ("a site for my tire shop") the same model produces the average. This skill closes the gap. It researches audience, decisions and feasible assets; transforms principles from two or three complete reference prompts; writes and critiques **one concrete creative direction**, appends a short fixed **Business Quality Contract**, and builds once from exactly that bundle, ideally in a fresh builder context. A single objective check at desktop and phone size catches the usual first-build defects (unloaded fonts, mobile overflow, unsupported claims). No alternative builds, comparisons or redesign rounds for previews.
+**The problem this solves:** a model given one specific paragraph can build a distinct, finished site, as the [Claude Opus 5.5 · 100 HTML Files](https://miaai-lab.github.io/Claude-Opus-5.5-100-HTML-Files/) gallery shows: 100 pages, each made from one dense prompt and no skill. Given a loose request ("a site for my tire shop") the same model produces the average. This skill closes the gap. It researches audience, decisions and feasible assets; transforms principles from two or three complete reference prompts; writes and critiques **one concrete creative direction**, appends a short fixed **Business Quality Contract**, and builds once from exactly that bundle, ideally in a fresh builder context. A single check at desktop and phone size catches the usual first-build defects (unloaded fonts, mobile overflow, unsupported claims), then compares the render once with the gallery pages it studied and closes named gaps in finish. No alternative builds, past-work comparisons or redesign rounds for previews.
 
 Works with **Claude Code, Cursor, Codex, Windsurf, Grok, and any assistant that can read files**. The workflow is Markdown. Automatic updates use one bundled Python 3 standard-library script.
 
@@ -14,11 +14,11 @@ Research   verified facts plus audience, decision, differentiation and assets; l
 Study      read two or three complete gallery prompts; record principle, fit, transformation and rejection
 Direction  one coherent original builder prompt, no word/color/interaction/device quota
 Critique   one bounded evidence-backed prompt critique, at most one targeted revision, hash-bound receipts
-Components real BoardUI source + usage + theme/build instructions, or a justified native path
+Components list the page's surfaces, look each up in the vendored MIT library, copy real source or go native with a reason per surface
 Bundle     final direction + fixed Business Quality Contract + verified facts + implementation appendix
    -- gate: run_check.py check --through contract is clean --
 Build      once, from paragraph + contract + facts, ideally in a fresh builder context
-Check      one objective pass at 1440x900 and 390x844; fix named defects only
+Check      one pass at 1440x900 and 390x844 plus reference parity; fix named defects and gaps only
    -- gate: run_check.py check is clean, or the run is honestly reported as unverified --
 ```
 
@@ -58,6 +58,11 @@ webdesign-start/
 │                                #   headlines, paper ticket/receipt/stamp/tag devices, eyebrows, same-shaped
 │                                #   openings, numbered rows, card groups, twin pricing, FAQ accordions,
 │                                #   CTA bands, uniform reveals, stock section order
+├── components/                  # vendored MIT component library (see "The component library")
+│   ├── CATALOG.md               #   category index; catalog/<category>.md lists the items
+│   ├── catalog.json             #   machine index the checker reads
+│   ├── sources.json             #   libraries, licences, exclusions; categories.json is our taxonomy
+│   └── vendor/<library>/        #   upstream source per item, LICENSE, fetch provenance
 └── references/                  # loaded progressively, only when a phase needs them
     ├── gallery.md               # the 100 gallery pages: prompt links, summaries, local-business fit, how to pick
     ├── design-range.md          # style diagnostics versus real defects (client sites)
@@ -75,8 +80,8 @@ webdesign-start/
     ├── techniques.md            # code recipes: grain, glass, glow, drawn scenes, lit headlines,
     │                            #   springs, foil, reveal rituals, canvas performance
     ├── build-standards.md       # Showcase vs Project mode, performance, accessibility, honesty
-    ├── component-sourcing.md    # official BoardUI skill/MCP/registry source workflow,
-    │                            #   provenance, build evidence and fresh-builder handoff
+    ├── component-sourcing.md    # surfaces, the vendored component library, source receipts,
+    │                            #   build evidence and fresh-builder handoff
     ├── review.md                # completeness gate, cold critique, screenshot loop, first-frame
     │                            #   and sameness checks, report
     ├── polish.md                # the last layer: chrome, pause-anywhere frames, type finishing,
@@ -210,7 +215,7 @@ For real-business sites, choose the visual medium after an asset and rights chec
 
 Choose one business-fit direction from the full reference range, then use compatible elegant components where they help. `webdesign-start/references/component-sourcing.md` replaces the old library shortlist with BoardUI's official skill plus MCP/registry source workflow. Its selected source paths, dependencies and build instructions now reach preview builders in the bundle, with checked receipts. No catalog-sized context dump or component quota. Review actual desktop/mobile/full-page renders for composition, typography, spacing, imagery, coherence, finish and interaction states. One focused independent reviewer when available; disclose self-review otherwise. Fix concrete defects, rerun affected checks and escalate unresolved defects after two correction attempts. No extra concept previews or ranking tournament.
 
-For full client sites, impressive, business-specific visual craft is a primary acceptance gate. Speculative previews retain the objective-only final policy described above; the new prompt critique happens before building and does not quietly change that policy. Weak rendered craft remains an honest reported limitation, not proof that receipt checks establish beauty.
+For full client sites, impressive, business-specific visual craft is a primary acceptance gate. Speculative previews add one reference-parity look (v5.0.0) beside the gallery pages they studied, on six fixed axes; it fixes finish gaps in the same build and never opens a new direction. Weak rendered craft remains an honest reported limitation, not proof that receipt checks establish beauty.
 
 ## Version 4: prompt-contract compatibility
 
@@ -220,8 +225,24 @@ Do not replace a pinned production skill with these files piecemeal. Consumers m
 
 Prompt quality validation: see `tests/prompt-quality/README.md`. It separates deterministic procedure checks from blind judgments of specificity, coherence, relevance, feasibility, differentiation and factual fidelity. Rendered fidelity remains unverified until actual screenshots are reviewed.
 
-### BoardUI implementation handoff
+### The component library
 
-BoardUI source is fetched from its official tools/registry rather than recreated from screenshots or memory. A fresh builder receives the selected component source and usage paths, theme/dependency wiring and build/output instructions in the exact bundle. Preview source may be a multi-file React/Tailwind project compiled to static HTML/CSS/JS; existing native/static previews are not automatically migrated. Installing or reading a skill alone does not prove actual component integration.
+`webdesign-start/components/` vendors about 2,300 components from 14 MIT libraries, so a site does not reinvent date pickers, dialogs, carousels, forms, charts or marketing sections. React + Tailwind: shadcn/ui, BoardUI (free), coss ui (Origin UI's successor), Magic UI, Motion Primitives, Cult UI, Kokonut UI, Eldora UI, SmoothUI, Tailark, Kibo UI and UI Layouts. Plain HTML for single-file pages: HyperUI and Pines (Alpine). Our own taxonomy sorts them into 18 categories (booking and time, forms, overlays, navigation, charts and dashboards, marketing sections, text effects and more). `components/CATALOG.md` is the index, with one file per category, so an agent opens only what a page needs.
 
-New preview/client records add `component_handoff_version: 1`; older receipts cannot satisfy the new gate without real evidence. The fixed contract remains byte-identical and prompt-contract version 2 is unchanged. This is unreleased work: do not update a production consumer pin automatically. Source/compile receipts are completeness checks, not evidence that a command executed or a page looks good; real build and render verification remain separate.
+**Sites are built from the library, not from scratch.** The direction is written with components chosen and named by catalog id. Every interactive surface and at least one depth layer (background, text effect, motion or media) comes from the library. Hand-building is allowed only for an objective blocker (`no-match`, `honesty`, `accessibility`, `licence`), never for taste or effort.
+
+The site starter (`components/starter/`: Vite + React + Tailwind v4 + `vite-plugin-singlefile`) compiles everything into one self-contained `index.html`, so even single-file previews use React components. The workflow:
+- `run_check.py components scaffold` creates `site/`.
+- `components add <id>` installs an item and everything it requires into `site/src/vendor/`. It rewrites imports so they compile, merges CSS and npm dependencies, and records source receipts with the MIT licence.
+- `npm run build` writes `site/dist/index.html`.
+
+The checker verifies all of it:
+- the source is byte-identical to the vendored files;
+- the paragraph names every chosen item;
+- the site's own files import each one;
+- the starter tokens were replaced;
+- the output is one self-contained file.
+
+These are completeness checks, not proof that a page looks good; render review stays separate. The maintainer index installs every React item into a scratch starter and hides the ~2% whose upstream never published files they import.
+
+New preview/client records use `component_handoff_version: 2`; older receipts are refreshed with real evidence, never migrated. Maintainers refresh the library with `python tools/vendor_components.py fetch` and recategorize offline with `index`. Licences and commits are recorded in `components/sources.json` and each `vendor/<library>/_library.json`. Libraries that are not MIT (React Bits' Commons Clause, Preline, Tremor and HeroUI's Apache-2.0, BoardUI Pro) are listed there as excluded.

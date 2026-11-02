@@ -1,0 +1,23 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-button-5",
+ "description": "Destructive outline button",
+ "registryDependencies": [
+  "@coss/button"
+ ],
+ "categories": [
+  "button"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-button-5.tsx",
+   "type": "registry:block",
+   "local": "p-button-5.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-button-5.json",
+  "sha256": "f59b2d02271036d49d9e7eaab2e82207cd190e2f025aae6279f655b1d5e967fa"
+ }
+}

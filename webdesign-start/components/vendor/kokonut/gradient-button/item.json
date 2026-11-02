@@ -1,0 +1,19 @@
+{
+ "name": "gradient-button",
+ "type": "registry:component",
+ "registryDependencies": [
+  "button"
+ ],
+ "files": [
+  {
+   "type": "registry:component",
+   "path": "/components/kokonutui/gradient-button.tsx",
+   "target": "components/kokonutui/gradient-button.tsx",
+   "local": "gradient-button.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://kokonutui.com/r/gradient-button.json",
+  "sha256": "cfc5ea857b06fce21daa57e2bac35a4e0d43657f7d20f1afea5fe637abb4ea0e"
+ }
+}

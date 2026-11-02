@@ -1,0 +1,27 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "logo-cloud-02",
+ "description": "A logo cloud with flex wrap layout.",
+ "dependencies": [],
+ "categories": [
+  "logo-cloud"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/blocks/logo-cloud-02/page.tsx",
+   "type": "registry:page",
+   "target": "app/logo-cloud/page.tsx",
+   "local": "page.tsx"
+  },
+  {
+   "path": "registry/blocks/logo-cloud-02/components/logo-cloud-02.tsx",
+   "type": "registry:component",
+   "local": "logo-cloud-02.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.eldoraui.site/r/logo-cloud-02.json",
+  "sha256": "ee8d7f47c6fe878119d935e7a4219b04bc66c1a6527ada6d3b69a44fd6b81b3a"
+ }
+}

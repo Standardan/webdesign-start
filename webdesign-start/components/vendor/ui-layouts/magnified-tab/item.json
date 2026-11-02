@@ -1,0 +1,27 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "magnified-tab",
+ "dependencies": [
+  "motion",
+  "@radix-ui/react-tooltip"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/tabs/magnified-tabs.tsx",
+   "type": "registry:component",
+   "local": "magnified-tabs.tsx"
+  },
+  {
+   "path": "./components/ui/magnified-doc.tsx",
+   "type": "registry:component",
+   "local": "magnified-doc.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/magnified-tab.json",
+  "sha256": "cf503e773b3086978ab3aaa3521ceed63eb4da843903a9b2edaadc0bf6a6a0d8"
+ }
+}

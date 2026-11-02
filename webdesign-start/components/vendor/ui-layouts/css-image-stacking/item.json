@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "css-image-stacking",
+ "dependencies": [],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/external/css-image-stacking.txt",
+   "type": "registry:component",
+   "local": "css-image-stacking.txt"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/css-image-stacking.json",
+  "sha256": "c06cf041a9c5a37c956a3073fc1d368994c7fe398236eb7aa4d4109b05d8c14c"
+ }
+}

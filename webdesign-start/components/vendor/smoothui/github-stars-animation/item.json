@@ -1,0 +1,27 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "motion",
+  "lucide-react"
+ ],
+ "description": "A GitHubStarsAnimation component for SmoothUI.",
+ "devDependencies": [],
+ "name": "github-stars-animation",
+ "registryDependencies": [],
+ "title": "Github Stars Animation",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/github-stars-animation/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/github-stars-animation.json",
+  "sha256": "49486bad455e77793d5a10882e4b58ba897f19cb436325f9928d25345628330f"
+ }
+}

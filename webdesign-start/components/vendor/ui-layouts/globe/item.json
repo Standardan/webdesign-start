@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "globe",
+ "dependencies": [
+  "cobe"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./components/ui/globe.tsx",
+   "type": "registry:component",
+   "local": "globe.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/globe.json",
+  "sha256": "aa226540a997d7494f738c83eb25b06321885e92e82ad2a50820535b60631c47"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "drawer",
+ "dependencies": [
+  "@base-ui/react"
+ ],
+ "registryDependencies": [
+  "@coss/button",
+  "@coss/scroll-area"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/default/ui/drawer.tsx",
+   "type": "registry:ui",
+   "local": "drawer.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/drawer.json",
+  "sha256": "1a8cf9cf294c49b73f15f10ab3c033a67e8b8bc71e5d5b73df4f90a359e8178f"
+ }
+}

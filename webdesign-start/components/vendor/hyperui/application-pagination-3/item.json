@@ -1,0 +1,20 @@
+{
+ "name": "application-pagination-3",
+ "type": "html",
+ "files": [
+  {
+   "path": "public/examples/application/pagination/3-dark.html",
+   "local": "3-dark.html",
+   "sha256": "58d52a8b37fd4efe9120cf72693ad11afe422a556393983aa922b47d10873a4b"
+  },
+  {
+   "path": "public/examples/application/pagination/3.html",
+   "local": "3.html",
+   "sha256": "540a7909e7b11bd45b5d66d076ffdae88264bca2ce50f47b0a78e30e743221c4"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/markmead/hyperui/tree/637323c8d3046645ac5f28edc2074d18f22a2b94/public/examples/application/pagination",
+  "sha256": "5b2bcdd347ee0af2d30ff8c9fac4df4a4441513643c7dcb9486cc6d32e623f9c"
+ }
+}

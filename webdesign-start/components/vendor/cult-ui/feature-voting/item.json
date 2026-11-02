@@ -1,0 +1,20 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "feature-voting",
+ "type": "registry:ui",
+ "description": "List of features with up-vote support, optional sorting by vote count, and controlled or uncontrolled state",
+ "dependencies": [
+  "@radix-ui/react-use-controllable-state"
+ ],
+ "files": [
+  {
+   "path": "registry/default/ui/feature-voting.tsx",
+   "type": "registry:ui",
+   "local": "feature-voting.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/feature-voting.json",
+  "sha256": "60b0b97c70aede334a19f8d2790e45754a9248cdf7007bc3d422d0d5f8c707a2"
+ }
+}

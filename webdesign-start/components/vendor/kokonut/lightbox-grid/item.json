@@ -1,0 +1,19 @@
+{
+ "name": "lightbox-grid",
+ "type": "registry:component",
+ "dependencies": [
+  "motion"
+ ],
+ "files": [
+  {
+   "type": "registry:component",
+   "path": "/components/kokonutui/lightbox-grid.tsx",
+   "target": "components/kokonutui/lightbox-grid.tsx",
+   "local": "lightbox-grid.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://kokonutui.com/r/lightbox-grid.json",
+  "sha256": "65e6d28cde0bd30920f0b0a563d6213d80f2194f8bed8027c5638e92dfafc531"
+ }
+}

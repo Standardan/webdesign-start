@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "gradient-border",
+ "dependencies": [],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/card/gradient-border.tsx",
+   "type": "registry:component",
+   "local": "gradient-border.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/gradient-border.json",
+  "sha256": "939faabee47fc4ea8adcab9bb99514c3b4ecd0e6eccb6be3f24ba219b493cf0b"
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "motion",
+  "lucide-react",
+  "input-otp"
+ ],
+ "description": "A OtpSlots component for SmoothUI.",
+ "devDependencies": [],
+ "name": "otp-slots",
+ "registryDependencies": [
+  "https://smoothui.dev/r/tokens.json"
+ ],
+ "title": "Otp Slots",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/otp-slots/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/otp-slots.json",
+  "sha256": "6d05b0974df12f3601e450196848616d292c389640b41833c5e9ce2c05f2af86"
+ }
+}

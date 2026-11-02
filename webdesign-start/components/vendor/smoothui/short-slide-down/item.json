@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "motion"
+ ],
+ "description": "A ShortSlideDown text animation component for SmoothUI.",
+ "devDependencies": [],
+ "name": "short-slide-down",
+ "registryDependencies": [],
+ "title": "Short Slide Down",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/short-slide-down/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/short-slide-down.json",
+  "sha256": "cfed579e359f7605f08706127bef6c7d88c04f60edde82df6dbbdcfb9cb9f7ab"
+ }
+}

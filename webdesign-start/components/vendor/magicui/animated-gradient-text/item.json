@@ -1,0 +1,30 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "animated-gradient-text",
+ "title": "Animated Gradient Text",
+ "description": "An animated gradient background which transitions between colors for text.",
+ "cssVars": {
+  "theme": {
+   "animate-gradient": "gradient 8s linear infinite"
+  }
+ },
+ "css": {
+  "@keyframes gradient": {
+   "to": {
+    "background-position": "var(--bg-size, 300%) 0"
+   }
+  }
+ },
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/magicui/animated-gradient-text.tsx",
+   "type": "registry:ui",
+   "local": "animated-gradient-text.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://magicui.design/r/animated-gradient-text.json",
+  "sha256": "45d794c097d2ebacd555edfd98a11850ede217425ec693ce73e547a851a77881"
+ }
+}

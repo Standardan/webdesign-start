@@ -1,0 +1,36 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-number-field-10",
+ "description": "Number field in form",
+ "dependencies": [
+  "zod"
+ ],
+ "registryDependencies": [
+  "@coss/button",
+  "@coss/field",
+  "@coss/form",
+  "@coss/number-field"
+ ],
+ "meta": {
+  "className": "**:data-[slot=preview]:w-full **:data-[slot=preview]:max-w-64"
+ },
+ "categories": [
+  "number field",
+  "input",
+  "form",
+  "field",
+  "zod"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-number-field-10.tsx",
+   "type": "registry:block",
+   "local": "p-number-field-10.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-number-field-10.json",
+  "sha256": "64986b72cc88120f6c9292f60d0852312ce8973d803542b5a851cb19cb0a5a87"
+ }
+}

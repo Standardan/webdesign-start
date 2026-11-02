@@ -1,0 +1,20 @@
+{
+ "name": "neobrutalism-alerts-3",
+ "type": "html",
+ "files": [
+  {
+   "path": "public/examples/neobrutalism/alerts/3-dark.html",
+   "local": "3-dark.html",
+   "sha256": "24c38722834b92803b5b5a7d3dc0fcc214ba13c86ea0d3a4de8e0f13459f9c05"
+  },
+  {
+   "path": "public/examples/neobrutalism/alerts/3.html",
+   "local": "3.html",
+   "sha256": "17c4d731000b50c247d99d98d32d4c300e14fe2514678cbd9ebf40979289f03c"
+  }
+ ],
+ "_vendor": {
+  "url": "https://github.com/markmead/hyperui/tree/637323c8d3046645ac5f28edc2074d18f22a2b94/public/examples/neobrutalism/alerts",
+  "sha256": "90ca696d48ecae7ca331fec6a5fd9ee96cd3446f8a1628ce11b071db4728fb71"
+ }
+}

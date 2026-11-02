@@ -1,0 +1,25 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-menu-5",
+ "description": "Menu with link",
+ "registryDependencies": [
+  "@coss/button",
+  "@coss/menu"
+ ],
+ "categories": [
+  "dropdown",
+  "menu"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-menu-5.tsx",
+   "type": "registry:block",
+   "local": "p-menu-5.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-menu-5.json",
+  "sha256": "3fa1607d07d12b8ef265ce9dabb375ba560d351fc3e4430dfa959bc8621b2ec4"
+ }
+}

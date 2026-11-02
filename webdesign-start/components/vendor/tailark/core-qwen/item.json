@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "core-qwen",
+ "type": "registry:ui",
+ "title": "Qwen logo",
+ "description": "Tailark core qwen svg logo",
+ "files": [
+  {
+   "path": "core/ui/svgs/qwen.tsx",
+   "type": "registry:ui",
+   "target": "@ui/svgs/qwen.tsx",
+   "local": "qwen.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://tailark.com/r/core-qwen.json",
+  "sha256": "471e13258394a9fb953375642aedadf649e5f55615c7eb5535296617327d1096"
+ }
+}

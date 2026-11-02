@@ -1,0 +1,19 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "core-vercel",
+ "type": "registry:ui",
+ "title": "Vercel logo",
+ "description": "Tailark core vercel svg logo",
+ "files": [
+  {
+   "path": "core/ui/svgs/vercel.tsx",
+   "type": "registry:ui",
+   "target": "@ui/svgs/vercel.tsx",
+   "local": "vercel.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://tailark.com/r/core-vercel.json",
+  "sha256": "5f0b47e65804f51ea44bb8a5d84fc537768a405f6b3d5093fd35ad6874f1de30"
+ }
+}

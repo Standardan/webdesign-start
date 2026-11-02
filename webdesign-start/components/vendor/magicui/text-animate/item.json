@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "text-animate",
+ "title": "Text Animate",
+ "description": "A text animation component that animates text using a variety of different animations.",
+ "dependencies": [
+  "motion"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/magicui/text-animate.tsx",
+   "type": "registry:ui",
+   "local": "text-animate.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://magicui.design/r/text-animate.json",
+  "sha256": "ed7d6ea1c5cde25723c8773d7abea7e61f3d422467d7a1af791ea715568ec31e"
+ }
+}

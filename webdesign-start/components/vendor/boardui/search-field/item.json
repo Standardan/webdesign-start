@@ -1,0 +1,48 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "search-field",
+ "type": "registry:ui",
+ "title": "Search Field",
+ "description": "Pill or rounded search input with a clear button that fades in, Escape to clear, and a loading state, on React Aria's SearchField.",
+ "dependencies": [
+  "@remixicon/react@^4.9.0",
+  "react-aria-components@^1.17.0"
+ ],
+ "registryDependencies": [
+  "close-button",
+  "cx",
+  "input",
+  "spinner",
+  "template-copy"
+ ],
+ "meta": {
+  "docsUrl": "https://www.boardui.com/components/search-field",
+  "example": "import { useState } from \"react\";\nimport { SearchField } from \"@/components/base/search-field/search-field\";\n\nexport function Example() {\n  const [query, setQuery] = useState(\"\");\n  const results = people.filter((person) => person.name.toLowerCase().includes(query.toLowerCase()));\n  return (\n    <>\n      <SearchField aria-label=\"Search teammates\" placeholder=\"Search teammates\" value={query} onChange={setQuery} />\n      <TeamList people={results} />\n    </>\n  );\n}",
+  "snippets": [
+   {
+    "label": "shapes",
+    "code": "<SearchField label=\"Pill\" placeholder=\"Search\" />\n<SearchField label=\"Rounded\" shape=\"rounded\" placeholder=\"Search\" />\n<SearchField label=\"Pill, small\" size=\"small\" placeholder=\"Search\" />\n<SearchField label=\"Rounded, small\" size=\"small\" shape=\"rounded\" placeholder=\"Search\" />"
+   },
+   {
+    "label": "loading",
+    "code": "const [query, setQuery] = useState(\"\");\nconst { data, isFetching } = useArticles(query);\n\n<SearchField\n  label=\"Help center\"\n  placeholder=\"Search articles\"\n  value={query}\n  onChange={setQuery}\n  isLoading={isFetching}\n/>"
+   },
+   {
+    "label": "rtl",
+    "code": "import { DirectionProvider } from \"@/components/foundations/direction/direction\";\n\n<DirectionProvider locale=\"ar\">\n  <SearchField label=\"البحث في الفريق\" placeholder=\"ابحث بالاسم أو الدور\" clearLabel=\"مسح البحث\" />\n</DirectionProvider>"
+   }
+  ]
+ },
+ "files": [
+  {
+   "path": "components/base/search-field/search-field.tsx",
+   "type": "registry:component",
+   "target": "components/base/search-field/search-field.tsx",
+   "local": "search-field.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.boardui.com/r/search-field.json",
+  "sha256": "faf5c52907098376ee520792b037f794fb863d2b2adb31ca8b89966bdbc8cc0c"
+ }
+}

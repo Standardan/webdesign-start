@@ -1,0 +1,45 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "time-field",
+ "type": "registry:ui",
+ "title": "Time Field",
+ "description": "Time of day typed segment by segment in Input's field, with 12 and 24 hour cycles, seconds and limits, on React Aria's TimeField.",
+ "dependencies": [
+  "@remixicon/react@^4.9.0",
+  "react-aria-components@^1.17.0"
+ ],
+ "registryDependencies": [
+  "cx",
+  "input"
+ ],
+ "meta": {
+  "docsUrl": "https://www.boardui.com/components/time-field",
+  "example": "import { useState } from \"react\";\nimport { Time } from \"@internationalized/date\";\nimport { TimeField } from \"@/components/base/time-field/time-field\";\n\nexport function Example() {\n  const [opens, setOpens] = useState<Time | null>(new Time(9, 0));\n  const [closes, setCloses] = useState<Time | null>(new Time(18, 0));\n  const isInvalid = opens != null && closes != null && closes.compare(opens) <= 0;\n  return (\n    <>\n      <TimeField label=\"Opens\" value={opens} onChange={setOpens} />\n      <TimeField label=\"Closes\" value={closes} onChange={setCloses}\n        isInvalid={isInvalid} hint={isInvalid ? \"Must be after opening time.\" : undefined} />\n    </>\n  );\n}",
+  "snippets": [
+   {
+    "label": "formats",
+    "code": "<TimeField label=\"Departure\" hourCycle={24} defaultValue={new Time(21, 45)} />\n<TimeField label=\"Lap time\" granularity=\"second\" hourCycle={24} defaultValue={new Time(0, 4, 32)} icon={null} />\n<TimeField label=\"Reminder\" size=\"small\" defaultValue={new Time(8, 30)} />\n<TimeField label=\"Reminder\" size=\"small\" isDisabled defaultValue={new Time(8, 30)} hint=\"Reminders are off.\" />"
+   },
+   {
+    "label": "limits",
+    "code": "<TimeField\n  label=\"Delivery time\"\n  validationBehavior=\"aria\"\n  minValue={new Time(8)}\n  maxValue={new Time(20)}\n  defaultValue={new Time(21, 30)}\n  hint=\"Between 8:00 AM and 8:00 PM.\"\n/>"
+   },
+   {
+    "label": "rtl",
+    "code": "import { DirectionProvider } from \"@/components/foundations/direction/direction\";\n\n<DirectionProvider locale=\"ar\">\n  <TimeField label=\"يفتح\" defaultValue={new Time(9, 0)} />\n  <TimeField label=\"يغلق\" defaultValue={new Time(18, 0)} />\n</DirectionProvider>"
+   }
+  ]
+ },
+ "files": [
+  {
+   "path": "components/base/time-field/time-field.tsx",
+   "type": "registry:component",
+   "target": "components/base/time-field/time-field.tsx",
+   "local": "time-field.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.boardui.com/r/time-field.json",
+  "sha256": "d46f0a4ed38ad926ecbcc1eea533abbf96c3add17576658970d6d61bf18d2f8a"
+ }
+}

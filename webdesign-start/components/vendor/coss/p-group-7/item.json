@@ -1,0 +1,25 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-group-7",
+ "description": "Group with start text",
+ "registryDependencies": [
+  "@coss/group",
+  "@coss/input",
+  "@coss/label"
+ ],
+ "categories": [
+  "group"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-group-7.tsx",
+   "type": "registry:block",
+   "local": "p-group-7.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-group-7.json",
+  "sha256": "2d311437ebd5796f0964b21437af853fef6df04416706ef043b228a4c25c0c4e"
+ }
+}

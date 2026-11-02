@@ -1,0 +1,23 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-breadcrumb-2",
+ "description": "Breadcrumb with custom separator",
+ "registryDependencies": [
+  "@coss/breadcrumb"
+ ],
+ "categories": [
+  "breadcrumb"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-breadcrumb-2.tsx",
+   "type": "registry:block",
+   "local": "p-breadcrumb-2.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-breadcrumb-2.json",
+  "sha256": "4edae28fa722e5e6a5ea13fdb9d54fe61c37adbaf39b7c21d2f81d42ac1e5eff"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "name": "ai-context-meter",
+ "type": "registry:component",
+ "dependencies": [
+  "motion"
+ ],
+ "files": [
+  {
+   "type": "registry:component",
+   "path": "/components/kokonutui/ai-context-meter.tsx",
+   "target": "components/kokonutui/ai-context-meter.tsx",
+   "local": "ai-context-meter.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://kokonutui.com/r/ai-context-meter.json",
+  "sha256": "becf9ffe5b87b96e89e7c1cfba1e3fc35581eb1da407857b343a579d8e5e10b8"
+ }
+}

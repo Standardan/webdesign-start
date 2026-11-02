@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "gradient-button-group",
+ "type": "registry:ui",
+ "description": "Premium layered button group with animated active state, gradient ring accents, and theme toggle underlay",
+ "dependencies": [
+  "motion",
+  "next-themes"
+ ],
+ "files": [
+  {
+   "path": "registry/default/ui/gradient-button-group.tsx",
+   "type": "registry:ui",
+   "local": "gradient-button-group.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/gradient-button-group.json",
+  "sha256": "9fe305b2008bc8752137fce4581d695e48b506a3d28d78d225e89c980a20b192"
+ }
+}

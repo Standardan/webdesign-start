@@ -1,0 +1,28 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "motion"
+ ],
+ "description": "A reading-progress indicator with bar, ring, number and segmented variants.",
+ "devDependencies": [],
+ "name": "scroll-progress",
+ "registryDependencies": [
+  "https://smoothui.dev/r/tokens.json"
+ ],
+ "title": "Scroll Progress",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/scroll-progress/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/scroll-progress.json",
+  "sha256": "0a758627b964ded5b6e692620ccf1b68abe09f089aca20cce464d41c7c10d994"
+ }
+}

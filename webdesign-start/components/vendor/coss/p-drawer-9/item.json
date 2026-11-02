@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-drawer-9",
+ "description": "Bottom drawer with snap points",
+ "registryDependencies": [
+  "@coss/button",
+  "@coss/drawer"
+ ],
+ "categories": [
+  "drawer"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-drawer-9.tsx",
+   "type": "registry:block",
+   "local": "p-drawer-9.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-drawer-9.json",
+  "sha256": "9798eafa0f74aef36e9c3a20bacdb21a0967a6c6f5ba1802a5a355dc51850bda"
+ }
+}

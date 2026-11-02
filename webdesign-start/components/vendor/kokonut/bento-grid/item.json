@@ -1,0 +1,20 @@
+{
+ "name": "bento-grid",
+ "type": "registry:component",
+ "dependencies": [
+  "lucide-react",
+  "motion"
+ ],
+ "files": [
+  {
+   "type": "registry:component",
+   "path": "/components/kokonutui/bento-grid.tsx",
+   "target": "components/kokonutui/bento-grid.tsx",
+   "local": "bento-grid.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://kokonutui.com/r/bento-grid.json",
+  "sha256": "7a29dc9c744f068a95e37a88b74a97b2e051c21189cd616aec2976fa32716897"
+ }
+}

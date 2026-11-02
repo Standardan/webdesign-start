@@ -1,0 +1,26 @@
+{
+ "name": "sliding-number",
+ "type": "registry:ui",
+ "registryDependencies": [],
+ "dependencies": [
+  "motion",
+  "react-use-measure"
+ ],
+ "devDependencies": [],
+ "tailwind": {},
+ "cssVars": {
+  "light": {},
+  "dark": {}
+ },
+ "files": [
+  {
+   "path": "sliding-number.tsx",
+   "type": "registry:ui",
+   "local": "sliding-number.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://motion-primitives.com/c/sliding-number.json",
+  "sha256": "53dcb6bf13033d52ca74c781059d0173288c52a865f711a80fe4d1ab9f3be7cb"
+ }
+}

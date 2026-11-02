@@ -1,0 +1,25 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-radio-group-8",
+ "description": "Segmented control built with a radio group",
+ "registryDependencies": [
+  "@coss/radio-group",
+  "@coss/segmented-control"
+ ],
+ "categories": [
+  "radio group",
+  "segmented control"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-radio-group-8.tsx",
+   "type": "registry:block",
+   "local": "p-radio-group-8.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-radio-group-8.json",
+  "sha256": "1c0c135b877e71d19793d3c48167326f33939f5ee32ad7a3c3152229cf402712"
+ }
+}

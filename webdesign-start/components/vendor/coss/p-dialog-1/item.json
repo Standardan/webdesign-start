@@ -1,0 +1,27 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-dialog-1",
+ "description": "Dialog with form",
+ "registryDependencies": [
+  "@coss/button",
+  "@coss/dialog",
+  "@coss/field",
+  "@coss/form",
+  "@coss/input"
+ ],
+ "categories": [
+  "dialog"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-dialog-1.tsx",
+   "type": "registry:block",
+   "local": "p-dialog-1.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-dialog-1.json",
+  "sha256": "c7f34107ef0cf270fb0ebe6e64844ced9f12dcccb765d85452701b8249907d29"
+ }
+}

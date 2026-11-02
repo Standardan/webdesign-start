@@ -1,0 +1,23 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "terminal",
+ "title": "terminal",
+ "description": "A terminal component.",
+ "dependencies": [
+  "react",
+  "lucide-react",
+  "react-icons/go"
+ ],
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "registry/eldoraui/terminal.tsx",
+   "type": "registry:ui",
+   "local": "terminal.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.eldoraui.site/r/terminal.json",
+  "sha256": "cbe5dd3387a9389c0617addf64cc773104ab1795a386ae525fac083e4f23e591"
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "chip",
+ "type": "registry:ui",
+ "title": "Chip",
+ "description": "Status/delta chips in bold and soft variants across the accent palette.",
+ "dependencies": [],
+ "registryDependencies": [
+  "cx"
+ ],
+ "meta": {
+  "docsUrl": "https://www.boardui.com/components/chip",
+  "example": "import { Chip } from \"@/components/base/badges/chip\";\n\nexport function Example() {\n  return (\n    <div className=\"flex items-center gap-3\">\n      <Chip variant=\"bold\" color=\"lime\">+12.5%</Chip>\n      <Chip variant=\"subtle\" color=\"cyan\">$3.252</Chip>\n      <Chip variant=\"caption\" color=\"rose\">Backend Engineer</Chip>\n    </div>\n  );\n}",
+  "snippets": [
+   {
+    "label": "variants",
+    "code": "<Chip variant=\"bold\" color=\"lime\">Active</Chip>      {/* statuses, deltas */}\n<Chip variant=\"subtle\" color=\"cyan\">$3.252</Chip>    {/* values */}\n<Chip variant=\"caption\" color=\"rose\">Designer</Chip> {/* tags */}"
+   },
+   {
+    "label": "dot",
+    "code": "import { StatusDot } from \"@/components/base/badges/status-dot\";\n\n<StatusDot color=\"green\" />\n<StatusDot color=\"yellow\" />\n<StatusDot color=\"indigo\" />"
+   }
+  ]
+ },
+ "files": [
+  {
+   "path": "components/base/badges/chip.tsx",
+   "type": "registry:component",
+   "target": "components/base/badges/chip.tsx",
+   "local": "chip.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.boardui.com/r/chip.json",
+  "sha256": "4dd841a4b298b23f8e74c548d31a42df559c6ace151215378cdaff2a4d5a72ce"
+ }
+}

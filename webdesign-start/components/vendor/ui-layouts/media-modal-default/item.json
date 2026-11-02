@@ -1,0 +1,27 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "media-modal-default",
+ "dependencies": [
+  "motion",
+  "lucide-react"
+ ],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "type": "registry:component",
+ "files": [
+  {
+   "path": "./registry/components/modal/media-modal-default.tsx",
+   "type": "registry:component",
+   "local": "media-modal-default.tsx"
+  },
+  {
+   "path": "./components/ui/media-modal.tsx",
+   "type": "registry:component",
+   "local": "media-modal.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.ui-layouts.com/r/media-modal-default.json",
+  "sha256": "82e56eb020940ca66cd2fdc8c334144c80f1a2d58d82129eef2150cdb3ce8eae"
+ }
+}

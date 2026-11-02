@@ -1,0 +1,21 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "direction-aware-tabs",
+ "type": "registry:ui",
+ "description": "Tab component with direction-aware animations and smooth transitions",
+ "dependencies": [
+  "motion",
+  "react-use-measure"
+ ],
+ "files": [
+  {
+   "path": "registry/default/ui/direction-aware-tabs.tsx",
+   "type": "registry:ui",
+   "local": "direction-aware-tabs.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.cult-ui.com/r/direction-aware-tabs.json",
+  "sha256": "bfda44a08ad20dd916c8c6789766d133b97b0eb27edc7c2fe35c0d7ef7710fff"
+ }
+}

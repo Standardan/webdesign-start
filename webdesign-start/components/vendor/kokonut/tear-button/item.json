@@ -1,0 +1,17 @@
+{
+ "name": "tear-button",
+ "type": "registry:component",
+ "dependencies": [],
+ "files": [
+  {
+   "type": "registry:component",
+   "path": "/components/kokonutui/tear-button.tsx",
+   "target": "components/kokonutui/tear-button.tsx",
+   "local": "tear-button.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://kokonutui.com/r/tear-button.json",
+  "sha256": "df12536ade74736a187602b773b1fdcdccd553cb56d2affd54cdc83a31ec7da7"
+ }
+}

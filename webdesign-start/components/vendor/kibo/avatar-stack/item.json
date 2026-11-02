@@ -1,0 +1,24 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "avatar-stack",
+ "type": "registry:ui",
+ "title": "avatar-stack",
+ "description": "Avatar Stack is a component that allows you to stack and overlap avatars.",
+ "author": "Hayden Bleasel <hello@haydenbleasel.com>",
+ "dependencies": [],
+ "devDependencies": [],
+ "registryDependencies": [],
+ "css": {},
+ "files": [
+  {
+   "type": "registry:ui",
+   "path": "index.tsx",
+   "target": "components/kibo-ui/avatar-stack/index.tsx",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.kibo-ui.com/r/avatar-stack.json",
+  "sha256": "4313615e9ee7f12d8cc589522f31477b1541c8dc48113659b5551c462168336f"
+ }
+}

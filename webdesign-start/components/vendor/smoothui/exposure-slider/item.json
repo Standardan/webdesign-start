@@ -1,0 +1,28 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "motion"
+ ],
+ "description": "iOS-style exposure slider with draggable ticker and progress ring",
+ "devDependencies": [],
+ "name": "exposure-slider",
+ "registryDependencies": [
+  "https://smoothui.dev/r/tokens.json"
+ ],
+ "title": "Exposure Slider",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/exposure-slider/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/exposure-slider.json",
+  "sha256": "f74e11df036fda84e23b6dbd49692c9307a966e42a0e715544a2d25b1ee98064"
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "name": "particle-button",
+ "type": "registry:component",
+ "dependencies": [
+  "class-variance-authority",
+  "lucide-react",
+  "motion"
+ ],
+ "registryDependencies": [
+  "button"
+ ],
+ "files": [
+  {
+   "type": "registry:component",
+   "path": "/components/kokonutui/particle-button.tsx",
+   "target": "components/kokonutui/particle-button.tsx",
+   "local": "particle-button.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://kokonutui.com/r/particle-button.json",
+  "sha256": "3e65696e2605109599eb59eb3ec157ae8b253c30d184dd1e3beb018d2ab4063e"
+ }
+}

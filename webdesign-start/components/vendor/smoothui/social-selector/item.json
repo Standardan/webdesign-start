@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "author": "Eduardo Calvo <edu@smoothui.dev>",
+ "css": {},
+ "dependencies": [
+  "motion"
+ ],
+ "description": "A SocialSelector component for SmoothUI.",
+ "devDependencies": [],
+ "name": "social-selector",
+ "registryDependencies": [],
+ "title": "Social Selector",
+ "type": "registry:ui",
+ "files": [
+  {
+   "path": "index.tsx",
+   "target": "components/smoothui/social-selector/index.tsx",
+   "type": "registry:ui",
+   "local": "index.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://smoothui.dev/r/social-selector.json",
+  "sha256": "154c5dd10ef4fbda43170ade17ba7f5e5f4672dfe936e27e10b24e5fdc1161ff"
+ }
+}

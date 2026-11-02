@@ -1,0 +1,32 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "pricing-01",
+ "description": "A pricing section.",
+ "dependencies": [
+  "motion/react"
+ ],
+ "registryDependencies": [
+  "utils"
+ ],
+ "categories": [
+  "pricing"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/blocks/pricing-01/page.tsx",
+   "type": "registry:page",
+   "target": "app/pricing/page.tsx",
+   "local": "page.tsx"
+  },
+  {
+   "path": "registry/blocks/pricing-01/components/pricing.tsx",
+   "type": "registry:component",
+   "local": "pricing.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.eldoraui.site/r/pricing-01.json",
+  "sha256": "c90db81ddfc76edf77780d92063a8345bc70a9cdc000416eadc451161bbb85a3"
+ }
+}

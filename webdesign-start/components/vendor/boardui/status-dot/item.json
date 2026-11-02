@@ -1,0 +1,27 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "status-dot",
+ "type": "registry:ui",
+ "title": "Status Dot",
+ "description": "Colored status indicator dot used inside selects and tables.",
+ "dependencies": [],
+ "registryDependencies": [
+  "cx",
+  "globals"
+ ],
+ "meta": {
+  "docsUrl": "https://www.boardui.com/components/chip"
+ },
+ "files": [
+  {
+   "path": "components/base/badges/status-dot.tsx",
+   "type": "registry:component",
+   "target": "components/base/badges/status-dot.tsx",
+   "local": "status-dot.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://www.boardui.com/r/status-dot.json",
+  "sha256": "f39a5df3e93d6e58884fa823c787bf9b94d048de9e2c5884d1e4a6346391fa54"
+ }
+}

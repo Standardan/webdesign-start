@@ -1,0 +1,26 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-checkbox-group-3",
+ "description": "Checkbox group with parent checkbox",
+ "registryDependencies": [
+  "@coss/checkbox",
+  "@coss/checkbox-group",
+  "@coss/label"
+ ],
+ "categories": [
+  "checkbox",
+  "checkbox group"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-checkbox-group-3.tsx",
+   "type": "registry:block",
+   "local": "p-checkbox-group-3.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-checkbox-group-3.json",
+  "sha256": "1fc5a77b8bffaed10abcae4463755c593e5ca662c11e718f3392bec07ecdd3a0"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+ "name": "p-avatar-17",
+ "description": "Avatar rendered as a button",
+ "registryDependencies": [
+  "@coss/avatar"
+ ],
+ "categories": [
+  "avatar"
+ ],
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "registry/default/particles/p-avatar-17.tsx",
+   "type": "registry:block",
+   "local": "p-avatar-17.tsx"
+  }
+ ],
+ "_vendor": {
+  "url": "https://coss.com/ui/r/p-avatar-17.json",
+  "sha256": "3757d2a74ba65ff5ce7df564d7287cd1d8f85a6ba780db09509c1db10a8a2edc"
+ }
+}
