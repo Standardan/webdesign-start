@@ -13,6 +13,8 @@ Set the step's `path` to `.webdesign-start/research.json`. The JSON object has:
 - `facts`: exact snapshot of the run record's top-level sourced facts.
 - `audience`, `primary_decision`, `differentiation`, `asset_strategy`: each an object with `statement`, `basis` (`verified`, `inferred` or `unknown`) and `evidence` (concrete source or reasoning). An inference must not be sold as a verified claim. An unknown needs a handling strategy, not a guessed fact.
 - `unknowns`: a list of `{ "question": "...", "handling": "..." }` covering every run-record unknown. Empty is valid only if there are none.
+- `industry_sites`: at least three real sites of this kind of business you opened, each `{ "url": "https://...", "sections": ["Services", "Our team", ...] }` with the sections as that site names them. Distinct hosts count, not pages of one site.
+- `visitor_sections`: the sections this page will carry, at least three, each `{ "heading": "Prices", "content": "what goes in it", "seen_on": [urls from industry_sites], "source": "fact|sample|general" }`. `heading` is the visible heading the build must render (checked against `fill_audit.js` output). `source` says how it is filled: supplied facts, a labelled sample, or what is true of the trade in general. An unknown fact makes a `sample` section, never a dropped one.
 
 An evidence string is not a fact checker. Keep enough source detail to inspect the conclusion; do not put “researched” or “appropriate” in place of evidence. Use sources actually read, including a supplied brief when relevant. Category-level hypotheses are allowed and labelled; private user data must not leak into public examples.
 

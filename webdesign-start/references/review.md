@@ -29,12 +29,22 @@ Open each page from this run's gallery picks (`https://miaai-lab.github.io/Claud
 
 - `finished_at_load`: a capture taken at load shows the hero's subject, not an empty stage that draws itself in later.
 - `crafted_detail`: the first frame holds as many made, specific things as the reference (a room with its fire, lamp and window, not one window on a bare wall).
-- `type`: the display face has the reference's confidence of scale and weight, and it is a real embedded face, not a system fallback.
+- `type`: the display face has the reference's confidence of scale and weight, it is a real embedded face, not a system fallback, and it is the face the direction named.
 - `below_fold`: later sections are composed as carefully as the first screen; no lone card beside an empty half, no repeated flat background standing in for a section's design.
 - `depth`: light, shadow, layering and material where the reference has them.
 - `content`: sections carry substance; unknown facts are designed as labelled samples or one compact line (`creative-direction.md`), never a wall of brackets.
 
 A gap gets a targeted fix in this same build, within the paragraph's direction, and is rechecked from a new screenshot. The two-attempt rule applies: what is still a gap after two attempts is `unresolved`, and the run ends unresolved, not ready. This is finish, not taste: it does not license a new idea, a second direction, a different reference or another round. Record it in `objective_check.parity`: `references` (page, screenshot path, viewport) and `axes` (`verdict`, `evidence`, and for a gap `fix` and `result`). If the gallery cannot be reached, mark `objective_check` unverified with that reason.
+
+### Fill: measured, not judged by eye
+
+The parity look above is self-graded, and a builder grading its own page tends to call it level. `scripts/fill_audit.js` measures what eyes excuse. Paste it into the page at 1440×900 and again at 390×844. It scrolls the page and marks text, images, media and controls (not section backgrounds, faint overlays or empty cards). Save each result as JSON (`.webdesign-start/fill-1440.json`, `fill-390.json`) and list both in `objective_check.fill` by viewport. It reports:
+
+- `FILL`: more than a third of the screens below the first carry under 20% content.
+- `SPAN`: the median content row uses under 30% of the width at 1440 (40% on a phone).
+- `VOID`: more than 480px of page with no content.
+
+It was calibrated on 20 gallery pages and three sparse salon previews. It flagged all three previews at 1440, and three of the 40 gallery measurements were borderline. A finding is fixed in the layout (wider compositions, photographs, type set larger, sections merged), then the audit is rerun and the new JSON saved. Mark one deliberate quiet moment with `data-quiet` rather than arguing a finding away. Under the two-attempt rule, a finding still open leaves the run unresolved.
 
 Preview mode stops here. The rest of this file is for full client sites.
 

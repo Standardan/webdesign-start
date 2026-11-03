@@ -49,6 +49,8 @@ webdesign-start/
 ├── scripts/palette_check.py     # colour harmony check (tokens + optional screenshot)
 ├── scripts/squint_check.py      # is the subject the strongest thing on screen?
 ├── scripts/composition_audit.js # alignment, type scale, radii, rotation, focal overlap, measure
+├── scripts/fill_audit.js        # measured empty space: thin screens, narrow content band, long voids
+├── scripts/overused_fonts.json  # faces AI-built sites default to; refused unless the user asks
 ├── scripts/page_audit.js        # whole-page polish: chrome collisions, lone words, cut-off text,
 │                                #   native controls, filler, repeated sections
 ├── scripts/copy_audit.js        # copy that sounds human: em dashes, stock AI phrases,
@@ -224,6 +226,10 @@ Version 4.0.0 introduces `prompt_contract_version: 2` for new design routes. The
 Do not replace a pinned production skill with these files piecemeal. Consumers must test the new checker, contract bytes, receipt fields and authorized artifact operations together. A consumer pinned to a reviewed v3.1 semantic contract remains on that contract until separately integrated. Publishing version 4 does not itself update production pins, verify deployed adoption, activate a new preview craft gate or release any hold. Installed copies using the updater may fetch main; pinned integrations require their own compatible update.
 
 Prompt quality validation: see `tests/prompt-quality/README.md`. It separates deterministic procedure checks from blind judgments of specificity, coherence, relevance, feasibility, differentiation and factual fidelity. Rendered fidelity remains unverified until actual screenshots are reviewed.
+
+### Sections visitors expect
+
+Before writing a direction, the skill opens at least three real sites of the business's industry and records the sections they show. The page carries the recurring ones under the headings visitors look for, such as prices, stylists, hours and booking. Where a fact is unknown, the section is filled with a labelled sample instead of being dropped. The creative idea shapes how the site looks, never what its sections are, and the run record checks that each planned heading appears in the render.
 
 ### The component library
 

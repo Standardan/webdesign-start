@@ -355,6 +355,36 @@ class ComponentHandoffTest(unittest.TestCase):
                          run_check.COMPONENT_HANDOFF_VERSION)
 
 
+class StandInPhotoTest(unittest.TestCase):
+    setUp = base.RunCheckTest.setUp
+    tearDown = base.RunCheckTest.tearDown
+
+    def receipt(self, **change):
+        img = self.project / "assets/stand-ins/salon.jpg"
+        img.parent.mkdir(parents=True, exist_ok=True)
+        img.write_bytes(b"\xff\xd8fixture")
+        photo = {"title": "File:Salon.jpg", "page": "https://commons.wikimedia.org/wiki/File:Salon.jpg",
+                 "licence": "CC0", "author": "Someone", "path": "assets/stand-ins/salon.jpg",
+                 "sha256": hashlib.sha256(img.read_bytes()).hexdigest(), **change}
+        (self.project / ".webdesign-start/stand-ins.json").write_text(json.dumps({"photos": [photo]}), encoding="utf-8")
+
+    def test_credited_open_photo_passes(self):
+        self.receipt()
+        status, out = check(self.project, self.record)
+        self.assertEqual(status, 0, out)
+
+    def test_bad_receipts_fail(self):
+        for change, pattern in [({"licence": "All rights reserved"}, r"no licence that allows"),
+                                ({"licence": "CC BY-NC 4.0"}, r"no licence that allows"),
+                                ({"author": ""}, r"needs its author"),
+                                ({"sha256": "0" * 64}, r"no longer matches")]:
+            with self.subTest(change=change):
+                self.receipt(**change)
+                status, out = check(self.project, self.record)
+                self.assertEqual(status, 1, out)
+                self.assertRegex(out, r"(?m)^PHOTOS .*" + pattern)
+
+
 class CatalogIntegrityTest(unittest.TestCase):
     def test_catalog_items_have_files_licences_and_categories(self):
         lib = run_check.component_library()

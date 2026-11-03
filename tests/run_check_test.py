@@ -91,6 +91,10 @@ def good_run(project: Path) -> dict:
         "request": record["request"], "primary_action": s["primary_action"]["value"],
         "facts": record["facts"],
         "unknowns": [{"question": q, "handling": "Omit from public copy until supplied."} for q in record["unknowns"]],
+        "industry_sites": [{"url": f"https://{host}/", "sections": ["Services", "Prices", "Book", "Find us"]}
+                           for host in ("www.northtyres.example", "fitandgo.example", "roadside-tyres.example")],
+        "visitor_sections": [{"heading": h, "content": "What a driver needs here.", "seen_on": ["https://fitandgo.example/"], "source": src}
+                             for h, src in (("Services & prices", "sample"), ("Book a fitting", "fact"), ("Find us", "sample"))],
         **{key: {"statement": "Specific visitor or asset decision for this tire shop.",
                  "basis": "inferred", "evidence": "Reasoning from user-supplied trade and services, not a verified claim."}
            for key in run_check.RESEARCH_FIELDS},
@@ -144,6 +148,10 @@ def good_run(project: Path) -> dict:
     s["objective_check"]["parity"]["axes"]["crafted_detail"] = {
         "verdict": "gap", "evidence": "one drawn object on a bare ground; the reference fills its frame",
         "fix": "added the bench, tools and lamp named in the paragraph", "result": "fixed"}
+    for viewport, name in (("1440x900", "fill-1440.json"), ("390x844", "fill-390.json")):
+        (d / name).write_text(json.dumps({"metrics": {"viewport": viewport, "medianSpanPct": 82, "headingTexts": [
+            "Tires on in an hour.", "Services and prices", "Book a fitting", "Find us"]}, "findings": []}), encoding="utf-8")
+    s["objective_check"]["fill"] = {"1440x900": ".webdesign-start/fill-1440.json", "390x844": ".webdesign-start/fill-390.json"}
     record["final"] = {"status": "ready", "note": ""}
     return record
 
@@ -460,6 +468,88 @@ class RunCheckTest(unittest.TestCase):
     def test_parity_gap_needs_a_fix(self):
         self.assertCode(self.parity(lambda p: p["axes"]["crafted_detail"].update(fix="")), "PARITY")
         self.assertCode(self.parity(lambda p: p["axes"]["crafted_detail"].pop("result")), "PARITY")
+
+    def test_overused_face_in_direction_is_refused(self):
+        para = self.project / ".webdesign-start/paragraph.md"
+        para.write_text(PARAGRAPH.replace("Arial Narrow, Roboto Condensed", "Fraunces Variable at 400, Instrument Sans") + "\n")
+        out = self.assertCode(self.record, "TYPEFACE")
+        self.assertIn("Fraunces, Instrument Sans", out)
+        # Prose words and longer families are not the listed face.
+        para.write_text(PARAGRAPH.replace("Plain, exact, calm.", "An outfit of tools; Inter-bay signs.") + "\n")
+        status, out = check(self.project, self.record)
+        self.assertNotIn("TYPEFACE", out)
+
+    def test_overused_face_allowed_when_the_user_named_it(self):
+        (self.project / ".webdesign-start/paragraph.md").write_text(PARAGRAPH.replace("Arial Narrow", "Fraunces") + "\n")
+        record = self.mutate(lambda r: r.update(font_request="User: 'use Fraunces, it is on our menu boards'"))
+        status, out = check(self.project, record)
+        self.assertNotIn("TYPEFACE", out)
+
+    def test_overused_face_embedded_in_build_is_refused(self):
+        (self.project / "index.html").write_text(
+            '<!doctype html><style>@font-face{font-family:"Inter Variable";src:url(data:font/woff2;base64,AA)}</style>')
+        out = self.assertCode(self.record, "TYPEFACE")
+        self.assertIn("[build] index.html embeds Inter", out)
+
+    def test_fill_audit_required_at_both_sizes(self):
+        self.assertCode(self.mutate(lambda r: r["steps"]["objective_check"].pop("fill")), "FILL")
+        self.assertCode(self.mutate(lambda r: r["steps"]["objective_check"]["fill"].pop("390x844")), "FILL")
+
+    def test_fill_output_must_match_its_viewport(self):
+        self.assertCode(self.mutate(lambda r: r["steps"]["objective_check"]["fill"].update(
+            {"390x844": ".webdesign-start/fill-1440.json"})), "FILL")
+        (self.project / ".webdesign-start/fill-390.json").write_text("6 findings, looked fine")
+        self.assertCode(self.record, "FILL")
+
+    def test_open_fill_finding_blocks(self):
+        (self.project / ".webdesign-start/fill-1440.json").write_text(json.dumps({
+            "metrics": {"viewport": "1440x900"},
+            "findings": ["SPAN the median content row below the first screen uses 26% of the width (min 30%)"]}))
+        out = self.assertCode(self.record, "FILL")
+        self.assertIn("26% of the width", out)
+
+    def research(self, fn) -> None:
+        path = self.project / ".webdesign-start/research.json"
+        r = json.loads(path.read_text())
+        fn(r)
+        path.write_text(json.dumps(r))
+
+    def test_industry_sites_must_be_three_real_sites(self):
+        self.research(lambda r: r["industry_sites"].pop())
+        self.assertIn("2 distinct site(s)", self.assertCode(self.record, "SECTIONS"))
+        # Three pages of one site are one site.
+        self.research(lambda r: r["industry_sites"].extend(
+            [{"url": "https://fitandgo.example/prices", "sections": ["Prices"]}]))
+        self.assertCode(self.record, "SECTIONS")
+
+    def test_visitor_sections_come_from_the_industry_sites(self):
+        self.research(lambda r: r["visitor_sections"][0].update(seen_on=["https://somewhere-else.example/"]))
+        self.assertIn("'seen_on'", self.assertCode(self.record, "SECTIONS"))
+
+    def test_unknown_fact_cannot_drop_a_section(self):
+        self.research(lambda r: r["visitor_sections"][2].update(source="omitted"))
+        self.assertIn("never a missing one", self.assertCode(self.record, "SECTIONS"))
+
+    def test_planned_section_must_render_as_a_heading(self):
+        path = self.project / ".webdesign-start/fill-1440.json"
+        out = json.loads(path.read_text())
+        out["metrics"]["headingTexts"] = ["Tires on in an hour.", "What the two bays are for", "Book a fitting"]
+        path.write_text(json.dumps(out))
+        found = self.assertCode(self.record, "SECTIONS")
+        self.assertIn("'Services & prices'", found)
+        self.assertIn("'Find us'", found)
+
+    def test_copy_about_what_the_page_knows_is_refused(self):
+        (self.project / "index.html").write_text(
+            "<!doctype html><footer><p>Address and hours aren&rsquo;t settled yet, so they aren't on this page.</p></footer>")
+        self.assertIn("aren't settled yet", self.assertCode(self.record, "SELFTALK"))
+
+    def test_labelled_samples_and_form_notice_are_not_self_talk(self):
+        (self.project / "index.html").write_text(
+            "<!doctype html><h2>Services and prices</h2><p>Sample prices: placeholders until the shop sets its own.</p>"
+            "<p>This form isn't connected yet, so it sends nothing.</p><!-- data is not known here -->")
+        status, out = check(self.project, self.record)
+        self.assertNotIn("SELFTALK", out)
 
     def test_unresolved_parity_gap_cannot_be_ready(self):
         record = self.parity(lambda p: p["axes"]["crafted_detail"].update(result="unresolved"))

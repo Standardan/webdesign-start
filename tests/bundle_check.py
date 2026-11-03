@@ -29,6 +29,8 @@ PROJECT_ARTIFACTS = {
     "DESIGN-BRIEF.md", "index.html", "tokens.json", "run.json", "paragraph.md", "bundle.md",
     "facts.json", "package.json", "research.json", "synthesis.json", "critique.json", "components.md",
     "item.json",  # one per vendored component folder, not a single bundle file
+    "stand-ins.json", "app.json",  # photo credit receipt and site-starter manifest, both in the project
+    "fill-1440.json", "fill-390.json",  # saved fill_audit.js results
 }
 PROJECT_PREFIXES = (".webdesign-start/", "data/cache/", "data/", "src/", "public/", "app/")
 # Library and framework names that look like file names.

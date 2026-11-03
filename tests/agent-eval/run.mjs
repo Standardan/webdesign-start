@@ -22,7 +22,7 @@ import { expandScenarios, grade, parseTranscript } from "./grade.mjs";
 
 const here = dirname(fileURLToPath(import.meta.url));
 const repo = resolve(here, "..", "..");
-const TOOLS = ["Skill", "Read", "Write", "Edit", "Glob", "Grep", "Bash", "PowerShell", "Task", "WebFetch"];
+const TOOLS = ["Skill", "Read", "Write", "Edit", "Glob", "Grep", "Bash", "PowerShell", "Task", "WebFetch", "WebSearch"];
 
 const args = process.argv.slice(2);
 const opt = (name, fallback) => {

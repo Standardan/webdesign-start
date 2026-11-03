@@ -19,7 +19,8 @@ steps are remembered. Standard library only.
 Routes: preview, client, small-change, audit, prompt-only.
 
 Finding codes: JSON STATUS OPEN NOTE SKIP EVIDENCE UPDATE FACTS GALLERY PARAGRAPH CONTRACT BUILD
-CHECKS SHOT APPROVAL AUDITS RUBRIC DEFECT FINAL RESEARCH SYNTHESIS CRITIQUE CONTRACT_VERSION COMPONENTS PARITY. A clean result means every receipt exists and
+CHECKS SHOT APPROVAL AUDITS RUBRIC DEFECT FINAL RESEARCH SYNTHESIS CRITIQUE CONTRACT_VERSION COMPONENTS PARITY PHOTOS
+TYPEFACE FILL SECTIONS SELFTALK. A clean result means every receipt exists and
 agrees with the rules; it does not judge taste.
 """
 from __future__ import annotations
@@ -66,7 +67,7 @@ STEP_HELP = {
     "first_frame": "'screenshots' of the first frame, and the user's 'quote' or 'waived': true",
     "build": "the built 'files' and 'builder' (fresh or self)",
     "first_pass": "all nine first-pass 'checks' from build-standards.md with result and evidence",
-    "objective_check": "'screenshots' at 1440x900 and 390x844, the six preview 'checks' and the reference 'parity' record from review.md",
+    "objective_check": "'screenshots' at 1440x900 and 390x844, the six preview 'checks', the reference 'parity' record and the 'fill' audit outputs from review.md",
     "polish": "'audits': output files of copy_audit.js, layout_audit.js and page_audit.js",
     "review": "'screenshots' and the eight 'rubric' verdicts from review.md",
     "ledger": "the ledger entry path in 'evidence'",
@@ -86,7 +87,26 @@ RUBRIC = ["composition", "typography", "spacing", "imagery_color", "coherence", 
           "interaction_states", "mobile"]
 RESEARCH_FIELDS = ["audience", "primary_decision", "differentiation", "asset_strategy"]
 DIRECTION_FIELDS = ["idea", "first_frame", "typography", "imagery", "sequence", "interaction", "mobile"]
-PROMPT_CHECKS = ["specificity", "coherence", "reference_transformation", "asset_feasibility", "mobile", "factual_fidelity"]
+PROMPT_CHECKS = ["specificity", "coherence", "reference_transformation", "asset_feasibility", "mobile", "factual_fidelity",
+                 "content_scale", "depth", "type", "width"]
+# Faces AI-built sites default to (scripts/overused_fonts.json); refused unless the user named one ('font_request').
+OVERUSED_FONTS = json.loads((Path(__file__).resolve().parent / "overused_fonts.json").read_text(encoding="utf-8"))["families"]
+FILL_VIEWPORTS = ("1440x900", "390x844")
+# Industry research: real sites of this kind of business, and the sections visitors look for on them.
+MIN_INDUSTRY_SITES = 3
+MIN_VISITOR_SECTIONS = 3
+SECTION_SOURCES = {"fact", "sample", "general"}
+# Copy that talks about what the site knows instead of about the business. Narrow on purpose:
+# these are the explicit forms; the direction and the contract carry the general rule.
+SELF_TALK = [
+    r"\b(?:are|is)(?: not|n't)(?: yet)? (?:set|settled|known|supplied|decided|listed)\b",
+    r"\bnot (?:set|settled|known|supplied|decided) (?:yet|for this)\b",
+    r"\bnothing (?:here |else )?(?:is |was )?known\b",
+    r"\bthe only (?:fact|thing) (?:we|this page|the page)\b",
+    r"\bthere is no (?:longer )?list\b",
+]
+# Licences stand_in_photos.py accepts; anything else in the receipt is refused.
+STAND_IN_LICENCE_RX = re.compile(r"^(CC0|Public domain|PDM|CC BY(-SA)? [0-9.]+)$", re.I)
 MAX_PROMPT_BYTES = 32768
 AUDIT_SCRIPTS = ["copy_audit", "layout_audit", "page_audit"]
 GALLERY_MARKERS = [r"^=== PROMPT", r"^=== DESCRIPTION ===", r"^=== MAJOR VISUAL TECHNIQUES ==="]
@@ -376,7 +396,50 @@ class Checker:
         for question in self.record.get("unknowns") or []:
             if question not in questions:
                 self.find("RESEARCH", step, f"top-level unknown {question!r} has no handling in the brief")
+        self.industry(step, r)
         return "research receipt checked; judgment not machine-graded"
+
+    def industry(self, step, r) -> None:
+        """Real sites of this industry were opened, and the visitor sections come from them."""
+        sites = r.get("industry_sites")
+        urls, hosts = set(), set()
+        for site in sites if isinstance(sites, list) else []:
+            url = site.get("url") if isinstance(site, dict) else None
+            parts = urlsplit(url) if isinstance(url, str) else None
+            heads = site.get("sections") if isinstance(site, dict) else None
+            if not parts or parts.scheme not in {"http", "https"} or not parts.hostname \
+                    or not isinstance(heads, list) or not [h for h in heads if self.text(h)]:
+                self.find("SECTIONS", step, "each industry_sites entry needs the 'url' of a real site you opened and the 'sections' it shows")
+                continue
+            urls.add(url)
+            hosts.add(parts.hostname.lower().removeprefix("www."))
+        if len(hosts) < MIN_INDUSTRY_SITES:
+            self.find("SECTIONS", step, f"industry_sites lists {len(hosts)} distinct site(s); open at least {MIN_INDUSTRY_SITES} real "
+                                        "sites of this kind of business and record the sections each one shows")
+        sections = r.get("visitor_sections")
+        good = 0
+        for item in sections if isinstance(sections, list) else []:
+            if not isinstance(item, dict) or not self.text(item.get("heading")) or not self.text(item.get("content")):
+                self.find("SECTIONS", step, "each visitor_sections entry needs the 'heading' visitors look for and its 'content'")
+                continue
+            seen = item.get("seen_on")
+            if not isinstance(seen, list) or not seen or not set(seen) <= urls:
+                self.find("SECTIONS", step, f"section {item['heading']!r}: 'seen_on' must list industry_sites urls where it appears")
+            if item.get("source") not in SECTION_SOURCES:
+                self.find("SECTIONS", step, f"section {item['heading']!r}: 'source' must be fact, sample or general; "
+                                            "an unknown fact makes a labelled sample section, never a missing one")
+            good += 1
+        if good < MIN_VISITOR_SECTIONS:
+            self.find("SECTIONS", step, f"visitor_sections needs at least {MIN_VISITOR_SECTIONS} sections taken from the industry sites")
+
+    def visitor_headings(self) -> list[str]:
+        steps = self.record.get("steps") or {}
+        path = (steps.get("research") or {}).get("path", f"{RECORD_DIR}/research.json")
+        try:
+            r = json.loads(self.path(path).read_text(encoding="utf-8"))
+            return [i["heading"] for i in r.get("visitor_sections") or [] if isinstance(i, dict) and self.text(i.get("heading"))]
+        except (OSError, ValueError, TypeError, AttributeError):
+            return []
 
     def v_synthesis(self, step, e):
         r = self.json_receipt(step, e, "SYNTHESIS")
@@ -439,6 +502,7 @@ class Checker:
         except (ValueError, OSError) as exc:
             self.find("PARAGRAPH", step, str(exc))
             return "invalid"
+        self.typefaces(step, text, "the direction names")
         return f"{len(body.split())} words; creative quality is not inferred from length/colours"
 
     def v_critique(self, step, e):
@@ -473,6 +537,88 @@ class Checker:
             if prior is not None and hashlib.sha256(prior.read_bytes()).hexdigest() == r.get("paragraph_sha256"):
                 self.find("CRITIQUE", step, "claimed correction has identical before/after bytes")
         return "bounded critique receipt checked; not proof of aesthetic quality"
+
+    def typefaces(self, step, text: str, where: str) -> None:
+        """Refuse the default AI faces unless the user asked for that face by name."""
+        request = str(self.record.get("font_request") or "").lower()
+        # Whole family names, case-sensitive: "outfit" in prose is not a font, and Roboto Condensed is not Roboto.
+        hits = [f for f in OVERUSED_FONTS if f.lower() not in request
+                and re.search(rf"(?<![\w-]){re.escape(f)}(?![\w-]|\s+(?!Variable\b)[A-Z])", text)]
+        if hits:
+            self.find("TYPEFACE", step, f"{where} {', '.join(hits)}: faces AI-built sites default to; choose from this "
+                                        "business's own signals, or quote the user asking for one in 'font_request'")
+
+    def built_fonts(self, step, files) -> None:
+        """@font-face families declared in the built page and its stylesheets."""
+        for f in files:
+            p = self.path(str(f))
+            if not p.is_file() or p.suffix.lower() not in {".html", ".css"}:
+                continue
+            text = p.read_text(encoding="utf-8", errors="replace")
+            names = re.findall(r"@font-face\s*\{[^}]*?font-family\s*:\s*[\"']?([^;\"'}]+)", text, re.I)
+            families = {re.sub(r"\s+Variable$", "", n.strip(), flags=re.I) for n in names}
+            self.typefaces(step, "\n".join(sorted(families)), f"{f} embeds")
+
+    def fill(self, step, value) -> str:
+        """fill_audit.js output at both sizes, saved as JSON; findings must be fixed, not explained away."""
+        if not isinstance(value, dict):
+            self.find("FILL", step, "no 'fill' record: run scripts/fill_audit.js at 1440x900 and 390x844 and save each result as JSON")
+            return "no fill audit"
+        total = 0
+        for viewport in FILL_VIEWPORTS:
+            p = self.existing(step, value.get(viewport), f"fill_audit output at {viewport}")
+            if p is None:
+                self.find("FILL", step, f"'fill' needs the saved fill_audit.js result for {viewport}")
+                continue
+            try:
+                out = json.loads(p.read_text(encoding="utf-8"))
+                metrics, findings = out["metrics"], out["findings"]
+                if metrics.get("viewport") != viewport or not isinstance(findings, list):
+                    raise ValueError
+            except (ValueError, KeyError, TypeError, AttributeError):
+                self.find("FILL", step, f"{value.get(viewport)} is not fill_audit.js output at {viewport} ({{metrics, findings}})")
+                continue
+            for f in findings:
+                total += 1
+                self.find("FILL", step, f"{viewport}: {f} (fix the layout and rerun; two failed attempts leave the run unresolved)")
+            if viewport == "1440x900":
+                self.rendered_sections(step, metrics.get("headingTexts"))
+        return f"fill audit, {total} open finding(s)"
+
+    def rendered_sections(self, step, rendered) -> None:
+        """Every section planned from the industry research is a visible heading in the render."""
+        norm = lambda t: re.sub(r"[^a-z0-9]+", " ", str(t).lower().replace("&", " and ")).strip()
+        if not isinstance(rendered, list):
+            self.find("SECTIONS", step, "the 1440 fill_audit.js output has no 'headingTexts'; rerun the current script")
+            return
+        shown = [norm(t) for t in rendered]
+        for heading in self.visitor_headings():
+            if not any(norm(heading) in t for t in shown):
+                self.find("SECTIONS", step, f"planned section {heading!r} is not a visible heading in the render; "
+                                            "headings say what the section holds, in the words visitors look for")
+
+    def self_talk(self, step, files) -> None:
+        """Explicit copy about what the site knows, in the page or the site's own source."""
+        paths = [self.path(str(f)) for f in files]
+        manifest = component_install.load_manifest(self.project)
+        if manifest:
+            src = self.project / manifest["app"] / "src"
+            # A compiled bundle also holds library strings, so read the site's own source instead.
+            paths = [q for q in paths if q.suffix.lower() != ".html" or manifest["app"] not in q.as_posix()]
+            paths += [q for q in src.rglob("*") if q.suffix in {".tsx", ".ts", ".jsx", ".js", ".html"} and "vendor" not in q.parts]
+        for q in paths:
+            if not q.is_file() or q.suffix.lower() not in {".html", ".tsx", ".ts", ".jsx", ".js"}:
+                continue
+            text = q.read_text(encoding="utf-8", errors="replace")
+            text = re.sub(r"<style[\s\S]*?</style>|<!--[\s\S]*?-->|/\*[\s\S]*?\*/|^\s*//.*$", " ", text, flags=re.M)
+            text = re.sub(r"&rsquo;|&#8217;|&#x2019;|&apos;|&#39;|’", "'", re.sub(r"\s+", " ", text), flags=re.I)
+            for rx in SELF_TALK:
+                m = re.search(rx, text, re.I)
+                if m:
+                    around = text[max(0, m.start() - 40):m.end() + 30].strip()
+                    self.find("SELFTALK", step, f"{q.name}: \"{around}\": copy talks about what the site knows; say what the "
+                                                "business does, or show a labelled sample")
+                    break
 
     def component_file(self, step, value, expected=None):
         """Hash receipt files inside the project; never follow a receipt outside it."""
@@ -712,6 +858,29 @@ class Checker:
             if f"{manifest['app']}/dist/index.html" not in [str(f).replace("\\", "/") for f in e.get("files") or []]:
                 self.find("COMPONENTS", step, f"list {manifest['app']}/dist/index.html in build 'files'")
 
+    def stand_ins(self, step):
+        """Stand-in photos fetched with stand_in_photos.py: present, unchanged, openly licensed, credited."""
+        p = self.project / RECORD_DIR / "stand-ins.json"
+        if not p.is_file():
+            return
+        try:
+            photos = json.loads(p.read_text(encoding="utf-8")).get("photos")
+        except ValueError:
+            photos = None
+        if not isinstance(photos, list):
+            self.find("PHOTOS", step, "stand-ins.json needs a 'photos' list")
+            return
+        for ph in photos:
+            title = ph.get("title", "?") if isinstance(ph, dict) else "?"
+            if not isinstance(ph, dict) or not STAND_IN_LICENCE_RX.match(str(ph.get("licence", ""))):
+                self.find("PHOTOS", step, f"stand-in '{title}' has no licence that allows this use")
+                continue
+            if not self.text(ph.get("author")) or not str(ph.get("page", "")).startswith("https://commons.wikimedia.org/"):
+                self.find("PHOTOS", step, f"stand-in '{title}' needs its author and Commons page for the credit")
+            f = self.path(str(ph.get("path", "")))
+            if not f.is_file() or hashlib.sha256(f.read_bytes()).hexdigest() != ph.get("sha256"):
+                self.find("PHOTOS", step, f"stand-in '{title}' is missing or no longer matches the fetched file")
+
     def v_contract(self, step, e):
         p = self.existing(step, e.get("path", f"{RECORD_DIR}/bundle.md"), "builder bundle")
         if p is None:
@@ -744,6 +913,9 @@ class Checker:
             self.find("BUILD", step, "'builder' must be fresh (a new context got only the bundle) or self")
         if step == "build":
             self.component_build(step, e)
+            self.stand_ins(step)
+            self.built_fonts(step, files)
+            self.self_talk(step, files)
         return f"{len(files)} file(s), builder={e.get('builder', '-')}" if step == "build" else f"{len(files)} file(s)"
 
     def v_first_pass(self, step, e):
@@ -751,7 +923,7 @@ class Checker:
 
     def v_objective_check(self, step, e):
         detail = self.screenshots(step, e) + "; " + self.checks(step, e, PREVIEW_CHECKS)
-        return detail + "; " + self.parity(step, e.get("parity"))
+        return detail + "; " + self.parity(step, e.get("parity")) + "; " + self.fill(step, e.get("fill"))
 
     def parity(self, step: str, p) -> str:
         if not isinstance(p, dict):
@@ -966,7 +1138,8 @@ def template(route: str, project: Path) -> dict:
             "objective_check": {"screenshots": [{"path": "", "viewport": "1440x900"}, {"path": "", "viewport": "390x844"}],
                                 "checks": {k: {"result": "", "evidence": ""} for k in PREVIEW_CHECKS},
                                 "parity": {"references": [{"page": "", "path": "", "viewport": "1440x900"}],
-                                           "axes": {k: {"verdict": "", "evidence": "", "fix": "", "result": ""} for k in PARITY_AXES}}},
+                                           "axes": {k: {"verdict": "", "evidence": "", "fix": "", "result": ""} for k in PARITY_AXES}},
+                                "fill": {v: f"{RECORD_DIR}/fill-{v.split('x')[0]}.json" for v in FILL_VIEWPORTS}},
             "approval": {"quote": ""}, "first_frame": {"screenshots": [], "quote": "", "waived": False},
             "polish": {"audits": {k: "" for k in AUDIT_SCRIPTS}},
             "review": {"screenshots": [], "rubric": {k: {"verdict": "", "evidence": ""} for k in RUBRIC}},
@@ -980,7 +1153,7 @@ def template(route: str, project: Path) -> dict:
         **({"prompt_contract_version": 2} if route in {"preview", "client", "prompt-only"} else {}),
         **({"component_handoff_version": COMPONENT_HANDOFF_VERSION} if route in {"preview", "client"} else {}),
         "created": _dt.datetime.now().isoformat(timespec="seconds"),
-        "request": "", "pages": 1, "facts": [], "unknowns": [],
+        "request": "", "font_request": "", "pages": 1, "facts": [], "unknowns": [],
         "steps": steps, "defects": [], "final": {"status": "pending", "note": ""},
     }
 

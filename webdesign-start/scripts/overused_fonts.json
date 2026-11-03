@@ -1,0 +1,10 @@
+{
+  "note": "Faces AI-built sites reach for by default, so they read as generated whatever the site. run_check.py refuses them in the direction and in the built page unless the user asked for one by name (record 'font_request' with their words). This is a list of what not to default to, never a menu to pick from: the direction chooses a face from the business's own signals.",
+  "families": [
+    "Inter", "Inter Tight", "Fraunces", "Instrument Sans", "Instrument Serif", "Playfair Display", "Playfair",
+    "DM Sans", "DM Serif Display", "DM Serif Text", "Space Grotesk", "Space Mono", "Manrope", "Plus Jakarta Sans",
+    "Outfit", "Cormorant", "Cormorant Garamond", "Poppins", "Montserrat", "Syne", "Sora", "Geist", "Geist Mono",
+    "Lora", "Roboto", "Open Sans", "Lato", "Raleway", "Nunito", "Libre Baskerville", "EB Garamond", "Newsreader",
+    "JetBrains Mono", "IBM Plex Sans", "IBM Plex Mono", "Work Sans", "Urbanist"
+  ]
+}
