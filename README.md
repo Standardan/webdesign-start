@@ -230,7 +230,7 @@ Do not replace a pinned production skill with these files piecemeal. Consumers m
 
 Prompt quality validation: see `tests/prompt-quality/README.md`. It separates deterministic procedure checks from blind judgments of specificity, coherence, relevance, feasibility, differentiation and factual fidelity. Rendered fidelity remains unverified until actual screenshots are reviewed.
 
-Version 6.0.0 introduced `design_evidence_version: 1` for adaptive discovery and representative journeys. The current checker retains those requirements for version 1 records. New design records use version 2, adding primary-action and section-flow critique evidence. Build routes also record rendered evidence at the representative journey and final review. Use the original checker for archived 5.0.0 bundles.
+Version 6.0.0 introduced `design_evidence_version: 1` for adaptive discovery and representative journeys. The current checker retains those requirements for version 1 records. Version 6.1.0 uses `design_evidence_version: 2` for new design records, adding primary-action and section-flow critique evidence. Build routes also record rendered evidence at the representative journey and final review. Use the original checker for archived 5.0.0 bundles.
 
 ### Sections visitors expect
 
