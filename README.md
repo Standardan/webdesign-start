@@ -230,7 +230,7 @@ Do not replace a pinned production skill with these files piecemeal. Consumers m
 
 Prompt quality validation: see `tests/prompt-quality/README.md`. It separates deterministic procedure checks from blind judgments of specificity, coherence, relevance, feasibility, differentiation and factual fidelity. Rendered fidelity remains unverified until actual screenshots are reviewed.
 
-New design records also use `design_evidence_version: 1` for adaptive discovery and representative-journey receipts. Existing records keep their original step requirements. Use their pinned checker if older contract bytes or another protocol differ.
+Version 6.0.0 adds `design_evidence_version: 1` for adaptive discovery and representative-journey receipts. Use the original checker for archived 5.0.0 bundles. To continue a design on 6.0.0, refresh its bundle and evidence against the current Business Quality Contract.
 
 ### Sections visitors expect
 
