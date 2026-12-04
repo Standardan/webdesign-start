@@ -29,6 +29,7 @@ _Status: [draft | approved YYYY-MM-DD] · webdesign-start [version]_
 
 - **Hero type** (`hero.md`): [type]. First thing the eye lands on: […]. First thing the hand can do: […]. Composition chosen for the task; conventional is allowed.
 - **Primary action** (`primary-action.md`): [verb + object] · what the visitor can do in the first frame: […] · where the phone appears: […]
+- **Representative journey** (`review.md`): […] through the first substantial section to the action's useful result. Include a meaningful control or failure state if applicable.
 - **Signature devices, if useful:** […] (recent repetition is a fit check, not an automatic veto)
 - **Imagery** (`photography.md`): [authorized actual / licensed stock / cartoon or other illustrative placeholder / mix] · source/rights: […] · truthful disclosure: […] · phone crop: […] · missing launch assets: […]
 - **Functional promises:** [navigation/contact/browsing or useful custom controls; no gimmick quota]

@@ -7,12 +7,12 @@ For AI tools without slash commands or skill systems (Grok, ChatGPT with file ac
 You are building a website for me. Read `webdesign-start/SKILL.md` and follow its default flow. In short:
 
 0. Open the run record first: `python webdesign-start/scripts/run_check.py init <route> --project .`. Every step leaves a receipt in `.webdesign-start/run.json`; `run_check.py check --through contract` must be clean before you build, and you finish only when `run_check.py check` is clean or you report the run as unverified.
-1. Use only facts I give you or that are verified, each with its source; unknown stays unknown. If I don't name the business, ask. Attempt the self-update step in `SKILL.md`.
+1. Read what I supplied, then ask up to five short questions if the answers would change the design. Use zero when the brief already settles it. Read back what the prompt should accomplish. Keep verified facts sourced and assumptions explicit. Attempt the self-update step in `SKILL.md`.
 2. Pick two or three pages from `references/gallery.md` and read their full prompts (a local mirror first, then the raw links, then the summaries). Treat them as the model for density and voice; never copy their wording.
 3. Research the audience, primary decision, differentiation and usable assets; transform the selected reference principles into one original direction; complete the bounded prompt critique, then append the fixed Business Quality Contract from `references/creative-direction.md`.
-4. Build once from the paragraph, the contract and the verified facts (in a fresh builder context if you can).
+4. Build the opening, first substantial section and result of the main action in the deliverable. Walk the journey at desktop and phone size, run `run_check.py check --through first_frame`, then finish the same build.
 5. Do one objective check at 1440x900 and 390x844 (facts, rights, assets load, no overflow, links and controls, contrast and keyboard). Then compare once with the gallery pages you studied (finished at load, crafted detail, type, below the fold, depth, content). Fix only named defects and gaps, at most two attempts each; no alternatives or redesign rounds.
-6. For a full client site, also stop for my approval of the paragraph and of the rendered first frame.
+6. For a full client site, keep paragraph approval and pause for my reaction to the rendered journey unless I waive the feedback pause.
 
 If I only want the prompt, give me the paragraph and Business Quality Contract in one copyable block.
 

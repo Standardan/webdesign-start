@@ -6,7 +6,7 @@ A sentence can be enough to begin. Research supplies the missing context; it mus
 
 ## Make a compact brief
 
-Start from the user's sentence, existing project material, official business pages and supplied assets. Investigate only uncertainties that could materially change the primary action, content, composition or imagery. Stop when those decisions are supported; do not turn every preview into an exhaustive market study. Ask only a genuinely blocking question.
+Start from the request, project material, official business pages and supplied assets. Use `discovery.md` to surface consequential decisions the user can settle. Translate adjectives into outcomes. For a community site, “detailed” might mean a visitor can go from finding the right activity to following a verified instruction. For a service site, “easy” might mean seeing the service boundary before contacting the business. Stop researching when the material choices have support.
 
 Use `prompt-evidence.md` for exact receipt fields. Save a compact research receipt outside the builder bundle. Explain:
 

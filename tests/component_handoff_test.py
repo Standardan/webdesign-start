@@ -203,6 +203,33 @@ class ComponentHandoffTest(unittest.TestCase):
                                                        reason="Tried both backgrounds and wanted the band plain grey instead of animated lines.")
         self.assertCode(r, "COMPONENTS", "--through", "components")
 
+    def test_plain_status_reading_and_composed_depth_pass(self):
+        components = self.record["steps"]["components"]
+        components.pop("depth_waiver")
+        components["depth_composition"] = "Overlap the hero's crop with the fitting strip and use the tire tread to direct the eye."
+        components["surfaces"] = [{
+            "surface": "Plain connection reading", "category": "feedback",
+            "considered": ["shadcn/badge"], "choice": "native", "reason_code": "simple-semantics",
+            "semantic_kind": "reading",
+            "reason": "A plain text reading sits beside its label, needs no interaction, and needs none of the badge styling.",
+        }]
+        path = self.project / ".webdesign-start/components.md"
+        appendix = "IMPLEMENTATION\n```implementation\n" + json.dumps(run_check.implementation_payload(components)) + "\n```"
+        bundle = self.project / ".webdesign-start/bundle.md"
+        bundle.write_text(bundle.read_text().replace(path.read_text(), appendix))
+        path.write_text(appendix)
+        components["sha256"] = hashlib.sha256(appendix.encode()).hexdigest()
+        status, out = base.check(self.project, self.record, "--through", "contract")
+        self.assertEqual(status, 0, out)
+
+    def test_simple_semantics_cannot_replace_a_dialog(self):
+        components = self.record["steps"]["components"]
+        components["surfaces"][0].update(surface="Keyboard-operated dialog", category="overlays",
+                                          considered=["shadcn/dialog"], reason_code="simple-semantics",
+                                          semantic_kind="link")
+        self.assertCode(self.record, "COMPONENTS", "--through", "components",
+                        pattern="simple-semantics only covers")
+
     def test_paragraph_must_name_chosen_items(self):
         r = self.library()
         r["steps"]["components"]["surfaces"][0]["choice"] = "shadcn/calendar"

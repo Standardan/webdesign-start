@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- **Adaptive discovery.** Preview, client and prompt-only routes read the brief first, ask zero to five consequential questions, and carry the resulting decisions into research and the prompt. Clear briefs proceed immediately.
+- **A representative journey before the full build.** Preview and client builds render the opening, next section and result of the primary action in the same implementation before extending it. Client feedback waivers are separate from builder inspection. Visual findings need evidence addressing the concern, including any `HERO` warning still present in the final client audit.
+- **Components by behavior.** Plain semantic links, readings and notes have a scoped native path. An explained composition can supply depth. New design records carry `design_evidence_version: 1` for the new receipts. The Business Quality Contract and component handoff version retain their current forms.
+
 A fresh salon build used library components for 12 of 13 surfaces and still came out sparse. Its direction read "a page at the size of the salon… the page's candour is the design", gave two services two empty plates, filled a section with what was not known, explained a decorative pattern in the hero, and used no photographs.
 
 - **Size the page to the visitor, not the facts.** Facts limit claims, never scope or concept. The direction builds the sections a visitor of this business type expects and fills them under the unknowns rule. Honesty is the floor, never the idea.

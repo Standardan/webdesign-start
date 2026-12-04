@@ -82,6 +82,7 @@ def good_run(project: Path) -> dict:
     record["unknowns"] = ["phone number", "prices"]
     s = record["steps"]
     s["update"].update(status="done", output='{"status": "up-to-date", "version": "3.1.0"}')
+    s["discovery"].update(status="done", note="The project brief establishes the shop, services and fitting journey.")
     s["facts"].update(status="done")
     s["primary_action"].update(status="done", value="Book a fitting slot: customers book by size and time")
     s["gallery"].update(status="done", picks=[
@@ -89,6 +90,7 @@ def good_run(project: Path) -> dict:
         {"page": "047-ticket-counter", "role": "tone", "source": "mirror", "path": ".webdesign-start/gallery/047-ticket-counter.txt"}])
     research = {
         "request": record["request"], "primary_action": s["primary_action"]["value"],
+        "discovery": {key: s["discovery"][key] for key in ("note", "questions")},
         "facts": record["facts"],
         "unknowns": [{"question": q, "handling": "Omit from public copy until supplied."} for q in record["unknowns"]],
         "industry_sites": [{"url": f"https://{host}/", "sections": ["Services", "Prices", "Book", "Find us"]}
@@ -108,7 +110,8 @@ def good_run(project: Path) -> dict:
         "transformations": [{"page": pick["page"], "principle": "Make service decisions visible.",
                              "business_fit": "Visitor needs fitting information.", "adaptation": "Use real tire-size guidance.",
                              "rejected": "Do not copy fictional proof or visual assets."} for pick in s["gallery"]["picks"]],
-        "direction": {key: "Specific composed decision; static where appropriate." for key in run_check.DIRECTION_FIELDS},
+        "direction": {key: "Specific composed decision; static where appropriate."
+                      for key in run_check.DIRECTION_FIELDS + run_check.JOURNEY_DIRECTION_FIELDS},
     }
     (d / "synthesis.json").write_text(json.dumps(synthesis), encoding="utf-8")
     critique = {
@@ -139,6 +142,17 @@ def good_run(project: Path) -> dict:
     s["objective_check"].update(status="done", screenshots=[
         {"path": ".webdesign-start/shots/desktop.png", "viewport": "1440x900"},
         {"path": ".webdesign-start/shots/phone.png", "viewport": "390x844"}])
+    desktop, phone = s["objective_check"]["screenshots"]
+    png(d / "shots/fitment.png", 780, 1688)
+    destination = {**phone, "path": ".webdesign-start/shots/fitment.png"}
+    s["first_frame"].update(status="done", screenshots=[desktop, phone], visitor_task="Find the fitting option.", result="pass",
+                            outcome="The phone link opens the fitting section from the service list.",
+                            observations={
+                                "opening": {**desktop, "evidence": "The service title lines up with the booking strip."},
+                                "below_fold": {**phone, "evidence": "The service summary leads into the fitting choices."},
+                                "destination": {**destination, "evidence": "The fitting section exposes the expected sizes."},
+                                "adverse": {**destination, "evidence": "The fitting control shows a complete keyboard focus ring."},
+                            })
     for k in run_check.PREVIEW_CHECKS:
         s["objective_check"]["checks"][k] = {"result": "pass", "evidence": f"{k} verified"}
     png(d / "shots/ref-012.png", 1440, 900)
@@ -277,14 +291,14 @@ class RunCheckTest(unittest.TestCase):
         path.write_text(json.dumps(data))
 
     def test_required_design_steps_each_block(self):
-        for key in ("research", "synthesis", "critique"):
+        for key in ("discovery", "research", "synthesis", "critique"):
             with self.subTest(key=key):
                 record = copy.deepcopy(self.record)
                 del record["steps"][key]
                 self.assertCode(record, "OPEN", "--through", "contract")
 
     def test_unverified_and_failed_design_receipts_block_gate(self):
-        for key in ("research", "synthesis", "critique"):
+        for key in ("discovery", "research", "synthesis", "critique"):
             for status in ("unverified", "failed"):
                 with self.subTest(key=key, status=status):
                     record = copy.deepcopy(self.record)
@@ -294,6 +308,45 @@ class RunCheckTest(unittest.TestCase):
     def test_research_request_change_invalidates_brief(self):
         self.record["request"] = "A different website request"
         self.assertCode(self.record, "RESEARCH")
+
+    def test_discovery_answer_requires_decision_and_stays_bound_to_the_brief(self):
+        question = {"question": "Should visitors call or request a time online?",
+                    "answer": "Request a time online.", "basis": "user"}
+        self.record["steps"]["discovery"]["questions"].append(question)
+        self.assertCode(self.record, "DISCOVERY", "--through", "contract")
+        question["decision"] = "Lead with the fitting request."
+        self.assertCode(self.record, "RESEARCH", "--through", "contract")
+        self.edit_receipt("research", lambda r: r["discovery"].update(questions=[question]))
+        directory = self.project / ".webdesign-start"
+        self.edit_receipt("synthesis", lambda s: s.update(
+            research_sha256=hashlib.sha256((directory / "research.json").read_bytes()).hexdigest()))
+        self.edit_receipt("critique", lambda c: c.update(
+            synthesis_sha256=hashlib.sha256((directory / "synthesis.json").read_bytes()).hexdigest()))
+        status, out = check(self.project, self.record, "--through", "contract")
+        self.assertEqual(status, 0, out)
+
+    def test_discovery_budget(self):
+        questions = [{"question": f"Question {i}?", "answer": "A user answer.",
+                      "basis": "user", "decision": "A design decision."} for i in range(6)]
+        self.record["steps"]["discovery"]["questions"] = questions
+        out = self.assertCode(self.record, "DISCOVERY", "--through", "contract")
+        self.assertIn("at most 5", out)
+
+    def test_discovery_without_questions_needs_a_readback(self):
+        self.record["steps"]["discovery"]["note"] = ""
+        self.assertCode(self.record, "DISCOVERY", "--through", "contract")
+
+    def test_legacy_preview_has_no_new_discovery_or_journey_requirements(self):
+        self.record.pop("design_evidence_version")
+        for step in ("discovery", "first_frame"):
+            self.record["steps"].pop(step)
+        status, out = check(self.project, self.record)
+        self.assertEqual(status, 0, out)
+
+    def test_unsupported_evidence_version_is_reported(self):
+        self.record["design_evidence_version"] = True
+        out = self.assertCode(self.record, "DISCOVERY")
+        self.assertIn("unsupported design_evidence_version", out)
 
     def test_design_request_cannot_be_empty(self):
         self.record["request"] = ""
@@ -413,14 +466,78 @@ class RunCheckTest(unittest.TestCase):
             self.assertEqual(record["schema"], 1)
             if route in {"preview", "client", "prompt-only"}:
                 self.assertEqual(record["prompt_contract_version"], 2)
+                self.assertEqual(record["design_evidence_version"], run_check.DESIGN_EVIDENCE_VERSION)
             else:
                 self.assertNotIn("prompt_contract_version", record)
+                self.assertNotIn("design_evidence_version", record)
 
     def test_non_design_routes_do_not_gain_research(self):
         for route in ("audit", "small-change"):
             record = run_check.template(route, self.project)
-            for key in ("research", "synthesis", "critique"):
+            for key in ("discovery", "research", "synthesis", "critique", "first_frame"):
                 self.assertNotIn(key, record["steps"])
+
+    def test_journey_gate_requires_a_destination_capture(self):
+        journey = self.record["steps"]["first_frame"]
+        journey["observations"].pop("destination")
+        out = self.assertCode(self.record, "JOURNEY", "--through", "first_frame")
+        self.assertIn("'destination' observation", out)
+
+    def test_failed_journey_blocks_extension(self):
+        self.record["steps"]["first_frame"]["result"] = "fail"
+        out = self.assertCode(self.record, "JOURNEY", "--through", "first_frame")
+        self.assertIn("passing result", out)
+
+    def test_preview_can_reuse_journey_capture_when_no_adverse_state_applies(self):
+        journey = self.record["steps"]["first_frame"]
+        journey["observations"].pop("adverse")
+        journey["adverse_not_applicable"] = "The static service information has no empty or pending state."
+        status, out = check(self.project, self.record, "--through", "first_frame")
+        self.assertEqual(status, 0, out)
+
+    def test_waiving_client_feedback_does_not_waive_journey_evidence(self):
+        self.record["route"] = "client"
+        self.record["steps"]["approval"] = {"status": "done", "quote": "Go ahead with that direction."}
+        journey = self.record["steps"]["first_frame"]
+        journey["waived"] = True
+        status, out = check(self.project, self.record, "--through", "first_frame")
+        self.assertEqual(status, 0, out)
+        journey["observations"].pop("opening")
+        self.assertCode(self.record, "JOURNEY", "--through", "first_frame")
+        journey["waived"] = "yes"
+        self.assertCode(self.record, "APPROVAL", "--through", "first_frame")
+
+    def test_open_journey_finding_blocks_ready_and_fixes_need_after_capture(self):
+        journey = self.record["steps"]["first_frame"]
+        issue = {"id": "focus", "evidence": "A clipped focus outline makes the control hard to locate.",
+                 "status": "unresolved", "before": journey["screenshots"][1]}
+        journey["findings"] = [issue]
+        self.assertCode(self.record, "FINAL")
+        issue["status"] = "fixed"
+        self.assertIn("'after' capture", self.assertCode(self.record, "JOURNEY"))
+        issue["after"] = issue["before"]
+        self.assertIn("new capture", self.assertCode(self.record, "JOURNEY"))
+        issue["after"] = journey["observations"]["destination"]
+        status, out = check(self.project, self.record)
+        self.assertEqual(status, 0, out)
+
+    def test_client_hero_warning_requires_composition_disposition(self):
+        self.record["route"] = "client"
+        steps = self.record["steps"]
+        steps["approval"] = {"status": "done", "quote": "Go ahead with that direction."}
+        steps["first_frame"]["waived"] = True
+        self.record["steps"]["polish"] = {"status": "done", "audits": {
+            "layout_audit": '["HERO the first frame is the formula"]', "copy_audit": "[]", "page_audit": "[]"}}
+        shot = steps["first_frame"]["screenshots"][0]
+        steps["review"] = {"status": "done", "screenshots": steps["first_frame"]["screenshots"], "findings": [],
+                           "rubric": {key: {"verdict": "strong", "evidence": "Observed in the saved render."}
+                                      for key in run_check.RUBRIC}}
+        out = self.assertCode(self.record, "JOURNEY", "--through", "review")
+        self.assertIn("HERO warning", out)
+        steps["review"]["findings"].append({"id": "HERO", "status": "accepted", "before": shot,
+                                             "evidence": "The illustration aligns with the fitting strip and directs the eye to it."})
+        status, out = check(self.project, self.record, "--through", "review")
+        self.assertEqual(status, 0, out)
 
 
     def test_contract_must_be_unchanged(self):
@@ -616,7 +733,8 @@ class RunCheckTest(unittest.TestCase):
     def test_prompt_only_route(self):
         record = run_check.template("prompt-only", self.project)
         self.assertNotIn("contract", record["steps"])
-        for step in ("update", "facts", "primary_action", "research", "gallery", "synthesis", "paragraph", "critique"):
+        self.assertNotIn("first_frame", record["steps"])
+        for step in ("update", "discovery", "facts", "primary_action", "research", "gallery", "synthesis", "paragraph", "critique"):
             record["steps"][step] = self.record["steps"][step]
         record["request"] = self.record["request"]
         record["facts"], record["unknowns"] = self.record["facts"], []

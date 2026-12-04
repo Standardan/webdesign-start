@@ -1,36 +1,18 @@
-# Discovery: a short interview for client sites
+# Discovery before the direction
 
-**Load at:** full client sites only. A preview skips discovery: it works from verified facts (`SKILL.md`, default flow).
+**Load at** discovery for preview, client and prompt-only design work. Small changes and audits use their scoped intake.
 
-The user is not a designer and should not have to be. They will say "a website for my bakery", not "a scroll journey". Ask in plain language about things people know, and translate their answers yourself. Never use format or register names with them.
+Read the request, project brief, relevant files and supplied references first. Work out who visits, what they need to accomplish, and which unresolved decisions could change the direction. Ask which business or project the user means if it cannot be identified. Settle that before reference research.
 
-## How to ask
+## Help the user finish the brief
 
-1. **Harvest first.** Never ask for what the opening message, an existing `DESIGN-BRIEF.md` or the repository already answers.
-2. **Open, don't interrogate.** If the message is thin: "Tell me about it however it comes to you: what it is, who it's for, what you love about it, anything you've seen that you like."
-3. **One batch per message, up to four questions,** each with two to four vivid options written for this business plus "or describe it your way". Use the structured question UI when there is one, lettered options otherwise. Every option should lead to a different site.
-4. **Read back** your current lean in one line before the next batch.
-5. **When they hesitate, show:** describe two or three tiny pictures, or point to two or three gallery pages (`gallery.md`) and let them choose.
-6. **Unanswered means you decide.** Mark it `(assumed)` in the notes.
+1. **Bring a working read.** Say what you think the site should help someone do. If the brief already settles the consequential choices, ask zero questions and continue.
+2. **Ask only what changes the work.** Ask one to five questions across the short exchange, starting with the most consequential. Group independent questions together. Leave room for a follow-up when an answer could change the next question. Use plain language, offer a recommendation or two concrete choices when helpful, and welcome answers in the user's own words.
+3. **Wait for the decisions you asked for.** Continue independent research if useful. Resume the same run after the reply. If the user delegates a decision or asks to proceed, name the reversible assumption and continue where the facts and permissions allow. A speculative preview with no requester available can use the same assumption path. Missing factual claims stay unknown, and missing authorization still needs an answer.
+4. **Read back what changed.** Fold the decisions into the working brief in a short sentence or two. Use them to choose references and to write the actual builder prompt. Continue once the brief is usable. Client approval of the direction remains a separate checkpoint.
 
-## What to learn (five to ten questions in two or three batches, never more than about twelve)
+If reference study or prompt critique exposes a consequential choice you missed, ask within the same question budget and update the brief before handing off.
 
-- What it is, who visits, and what a customer does to buy (the primary action; `primary-action.md`, `strategic-loops.md`). Never default it to the phone.
-- The particulars: place, craft, signature product, the words customers use.
-- Assets: logo, colours, real photography and its quality, existing copy.
-- What they love elsewhere and **why, in their words** (`research.md`); record traits, not layouts to copy.
-- Build mode: a single file anyone can open, or a project a developer can grow (`build-standards.md`).
+Useful questions depend on the request. For a community game site, “Should the art show the actual game world or evoke what a first session feels like?” can settle the subject and allowed assets. For a workshop, “Should a first-time visitor find a class or understand how membership works first?” can settle the first page and its primary action. Ask what the visitor should be able to do after that action, or which aspect of a favourite reference matters, when the answer genuinely changes the work. Choose routine layout, type fitting and timing yourself.
 
-## Discovery Notes (read back for a quick "yes, that's it")
-
-```markdown
-## Discovery Notes: [project]
-**What / for whom / primary action:**
-**Particulars:** place · craft · signature thing · customer words
-**Loves (their words):**
-**Assets:** logo · colours · photography · copy
-**Practicals:** pages · functions · build mode · deadline
-**Assumed:**
-```
-
-Then pick two or three gallery pages with them in mind (`gallery.md`) and write the paragraph.
+Record the decisions in `steps.discovery.note` and any actual questions in `steps.discovery.questions` using `prompt-evidence.md`. Keep the original request verbatim. Carry confirmed facts with their source and assumptions as design choices or unknowns.

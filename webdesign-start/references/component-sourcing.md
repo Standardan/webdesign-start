@@ -20,8 +20,8 @@ The fixes are below. Do not reintroduce any of those escapes.
 
 Before and while writing the paragraph (step 3), open `../components/CATALOG.md` and the category files for the page's surfaces, or search with `python scripts/run_check.py components find <words>`. Build the direction out of what you find. The paragraph names each chosen item by its catalog id (for example: "the ground is `magicui/retro-grid` in fern green, the name set with `motion-primitives/text-effect`, booking through `coss/p-date-picker-1`"), so the builder uses exactly those. The checker fails a chosen item the paragraph does not name.
 
-- **Every interactive surface comes from the library:** booking, date and time, forms and their states, menus, dialogs and drawers, tabs, carousels and galleries, toasts and notices, accordions, tables and charts.
-- **Depth comes from the library too.** Every page uses at least one item from backgrounds and effects, text effects, motion and interaction, or media and galleries, so it is never just flat type and boxes. Only the user asking for a plain page waives this, quoted in `depth_waiver`.
+- **Reuse complex behavior.** Look at keyboard and focus behavior, semantics and fallbacks for booking, date pickers, forms, menus, dialogs, drawers, tabs and similar controls. Specify the component's resting appearance, meaningful states and narrow layout in the direction.
+- **Choose what gives the page depth.** Use a library layer where it helps. If imagery, type or layout provides the depth, explain the visible relationship in the direction and in `components.depth_composition`, then show it in the representative journey. “Custom” or “minimal” alone explains nothing. Quote an explicit user request for a plain page in `depth_waiver` when appropriate.
 - **The concept composes; it does not replace.** A hero idea (two mirrors, a counter, a map) is staged with library parts: the lit background, the text animation, the reveal, the marquee. Draw only what no item provides, and say so with a reason.
 - Read the source of what you pick (`vendor/<library>/<item>/`) and look at its props: most items are configurable far beyond their demo.
 
@@ -45,6 +45,7 @@ For each surface, `steps.components.surfaces` records: `surface`, `category`, `c
 - `honesty`: the item's core function would assert something false about this business. Labels fix most of these; a date picker labelled "Preferred day, we confirm by message" is honest;
 - `accessibility`: the item fails a real accessibility requirement that a patch cannot fix;
 - `licence`: the item's licence or a dependency's forbids this use.
+- `simple-semantics`: plain native HTML completely expresses the behavior. Record `semantic_kind` as `link` (actions or navigation), `reading` (data-display or feedback), or `note` (layout or marketing-sections). Explain the behavior and the candidate considered. A status link and an adjacent text reading can qualify. A dialog, picker, search widget, or control with managed keyboard or focus behavior still uses the standards above.
 
 A bug is patched, not a reason to reject. "Simpler by hand", "its demo looks different", "nothing would remain after restyling" and "the concept is custom" are not reasons. `mode` is `library` when any surface chose an item.
 
@@ -74,7 +75,7 @@ Inspect default, hover, keyboard focus, pressed or selected, disabled, loading, 
 
 - every surface considered real catalog items, React ones included;
 - native choices name an objective blocker, each with its own reason;
-- the page has a depth item;
+- the record names a depth item, a compositional mechanism, or the user's plain-page request;
 - the paragraph names every chosen item;
 - library sources are byte-identical to the vendored files and came with MIT licence text;
 - the appendix reached the bundle unchanged;

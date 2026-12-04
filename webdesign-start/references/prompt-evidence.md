@@ -1,14 +1,19 @@
 # Prompt preparation receipts
 
-**Load when:** completing the `research`, `synthesis` and `critique` steps printed by `scripts/run_check.py init` for preview, client or prompt-only routes. These are compact artifacts in the user's project, not another creative recipe. Follow `research.md` and `creative-direction.md` for the judgment they record.
+**Load when** recording discovery, research, synthesis and critique for a preview, client or prompt-only run. See `review.md` for build evidence.
 
-The run record retains schema 1 and marks design routes with `prompt_contract_version: 2`. The new checker rejects stale design-route records. Existing small-change/audit routes do not acquire these steps. Do not fabricate or backfill evidence for an old run. A pinned consumer must upgrade its checker, contract and artifact permissions together after testing; an old v3.1 checker cannot establish this new contract. Version 4 source publication does not establish installation or adoption by pinned integrations.
+New design records keep schema 1 and `prompt_contract_version: 2` and add `design_evidence_version: 1`. Records without this new marker retain their previous step requirements. Use the original pinned checker for records with older contract bytes or other protocol differences. Preserve historical evidence as written. Small changes and audits retain their own route requirements.
+
+## Discovery
+
+Set `steps.discovery.note` to the brief readback, including why no exchange was needed when applicable. In `steps.discovery.questions`, use an empty list or up to five `{question, answer, basis, decision}` entries, one per question actually asked. Use `basis: "user"` for the user's words or `"assumed"` for a reversible assumption the user delegated or an unattended preview can use. Include the concrete effect on the direction in `decision`. A pending decision that matters leaves discovery pending.
 
 ## Research
 
 Set the step's `path` to `.webdesign-start/research.json`. The JSON object has:
 
 - `request`: exact snapshot of the nonempty top-level `run.json` `request` (the user’s actual request); fill it when initializing.
+- `discovery`: exact `{note, questions}` snapshot from `steps.discovery`. Refresh the brief and dependent hashes if a new answer changes the direction.
 - `primary_action`: exact snapshot of `steps.primary_action.value`.
 - `facts`: exact snapshot of the run record's top-level sourced facts.
 - `audience`, `primary_decision`, `differentiation`, `asset_strategy`: each an object with `statement`, `basis` (`verified`, `inferred` or `unknown`) and `evidence` (concrete source or reasoning). An inference must not be sold as a verified claim. An unknown needs a handling strategy, not a guessed fact.
@@ -25,7 +30,7 @@ Set `path` to `.webdesign-start/synthesis.json`:
 - `research_sha256`: SHA-256 of the raw UTF-8 research file bytes.
 - `gallery_evidence`: one exact evidence snapshot per current pick. For raw/mirror sources: `{page, source, path, sha256}` using the full raw file bytes. For summary fallback: `{page, source: "summary", reason, summary}` matching the recorded pick and exact summary used. Content or provenance changes invalidate synthesis even if the page ID is unchanged.
 - `transformations`: one object for each selected gallery page, with matching `page` ID plus `principle`, `business_fit`, `adaptation`, `rejected`. Explain actual decisions, not copied prompt text.
-- `direction`: `idea`, `first_frame`, `typography`, `imagery`, `sequence`, `interaction`, `mobile`. All are decisions, not mandatory effects. “Static; the only control is the verified inquiry link because ...” is a valid interaction decision. “No image; the provided data itself supplies the focal hierarchy ...” can be a valid imagery decision.
+- `direction`: `idea`, `first_frame`, `typography`, `imagery`, `sequence`, `interaction`, `mobile`, `visitor_task` and `destination`. Describe the first substantial section in `sequence`, the meaningful state or external handoff in `destination`, and why those help with the task. A static page can surface the answer in the section itself.
 
 These keys make evidence reviewable; they are not headings or a fixed sentence order for the final prompt.
 
@@ -35,7 +40,7 @@ Set `path` to `.webdesign-start/critique.json`:
 
 - `paragraph_sha256`: raw-byte SHA-256 of the final `.webdesign-start/paragraph.md`.
 - `synthesis_sha256`: raw-byte SHA-256 of the synthesis file.
-- `checks`: `specificity`, `coherence`, `reference_transformation`, `asset_feasibility`, `mobile`, `factual_fidelity`; each `{ "result": "pass|fail|unverified", "passage": "exact passage in the final prompt", "evidence": "specific observation and reason" }`.
+- `checks`: `specificity`, `coherence`, `reference_transformation`, `asset_feasibility`, `mobile`, `factual_fidelity`, `content_scale`, `depth`, `type`, `width`. Each has `{ "result": "pass|fail|unverified", "passage": "exact passage in the final prompt", "evidence": "specific observation and reason" }`.
 - `revisions`: 0 or 1. If 1, add `prior_paragraph_path` to the saved original prompt and `revision_note` explaining the targeted change. Original and final must differ. Preserve unresolved findings; do not relabel fail/unverified as pass to clear the gate.
 
 Use one critique pass and at most one targeted revision; inspect the revised part before recording its final judgment. Any change to the final prompt or upstream evidence invalidates dependent hashes. Do not claim a new independent review if the same author performed it.

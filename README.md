@@ -1,6 +1,6 @@
 # webdesign-start — A Guided Web Design Skill for AI Coding Assistants
 
-**The problem this solves:** a model given one specific paragraph can build a distinct, finished site, as the [Claude Opus 5.5 · 100 HTML Files](https://miaai-lab.github.io/Claude-Opus-5.5-100-HTML-Files/) gallery shows: 100 pages, each made from one dense prompt and no skill. Given a loose request ("a site for my tire shop") the same model produces the average. This skill closes the gap. It researches audience, decisions and feasible assets; transforms principles from two or three complete reference prompts; writes and critiques **one concrete creative direction**, appends a short fixed **Business Quality Contract**, and builds once from exactly that bundle, ideally in a fresh builder context. A single check at desktop and phone size catches the usual first-build defects (unloaded fonts, mobile overflow, unsupported claims), then compares the render once with the gallery pages it studied and closes named gaps in finish. No alternative builds, past-work comparisons or redesign rounds for previews.
+A short website request can start the work. The skill reads what's available, asks up to five questions if the answers would change the design, and proceeds without questions when the brief is clear. It studies two or three gallery prompts, writes and critiques **one creative direction**, and builds from it with a fixed **Business Quality Contract**. The builder tests a representative visitor journey at desktop and phone size before extending the same implementation. The final preview check compares the finished site once with the studied gallery pages. [Benchmark gallery](https://miaai-lab.github.io/Claude-Opus-5.5-100-HTML-Files/)
 
 Works with **Claude Code, Cursor, Codex, Windsurf, Grok, and any assistant that can read files**. The workflow is Markdown. Automatic updates use one bundled Python 3 standard-library script.
 
@@ -10,6 +10,7 @@ Works with **Claude Code, Cursor, Codex, Windsurf, Grok, and any assistant that 
 /webdesign-start  (a loose request is enough)
    ↓
 Record     run_check.py init <route> prints the checklist; every step leaves a receipt in run.json
+Discovery  ask zero to five useful questions, then read back what the prompt needs to do
 Research   verified facts plus audience, decision, differentiation and assets; label inferences and unknowns
 Study      read two or three complete gallery prompts; record principle, fit, transformation and rejection
 Direction  one coherent original builder prompt, no word/color/interaction/device quota
@@ -17,7 +18,9 @@ Critique   one bounded evidence-backed prompt critique, at most one targeted rev
 Components list the page's surfaces, look each up in the vendored MIT library, copy real source or go native with a reason per surface
 Bundle     final direction + fixed Business Quality Contract + verified facts + implementation appendix
    -- gate: run_check.py check --through contract is clean --
-Build      once, from paragraph + contract + facts, ideally in a fresh builder context
+Journey    render the opening and next section, use the main action and observe its result
+   -- gate: run_check.py check --through first_frame before extending --
+Build      finish the same implementation from the bundle
 Check      one pass at 1440x900 and 390x844 plus reference parity; fix named defects and gaps only
    -- gate: run_check.py check is clean, or the run is honestly reported as unverified --
 ```
@@ -27,11 +30,11 @@ The run record is how the steps are kept: a script, not the model's memory, deci
 Mechanical checks establish evidence completeness, not aesthetic quality. The prebuild critique is a recorded judgment, tested by independent prompt evaluation and sample renders rather than automatic beauty scoring. That is the whole preview path. **Full client sites** add the checkpoints below, and keep the old phase numbers in the references:
 
 ```
-Phase 1  Discovery     a short interview; never re-asks
+Phase 1  Discovery     the same adaptive brief exchange
 Phases 2-3  Paragraph  paragraph + contract -> DESIGN-BRIEF.md
    -- gate: you approve the direction --
-Phase 4  First frame   the hero screen at full finish, rendered at desktop and phone size
-   -- checkpoint: you react to the real render --
+Phase 4  First frame   the representative journey at desktop and phone size
+   -- checkpoint: you can react or waive the feedback pause --
 Phase 5  Build         the rest of the same site
 Phase 6  Polish        human copy, chrome, every frame, type, controls, detail, rhythm
 Phase 7  Review        screenshots through the whole page, rubric, targeted fixes, short ledger entry
@@ -68,7 +71,7 @@ webdesign-start/
 └── references/                  # loaded progressively, only when a phase needs them
     ├── gallery.md               # the 100 gallery pages: prompt links, summaries, local-business fit, how to pick
     ├── design-range.md          # style diagnostics versus real defects (client sites)
-    ├── discovery.md             # short client-site interview
+    ├── discovery.md             # adaptive design intake and brief readback
     ├── registers.md             # world, product (Apple-style) or interface (dashboards): what changes
     ├── strategic-loops.md       # strategy essentials for business sites: promise, action, proof,
     │                            #   must-have content per site type
@@ -196,7 +199,7 @@ All 100 pages are indexed in `references/gallery.md` (and mapped to formats ther
 
 ## One preview, appropriate to the business
 
-For real-business work and speculative previews, the default is one direction and one build. A few sentences about the business, its customers and available assets are enough to choose the style. No mandatory three candidates, parallel preview builds, blind-ranking agents or repeated clean QA loops. One focused desktop/mobile/full-scroll pass still checks facts, rights, accessibility and interactions; fix real defects and rerun affected checks. Broader written concepts or alternate renders are opt-in. Stock photos, cartoons and other media are all valid clearly identified preview placeholders. A favourite site is a quality reference, not a template for every business.
+For real-business work and speculative previews, the default is one direction and one build. Inspect the representative journey in that build, then check the finished desktop, mobile and full-scroll experience for facts, rights, accessibility and interactions. Reuse evidence from the slice if the relevant area is unchanged.
 
 ## Business imagery and variety
 
@@ -215,7 +218,7 @@ For real-business sites, choose the visual medium after an asset and rights chec
 
 ### Reference-led components and rendered craft review
 
-Choose one business-fit direction from the full reference range, then use compatible elegant components where they help. `webdesign-start/references/component-sourcing.md` replaces the old library shortlist with BoardUI's official skill plus MCP/registry source workflow. Its selected source paths, dependencies and build instructions now reach preview builders in the bundle, with checked receipts. No catalog-sized context dump or component quota. Review actual desktop/mobile/full-page renders for composition, typography, spacing, imagery, coherence, finish and interaction states. One focused independent reviewer when available; disclose self-review otherwise. Fix concrete defects, rerun affected checks and escalate unresolved defects after two correction attempts. No extra concept previews or ranking tournament.
+Choose one direction from the full reference range. The implementation appendix carries the vendored source paths, dependencies and build instructions for selected components. Review desktop, phone and full-page captures for composition, typography, spacing, imagery, coherence, finish and interaction states. Address consequential warnings with evidence about the same concern. Use an independent reviewer when available and disclose self-review otherwise. Escalate a defect still open after two correction attempts.
 
 For full client sites, impressive, business-specific visual craft is a primary acceptance gate. Speculative previews add one reference-parity look (v5.0.0) beside the gallery pages they studied, on six fixed axes; it fixes finish gaps in the same build and never opens a new direction. Weak rendered craft remains an honest reported limitation, not proof that receipt checks establish beauty.
 
@@ -227,6 +230,8 @@ Do not replace a pinned production skill with these files piecemeal. Consumers m
 
 Prompt quality validation: see `tests/prompt-quality/README.md`. It separates deterministic procedure checks from blind judgments of specificity, coherence, relevance, feasibility, differentiation and factual fidelity. Rendered fidelity remains unverified until actual screenshots are reviewed.
 
+New design records also use `design_evidence_version: 1` for adaptive discovery and representative-journey receipts. Existing records keep their original step requirements. Use their pinned checker if older contract bytes or another protocol differ.
+
 ### Sections visitors expect
 
 Before writing a direction, the skill opens at least three real sites of the business's industry and records the sections they show. The page carries the recurring ones under the headings visitors look for, such as prices, stylists, hours and booking. Where a fact is unknown, the section is filled with a labelled sample instead of being dropped. The creative idea shapes how the site looks, never what its sections are, and the run record checks that each planned heading appears in the render.
@@ -235,7 +240,7 @@ Before writing a direction, the skill opens at least three real sites of the bus
 
 `webdesign-start/components/` vendors about 2,300 components from 14 MIT libraries, so a site does not reinvent date pickers, dialogs, carousels, forms, charts or marketing sections. React + Tailwind: shadcn/ui, BoardUI (free), coss ui (Origin UI's successor), Magic UI, Motion Primitives, Cult UI, Kokonut UI, Eldora UI, SmoothUI, Tailark, Kibo UI and UI Layouts. Plain HTML for single-file pages: HyperUI and Pines (Alpine). Our own taxonomy sorts them into 18 categories (booking and time, forms, overlays, navigation, charts and dashboards, marketing sections, text effects and more). `components/CATALOG.md` is the index, with one file per category, so an agent opens only what a page needs.
 
-**Sites are built from the library, not from scratch.** The direction is written with components chosen and named by catalog id. Every interactive surface and at least one depth layer (background, text effect, motion or media) comes from the library. Hand-building is allowed only for an objective blocker (`no-match`, `honesty`, `accessibility`, `licence`), never for taste or effort.
+Choose and name library components by the behavior they supply. A native link, plain reading or note can use `simple-semantics`. The existing objective exceptions cover unmatched behavior, honesty, accessibility and licensing. Depth can come from a library part or from a composed relationship the builder can show in the render.
 
 The site starter (`components/starter/`: Vite + React + Tailwind v4 + `vite-plugin-singlefile`) compiles everything into one self-contained `index.html`, so even single-file previews use React components. The workflow:
 - `run_check.py components scaffold` creates `site/`.

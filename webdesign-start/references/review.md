@@ -4,11 +4,27 @@
 
 ## Before the render: prompt preparation
 
-New design routes complete the researched brief, transformed-reference synthesis and bounded prompt critique in `creative-direction.md` before the existing prebuild gate. Those judgments concern the build prompt, not an unseen website. They do not alter the preview final acceptance policy below or authorize additional renders. A compliant prompt may still yield a weak render; sample evaluations must report that separately.
+New design routes finish discovery, research, reference synthesis and the bounded prompt critique before the prebuild gate. Prompt-only work specifies the visitor journey and its eventual acceptance checks in the delivery.
+
+## Representative journey
+
+Before extending a preview or client design, use the deliverable's actual stack and assets to build the opening, one substantial section and the first useful result of an action. That result can be an inner route, an expanded state, the answer the visitor came for, or the handoff to a real external destination. A simple page can be its own slice. Use honest local or preview states when a backend or public launch is pending.
+
+Render at 1440×900 and 390×844. Inspect the opening and next substantial section at both widths, then do the task from the ordinary entry point and confirm the result. Choose an adverse state that matters to the journey, such as keyboard focus in a short phone viewport, no search results, or a service unavailable state. For motion, follow the actual trigger through to its settled state and check reduced motion. Look at the pixels around a focused control as well as exercising it. Inspect the changed scope again in the finished site.
+
+In `steps.first_frame`, record:
+
+- `screenshots`: the two opening captures as `{path, viewport}`.
+- `visitor_task` and `outcome`: what you tried from entry through the result and what happened. Set `result` to `pass` or `fail` based on that attempt.
+- `observations`: `opening`, `below_fold`, `destination` and, when applicable, `adverse`, each with `path`, `viewport` and `evidence`. Reuse an image if it shows both observations. If no revealing adverse state applies, explain in `adverse_not_applicable`. Describe the composition at both widths and how the depth mechanism from the direction reads, including any composition supplied without a library effect.
+- `findings`: an array, empty if there are none. For each substantial issue, give `id` (use the audit code for a detector finding), `evidence` (observation, impact and reason), `status` (`fixed`, `accepted` or `unresolved`), and `before` as `{path, viewport}`. A fix also needs an `after` capture. An accepted finding needs an observation about the same concern. For a formulaic hero warning, button behavior and legibility alone do not address composition. Keep correction attempts in the run's existing `defects` log, two per defect across the slice and the full build.
+- For a client, store the feedback `quote` or explicit `waived: true`. The waiver covers the feedback pause. Run the same builder inspection. If rendering is unavailable, record the inspection as `unverified` with a reason.
+
+Check this step before extending the design. For a small preview that already fits in the slice, reuse unchanged evidence in the final check.
 
 ## Preview mode: one objective pass
 
-A preview is a speculative build with no client in the loop. It is built right (`build-standards.md` first-pass checklist, `craft.md` §8–9), then checked once: the six objective checks below, then one look beside the gallery pages this run studied. No comparison with the owner's other sites or earlier builds, no ranking, no second direction.
+A preview uses the first-pass checklist (`build-standards.md`, `craft.md` §8–9). After the representative journey and any extension, run the six objective checks below and look once beside the gallery pages this run studied. No comparison with the owner's other sites or earlier builds, no ranking, no second direction.
 
 Capture 1440×900 and 390×844 first frames and the full scroll, then check:
 
@@ -56,7 +72,7 @@ The product is a beautiful, business-specific website. A compelling first impres
 
 Build one preview in the chosen direction. Capture the actual desktop (1440×900) and mobile (390×844) first frames and the whole page, with overlapping scroll captures where needed. Inspect relevant intermediate widths when the layout changes or a defect appears. Inspect meaningful control states and reduced motion; do not manufacture every possible permutation. Reuse unchanged captures and test evidence.
 
-Phase 4 is a builder checkpoint; carry its evidence into the full-site review. At Phase 7, use one focused independent reviewer when available, passing a compact brief, selected reference traits, current render links and visitor task, not duplicated full conversation/repository context. Reuse current screenshots until a relevant visual change invalidates them. The reviewer evaluates this design, not three alternatives, and does not run a popularity contest or recruit more rankers. Without an independent reviewer, perform a separate cold review and disclose that it was self-reviewed. If rendering is unavailable, report visual review as **unverified**, provide the code-based findings, and request the missing screenshots; source inspection never substitutes for seeing pixels.
+Phase 4 is a builder checkpoint. Carry its evidence into the full-site review. At Phase 7, use one focused independent reviewer when available, passing the compact brief, reference traits, captures and visitor task. Without one, perform a separate cold review and disclose self-review. Reuse current screenshots until a relevant change invalidates them. If rendering is unavailable, report visual review as **unverified** and provide the code-based findings.
 
 For a small UI edit, review the changed surface and its surrounding composition. For audit-only requests, report findings without building. Prompt-only work specifies this future gate but does not claim it ran.
 
@@ -97,7 +113,7 @@ In this same review, compare a few already available recent screenshots using `b
 
 ## 4. Review record
 
-The run record's `review` entry holds the receipts: the screenshots and the eight rubric verdicts under `composition`, `typography`, `spacing`, `imagery_color`, `coherence`, `detail`, `interaction_states` and `mobile`. `run_check.py check` must pass before the report.
+The run record's `review` entry holds the screenshots, the eight rubric verdicts under `composition`, `typography`, `spacing`, `imagery_color`, `coherence`, `detail`, `interaction_states` and `mobile`, and a `findings` array in the representative journey format above. Include a disposition for every consequential warning, including any `HERO` still in the saved layout audit. Keep the raw audit evidence. Run the final check before reporting.
 
 - Build/brief: scope, chosen direction/reference traits, primary visitor task.
 - Evidence: desktop/mobile/full-scroll captures, meaningful states, actual viewport sizes, reviewer independence or disclosed fallback.

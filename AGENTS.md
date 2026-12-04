@@ -36,7 +36,7 @@ This file is a living contributor guide. Update it whenever the repository struc
 ## Working principles
 
 1. Read this file and the files directly relevant to the requested change before editing.
-2. Preserve the core sequence. Preview path: sourced facts, compact research, transformed gallery principles, one direction with bounded prebuild critique, fixed contract, one build, one objective check. Client sites add discovery, paragraph approval, first-frame checkpoint, polish and full review. Any deliberate change to a gate must be documented in the README and changelog.
+2. Preserve the core sequence. New design work starts with adaptive discovery, sourced facts, compact research, transformed gallery principles, one direction with bounded critique and the fixed contract. Preview and client builds inspect one representative journey before extending the same implementation, then run final checks. Client sites add paragraph approval, a feedback pause, polish and full review. Document gate changes in the README and changelog.
 3. Keep the skill tool-agnostic. Tool-specific behavior belongs in environment-adaptation rules or an adapter, not in the canonical workflow unless every supported assistant can follow it.
 4. Prefer precise, testable instructions over aspirational language. Do not add hype, filler, or unsupported claims.
 5. Avoid duplicating detailed guidance across files. Keep orchestration in `SKILL.md`; keep phase-specific detail in the relevant reference file; link between them clearly.
@@ -197,3 +197,7 @@ The gallery's 100 pages came from one specific paragraph plus a fixed block, wit
 ## Version 4 prompt-contract 2
 
 Preserve the REA-inspired receipt/checkpoint harness; improve the judgments it records rather than adding a rigid creative recipe. New design routes require research, synthesis and one bounded critique, documented in `references/prompt-evidence.md`. Mechanical validators check lineage/completeness, never claim creative quality. Do not apply these requirements to small-change or audit routes. Cross-category prompt evaluations and actual rendered fidelity are separate evidence; fixture tests or sample text alone do not establish visual improvement. Fixed-contract changes and pinned-consumer incompatibility must be explicit; do not update production pins automatically.
+
+## Adaptive discovery and representative journeys
+
+Clear briefs need zero questions. For an incomplete brief, ask up to five consequential questions and bind the decisions to research before prebuild. New design records use `design_evidence_version: 1`. Preserve historical route requirements and never backfill evidence. In a build, check the opening, below-fold section and action result in the same implementation. Client feedback waivers do not waive the builder's inspection. Review visual warnings with evidence about their actual concern. Keep the scope of a small change narrow. Run an ambiguous and a clear brief in the agent evaluation when changing discovery, and use the comparative procedure in `tests/prompt-quality/README.md` for rendered quality.

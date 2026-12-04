@@ -20,7 +20,7 @@ Routes: preview, client, small-change, audit, prompt-only.
 
 Finding codes: JSON STATUS OPEN NOTE SKIP EVIDENCE UPDATE FACTS GALLERY PARAGRAPH CONTRACT BUILD
 CHECKS SHOT APPROVAL AUDITS RUBRIC DEFECT FINAL RESEARCH SYNTHESIS CRITIQUE CONTRACT_VERSION COMPONENTS PARITY PHOTOS
-TYPEFACE FILL SECTIONS SELFTALK. A clean result means every receipt exists and
+TYPEFACE FILL SECTIONS SELFTALK DISCOVERY JOURNEY. A clean result means every receipt exists and
 agrees with the rules; it does not judge taste.
 """
 from __future__ import annotations
@@ -42,18 +42,22 @@ RECORD_DIR = ".webdesign-start"
 RECORD_NAME = "run.json"
 
 ROUTES: dict[str, list[str]] = {
-    "preview": ["update", "facts", "primary_action", "research", "gallery", "synthesis", "paragraph", "critique", "components", "contract",
-                "build", "first_pass", "objective_check"],
+    "preview": ["update", "discovery", "facts", "primary_action", "research", "gallery", "synthesis", "paragraph", "critique", "components", "contract",
+                "first_frame", "build", "first_pass", "objective_check"],
     "client": ["update", "discovery", "facts", "primary_action", "research", "gallery", "synthesis", "paragraph", "critique", "components", "contract",
                "approval", "first_frame", "build", "polish", "review", "ledger"],
     "small-change": ["update", "read_context", "change", "review_slice"],
     "audit": ["update", "audit_findings"],
-    "prompt-only": ["update", "facts", "primary_action", "research", "gallery", "synthesis", "paragraph", "critique", "delivery"],
+    "prompt-only": ["update", "discovery", "facts", "primary_action", "research", "gallery", "synthesis", "paragraph", "critique", "delivery"],
 }
+
+DESIGN_ROUTES = {"preview", "client", "prompt-only"}
+DESIGN_EVIDENCE_VERSION = 1
+MAX_DISCOVERY_QUESTIONS = 5
 
 STEP_HELP = {
     "update": "run scripts/update_skill.py; paste its JSON line into 'output'",
-    "discovery": "short interview done; summary in 'note'",
+    "discovery": "brief decisions in 'note' and up to five 'questions'; an empty list is valid",
     "facts": "every fact in top-level 'facts' has a source; unconfirmed items go in 'unknowns'",
     "primary_action": "the primary action and why, in 'value'",
     "research": "save research.json: audience, decision, differentiation, assets and handled unknowns; distinguish evidence from inference",
@@ -64,7 +68,7 @@ STEP_HELP = {
     "components": "pick library items while writing the paragraph (it names them); 'components scaffold', 'components add' each, then 'components appendix'",
     "contract": "write the builder bundle (paragraph + unchanged contract + facts + build line) to 'path'",
     "approval": "the user's approval in their own words, in 'quote'",
-    "first_frame": "'screenshots' of the first frame, and the user's 'quote' or 'waived': true",
+    "first_frame": "representative journey, screenshots, findings, and client reaction or waiver if applicable",
     "build": "the built 'files' and 'builder' (fresh or self)",
     "first_pass": "all nine first-pass 'checks' from build-standards.md with result and evidence",
     "objective_check": "'screenshots' at 1440x900 and 390x844, the six preview 'checks', the reference 'parity' record and the 'fill' audit outputs from review.md",
@@ -87,6 +91,7 @@ RUBRIC = ["composition", "typography", "spacing", "imagery_color", "coherence", 
           "interaction_states", "mobile"]
 RESEARCH_FIELDS = ["audience", "primary_decision", "differentiation", "asset_strategy"]
 DIRECTION_FIELDS = ["idea", "first_frame", "typography", "imagery", "sequence", "interaction", "mobile"]
+JOURNEY_DIRECTION_FIELDS = ["visitor_task", "destination"]
 PROMPT_CHECKS = ["specificity", "coherence", "reference_transformation", "asset_feasibility", "mobile", "factual_fidelity",
                  "content_scale", "depth", "type", "width"]
 # Faces AI-built sites default to (scripts/overused_fonts.json); refused unless the user named one ('font_request').
@@ -118,10 +123,12 @@ SCALES = (1.0, 1.25, 1.5, 1.75, 2.0, 2.5, 3.0)
 
 COMPONENT_HANDOFF_VERSION = 2
 COMPONENT_SOURCE_FIELDS = ("id", "source_url", "revision", "source_path", "source_sha256", "license_path", "usage_path")
-SURFACE_FIELDS = ("surface", "choice", "reason_code", "reason")
-# Native is allowed only for these objective blockers; taste and effort are not on the list.
+SURFACE_FIELDS = ("surface", "choice", "reason_code", "reason", "semantic_kind")
+# Existing native exceptions for catalog surfaces with an objective blocker.
 NATIVE_REASON_CODES = {"no-match", "honesty", "accessibility", "licence"}
-# At least one chosen item from these gives the page depth beyond flat type and boxes.
+SIMPLE_SEMANTICS = {"link": {"actions", "navigation"}, "reading": {"data-display", "feedback"},
+                    "note": {"layout", "marketing-sections"}}
+# A library item in one of these categories can supply the visual depth.
 VISUAL_CATEGORIES = {"backgrounds-effects", "text-effects", "motion-interaction", "media-gallery"}
 COMPONENTS_DIR = SKILL_DIR / "components"
 UPSTREAM_DIR = f"{RECORD_DIR}/upstream"
@@ -161,6 +168,8 @@ def implementation_payload(entry: dict) -> dict:
     payload = {"mode": entry.get("mode"), "stack": entry.get("stack"),
                "surfaces": [{k: s[k] for k in SURFACE_FIELDS if s.get(k)} for s in surfaces if isinstance(s, dict)]
                if isinstance(surfaces, list) else []}
+    if entry.get("depth_composition"):
+        payload["depth_composition"] = entry["depth_composition"]
     if entry.get("mode") == "library":
         sources = entry.get("sources")
         payload["sources"] = [{key: item.get(key) for key in COMPONENT_SOURCE_FIELDS if item.get(key) is not None}
@@ -211,6 +220,11 @@ class Checker:
         self.record = record
         self.findings: list[str] = []
         self.rows: list[tuple[str, str, str]] = []
+
+    @property
+    def current_design_evidence(self) -> bool:
+        version = self.record.get("design_evidence_version")
+        return type(version) is int and version == DESIGN_EVIDENCE_VERSION
 
     def find(self, code: str, step: str, text: str) -> None:
         self.findings.append(f"{code} [{step}] {text}")
@@ -368,6 +382,12 @@ class Checker:
         request = self.record.get("request")
         if not self.text(request) or r.get("request") != request:
             self.find("RESEARCH", step, "request must exactly match the nonempty top-level user request; refresh research when intent changes")
+        if self.current_design_evidence:
+            discovery = (self.record.get("steps") or {}).get("discovery")
+            if isinstance(discovery, dict):
+                snapshot = {key: discovery.get(key) for key in ("note", "questions")}
+                if r.get("discovery") != snapshot:
+                    self.find("RESEARCH", step, "discovery must match the current discovery note and questions; refresh research after answers change")
         primary_action = (self.record.get("steps") or {}).get("primary_action", {}).get("value")
         if not self.text(primary_action) or r.get("primary_action") != primary_action:
             self.find("RESEARCH", step, "primary_action must match the current primary_action.value; reconsider direction when the action changes")
@@ -481,7 +501,8 @@ class Checker:
         if len(seen) != len(set(str(v) for v in seen)) or sorted(str(v) for v in seen) != sorted(str(v) for v in pages):
             self.find("SYNTHESIS", step, "transformations must match each current gallery pick exactly once")
         direction = r.get("direction")
-        for key in DIRECTION_FIELDS:
+        keys = DIRECTION_FIELDS + JOURNEY_DIRECTION_FIELDS if self.current_design_evidence else DIRECTION_FIELDS
+        for key in keys:
             if not isinstance(direction, dict) or not self.text(direction.get(key)):
                 self.find("SYNTHESIS", step, f"one direction needs {key}; an explained static/no-image choice is valid")
         return "reference and direction receipts checked; originality requires judgment"
@@ -692,11 +713,16 @@ class Checker:
             choice = s.get("choice")
             if choice == "native":
                 reason, code = s.get("reason"), s.get("reason_code")
-                if code not in NATIVE_REASON_CODES:
+                if self.current_design_evidence and code == "simple-semantics":
+                    kind = s.get("semantic_kind")
+                    allowed = SIMPLE_SEMANTICS.get(kind, ()) if isinstance(kind, str) else ()
+                    if s.get("category") not in allowed:
+                        self.find("COMPONENTS", step, f"surface '{name}': simple-semantics only covers a plain link, reading or note in its matching category")
+                elif not isinstance(code, str) or code not in NATIVE_REASON_CODES:
                     self.find("COMPONENTS", step, f"surface '{name}': native needs a 'reason_code' naming an objective blocker "
                                                    f"({', '.join(sorted(NATIVE_REASON_CODES))}); taste, effort and 'simpler' are not blockers")
                 if not self.text(reason) or len(str(reason).split()) < 12:
-                    self.find("COMPONENTS", step, f"surface '{name}': native needs a specific 'reason': which considered item fails and why it cannot be configured or patched")
+                    self.find("COMPONENTS", step, f"surface '{name}': native needs a specific 'reason' for the catalog choice and required behavior")
                 else:
                     reasons.append(" ".join(str(reason).lower().split()))
             elif isinstance(choice, str) and choice in considered:
@@ -707,9 +733,12 @@ class Checker:
             self.find("COMPONENTS", step, "the same native reason is copied across surfaces; give each surface its own")
         visual = [c for s in surfaces if isinstance(s, dict) for c in [s.get("choice")]
                   if c in chosen and lib["items"].get(c, {}).get("category") in VISUAL_CATEGORIES]
-        if not visual and not self.text(e.get("depth_waiver")):
+        composed_depth = self.current_design_evidence and self.text(e.get("depth_composition"))
+        if not visual and not self.text(e.get("depth_waiver")) and not composed_depth:
+            fallback = "record the visual mechanism in 'depth_composition', or " if self.current_design_evidence else ""
             self.find("COMPONENTS", step, "no library item gives the page depth: choose one from "
-                                           f"{', '.join(sorted(VISUAL_CATEGORIES))} (or quote the user asking for a plain page in 'depth_waiver')")
+                                           f"{', '.join(sorted(VISUAL_CATEGORIES))}, {fallback}"
+                                           "quote the user asking for a plain page in 'depth_waiver'")
         para = self.path(self.record.get("steps", {}).get("paragraph", {}).get("path", f"{RECORD_DIR}/paragraph.md"))
         if chosen and para.is_file():
             text = para.read_text(encoding="utf-8", errors="replace")
@@ -963,9 +992,61 @@ class Checker:
 
     def v_first_frame(self, step, e):
         detail = self.screenshots(step, e)
-        if not e.get("waived") and not str(e.get("quote", "")).strip():
+        if self.record.get("route") == "client" and e.get("waived") is not True and not self.text(e.get("quote")):
             self.find("APPROVAL", step, "quote the user's reaction, or set 'waived': true if they waived the checkpoint")
+        if self.current_design_evidence:
+            self.journey(step, e)
         return detail
+
+    def journey(self, step, entry) -> None:
+        for field in ("visitor_task", "outcome"):
+            if not self.text(entry.get(field)):
+                self.find("JOURNEY", step, f"describe the journey's {field} in 'first_frame'")
+        if entry.get("result") != "pass":
+            self.find("JOURNEY", step, "the visitor task needs a passing result before extending the design")
+        observations = entry.get("observations")
+        observations = observations if isinstance(observations, dict) else {}
+        for state in ("opening", "below_fold", "destination", "adverse"):
+            if state == "adverse" and state not in observations and self.text(entry.get("adverse_not_applicable")):
+                continue
+            observation = observations.get(state)
+            if not isinstance(observation, dict) or not self.text(observation.get("evidence")):
+                self.find("JOURNEY", step, f"record the '{state}' observation and its capture")
+                continue
+            self.screenshots(step, {"screenshots": [observation]}, required=())
+        self.visual_findings(step, entry)
+
+    def visual_findings(self, step, entry) -> set[str]:
+        findings = entry.get("findings")
+        if not isinstance(findings, list):
+            self.find("JOURNEY", step, "'findings' must list substantial visual issues and their dispositions (empty is valid)")
+            return set()
+        ids = set()
+        for issue in findings:
+            if not isinstance(issue, dict) or not all(self.text(issue.get(k)) for k in ("id", "evidence")):
+                self.find("JOURNEY", step, "each finding needs an id and evidence addressing the issue")
+                continue
+            name, status = issue["id"], issue.get("status")
+            if name in ids:
+                self.find("JOURNEY", step, f"record a single disposition for '{name}'")
+            ids.add(name)
+            if status not in ("fixed", "accepted", "unresolved"):
+                self.find("JOURNEY", step, f"'{name}' needs a disposition: fixed, accepted or unresolved")
+            captures = ("before", "after") if status == "fixed" else ("before",)
+            paths = []
+            for key in captures:
+                shot = issue.get(key)
+                if isinstance(shot, dict):
+                    self.screenshots(step, {"screenshots": [shot]}, required=())
+                    if self.text(shot.get("path")):
+                        paths.append(self.path(shot["path"]).resolve())
+                else:
+                    self.find("JOURNEY", step, f"'{name}' needs its '{key}' capture")
+            if len(paths) == 2 and paths[0] == paths[1]:
+                self.find("JOURNEY", step, f"'{name}' needs a new capture after the fix")
+            if status == "unresolved":
+                self.find("JOURNEY", step, f"'{name}' is unresolved; it cannot be marked ready")
+        return ids
 
     def v_polish(self, step, e):
         audits = e.get("audits") or {}
@@ -988,6 +1069,24 @@ class Checker:
                 self.find("RUBRIC", step, f"'{dim}' has no observable evidence")
             elif item["verdict"] == "needs work":
                 self.find("RUBRIC", step, f"'{dim}' needs work: fix it or record a defect")
+        if self.current_design_evidence:
+            dispositions = self.visual_findings(step, e)
+            polish = (self.record.get("steps") or {}).get("polish") or {}
+            audits = polish.get("audits") if isinstance(polish, dict) else None
+            raw = audits.get("layout_audit") if isinstance(audits, dict) else None
+            if raw:
+                try:
+                    if not isinstance(raw, str):
+                        raise ValueError("expected path or JSON string")
+                    output = raw if raw.lstrip().startswith("[") else self.path(raw).read_text(encoding="utf-8")
+                    layout = json.loads(output)
+                    if not isinstance(layout, list) or not all(isinstance(line, str) for line in layout):
+                        raise ValueError("expected layout audit strings")
+                except (OSError, ValueError):
+                    self.find("AUDITS", step, "layout_audit must contain the script's JSON array of findings")
+                else:
+                    if any(line.startswith("HERO ") for line in layout) and "HERO" not in dispositions:
+                        self.find("JOURNEY", step, "give the layout audit's HERO warning a composition disposition")
         return detail
 
     def v_ledger(self, step, e):
@@ -1024,16 +1123,26 @@ class Checker:
         return "delivered"
 
     def v_discovery(self, step, e):
-        if not str(e.get("note", "")).strip():
-            self.find("EVIDENCE", step, "summarise the interview in 'note'")
-        return "summarised"
+        if not self.text(e.get("note")):
+            self.find("DISCOVERY", step, "summarise the brief decisions in 'note', including why no questions were needed if applicable")
+        if not self.current_design_evidence:
+            return "summarised"
+        questions = e.get("questions")
+        if not isinstance(questions, list) or len(questions) > MAX_DISCOVERY_QUESTIONS:
+            self.find("DISCOVERY", step, f"'questions' must list at most {MAX_DISCOVERY_QUESTIONS} questions actually asked; use [] when none were needed")
+            return "invalid question list"
+        for item in questions:
+            if (not isinstance(item, dict) or item.get("basis") not in ("user", "assumed")
+                    or not all(self.text(item.get(key)) for key in ("question", "answer", "decision"))):
+                self.find("DISCOVERY", step, "each question needs its answer or reversible assumption, basis (user or assumed), and design decision")
+        return f"{len(questions)} question(s)"
 
     def run(self, through: str | None) -> None:
         route = self.record.get("route")
         if route not in ROUTES:
             self.find("JSON", "-", f"unknown route '{route}'")
             return
-        if route in {"preview", "client", "prompt-only"} and (
+        if route in DESIGN_ROUTES and (
                 type(self.record.get("prompt_contract_version")) is not int
                 or self.record.get("prompt_contract_version") != 2):
             self.find("CONTRACT_VERSION", "-", "design routes require prompt_contract_version 2; review and refresh evidence with the pinned checker, never auto-migrate old receipts")
@@ -1041,6 +1150,13 @@ class Checker:
                 or self.record.get("component_handoff_version") != COMPONENT_HANDOFF_VERSION):
             self.find("COMPONENTS", "-", f"build routes require component_handoff_version {COMPONENT_HANDOFF_VERSION}; refresh real evidence, never auto-migrate receipts")
         order = ROUTES[route]
+        if route in DESIGN_ROUTES and not self.current_design_evidence:
+            if "design_evidence_version" in self.record:
+                self.find("DISCOVERY", "-", f"unsupported design_evidence_version; this checker supports {DESIGN_EVIDENCE_VERSION}")
+                return
+            # Pre-existing runs keep the steps that applied when they were written.
+            legacy_extras = {"preview": {"discovery", "first_frame"}, "prompt-only": {"discovery"}}
+            order = [step for step in order if step not in legacy_extras.get(route, ())]
         if through is not None:
             if through not in order:
                 self.find("JSON", "-", f"'{through}' is not a step of route {route}")
@@ -1070,9 +1186,11 @@ class Checker:
                 self.find("NOTE", step, f"a '{status}' step needs a 'note' saying why")
             if status == "skipped":
                 self.find("SKIP", step, "a required step was skipped; do it, or finish as unresolved")
-            if through == "contract" and status != "done":
+            if through in {"contract", "first_frame"} and status != "done" and step != "first_frame":
                 self.find("OPEN", step, f"prebuild requires done; {status} cannot authorize a build")
-            if step in {"research", "synthesis", "critique"} and status in {"unverified", "failed"}:
+            if through == "first_frame" and step == "first_frame" and status == "failed":
+                self.find("OPEN", step, "resolve the failed representative journey before extending the design")
+            if step in {"discovery", "research", "synthesis", "critique"} and status in {"unverified", "failed"}:
                 self.find("OPEN", step, f"{status} design evidence cannot satisfy the prebuild gate")
             detail = ""
             if status in {"done", "failed"}:
@@ -1125,7 +1243,7 @@ def template(route: str, project: Path) -> dict:
     for step in ROUTES[route]:
         entry: dict = {"status": "pending", "note": ""}
         extra = {
-            "update": {"output": ""}, "primary_action": {"value": ""},
+            "update": {"output": ""}, "discovery": {"questions": []}, "primary_action": {"value": ""},
             "gallery": {"picks": [{"page": "", "role": "structure", "source": "raw", "path": f"{RECORD_DIR}/gallery/NNN-slug.txt"}]},
             "research": {"path": f"{RECORD_DIR}/research.json"},
             "synthesis": {"path": f"{RECORD_DIR}/synthesis.json"},
@@ -1140,9 +1258,12 @@ def template(route: str, project: Path) -> dict:
                                 "parity": {"references": [{"page": "", "path": "", "viewport": "1440x900"}],
                                            "axes": {k: {"verdict": "", "evidence": "", "fix": "", "result": ""} for k in PARITY_AXES}},
                                 "fill": {v: f"{RECORD_DIR}/fill-{v.split('x')[0]}.json" for v in FILL_VIEWPORTS}},
-            "approval": {"quote": ""}, "first_frame": {"screenshots": [], "quote": "", "waived": False},
+            "approval": {"quote": ""},
+            "first_frame": {"screenshots": [], "visitor_task": "", "outcome": "", "result": "",
+                            "observations": {}, "findings": [],
+                            **({"quote": "", "waived": False} if route == "client" else {})},
             "polish": {"audits": {k: "" for k in AUDIT_SCRIPTS}},
-            "review": {"screenshots": [], "rubric": {k: {"verdict": "", "evidence": ""} for k in RUBRIC}},
+            "review": {"screenshots": [], "rubric": {k: {"verdict": "", "evidence": ""} for k in RUBRIC}, "findings": []},
             "ledger": {"evidence": []}, "read_context": {"source": ""}, "review_slice": {"screenshots": []},
             "audit_findings": {"screenshots": [], "findings": []}, "delivery": {"path": f"{RECORD_DIR}/prompt.md"},
         }.get(step, {})
@@ -1150,7 +1271,7 @@ def template(route: str, project: Path) -> dict:
         steps[step] = entry
     return {
         "schema": 1, "route": route, "skill_version": version,
-        **({"prompt_contract_version": 2} if route in {"preview", "client", "prompt-only"} else {}),
+        **({"prompt_contract_version": 2, "design_evidence_version": DESIGN_EVIDENCE_VERSION} if route in DESIGN_ROUTES else {}),
         **({"component_handoff_version": COMPONENT_HANDOFF_VERSION} if route in {"preview", "client"} else {}),
         "created": _dt.datetime.now().isoformat(timespec="seconds"),
         "request": "", "font_request": "", "pages": 1, "facts": [], "unknowns": [],
@@ -1309,7 +1430,7 @@ def main(argv: list[str] | None = None) -> int:
             print(f"  {i:>2}. {step:<16} {STEP_HELP[step]}")
         print("Fill each step as it finishes.")
         if args.route in {"preview", "client"}:
-            print("Before building run: check --through contract. At the end run: check")
+            print("Before building run: check --through contract. Before extending run: check --through first_frame. At the end run: check")
         elif args.route == "prompt-only":
             print("Do not build in this route. After saving delivery run: check (no --through contract).")
         else:

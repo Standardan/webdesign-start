@@ -14,7 +14,7 @@ This phase exists to close that gap on purpose, not by luck. Treat it as a real 
 
 ## How to run it
 
-Run `scripts/copy_audit.js` first and rewrite every finding (`human-copy.md`), then `scripts/layout_audit.js` at 1440×900 with default motion and restructure every finding (`layout-cadence.md`); copy and structure tells are the fastest way a polished page still reads as machine-made. A `HERO` finding means the first frame is still the formula (`hero.md`): change what the first frame is, don't trim the subline. Save each audit's final output (after your fixes) to a file and record it in `run.json` `polish.audits` under `copy_audit`, `layout_audit` and `page_audit`.
+Run `scripts/copy_audit.js` first (`human-copy.md`), then `scripts/layout_audit.js` at 1440×900 with default motion. Inspect each consequential finding in the render. A `HERO` warning calls for a composition response (`hero.md`). If the direction benefits from a familiar layout, show the visible relationship that justifies it in the final review. Save the raw final outputs under `steps.polish.audits` as `copy_audit`, `layout_audit` and `page_audit`.
 
 
 1. **Run the page audit** (`scripts/page_audit.js`) at 1440×900 and at 390×844. It scrolls the whole page and reports:
@@ -24,7 +24,7 @@ Run `scripts/copy_audit.js` first and rewrite every finding (`human-copy.md`), t
    - browser-default controls and placeholder filler;
    - four or more sections in a row built from the same block.
 2. **Capture the whole page**, not just the first frame: a screenshot every 50–75% of a viewport height at both sizes, plus each interactive state and a few mid-animation frames.
-3. **Work through sections 1–9 below (including 4b)** against those screenshots. Fix as you go, re-render, and repeat until the audit is clean and a full scroll finds nothing to fix.
+3. **Work through sections 1–9 below (including 4b)** against those screenshots. Fix what affects the experience and recheck the affected scope within the two-attempt limit. Revisit the representative journey and any meaningful focus, loading, empty or failure state touched by the changes.
 4. **Record a polish log** for the review report: what was found and fixed, and any exception the user agreed to.
 
 ## 1. Chrome and layering

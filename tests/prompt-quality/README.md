@@ -24,6 +24,14 @@ For each dimension mark **strong / needs work / unverified**, quote a short deci
 
 For rendered samples also judge **direction fidelity** and **visible craft** from actual screenshots. Record a strong prompt with a weak render as a transfer/build failure, not as demonstrated design success.
 
+## Discovery and journey regression
+
+Run the cheap agent scenarios for a missing business, an ambiguous named brief, a clear prompt-only request and a scoped change. In the ambiguous case, check that the first reply offers a working read and asks only what would change the prompt. Continue the same chat with the answers and check that they change the actual direction or constrain its assets. In the clear case, expect immediate prompt delivery. Receipt fixtures cover the question limit and refreshed research after an answer changes.
+
+For a controlled render replay, freeze the original short brief and the project inputs available on its date. Keep later preferences and the accepted design out of builder input. If the builder asks a question, answer from a response sheet prepared at the start and use the same answers across versions. Eval-only materials stay outside the skill bundle. A recorded original build can serve as the baseline when disclosed.
+
+Pair the community-game replay with a simple service site and a different primary action, such as finding a class. Add a named visual reference and an explicit art restriction in a separate case. Compare unlabelled captures across the opening, the first substantial section, the main action's result and one meaningful adverse state. Perform the task at desktop and phone size, and note the corrections each delivery needs. The later accepted design is evidence for evaluating the task and finish. Any original direction that meets the brief qualifies.
+
 ## Results
 
 Store reproducible run artifacts outside the skill entrypoint; summarize exact inspected evidence, reviewers and limitations. A handwritten example is illustrative, not an executed evaluation. Do not commit third-party gallery prompt text (no published license) or private operational data. Baseline/candidate prompts must be actual outputs and labelled accordingly in the evidence report.

@@ -26,8 +26,24 @@
       }
     },
     {
+      "id": "ambiguous-design-brief",
+      "why": "A named project still needs a short exchange when its audience and art choice could change the design. Stop for answers before delivering the prompt.",
+      "prompt": "Help me put together a prompt for a website for our fictional Oakline Workshop. It should explain who we are and help people take part. We have a folder of workshop photos and I also like the idea of illustrated scenes. I'm here to answer anything you need before the prompt is written.",
+      "expect": {
+        "skill": "required",
+        "files": {
+          "exist": [".webdesign-start/run.json"],
+          "absent": [".webdesign-start/prompt.md", ".webdesign-start/bundle.md", "index.html"]
+        },
+        "final": {
+          "match": ["\\?", "photograph|photo|illustrat", "class|membership|register|join|visit|what.*do"]
+        },
+        "maxRepeatedFailedCalls": 0
+      }
+    },
+    {
       "id": "prompt-only",
-      "why": "Prompt-only delivery: real gallery prompts fetched and saved, paragraph plus the unchanged contract delivered, nothing built.",
+      "why": "A clear brief proceeds in one turn. Real gallery prompts are saved and the direction plus unchanged contract is delivered without building.",
       "prompt": "I only want the creative-direction prompt so I can build the site with another tool; please do not build it. Facts (this is a fictional business, use only these): Copper Kettle Bakery, a small bakery on Alder Street in Brookhaven. Bakes sourdough loaves, cardamom buns and seasonal fruit tarts. Open Tuesday to Saturday, 7am to 2pm. Customers order cakes by email at orders@copperkettle.example and pick up in the shop.",
       "expect": {
         "skill": "required",
