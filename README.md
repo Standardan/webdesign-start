@@ -14,14 +14,14 @@ Discovery  ask zero to five useful questions, then read back what the prompt nee
 Research   verified facts plus audience, decision, differentiation and assets; label inferences and unknowns
 Study      read two or three complete gallery prompts; record principle, fit, transformation and rejection
 Direction  one coherent original builder prompt, no word/color/interaction/device quota
-Critique   one bounded evidence-backed prompt critique, at most one targeted revision, hash-bound receipts
+Critique   one bounded prompt critique, including the primary action treatment and how neighboring sections fit together
 Components list the page's surfaces, look each up in the vendored MIT library, copy real source or go native with a reason per surface
 Bundle     final direction + fixed Business Quality Contract + verified facts + implementation appendix
    -- gate: run_check.py check --through contract is clean --
-Journey    render the opening and next section, use the main action and observe its result
+Journey    render the opening and next section, inspect the main action in context and walk through to its result
    -- gate: run_check.py check --through first_frame before extending --
 Build      finish the same implementation from the bundle
-Check      one pass at 1440x900 and 390x844 plus reference parity; fix named defects and gaps only
+Check      inspect the action and the full scroll at 1440x900 and 390x844, then compare once with the references
    -- gate: run_check.py check is clean, or the run is honestly reported as unverified --
 ```
 
@@ -230,7 +230,7 @@ Do not replace a pinned production skill with these files piecemeal. Consumers m
 
 Prompt quality validation: see `tests/prompt-quality/README.md`. It separates deterministic procedure checks from blind judgments of specificity, coherence, relevance, feasibility, differentiation and factual fidelity. Rendered fidelity remains unverified until actual screenshots are reviewed.
 
-Version 6.0.0 adds `design_evidence_version: 1` for adaptive discovery and representative-journey receipts. Use the original checker for archived 5.0.0 bundles. To continue a design on 6.0.0, refresh its bundle and evidence against the current Business Quality Contract.
+Version 6.0.0 introduced `design_evidence_version: 1` for adaptive discovery and representative journeys. The current checker retains those requirements for version 1 records. New design records use version 2, adding primary-action and section-flow critique evidence. Build routes also record rendered evidence at the representative journey and final review. Use the original checker for archived 5.0.0 bundles.
 
 ### Sections visitors expect
 
@@ -240,7 +240,7 @@ Before writing a direction, the skill opens at least three real sites of the bus
 
 `webdesign-start/components/` vendors about 2,300 components from 14 MIT libraries, so a site does not reinvent date pickers, dialogs, carousels, forms, charts or marketing sections. React + Tailwind: shadcn/ui, BoardUI (free), coss ui (Origin UI's successor), Magic UI, Motion Primitives, Cult UI, Kokonut UI, Eldora UI, SmoothUI, Tailark, Kibo UI and UI Layouts. Plain HTML for single-file pages: HyperUI and Pines (Alpine). Our own taxonomy sorts them into 18 categories (booking and time, forms, overlays, navigation, charts and dashboards, marketing sections, text effects and more). `components/CATALOG.md` is the index, with one file per category, so an agent opens only what a page needs.
 
-Choose and name library components by the behavior they supply. A native link, plain reading or note can use `simple-semantics`. The existing objective exceptions cover unmatched behavior, honesty, accessibility and licensing. Depth can come from a library part or from a composed relationship the builder can show in the render.
+Choose and name library components by the behavior and visible details they supply. For the main action, compare usable candidates and specify how the chosen control fits its surroundings and reads before and after activation. A correctly imported primitive with a new color still needs a designed treatment. A native link, plain reading or note can use `simple-semantics`. The existing objective exceptions cover unmatched behavior, honesty, accessibility and licensing. Depth can come from a library part or from a composed relationship the builder can show in the render.
 
 The site starter (`components/starter/`: Vite + React + Tailwind v4 + `vite-plugin-singlefile`) compiles everything into one self-contained `index.html`, so even single-file previews use React components. The workflow:
 - `run_check.py components scaffold` creates `site/`.

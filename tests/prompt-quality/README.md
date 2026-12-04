@@ -22,7 +22,7 @@ For each dimension mark **strong / needs work / unverified**, quote a short deci
 - **Factual fidelity:** does it preserve supplied facts without inventing proof, prices, operations or product properties?
 - **Differentiation across cases:** are directions genuinely suited to different problems, without merely cycling colors/fonts or forcing every site into a physical metaphor?
 
-For rendered samples also judge **direction fidelity** and **visible craft** from actual screenshots. Record a strong prompt with a weak render as a transfer/build failure, not as demonstrated design success.
+For rendered samples also judge **direction fidelity** and **visible craft** from actual screenshots. Check the resting primary action against its surroundings, then compare two neighboring sections at each size. A working button import and clean fill results cannot answer those questions. Use a product storefront replay and a service action with different content to look for recurring treatments. Record a strong prompt with a weak render as a transfer/build failure, not as demonstrated design success.
 
 ## Discovery and journey regression
 

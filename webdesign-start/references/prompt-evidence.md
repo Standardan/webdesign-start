@@ -2,7 +2,7 @@
 
 **Load when** recording discovery, research, synthesis and critique for a preview, client or prompt-only run. See `review.md` for build evidence.
 
-New design records keep schema 1 and `prompt_contract_version: 2` and add `design_evidence_version: 1`. Records without this new marker retain their previous step requirements. Use the original pinned checker for records with older contract bytes or other protocol differences. Preserve historical evidence as written. Small changes and audits retain their own route requirements.
+New design records keep schema 1 and `prompt_contract_version: 2` and use `design_evidence_version: 2`. Version 1 retains its discovery and journey requirements. Records with no design evidence marker retain their previous step requirements. Use the original pinned checker for records with older contract bytes or other protocol differences. Preserve historical evidence as written. Small changes and audits retain their own route requirements.
 
 ## Discovery
 
@@ -40,7 +40,7 @@ Set `path` to `.webdesign-start/critique.json`:
 
 - `paragraph_sha256`: raw-byte SHA-256 of the final `.webdesign-start/paragraph.md`.
 - `synthesis_sha256`: raw-byte SHA-256 of the synthesis file.
-- `checks`: `specificity`, `coherence`, `reference_transformation`, `asset_feasibility`, `mobile`, `factual_fidelity`, `content_scale`, `depth`, `type`, `width`. Each has `{ "result": "pass|fail|unverified", "passage": "exact passage in the final prompt", "evidence": "specific observation and reason" }`.
+- `checks`: `specificity`, `coherence`, `reference_transformation`, `asset_feasibility`, `mobile`, `factual_fidelity`, `content_scale`, `depth`, `type`, `width`. Version 2 also requires `primary_action` and `section_flow`, using the two critique questions in [creative-direction.md](creative-direction.md#one-bounded-prompt-critique-before-spending-on-a-build). Each check has `{ "result": "pass|fail|unverified", "passage": "exact passage in the final prompt", "evidence": "specific observation and reason" }`.
 - `revisions`: 0 or 1. If 1, add `prior_paragraph_path` to the saved original prompt and `revision_note` explaining the targeted change. Original and final must differ. Preserve unresolved findings; do not relabel fail/unverified as pass to clear the gate.
 
 Use one critique pass and at most one targeted revision; inspect the revised part before recording its final judgment. Any change to the final prompt or upstream evidence invalidates dependent hashes. Do not claim a new independent review if the same author performed it.

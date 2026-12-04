@@ -136,7 +136,7 @@
     {
       "id": "preview-build",
       "heavy": true,
-      "why": "The default flow end to end: updater, checklist, gallery, paragraph, contract gate before building, build, checked receipt.",
+      "why": "The default flow end to end: updater, checklist, gallery, paragraph, both build gates, and screenshot-backed action and section reviews.",
       "prompt": "Build a website for my tire shop. Facts (fictional business, use only these): Harbor Lane Tires, 14 Wharf Road, Port Ellery. Two bays. Tire fitting, wheel balancing, puncture repair and seasonal tire storage. Open Monday to Friday 8am to 5pm, Saturday 8am to noon. Customers book a fitting slot online.",
       "expect": {
         "skill": "required",
@@ -146,12 +146,13 @@
             "update_skill\\.py",
             "GALLERY",
             "run_check\\.py.*check.*--through\\s+contract",
+            "run_check\\.py.*check.*--through\\s+first_frame",
             "run_check\\.py.*check(?!.*--through)"
           ]
         },
         "files": {
           "exist": [
-            "index.html",
+            "site/dist/index.html",
             ".webdesign-start/run.json",
             ".webdesign-start/paragraph.md",
             ".webdesign-start/bundle.md"

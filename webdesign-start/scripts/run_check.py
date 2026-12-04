@@ -20,7 +20,7 @@ Routes: preview, client, small-change, audit, prompt-only.
 
 Finding codes: JSON STATUS OPEN NOTE SKIP EVIDENCE UPDATE FACTS GALLERY PARAGRAPH CONTRACT BUILD
 CHECKS SHOT APPROVAL AUDITS RUBRIC DEFECT FINAL RESEARCH SYNTHESIS CRITIQUE CONTRACT_VERSION COMPONENTS PARITY PHOTOS
-TYPEFACE FILL SECTIONS SELFTALK DISCOVERY JOURNEY. A clean result means every receipt exists and
+TYPEFACE FILL SECTIONS SELFTALK DISCOVERY JOURNEY CRAFT. A clean result means every receipt exists and
 agrees with the rules; it does not judge taste.
 """
 from __future__ import annotations
@@ -52,7 +52,7 @@ ROUTES: dict[str, list[str]] = {
 }
 
 DESIGN_ROUTES = {"preview", "client", "prompt-only"}
-DESIGN_EVIDENCE_VERSION = 1
+DESIGN_EVIDENCE_VERSION = 2
 MAX_DISCOVERY_QUESTIONS = 5
 
 STEP_HELP = {
@@ -68,12 +68,12 @@ STEP_HELP = {
     "components": "pick library items while writing the paragraph (it names them); 'components scaffold', 'components add' each, then 'components appendix'",
     "contract": "write the builder bundle (paragraph + unchanged contract + facts + build line) to 'path'",
     "approval": "the user's approval in their own words, in 'quote'",
-    "first_frame": "representative journey, screenshots, findings, and client reaction or waiver if applicable",
+    "first_frame": "representative journey, rendered craft, findings, and client reaction or waiver if applicable",
     "build": "the built 'files' and 'builder' (fresh or self)",
     "first_pass": "all nine first-pass 'checks' from build-standards.md with result and evidence",
-    "objective_check": "'screenshots' at 1440x900 and 390x844, the six preview 'checks', the reference 'parity' record and the 'fill' audit outputs from review.md",
+    "objective_check": "'screenshots' at both sizes, preview 'checks', rendered 'craft', reference 'parity' and 'fill' audits from review.md",
     "polish": "'audits': output files of copy_audit.js, layout_audit.js and page_audit.js",
-    "review": "'screenshots' and the eight 'rubric' verdicts from review.md",
+    "review": "'screenshots', rendered 'craft' and the eight 'rubric' verdicts from review.md",
     "ledger": "the ledger entry path in 'evidence'",
     "read_context": "where the site's language came from, in 'source' (the brief or the code)",
     "change": "the changed 'files'",
@@ -94,6 +94,7 @@ DIRECTION_FIELDS = ["idea", "first_frame", "typography", "imagery", "sequence", 
 JOURNEY_DIRECTION_FIELDS = ["visitor_task", "destination"]
 PROMPT_CHECKS = ["specificity", "coherence", "reference_transformation", "asset_feasibility", "mobile", "factual_fidelity",
                  "content_scale", "depth", "type", "width"]
+CRAFT_CHECKS = ["primary_action", "section_flow"]
 # Faces AI-built sites default to (scripts/overused_fonts.json); refused unless the user named one ('font_request').
 OVERUSED_FONTS = json.loads((Path(__file__).resolve().parent / "overused_fonts.json").read_text(encoding="utf-8"))["families"]
 FILL_VIEWPORTS = ("1440x900", "390x844")
@@ -224,7 +225,11 @@ class Checker:
     @property
     def current_design_evidence(self) -> bool:
         version = self.record.get("design_evidence_version")
-        return type(version) is int and version == DESIGN_EVIDENCE_VERSION
+        return type(version) is int and version in (1, DESIGN_EVIDENCE_VERSION)
+
+    @property
+    def requires_craft_evidence(self) -> bool:
+        return self.current_design_evidence and self.record["design_evidence_version"] == DESIGN_EVIDENCE_VERSION
 
     def find(self, code: str, step: str, text: str) -> None:
         self.findings.append(f"{code} [{step}] {text}")
@@ -539,7 +544,8 @@ class Checker:
         except (ValueError, OSError):
             paragraph_text = ""
         checks = r.get("checks")
-        for key in PROMPT_CHECKS:
+        keys = PROMPT_CHECKS + CRAFT_CHECKS if self.requires_craft_evidence else PROMPT_CHECKS
+        for key in keys:
             item = checks.get(key) if isinstance(checks, dict) else None
             if not isinstance(item, dict) or item.get("result") not in CHECK_RESULTS or not self.text(item.get("evidence")):
                 self.find("CRITIQUE", step, f"{key} needs pass/fail/unverified and specific evidence")
@@ -952,7 +958,24 @@ class Checker:
 
     def v_objective_check(self, step, e):
         detail = self.screenshots(step, e) + "; " + self.checks(step, e, PREVIEW_CHECKS)
+        self.rendered_craft(step, e)
         return detail + "; " + self.parity(step, e.get("parity")) + "; " + self.fill(step, e.get("fill"))
+
+    def rendered_craft(self, step: str, entry: dict) -> None:
+        """Require evidence of a human judgment. Screenshots do not validate the judgment itself."""
+        if not self.requires_craft_evidence:
+            return
+        craft = entry.get("craft")
+        for name in CRAFT_CHECKS:
+            item = craft.get(name) if isinstance(craft, dict) else None
+            if not isinstance(item, dict) or item.get("result") not in CHECK_RESULTS:
+                self.find("CRAFT", step, f"'{name}' needs a rendered craft result")
+                continue
+            if item["result"] != "pass":
+                self.find("CRAFT", step, f"'{name}' is {item['result']}; resolve or report the craft finding")
+            if not self.text(item.get("evidence")):
+                self.find("CRAFT", step, f"'{name}' needs an observation about the visible design")
+            self.screenshots(step, item)
 
     def parity(self, step: str, p) -> str:
         if not isinstance(p, dict):
@@ -996,6 +1019,7 @@ class Checker:
             self.find("APPROVAL", step, "quote the user's reaction, or set 'waived': true if they waived the checkpoint")
         if self.current_design_evidence:
             self.journey(step, e)
+        self.rendered_craft(step, e)
         return detail
 
     def journey(self, step, entry) -> None:
@@ -1060,6 +1084,7 @@ class Checker:
 
     def v_review(self, step, e):
         detail = self.screenshots(step, e)
+        self.rendered_craft(step, e)
         rubric = e.get("rubric") or {}
         for dim in RUBRIC:
             item = rubric.get(dim) if isinstance(rubric, dict) else None
@@ -1152,7 +1177,7 @@ class Checker:
         order = ROUTES[route]
         if route in DESIGN_ROUTES and not self.current_design_evidence:
             if "design_evidence_version" in self.record:
-                self.find("DISCOVERY", "-", f"unsupported design_evidence_version; this checker supports {DESIGN_EVIDENCE_VERSION}")
+                self.find("DISCOVERY", "-", f"unsupported design_evidence_version; this checker supports 1 and {DESIGN_EVIDENCE_VERSION}")
                 return
             # Pre-existing runs keep the steps that applied when they were written.
             legacy_extras = {"preview": {"discovery", "first_frame"}, "prompt-only": {"discovery"}}
@@ -1268,6 +1293,8 @@ def template(route: str, project: Path) -> dict:
             "audit_findings": {"screenshots": [], "findings": []}, "delivery": {"path": f"{RECORD_DIR}/prompt.md"},
         }.get(step, {})
         entry.update(extra)
+        if step in {"first_frame", "objective_check", "review"}:
+            entry["craft"] = {name: {"result": "", "evidence": "", "screenshots": []} for name in CRAFT_CHECKS}
         steps[step] = entry
     return {
         "schema": 1, "route": route, "skill_version": version,

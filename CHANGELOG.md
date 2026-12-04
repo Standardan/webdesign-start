@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- New design directions specify the main action's visible treatment and how consecutive sections connect. Compare applicable library candidates and use their visible strengths in the action. Give each section a reading structure suited to its content.
+- New `design_evidence_version: 2` records require these judgments in the bounded prompt critique. Preview and client builds also record screenshot-backed observations at the representative journey and final review. Version 1 keeps its original receipt requirements and both versions use the same fixed Business Quality Contract.
+
 ## 6.0.0 — 2026-12-04
 
 New runs use adaptive discovery and a representative visitor journey. This is a major release because the updated Business Quality Contract and checker require fresh evidence for bundles prepared under 5.0.0. Keep historical runs with their original checker.

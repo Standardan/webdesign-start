@@ -117,7 +117,7 @@ def good_run(project: Path) -> dict:
     critique = {
         "paragraph_sha256": hashlib.sha256((d / "paragraph.md").read_bytes()).hexdigest(),
         "synthesis_sha256": hashlib.sha256((d / "synthesis.json").read_bytes()).hexdigest(),
-        "checks": {key: {"result": "pass", "evidence": "Specific observation of the prompt, not a render claim.", "passage": "Mobile: the tire sits above the booking strip"} for key in run_check.PROMPT_CHECKS},
+        "checks": {key: {"result": "pass", "evidence": "Specific observation of the prompt, not a render claim.", "passage": "Mobile: the tire sits above the booking strip"} for key in run_check.PROMPT_CHECKS + run_check.CRAFT_CHECKS},
         "revisions": 0,
     }
     (d / "critique.json").write_text(json.dumps(critique), encoding="utf-8")
@@ -153,6 +153,13 @@ def good_run(project: Path) -> dict:
                                 "destination": {**destination, "evidence": "The fitting section exposes the expected sizes."},
                                 "adverse": {**destination, "evidence": "The fitting control shows a complete keyboard focus ring."},
                             })
+    for step in ("first_frame", "objective_check"):
+        s[step]["craft"] = {
+            "primary_action": {"result": "pass", "screenshots": [desktop, phone],
+                               "evidence": "Size and selected slot are grouped next to the focused booking action."},
+            "section_flow": {"result": "pass", "screenshots": [desktop, phone],
+                             "evidence": "The fitting choices pick up the tire specification directly above."},
+        }
     for k in run_check.PREVIEW_CHECKS:
         s["objective_check"]["checks"][k] = {"result": "pass", "evidence": f"{k} verified"}
     png(d / "shots/ref-012.png", 1440, 900)
@@ -397,6 +404,15 @@ class RunCheckTest(unittest.TestCase):
         self.edit_receipt("synthesis", lambda r: r["direction"].update(idea="Changed idea"))
         self.assertCode(self.record, "CRITIQUE")
 
+    def test_missing_craft_critique_blocks_prebuild(self):
+        for name in run_check.CRAFT_CHECKS:
+            with self.subTest(name=name):
+                original = (self.project / ".webdesign-start/critique.json").read_text()
+                self.edit_receipt("critique", lambda r: r["checks"].pop(name))
+                out = self.assertCode(self.record, "CRITIQUE", "--through", "contract")
+                self.assertIn(f"{name} needs pass/fail/unverified", out)
+                (self.project / ".webdesign-start/critique.json").write_text(original)
+
     def test_critique_failure_or_unverified_cannot_pass(self):
         for result in ("fail", "unverified"):
             self.edit_receipt("critique", lambda r: r["checks"]["coherence"].update(result=result))
@@ -477,6 +493,26 @@ class RunCheckTest(unittest.TestCase):
             for key in ("discovery", "research", "synthesis", "critique", "first_frame"):
                 self.assertNotIn(key, record["steps"])
 
+    def test_craft_failure_blocks_extension(self):
+        self.record["steps"]["first_frame"]["craft"]["primary_action"]["result"] = "fail"
+        out = self.assertCode(self.record, "CRAFT", "--through", "first_frame")
+        self.assertIn("'primary_action' is fail", out)
+
+    def test_final_section_flow_requires_evidence_and_both_viewports(self):
+        section = self.record["steps"]["objective_check"]["craft"]["section_flow"]
+        section.update(evidence="", screenshots=section["screenshots"][:1])
+        out = self.assertCode(self.record, "CRAFT")
+        self.assertIn("'section_flow' needs an observation", out)
+        self.assertIn("no verified screenshot at 390x844", out)
+
+    def test_version_one_design_keeps_previous_evidence_requirements(self):
+        self.record["design_evidence_version"] = 1
+        for step in ("first_frame", "objective_check"):
+            self.record["steps"][step].pop("craft")
+        self.edit_receipt("critique", lambda r: [r["checks"].pop(key) for key in run_check.CRAFT_CHECKS])
+        status, out = check(self.project, self.record)
+        self.assertEqual(status, 0, out)
+
     def test_journey_gate_requires_a_destination_capture(self):
         journey = self.record["steps"]["first_frame"]
         journey["observations"].pop("destination")
@@ -530,6 +566,7 @@ class RunCheckTest(unittest.TestCase):
             "layout_audit": '["HERO the first frame is the formula"]', "copy_audit": "[]", "page_audit": "[]"}}
         shot = steps["first_frame"]["screenshots"][0]
         steps["review"] = {"status": "done", "screenshots": steps["first_frame"]["screenshots"], "findings": [],
+                           "craft": steps["objective_check"]["craft"],
                            "rubric": {key: {"verdict": "strong", "evidence": "Observed in the saved render."}
                                       for key in run_check.RUBRIC}}
         out = self.assertCode(self.record, "JOURNEY", "--through", "review")

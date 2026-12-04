@@ -20,7 +20,16 @@ In `steps.first_frame`, record:
 - `findings`: an array, empty if there are none. For each substantial issue, give `id` (use the audit code for a detector finding), `evidence` (observation, impact and reason), `status` (`fixed`, `accepted` or `unresolved`), and `before` as `{path, viewport}`. A fix also needs an `after` capture. An accepted finding needs an observation about the same concern. For a formulaic hero warning, button behavior and legibility alone do not address composition. Keep correction attempts in the run's existing `defects` log, two per defect across the slice and the full build.
 - For a client, store the feedback `quote` or explicit `waived: true`. The waiver covers the feedback pause. Run the same builder inspection. If rendering is unavailable, record the inspection as `unverified` with a reason.
 
-Check this step before extending the design. For a small preview that already fits in the slice, reuse unchanged evidence in the final check.
+For version 2 records, include the [rendered craft evidence](#rendered-craft) here. Check this step before extending the design. For a small preview that already fits in the slice, reuse unchanged evidence in the final check.
+
+## Rendered craft
+
+Use the same inspection pass and screenshot set. At the representative journey and final review, inspect the main action and the handoff between sections at both required sizes. Review using the actual content and interface, without relying on the paragraph, a component name, a working click or a density score as a visual verdict.
+
+- **Primary action.** Inspect the resting control in context and check focus. Identify the visible detail that communicates the action, its state or its relationship to adjacent information. A stretched rectangle with an arrow and token color is a finding when it reads as a generic insert. A pill with the same treatment has the same problem. Check legibility, prominence and touch area after changing the treatment.
+- **Section flow.** At the slice, inspect the opening into the next substantial section. For a single uninterrupted tool, compare neighboring areas or the opening and result instead. At the end, scan the full scroll, then capture the weakest handoff between neighboring sections. Name what leads into what, where the eye goes next, and why the shared structure or change fits the content. A stack of giant headings, equal text/media arrangements and stock graphics can look templated even when it uses the full width. Use [layout-cadence.md](layout-cadence.md) when a sequence feels generic. Apply its diagnostics to the observed concern at hand. A clear schedule or side-by-side comparison may earn repetition. Decorative charts, tabs or animation still need a reading purpose.
+
+In version 2, set `craft.primary_action` and `craft.section_flow` on `first_frame` and on the final `objective_check` (preview) or `review` (client). Each entry has `result` (`pass` or `fail`), `evidence` naming the control or handoff and the visible observations at both sizes, and `screenshots` as `{path, viewport}` entries at 1440×900 and 390×844. Existing captures may be reused when they show the concern. Record defects in the existing findings or defects log with before/after evidence and stay within the same two attempts per defect. If rendering is unavailable, mark the enclosing step `unverified` with the reason. The checker verifies the receipt and screenshot dimensions. The reviewer judges the pixels.
 
 ## Preview mode: one objective pass
 
@@ -46,7 +55,7 @@ Open each page from this run's gallery picks (`https://miaai-lab.github.io/Claud
 - `finished_at_load`: a capture taken at load shows the hero's subject, not an empty stage that draws itself in later.
 - `crafted_detail`: the first frame holds as many made, specific things as the reference (a room with its fire, lamp and window, not one window on a bare wall).
 - `type`: the display face has the reference's confidence of scale and weight, it is a real embedded face, not a system fallback, and it is the face the direction named.
-- `below_fold`: later sections are composed as carefully as the first screen; no lone card beside an empty half, no repeated flat background standing in for a section's design.
+- `below_fold`: compare how adjacent sections change reading order, scale or focal material as the subject changes. Use the final `craft.section_flow` observation. Width and fill alone cannot establish this verdict.
 - `depth`: light, shadow, layering and material where the reference has them.
 - `content`: sections carry substance; unknown facts are designed as labelled samples or one compact line (`creative-direction.md`), never a wall of brackets.
 

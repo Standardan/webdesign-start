@@ -11,7 +11,7 @@ A concept answers six questions, which help decide the direction (not a fixed pr
 | **Style anchor** | Which one language, tradition or material gives it a coherent look? Use a coherent language; do not mash references together without a reason. |
 | **Palette** | Which roles and values serve this subject, imagery and visitor, each traced to a business signal (`craft.md` §8)? |
 | **Hero** | What picture, made for this site, fills the first frame, and what does the visitor do there (`primary-action.md`, `hero.md`)? |
-| **Journey** | How does the first substantial section help the visitor reach the useful result of the main action (`review.md`)? |
+| **Journey** | How does the main action read in context, and how do consecutive sections carry the visitor toward the result (`creative-direction.md`, `review.md`)? |
 | **Signature moment** | What will a customer remember and describe? |
 
 These are prompts for thought, not a required metaphor, signature object or item count. Ground the direction in consequential particulars of this business. A concept that could belong to any business in its category is not finished.
